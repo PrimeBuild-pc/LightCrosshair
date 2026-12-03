@@ -9,7 +9,7 @@
     <authors>PrimeBuild</authors>
     <licenseUrl>https://github.com/PrimeBuild-pc/LightCrosshair/blob/main/LICENSE.md</licenseUrl>
     <projectUrl>https://github.com/PrimeBuild-pc/LightCrosshair/releases/tag/v2.0.0</projectUrl>
-    <iconUrl>https://raw.githubusercontent.com/PrimeBuild-pc/LightCrosshair/main/LightCrosshair/assets/icon.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/PrimeBuild-pc/LightCrosshair@main/LightCrosshair/assets/icon.png</iconUrl>
     <copyright>Copyright © 2024-2026 PrimeBuild</copyright>
     <description>
 LightCrosshair is a lightweight, high-performance crosshair overlay for competitive gaming on Windows 10/11.
