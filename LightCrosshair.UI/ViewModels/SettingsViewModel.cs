@@ -44,6 +44,7 @@ public sealed partial class SettingsViewModel : ObservableObject
         _colorPreview = new(core);
         _colorPreview.Failed += () => Error = ErrorText.For(null);
         _ui = ui;
+        Loc.Instance.Changed += (_, _) => OnPropertyChanged(nameof(NvidiaColorReason));
         _feed = feed ?? new GitHubReleaseFeed();
         _debounce = debounce ?? TimeSpan.FromMilliseconds(200);
         VersionLabel = AppVersion.Display;
@@ -83,10 +84,13 @@ public sealed partial class SettingsViewModel : ObservableObject
 
     [ObservableProperty] private string _displayColorsMessage = "";
     public bool NvidiaColorSupported { get; private set; }
+    private GpuCapabilities _gpu = new();
+    public string NvidiaColorReason => GpuCapabilityText.For(_gpu.NvidiaDigitalVibrance, _gpu.NvidiaDigitalVibranceReason, "Games_ReasonNvidiaColor");
     public void ApplyRuntime(RuntimeState runtime)
     {
         DisplayColorsMessage = DisplayColorText.For(runtime.DisplayColorsError);
         NvidiaColorSupported = runtime.Gpu.NvidiaDigitalVibrance; OnPropertyChanged(nameof(NvidiaColorSupported));
+        _gpu = runtime.Gpu; OnPropertyChanged(nameof(NvidiaColorReason));
     }
     public bool UseColors { get => _settings.DisplayColorsEnabled; set { _settings.DisplayColorsEnabled = value; _settings.DisplayColors ??= new(); OnPropertyChanged(); Touch(); } }
     private DisplayColorSettings Colors() => _settings.DisplayColors ??= new();

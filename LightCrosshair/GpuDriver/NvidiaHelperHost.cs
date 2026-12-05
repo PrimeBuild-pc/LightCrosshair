@@ -98,6 +98,7 @@ namespace LightCrosshair.GpuDriver
                 NvidiaHelperOperations.SetVibrance =>
                     RunVibranceApply(service, request),
                 NvidiaHelperOperations.GetVibrance => ReadVibrance(service),
+                NvidiaHelperOperations.ProbeCapabilities => Probe(service),
                 NvidiaHelperOperations.RestoreVibrance => NvidiaHelperResponse.FromBoolean(service.RestoreVibranceState(request.VibranceState!), "Vibrance restore"),
                 _ => NvidiaHelperResponse.Error("Unknown NVIDIA helper operation.")
             };
@@ -111,6 +112,18 @@ namespace LightCrosshair.GpuDriver
                 success
                     ? $"FPS cap of {request.TargetFps.Value} applied successfully to '{request.TargetExePath}'."
                     : $"Failed to apply FPS cap: {error}");
+        }
+
+        private static NvidiaHelperResponse Probe(NvidiaDriverService service)
+        {
+            var capabilities = service.ProbeCapabilitiesForHelper();
+            return new()
+            {
+                Success = true,
+                FpsCapStatus = capabilities.NvidiaFpsCap,
+                VibranceStatus = capabilities.NvidiaColorVibrance,
+                StatusText = $"fps-cap={capabilities.NvidiaFpsCap}; vibrance={capabilities.NvidiaColorVibrance}"
+            };
         }
 
         private static NvidiaHelperResponse ReadVibrance(NvidiaDriverService service)

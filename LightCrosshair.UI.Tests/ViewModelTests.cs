@@ -157,6 +157,20 @@ public class ViewModelTests
         Assert.False(games.GammaSupported);
         Assert.False(games.NvidiaColorSupported);
         Assert.False(games.CapSupported);
+        Assert.Equal(Loc.Instance["Games_ReasonNvidiaCap"], games.CapReason);
+
+        // A probe that finishes after startup reaches the page through RuntimeChanged alone.
+        var runtime = new RuntimeState { Gpu = new GpuCapabilities { NvidiaFpsCap = true, NvidiaDigitalVibranceReason = GpuCapabilityReasons.DriverApi } };
+        games.ApplyRuntime(runtime);
+        Assert.True(games.CapSupported);
+        Assert.Equal("", games.CapReason);
+        Assert.False(games.NvidiaColorSupported);
+        Assert.Equal(Loc.Instance["Gpu_ReasonDriverApi"], games.NvidiaColorReason);
+
+        var settings = new SettingsViewModel(core, new FakeUi());
+        settings.ApplyRuntime(new RuntimeState { Gpu = new GpuCapabilities { NvidiaDigitalVibranceReason = GpuCapabilityReasons.Checking } });
+        Assert.False(settings.NvidiaColorSupported);
+        Assert.Equal(Loc.Instance["Gpu_ReasonChecking"], settings.NvidiaColorReason);
     }
 
     [Fact]

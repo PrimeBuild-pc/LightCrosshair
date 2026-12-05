@@ -24,6 +24,7 @@
         <controls:NumberSlider Caption="{loc:Tr Games_Contrast}" Value="{Binding Contrast}" Minimum="50" Maximum="150" DragStartedCommand="{Binding BeginColorsCommand}" DragCompletedCommand="{Binding EndColorsCommand}"/>
         <controls:NumberSlider Caption="{loc:Tr Games_Brightness}" Value="{Binding Brightness}" Minimum="50" Maximum="150" DragStartedCommand="{Binding BeginColorsCommand}" DragCompletedCommand="{Binding EndColorsCommand}"/>
         <controls:NumberSlider Caption="{loc:Tr Games_Vibrance}" Value="{Binding Vibrance}" Minimum="0" Maximum="100" DragStartedCommand="{Binding BeginColorsCommand}" DragCompletedCommand="{Binding EndColorsCommand}"/>
+        <TextBlock Style="{StaticResource LabelText}" Text="{Binding NvidiaColorReason}" TextWrapping="Wrap" Visibility="{Binding NvidiaColorSupported, Converter={StaticResource VisInv}}"/>
         <controls:NumberSlider Caption="{loc:Tr Games_NvidiaVibrance}" Value="{Binding NvidiaVibrance}" Minimum="0" Maximum="100" IsEnabled="{Binding NvidiaColorSupported}" DragStartedCommand="{Binding BeginColorsCommand}" DragCompletedCommand="{Binding EndColorsCommand}"/>
       </StackPanel>
 

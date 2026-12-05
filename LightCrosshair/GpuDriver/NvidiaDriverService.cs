@@ -77,6 +77,9 @@ namespace LightCrosshair.GpuDriver
             }
         }
 
+        /// <summary>Runs the per-feature driver probes; call after <see cref="TryInitializeForIsolatedOperation"/>.</summary>
+        public GpuCapabilities ProbeCapabilitiesForHelper() => _initialized ? ProbeCapabilities() : GpuCapabilities.None();
+
         /// <inheritdoc />
         public GpuCapabilities GetCapabilities()
         {
@@ -110,6 +113,12 @@ namespace LightCrosshair.GpuDriver
             {
                 using var session = DriverSettingsSession.CreateAndLoad();
 
+                if (ResolveFrameRateLimiterId() is not uint limiterId)
+                {
+                    errorMessage = NoFrameRateLimiterMessage;
+                    return false;
+                }
+
                 var profile = ResolveOrCreateProfile(session, applicationExePath, out string? profileNote);
                 if (profile == null)
                 {
@@ -119,7 +128,7 @@ namespace LightCrosshair.GpuDriver
 
                 errorMessage = string.Empty;
 
-                profile.SetSetting(KnownSettingId.PerformanceStateFrameRateLimiter, (uint)targetFps);
+                profile.SetSetting(limiterId, (uint)targetFps);
                 session.Save();
 
                 return true;
@@ -157,6 +166,12 @@ namespace LightCrosshair.GpuDriver
             {
                 using var session = DriverSettingsSession.CreateAndLoad();
 
+                if (ResolveFrameRateLimiterId() is not uint limiterId)
+                {
+                    errorMessage = NoFrameRateLimiterMessage;
+                    return false;
+                }
+
                 var profile = ResolveExistingProfile(session, applicationExePath, out string? profileNote);
                 if (profile == null)
                 {
@@ -164,7 +179,7 @@ namespace LightCrosshair.GpuDriver
                     return false;
                 }
 
-                profile.SetSetting(KnownSettingId.PerformanceStateFrameRateLimiter, 0u);
+                profile.SetSetting(limiterId, 0u);
                 session.Save();
 
                 errorMessage = string.Empty;
@@ -214,7 +229,13 @@ namespace LightCrosshair.GpuDriver
                     return true;
                 }
 
-                var setting = profile.GetSetting(KnownSettingId.PerformanceStateFrameRateLimiter);
+                if (ResolveFrameRateLimiterId() is not uint limiterId)
+                {
+                    statusMessage = NoFrameRateLimiterMessage;
+                    return false;
+                }
+
+                var setting = profile.GetSetting(limiterId);
                 currentFps = (int)(uint)setting.CurrentValue;
                 statusMessage = currentFps == 0 ? "No cap" : $"{currentFps} FPS cap active";
 
@@ -707,16 +728,25 @@ namespace LightCrosshair.GpuDriver
             };
         }
 
+        private const string NoFrameRateLimiterMessage = "This NVIDIA driver exposes no frame rate limiter setting.";
+
         /// <summary>
-        /// Probes whether the DRS (Driver Settings) FPS cap API is accessible.
+        /// The frame rate limiter this driver exposes, newest first; null when it has none.
+        /// Driver 616.64 no longer lists the legacy PS_FRAMERATE_LIMITER that 2.0 wrote.
+        /// </summary>
+        private static uint? ResolveFrameRateLimiterId() =>
+            NvidiaProfileSettingCatalog.PickFrameRateLimiter(NvAPIWrapper.Native.DRSApi.EnumAvailableSettingIds());
+
+        /// <summary>
+        /// Probes whether the DRS (Driver Settings) API opens and the driver exposes a frame rate limiter.
         /// </summary>
         private static GpuCapabilityStatus ProbeFpsCap()
         {
             try
             {
+                // Disposing once destroys the DRS session; a second Dispose crashed the helper (0xC0000005 in DRSApi.DestroySession).
                 using var session = DriverSettingsSession.CreateAndLoad();
-                session.Dispose();
-                return GpuCapabilityStatus.Supported;
+                return ResolveFrameRateLimiterId() is null ? GpuCapabilityStatus.Unsupported : GpuCapabilityStatus.Supported;
             }
             catch
             {

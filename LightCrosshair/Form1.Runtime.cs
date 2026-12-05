@@ -18,18 +18,25 @@ internal sealed partial class Form1
     private readonly HashSet<string> _suggested = new();
     private bool _closing, _allowClose;
     internal event Action? RuntimeUpdated;
+    private Task _gpuProbe = Task.CompletedTask;
     private void InitializeRuntime()
     {
         var vendor = GpuDetectionService.DetectVendor(out _);
-        Runtime.Gpu = new()
-        {
-            SoftwareGamma = true,
-            NvidiaDigitalVibrance = vendor == GpuVendorKind.Nvidia,
-            NvidiaFpsCap = vendor == GpuVendorKind.Nvidia,
-            AmdColor = vendor == GpuVendorKind.Amd
-        };
+        Runtime.Gpu = GpuCapabilityProbe.Initial(vendor);
+        if (vendor == GpuVendorKind.Nvidia) _gpuProbe = ProbeNvidiaAsync(vendor);
         _foreground = new(OnForeground);
         _foreground.Refresh(); RefreshContext();
+    }
+    // The probes run in the isolated helper process, off the UI thread, so startup does not wait for NVAPI.
+    private async Task ProbeNvidiaAsync(GpuVendorKind vendor)
+    {
+        NvidiaHelperResponse? response = null;
+        try { response = await Task.Run(() => new NvidiaHelperProcessClient().Run(NvidiaHelperRequest.ProbeCapabilities())); }
+        catch (Exception ex) { Program.LogError(ex, "NVIDIA capability probe"); }
+        var gpu = GpuCapabilityProbe.FromProbe(vendor, response);
+        Program.LogLifecycle($"NVIDIA capabilities: vibrance={gpu.NvidiaDigitalVibrance} ({gpu.NvidiaDigitalVibranceReason}); fps-cap={gpu.NvidiaFpsCap} ({gpu.NvidiaFpsCapReason})", nameof(Form1));
+        if (IsDisposed || _closing) return;
+        Runtime.Gpu = gpu; RuntimeUpdated?.Invoke();
     }
     private void OnForeground(string? process, int pid)
     {
@@ -71,6 +78,7 @@ internal sealed partial class Form1
     {
         if (old?.NvidiaFpsCap == next?.NvidiaFpsCap && old?.ProcessName == next?.ProcessName) return;
         if (old?.NvidiaFpsCap is null && next?.NvidiaFpsCap is null) return;
+        await _gpuProbe;
         if (!Runtime.Gpu.NvidiaFpsCap) throw new CoreException(IpcErrorCodes.Unsupported, "NVIDIA FPS cap unavailable.");
         await Task.Run(() =>
         {
