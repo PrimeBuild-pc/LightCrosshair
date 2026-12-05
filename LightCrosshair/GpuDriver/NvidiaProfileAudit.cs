@@ -93,6 +93,18 @@ namespace LightCrosshair.GpuDriver
         public static readonly uint DriverFpsCapSettingId =
             (uint)KnownSettingId.PerformanceStateFrameRateLimiter;
 
+        /// <summary>"Frame Rate Limiter" (FRL_FPS), the setting behind "Max Frame Rate" in the NVIDIA Control Panel. The value is the FPS cap, 0 is off.</summary>
+        public const uint FrameRateLimiterSettingId = 0x10835002u;
+
+        /// <summary>Picks the newest frame rate limiter the driver lists, or null when it lists none.</summary>
+        public static uint? PickFrameRateLimiter(IEnumerable<uint> availableSettingIds)
+        {
+            var available = new HashSet<uint>(availableSettingIds);
+            if (available.Contains(FrameRateLimiterSettingId)) return FrameRateLimiterSettingId;
+            if (available.Contains(DriverFpsCapSettingId)) return DriverFpsCapSettingId;
+            return null;
+        }
+
         public const uint LowLatencyModeSettingId = 0x10835000u;
         public const uint LowLatencyCplStateSettingId = 0x0005F543u;
         public const uint VerticalSyncSettingId = 0x00A879CFu;

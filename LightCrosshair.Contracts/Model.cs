@@ -234,6 +234,22 @@ public sealed class GpuCapabilities
     public bool NvidiaDigitalVibrance { get; set; }
     public bool NvidiaFpsCap { get; set; }
     public bool AmdColor { get; set; }
+    /// <summary>Why NVIDIA digital vibrance is off: one of <see cref="GpuCapabilityReasons"/>, null when supported.</summary>
+    public string? NvidiaDigitalVibranceReason { get; set; }
+    /// <summary>Why the NVIDIA FPS cap is off: one of <see cref="GpuCapabilityReasons"/>, null when supported.</summary>
+    public string? NvidiaFpsCapReason { get; set; }
+}
+
+public static class GpuCapabilityReasons
+{
+    /// <summary>The driver probe has not finished yet.</summary>
+    public const string Checking = "checking";
+    /// <summary>No NVIDIA GPU was detected.</summary>
+    public const string NotNvidia = "not_nvidia";
+    /// <summary>The NVIDIA driver API (NVAPI) could not be loaded or initialized.</summary>
+    public const string DriverApi = "driver_api";
+    /// <summary>NVAPI loaded, but the driver rejected this feature's probe.</summary>
+    public const string ProbeFailed = "probe_failed";
 }
 
 public sealed class MonitorInfo

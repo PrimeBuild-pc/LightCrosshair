@@ -174,6 +174,9 @@
   <data name="Games_ReasonGamma" xml:space="preserve"><value>Display color controls are not available on this PC.</value></data>
   <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>NVIDIA digital vibrance is not available on this PC.</value></data>
   <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>NVIDIA FPS cap is not available on this PC.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>Checking the NVIDIA driver…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>Needs an NVIDIA graphics card; none was found on this PC.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>The NVIDIA driver interface (NVAPI) could not be loaded. Update or reinstall the NVIDIA driver.</value></data>
   <data name="Games_ReasonAmd" xml:space="preserve"><value>AMD color controls are not available on this PC.</value></data>
   <data name="Games_PickProcess" xml:space="preserve"><value>Choose a running program, or browse for an exe.</value></data>
   <data name="Games_NoProcesses" xml:space="preserve"><value>No windowed programs found.</value></data>

@@ -103,6 +103,13 @@ public sealed partial class GamesViewModel : ObservableObject
     public bool GammaSupported => Gpu.SoftwareGamma;
     public bool NvidiaColorSupported => Gpu.NvidiaDigitalVibrance;
     public bool CapSupported => Gpu.NvidiaFpsCap;
+    public string NvidiaColorReason => GpuCapabilityText.For(Gpu.NvidiaDigitalVibrance, Gpu.NvidiaDigitalVibranceReason, "Games_ReasonNvidiaColor");
+    public string CapReason => GpuCapabilityText.For(Gpu.NvidiaFpsCap, Gpu.NvidiaFpsCapReason, "Games_ReasonNvidiaCap");
+    private void NotifyGpu()
+    {
+        foreach (var name in new[] { nameof(GammaSupported), nameof(NvidiaColorSupported), nameof(CapSupported), nameof(NvidiaColorReason), nameof(CapReason) })
+            OnPropertyChanged(name);
+    }
 
     public string Name { get => _working.Name; set { _working.Name = value; Touch(); } }
     public string ProcessName => _working.ProcessName;
@@ -134,10 +141,15 @@ public sealed partial class GamesViewModel : ObservableObject
         _colorPreview = new(core);
         _colorPreview.Failed += () => Error = ErrorText.For(null);
         _ui = ui;
-        Loc.Instance.Changed += (_, _) => OnPropertyChanged(nameof(SuggestionText));
+        Loc.Instance.Changed += (_, _) => { OnPropertyChanged(nameof(SuggestionText)); OnPropertyChanged(nameof(NvidiaColorReason)); OnPropertyChanged(nameof(CapReason)); };
     }
 
-    public void ApplyRuntime(RuntimeState runtime) => DisplayColorsMessage = DisplayColorText.For(runtime.DisplayColorsError);
+    public void ApplyRuntime(RuntimeState runtime)
+    {
+        DisplayColorsMessage = DisplayColorText.For(runtime.DisplayColorsError);
+        // The Core finishes the NVIDIA driver probe after startup and reports it here.
+        Gpu = runtime.Gpu; NotifyGpu();
+    }
 
     public void SetPresetPicks(IEnumerable<LibraryCard> presets)
     {
@@ -170,9 +182,7 @@ public sealed partial class GamesViewModel : ObservableObject
     public void Apply(Snapshot snapshot)
     {
         Gpu = snapshot.Runtime.Gpu;
-        OnPropertyChanged(nameof(GammaSupported));
-        OnPropertyChanged(nameof(NvidiaColorSupported));
-        OnPropertyChanged(nameof(CapSupported));
+        NotifyGpu();
         Profiles.Clear();
         foreach (var profile in snapshot.Store.GameProfiles.OrderBy(item => item.Name))
             Profiles.Add(profile);
