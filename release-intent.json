@@ -1,0 +1,9 @@
+{
+  "version": "2.0.2",
+  "type": "stable",
+  "channels": [
+    "github",
+    "winget",
+    "chocolatey"
+  ]
+}

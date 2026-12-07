@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.0.2 — 2026-12-07
+
+### Fixed
+
+- NVIDIA: Digital Vibrance and the FPS cap are offered only when the driver actually exposes them, checked at startup by a real driver probe instead of assumed from the GPU vendor. While the check runs, or when a feature is unsupported, Games and Settings say why (#44).
+- NVIDIA FPS cap: on recent drivers (tested on 616.64) the cap is written through the frame rate limiter the driver lists, so it works again. The isolated NVIDIA helper no longer crashes during the capability check.
+- Chocolatey package icon now loads.
+
+### Changed
+
+- Hardened the GitHub CI and package-manager publishing workflows.
+
 ## v2.0.1 — 2026-11-18
 
 ### Changed
