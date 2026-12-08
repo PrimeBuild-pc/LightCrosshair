@@ -107,6 +107,7 @@ internal sealed partial class Form1
         catch (Exception ex) { Program.LogError(ex, "Shutdown store"); }
         finally { _mutations.Release(); }
         await restoreColors;
+        if (CleanupRequested) await _gpuProbe;
         _allowClose = true; Close();
     }
 }

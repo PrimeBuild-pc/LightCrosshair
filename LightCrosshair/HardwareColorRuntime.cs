@@ -605,7 +605,9 @@ namespace LightCrosshair
                     {
                         Core.ColorWriteGuard.BeforeWrite?.Invoke();
                         int setResult = _displayColorSet!(context, kvp.Key.AdapterIndex, kvp.Key.DisplayIndex, kvp.Key.ColorType, kvp.Value);
-                        if (setResult != ADL_OK)
+                        if (setResult != ADL_OK ||
+                            !TryReadChannel(context, kvp.Key.AdapterIndex, kvp.Key.DisplayIndex, kvp.Key.ColorType, out var actual) ||
+                            actual.Current != kvp.Value)
                         {
                             if (failedEntries.Count < 8)
                             {

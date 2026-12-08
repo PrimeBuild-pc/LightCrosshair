@@ -15,6 +15,7 @@ internal sealed partial class Form1 : LayeredWindow
     internal CrosshairDesign? PreviewDesign;
     private string? _renderKey;
     private bool _ready;
+    internal bool CleanupRequested { get; private set; }
     internal Form1()
     {
         Renderer = new(Store.ImagesDirectory);
@@ -27,6 +28,13 @@ internal sealed partial class Form1 : LayeredWindow
         menu.Items.Add(TrayMenu.Item(CoreStrings.Get("auto", "Open"), (_, _) => OpenSettings()));
         menu.Items.Add(new ToolStripSeparator());
         menu.Items.Add(TrayMenu.Item(CoreStrings.Get("auto", "Exit"), (_, _) => Close()));
+        var cleanup = TrayMenu.Item(UserCleanup.Title, (_, _) =>
+        {
+            if (!_ready || _closing || !UserCleanup.Confirm()) return;
+            CleanupRequested = true;
+            Close();
+        });
+        menu.Items.Add(cleanup);
         _tray = new() { Icon = Icon.ExtractAssociatedIcon(Environment.ProcessPath!) ?? SystemIcons.Application, Text = "LightCrosshair", ContextMenuStrip = menu, Visible = true };
         _tray.DoubleClick += (_, _) => OpenSettings();
         _colors.StatusChanged += (revision, code) =>

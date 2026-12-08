@@ -19,13 +19,27 @@ internal static class CoreStrings
 internal static class StartupRegistration
 {
     internal const string TaskId = "LightCrosshairStartup";
+    private const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
+
+    internal static void RemoveOwnedRunValue()
+    {
+        using var run = Registry.CurrentUser.OpenSubKey(RunKey, writable: true);
+        if (run?.GetValue("LightCrosshair", null, RegistryValueOptions.DoNotExpandEnvironmentNames) is not { } value)
+            return;
+        if (value is not string command || !OwnsRunCommand(command, Environment.ProcessPath!))
+            throw new IOException("The LightCrosshair Run value points to another copy or has an unrecognized command. Its registration and saved data were kept.");
+        run.DeleteValue("LightCrosshair", throwOnMissingValue: false);
+    }
+
+    internal static bool OwnsRunCommand(string command, string executable) =>
+        string.Equals(command, $"\"{executable}\"", StringComparison.OrdinalIgnoreCase);
 
     /// <summary>Applies the request and returns whether Windows will start the app at sign-in.</summary>
     public static async Task<bool> ApplyAsync(bool enabled)
     {
         if (!AppPackage.IsPackaged)
         {
-            using var run = Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run");
+            using var run = Registry.CurrentUser.CreateSubKey(RunKey);
             if (enabled) run.SetValue("LightCrosshair", $"\"{Environment.ProcessPath}\"");
             else run.DeleteValue("LightCrosshair", false);
             return enabled;
