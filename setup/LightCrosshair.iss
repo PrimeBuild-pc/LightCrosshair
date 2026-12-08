@@ -33,3 +33,13 @@ Name: "runtimelink"; Description: "Open .NET 10 Desktop Runtime download page (r
 [Run]
 Filename: "{app}\LightCrosshair.exe"; Description: "Launch LightCrosshair"; Flags: nowait postinstall skipifsilent runasoriginaluser
 Filename: "https://dotnet.microsoft.com/en-us/download/dotnet/10.0/runtime"; Description: "Open .NET 10 Desktop Runtime download page"; Flags: postinstall shellexec skipifsilent runasoriginaluser; Tasks: runtimelink
+
+[Code]
+function InitializeUninstall(): Boolean;
+begin
+  Result := True;
+  if not UninstallSilent then
+    Result := MsgBox('Continue uninstalling the program and keep saved data?' + #13#10 + #13#10 +
+      'To remove saved data, choose No. Use "Remove LightCrosshair data and exit" from the LightCrosshair tray in your Windows account. ' +
+      'Run uninstall again after cleanup finishes.', mbConfirmation, MB_YESNO) = IDYES;
+end;

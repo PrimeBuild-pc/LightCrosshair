@@ -676,7 +676,8 @@ namespace LightCrosshair.GpuDriver
                 if (display is null) return false;
                 var range = DisplayApi.GetDVCInfo(display.Handle);
                 if (state.RawLevel < range.MinimumLevel || state.RawLevel > range.MaximumLevel) return false;
-                DisplayApi.SetDVCLevel(display.Handle, state.RawLevel); return true;
+                DisplayApi.SetDVCLevel(display.Handle, state.RawLevel);
+                return DisplayApi.GetDVCInfo(display.Handle).CurrentLevel == state.RawLevel;
             }
             catch (Exception ex) { Program.LogError(ex, "Restore NVIDIA vibrance"); return false; }
         }

@@ -225,9 +225,17 @@ namespace LightCrosshair
             var failures = new List<string>();
             foreach (var pair in _originals)
                 if (!_devices.Write(pair.Key, pair.Value)) failures.Add(pair.Key);
-            error = failures.Count == 0 ? null : "Gamma restoration refused: " + string.Join(", ", failures);
+            foreach (var pair in _originals)
+                if (!failures.Contains(pair.Key) && (!_devices.Read(pair.Key, out var actual) || !RampsMatch(pair.Value, actual)))
+                    failures.Add(pair.Key);
+            error = failures.Count == 0 ? null : "Gamma restoration could not be verified: " + string.Join(", ", failures);
             return error is null;
         }
+
+        internal static bool RampsMatch(GammaRamp expected, GammaRamp actual) =>
+            expected.Red.AsSpan().SequenceEqual(actual.Red) &&
+            expected.Green.AsSpan().SequenceEqual(actual.Green) &&
+            expected.Blue.AsSpan().SequenceEqual(actual.Blue);
 
         public static GammaRamp BuildRamp(ColorAdjustment adjustment)
         {
@@ -707,6 +715,13 @@ namespace LightCrosshair
                 if (_win32FallbackPathTouched || _originalRampsByDisplay.Count == 0 || failures.Count > 0)
                 {
                     fallbackOk = Fallback.TryRestore(out fallbackError);
+                }
+
+                foreach (var pair in _originalRampsByDisplay)
+                {
+                    if (!TryCaptureDisplayBaseline(pair.Key, out var actual, out var readError) ||
+                        !Win32GammaColorManager.RampsMatch(pair.Value, actual))
+                        failures.Add($"{pair.Key}: {readError ?? "gamma ramp readback did not match."}");
                 }
 
                 _win32FallbackPathTouched = false;

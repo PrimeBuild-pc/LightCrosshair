@@ -34,14 +34,26 @@ public class FinalColorsTests
         Assert.False(manager.TryApply(new(110,100,100,50),out _)); Assert.DoesNotContain(devices.Calls,c=>c.StartsWith("write"));
         Assert.Empty(manager.CaptureRecovery().Displays);
     }
+    [Fact]
+    public void SuccessfulGammaWriteWithoutMatchingReadbackIsARecoveryFailure()
+    {
+        var devices = new Devices();
+        var manager = new Win32GammaColorManager(new(GpuVendor.Amd, "fake"), devices);
+        Assert.True(manager.TryApply(new(110, 100, 100, 50), out _));
+        devices.IgnoreWrites = true;
+        Assert.False(manager.TryRestore(out string? error));
+        Assert.Contains("could not be verified", error);
+    }
+
     private sealed class Devices:Win32GammaColorManager.IDevices
     {
         public bool FailRead;
+        public bool IgnoreWrites;
         public List<string> Calls=new();
         public IEnumerable<string> Names=>new[]{"A","B"};
         public Dictionary<string,Win32GammaColorManager.GammaRamp> Current=new(){["A"]=Ramp(123),["B"]=Ramp(456)};
         static Win32GammaColorManager.GammaRamp Ramp(ushort v)=>new(){Red=Enumerable.Repeat(v,256).ToArray(),Green=new ushort[256],Blue=new ushort[256]};
         public bool Read(string name,out Win32GammaColorManager.GammaRamp ramp){Calls.Add("read "+name);ramp=Current[name];return !(FailRead&&name=="B");}
-        public bool Write(string name,Win32GammaColorManager.GammaRamp ramp){Calls.Add("write "+name);Current[name]=ramp;return true;}
+        public bool Write(string name,Win32GammaColorManager.GammaRamp ramp){Calls.Add("write "+name);if(!IgnoreWrites) Current[name]=ramp;return true;}
     }
 }

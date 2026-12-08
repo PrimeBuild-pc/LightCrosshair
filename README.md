@@ -112,6 +112,8 @@ choco install lightcrosshair
 
 LightCrosshair requires the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) for your architecture (x64 or ARM64) and runs on Windows 11 or any [Windows version supported by .NET 10](https://learn.microsoft.com/en-us/dotnet/core/install/windows#supported-versions). Package-manager versions can lag behind the GitHub release while they are reviewed.
 
+See [Uninstall and remove saved data](docs/UNINSTALL.md) for the tray cleanup option and the data each installation format leaves behind.
+
 Start `LightCrosshair.exe`, then open settings from the tray icon or with Alt+L. With the portable ZIP, keep `LightCrosshair.exe` and `LightCrosshair.UI.exe` in the same folder. Closing the settings window keeps the crosshair running in the tray; **Exit LightCrosshair** in Settings stops everything and restores display colors.
 
 Coming from 1.x? Your crosshairs, preferences, hotkeys and game associations are imported automatically on the first start, and the old files are left untouched. See the [settings and recovery guide](docs/SETTINGS.md) for details.

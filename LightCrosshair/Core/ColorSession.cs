@@ -83,11 +83,14 @@ namespace Core
                     _manager ??= _create();
                     _original ??= JsonSerializer.Deserialize<ColorRecoverySnapshot>(File.ReadAllText(Marker), ContractJson.Options) ?? throw new InvalidDataException();
                     if (_original.Vendor != _manager.Vendor.ToString()) throw new InvalidOperationException("Recovery adapter changed");
+                    if (_original.Global is null && _original.Displays.Count == 0 && _original.AmdChannels.Count == 0 &&
+                        _original.NvidiaVibranceState is null && !_original.NvidiaVibrance.HasValue)
+                        throw new InvalidDataException("Color recovery data contains no captured values.");
                     _manager.LoadRecovery(_original);
                     bool gammaOk = _manager.TryRestore(out string? restoreError);
                     bool vibranceOk = _original.NvidiaVibranceState is { } raw
                         ? _helper(new() { Operation = NvidiaHelperOperations.RestoreVibrance, VibranceState = raw }).Success
-                        : !_original.NvidiaVibrance.HasValue || _helper(NvidiaHelperRequest.SetVibrance(_original.NvidiaVibrance.Value)).Success;
+                        : !_original.NvidiaVibrance.HasValue; // Legacy percentages lack the original display identity.
                     if (!gammaOk || !vibranceOk) throw new BackendFailure("restore_failed", $"{_manager.BackendName}: Color restoration failed: {restoreError ?? "gamma restored"}; NVIDIA vibrance restored={vibranceOk}");
                     File.Delete(Marker); _original = null; _manager.Dispose(); _manager = null;
                 }

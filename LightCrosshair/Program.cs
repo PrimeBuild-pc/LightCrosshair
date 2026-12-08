@@ -1,4 +1,5 @@
 using LightCrosshair.GpuDriver;
+using LightCrosshair.Core;
 using LightCrosshair.Contracts;
 using System.Diagnostics;
 using System.Text;
@@ -38,7 +39,14 @@ internal static class Program
     {
         if (NvidiaHelperHost.IsHelperInvocation(args)) return NvidiaHelperHost.Run(args);
         using var mutex = new Mutex(true, @"Local\LightCrosshair.Core" + TestSuffix, out bool created);
-        if (!created) return 0;
+        bool cleanup = args is ["--cleanup"];
+        if (cleanup && !Environment.UserInteractive) return 1;
+        if (!created)
+        {
+            if (cleanup)
+                UserCleanup.ShowNotice("Exit LightCrosshair from the tray before running cleanup.");
+            return cleanup ? 1 : 0;
+        }
         Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
         Application.EnableVisualStyles();
         Application.SetCompatibleTextRenderingDefault(false);
@@ -46,9 +54,13 @@ internal static class Program
         AppDomain.CurrentDomain.UnhandledException += (_, e) => { if (e.ExceptionObject is Exception ex) LogError(ex, "Unhandled"); };
         try
         {
-            using var form = new Form1();
-            Application.Run(form);
-            return 0;
+            if (cleanup) return UserCleanup.Confirm() ? UserCleanup.RunInteractive() : 2;
+            using (var form = new Form1())
+            {
+                Application.Run(form);
+                cleanup = form.CleanupRequested;
+            }
+            return cleanup ? UserCleanup.RunInteractive() : 0;
         }
         catch (Exception ex) { LogError(ex, "Startup"); return 1; }
     }

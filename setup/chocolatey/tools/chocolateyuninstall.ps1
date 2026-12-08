@@ -1,8 +1,12 @@
 $ErrorActionPreference = 'Stop'
 
 $packageName = 'lightcrosshair'
-$softwareName = 'LightCrosshair*'
-$uninstallKeys = @(Get-UninstallRegistryKey -SoftwareName $softwareName)
+$uninstallKeys = @(Get-UninstallRegistryKey -SoftwareName 'LightCrosshair*' | Where-Object {
+    $_.PSPath -match 'HKEY_LOCAL_MACHINE\\' -and $_.PSChildName -eq 'LightCrosshair_is1'
+})
+if ($uninstallKeys.Count -gt 1) {
+    throw 'Multiple machine-wide LightCrosshair installations were found. Use Windows Installed apps to select the intended instance.'
+}
 
 if ($uninstallKeys.Count -eq 0) {
     Write-Warning "LightCrosshair uninstall entry was not found. It may already be removed."
