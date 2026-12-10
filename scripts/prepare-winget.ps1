@@ -26,7 +26,7 @@ PackageVersion: $Version
 PackageLocale: en-US
 Publisher: PrimeBuild
 PackageName: LightCrosshair
-License: MIT
+License: GPL-3.0-only
 ShortDescription: Layered crosshair overlay for Windows
 PackageUrl: https://github.com/PrimeBuild-pc/LightCrosshair
 ManifestType: defaultLocale

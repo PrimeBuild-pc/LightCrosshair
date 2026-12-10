@@ -188,4 +188,4 @@ If LightCrosshair is useful to you, consider supporting the project.
 
 ## License
 
-[MIT](LICENSE.md). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for included components.
+Copyright (C) 2024-2026 PrimeBuild. Licensed under the [GNU General Public License v3.0](LICENSE.md) (GPL-3.0-only), provided without warranty. Versions released under the MIT License remain available under those terms. See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for included components.

@@ -253,7 +253,7 @@
   <data name="Settings_Website" xml:space="preserve"><value>网站</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>源代码</value></data>
   <data name="Settings_License" xml:space="preserve"><value>许可证</value></data>
-  <data name="Settings_LicenseText" xml:space="preserve"><value>MIT 许可证。Copyright 2024 LightCrosshair。</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0。Copyright 2024 LightCrosshair。</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>退出 LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>打开发布页</value></data>
   <data name="File_Png" xml:space="preserve"><value>PNG 图像|*.png</value></data>
