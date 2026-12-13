@@ -8,7 +8,6 @@
   const reticle = sight.querySelector(".reticle");
   const impact = sight.querySelector(".impact");
   const tracer = sight.querySelector(".tracer");
-  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
   const routes = [
     { entry: [-42, 28], sighting: [-28, 12], lock: [-12, 6], color: "#ffc46e" },
@@ -89,9 +88,9 @@
     clearTimeout(timer);
     activeAnimations.forEach((effect) => effect.cancel());
     activeAnimations = [];
-    toggle.hidden = reducedMotion.matches;
+    toggle.hidden = !siteMotion.enabled;
     toggle.textContent = paused ? "Play demo" : "Pause demo";
-    if (!paused && !reducedMotion.matches && visible && !document.hidden) playCycle();
+    if (!paused && siteMotion.enabled && visible && !document.hidden) playCycle();
   }
 
   toggle.addEventListener("click", () => {
@@ -102,7 +101,7 @@
     paused = true;
     sync();
   });
-  reducedMotion.addEventListener("change", sync);
+  siteMotion.onChange(sync);
   document.addEventListener("visibilitychange", sync);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
@@ -111,8 +110,12 @@
   sync();
 
   const metrics = document.querySelector(".metrics");
-  const observer = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting || reducedMotion.matches) return;
+  let metricsVisible = false;
+  let metricsStarted = false;
+
+  function startMetrics() {
+    if (!metricsVisible || metricsStarted || !siteMotion.enabled) return;
+    metricsStarted = true;
     observer.disconnect();
 
     const values = [...metrics.querySelectorAll(".metric-value")].map((element) => ({
@@ -125,7 +128,7 @@
     const started = performance.now();
 
     function update(now) {
-      const progress = reducedMotion.matches ? 1 : Math.min(Math.max(0, now - started) / 1550, 1);
+      const progress = !siteMotion.enabled ? 1 : Math.min(Math.max(0, now - started) / 1550, 1);
       const eased = 1 - (1 - progress) ** 2.4;
       for (const { element, from, to, precision, unit } of values) {
         const value = from + (to - from) * eased;
@@ -137,6 +140,12 @@
     }
 
     requestAnimationFrame(update);
+  }
+
+  const observer = new IntersectionObserver(([entry]) => {
+    metricsVisible = entry.isIntersecting;
+    startMetrics();
   }, { threshold: 0.25 });
   observer.observe(metrics);
+  siteMotion.onChange(startMetrics);
 }

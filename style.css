@@ -34,7 +34,7 @@ label:has(input[type="radio"]) { position: relative; cursor: pointer; }
 label input[type="radio"] { position: absolute; width: 1px; height: 1px; opacity: 0; }
 label input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 3px; }
 @keyframes enter { from { opacity: 0; translate: 0 16px; } to { opacity: 1; translate: 0 0; } }
-@media (prefers-reduced-motion: no-preference) {
+:root[data-motion="on"] {
   .hero-copy { animation: enter .58s cubic-bezier(.2,.7,.25,1) both; }
 }
 @media (max-width: 42rem) {
@@ -44,8 +44,27 @@ label input:focus-visible + span { outline: 2px solid var(--focus); outline-offs
   .footer { align-items: flex-start; flex-direction: column; justify-content: center; gap: .2rem; padding-block: 1rem; }
   .footer nav { gap: .95rem; }
 }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+:root:not([data-motion="on"]) *, :root:not([data-motion="on"]) *::before, :root:not([data-motion="on"]) *::after { animation: none !important; transition: none !important; }
+:root:not([data-motion="on"]) { scroll-behavior: auto; }
+.motion-control {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  gap: .55rem;
+  margin-top: 1.15rem;
+  color: var(--muted);
+  font: .78rem/1.35 var(--mono);
+}
+.motion-control[hidden] { display: none; }
+.motion-control select {
+  min-height: 2.75rem;
+  padding-inline: .5rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  color-scheme: dark;
+  color: var(--ink);
+  background: var(--paper);
+  font: inherit;
 }
 :root {
   --paper: #101510;
@@ -175,7 +194,7 @@ h1 em { font-style: normal; color: var(--accent); }
   45% { text-shadow: 0 0 8px #f4ffd8, 0 0 25px #9bfc4faa; }
 }
 .metrics-settled .metric-cpu { animation: zero-glow 1.35s ease-out; }
-.studio { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; padding-block: clamp(5rem, 10vw, 9.5rem); }
+.studio { display: grid; grid-template-columns: 1fr; gap: 1.75rem; align-items: center; padding-block: clamp(5rem, 10vw, 9.5rem); }
 .studio h2, .install h2 { font-size: clamp(2.6rem, 5vw, 5.3rem); margin: .6rem 0 1.2rem; }
 .studio p, .install p { color: var(--muted); }
 .studio .eyebrow { color: var(--accent); }
@@ -185,7 +204,7 @@ h1 em { font-style: normal; color: var(--accent); }
 .install-links { display: grid; justify-items: start; gap: .7rem; }
 .install-links .command { margin-top: .35rem; }
 @keyframes yard-scroll { to { transform: translateY(9%) scale(1.07); } }
-@media (prefers-reduced-motion: no-preference) {
+:root[data-motion="on"] {
   @supports (animation-timeline: view()) {
     .yard { animation: yard-scroll linear both; animation-timeline: view(); animation-range: exit 0% exit 100%; }
     .hero-media { overflow: visible; }
@@ -197,7 +216,6 @@ h1 em { font-style: normal; color: var(--accent); }
   .metrics > div { border: 0; border-bottom: 1px solid var(--line); padding: 1.15rem .8rem 1.15rem 0; }
   .metrics > :first-child { border-bottom: 1px solid var(--line); }
   .metrics > :nth-last-child(-n+2) { border-bottom: 0; }
-  .studio { grid-template-columns: 1fr; }
 }
 @media (max-width: 42rem) {
   .hero-grid { grid-template-columns: 1fr; gap: 1.65rem; padding-block: 3.75rem 2rem; }
@@ -207,3 +225,5 @@ h1 em { font-style: normal; color: var(--accent); }
   .sight { width: min(76%, 15.5rem); }
   .install { grid-template-columns: 1fr; }
 }
+
+.studio-copy { max-width: 46rem; }
