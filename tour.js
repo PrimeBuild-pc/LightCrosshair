@@ -51,7 +51,7 @@ for (const tour of document.querySelectorAll("[data-tour]")) {
     timer = setTimeout(() => {
       show((current + 1) % slides.length);
       schedule();
-    }, 5600);
+    }, 7200);
   }
 
   show(0);
