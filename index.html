@@ -17,7 +17,10 @@
   <link rel="icon" href="assets/icon.png">
   <link rel="preload" href="assets/yard.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tour.css">
   <script src="motion.js" defer></script>
+  <script src="demo.js" defer></script>
+  <script src="tour.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -45,16 +48,25 @@
           <div class="sight" data-tilt aria-hidden="true">
             <div class="sight-frame"></div>
             <div class="orbit"></div>
-            <div class="reticle"><i></i><i></i><i></i><i></i><b></b></div>
-          </div>
-          <fieldset>
-            <legend>Try a crosshair</legend>
-            <div class="presets">
-              <label><input type="radio" name="reticle" value="cross" checked><span>Cross</span></label>
-              <label><input type="radio" name="reticle" value="dot"><span>Dot</span></label>
-              <label><input type="radio" name="reticle" value="ring"><span>Ring</span></label>
+            <div class="target-track"><div class="target"><i></i></div></div>
+            <div class="tracer" aria-hidden="true"></div>
+            <div class="aim-track">
+              <div class="impact"></div>
+              <div class="reticle"><i></i><i></i><i></i><i></i><b></b><span class="lock-ring"></span></div>
             </div>
-          </fieldset>
+          </div>
+          <div class="demo-controls">
+            <fieldset>
+              <legend>Try a crosshair</legend>
+              <div class="presets">
+                <label><input type="radio" name="reticle" value="cross" checked><span>Cross</span></label>
+                <label><input type="radio" name="reticle" value="dot"><span>Dot</span></label>
+                <label><input type="radio" name="reticle" value="ring"><span>Ring</span></label>
+              </div>
+            </fieldset>
+            <button type="button" class="demo-toggle" hidden>Pause demo</button>
+            <p class="demo-caption">Training range · simulated overlay preview</p>
+          </div>
         </div>
       </div>
     </section>
@@ -62,11 +74,11 @@
       <div class="wrap metrics">
         <div class="metric-note">
           <h2 id="footprint">Overlay footprint</h2>
-          <p>Idle measurements on a Ryzen 7 5800X3D, Windows 11.</p>
+          <p>Idle measurements on a Ryzen 7 5800X3D, Windows 11. The counter transitions are illustrative.</p>
           <a href="https://github.com/PrimeBuild-pc/LightCrosshair/tree/main/docs/perf">Measurement notes <span aria-hidden="true">↗</span></a>
         </div>
-        <div><strong>15.4 MB</strong><span>Private memory</span></div>
-        <div><strong>0.00%</strong><span>CPU at sampling precision</span></div>
+        <div><strong><span class="sr-only">15.4 MB</span><span class="metric-value" aria-hidden="true" data-from="0" data-to="15.4" data-precision="1" data-unit=" MB">15.4 MB</span></strong><span>Private memory</span></div>
+        <div><strong class="metric-cpu"><span class="sr-only">0.00%</span><span class="metric-value" aria-hidden="true" data-from="4.92" data-to="0" data-precision="2" data-unit="%">0.00%</span></strong><span>CPU at sampling precision</span></div>
         <div><strong>0</strong><span>Redraws while static</span></div>
       </div>
     </section>
@@ -74,18 +86,39 @@
       <div class="studio-copy">
         <p class="eyebrow">CROSSHAIR STUDIO</p>
         <h2 id="studio-title">Build it layer by layer.</h2>
-        <p>Stack up to eight layers of arms, dots, rings, shapes or PNGs. Adjust the outline, opacity, rotation and position, then preview your design over the game.</p>
-        <ul class="feature-list">
-          <li><strong>Keep a library.</strong> Begin with one of 30 original presets, sort your favorites, and share designs with codes or files.</li>
-          <li><strong>Give each game its own profile.</strong> Assign a crosshair, hotkeys and display settings for the game in the foreground.</li>
-          <li><strong>Keep the overlay out of the way.</strong> Hide while aiming or turn on an optional FPS and frametime display.</li>
-        </ul>
+        <p>See how a crosshair goes from the editor to your game, and how profiles and shortcuts keep it within reach.</p>
         <a class="text-link" href="https://github.com/PrimeBuild-pc/LightCrosshair/blob/main/docs/SETTINGS.md">Read the settings guide <span aria-hidden="true">↗</span></a>
       </div>
-      <figure class="app-shot">
-        <a href="assets/studio.webp"><img src="assets/studio.webp" alt="The LightCrosshair Studio with a layered crosshair preview and editing controls" width="1180" height="740" loading="lazy" decoding="async"></a>
-        <figcaption>LightCrosshair Studio</figcaption>
-      </figure>
+      <div class="app-tour" data-tour role="group" aria-label="App screenshots">
+        <div class="tour-controls" data-tour-controls hidden></div>
+        <div class="tour-slides" data-tour-slides>
+        <figure class="tour-slide" data-slide>
+          <a class="tour-image" href="assets/tour-studio.webp"><img src="assets/tour-studio.webp" alt="Studio editor with a reticle preview and layer controls" width="1180" height="740" loading="lazy" decoding="async"></a>
+          <figcaption><h3>Studio</h3><p>Stack up to eight layers of arms, dots, rings, shapes or PNGs. Adjust the outline, opacity, rotation and position in the preview.</p></figcaption>
+        </figure>
+        <figure class="tour-slide" data-slide>
+          <a class="tour-image" href="assets/tour-library.webp"><img src="assets/tour-library.webp" alt="Library with a grid of saved crosshair designs" width="1180" height="740" loading="lazy" decoding="async"></a>
+          <figcaption><h3>Library</h3><p>Start with one of 30 original presets, organize favorites, and import or share a design by code or file.</p></figcaption>
+        </figure>
+        <figure class="tour-slide" data-slide>
+          <a class="tour-image" href="assets/tour-games.webp"><img src="assets/tour-games.webp" alt="Game profiles screen with crosshair and overlay options" width="1180" height="740" loading="lazy" decoding="async"></a>
+          <figcaption><h3>Game profiles</h3><p>Assign a crosshair and display settings to a game. LightCrosshair switches to that profile when the game moves to the foreground.</p></figcaption>
+        </figure>
+        <figure class="tour-slide" data-slide>
+          <a class="tour-image" href="assets/tour-hotkeys.webp"><img src="assets/tour-hotkeys.webp" alt="Hotkeys settings with configurable key bindings" width="1180" height="740" loading="lazy" decoding="async"></a>
+          <figcaption><h3>Hotkeys</h3><p>Bind shortcuts to toggle the overlay, switch designs or show the FPS display without leaving your game.</p></figcaption>
+        </figure>
+        <figure class="tour-slide" data-slide>
+          <a class="tour-image" href="assets/tour-fps.webp"><img src="assets/tour-fps.webp" alt="FPS display settings and overlay appearance controls" width="1180" height="740" loading="lazy" decoding="async"></a>
+          <figcaption><h3>FPS &amp; frametime</h3><p>Choose which readouts to display and position the optional performance overlay alongside your crosshair.</p></figcaption>
+        </figure>
+        <figure class="tour-slide" data-slide>
+          <a class="tour-image" href="assets/tour-settings.webp"><img src="assets/tour-settings.webp" alt="Settings screen with overlay and startup preferences" width="1180" height="740" loading="lazy" decoding="async"></a>
+          <figcaption><h3>Settings</h3><p>Adjust overlay behavior, startup preferences, and the settings shared across your profiles.</p></figcaption>
+        </figure>
+        </div>
+
+      </div>
     </section>
     <section id="download" class="wrap install" aria-labelledby="install-title">
       <div>
