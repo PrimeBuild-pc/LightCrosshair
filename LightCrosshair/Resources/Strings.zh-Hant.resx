@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>顯示準星</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>隱藏準星</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>開啟 LightCrosshair</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>結束</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>請將設定應用程式安裝在 LightCrosshair 旁。</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>您的收藏庫已復原。</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>要為 {0} 建立設定檔嗎？</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>無法還原原本的顯示器色彩。請重新啟動 LightCrosshair 以再試一次。</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>無法套用顯示器色彩。</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>此按鍵已指定給多個動作。</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>Windows 無法註冊此快速鍵。</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>Windows 無法註冊輸入掛鉤。</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>無法載入您的收藏庫。LightCrosshair 正以暫時的預設值執行；您的檔案未被變更。請重新啟動以再試一次。</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>過去 2 秒沒有畫格</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>擷取 FPS 需要權限</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>無法擷取 FPS</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>請切換到遊戲視窗</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>移除 LightCrosshair 資料並結束</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>清理詳細資料</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>取消</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>確定</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>移除資料</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>要移除此 Windows 帳戶已儲存的設定、設定檔、受管理的圖片、備份和記錄嗎？安裝版與免安裝版可能共用這些檔案。繼續之前請關閉所有其他複本。請匯出想保留的準星。清理完成後，即可解除安裝應用程式或刪除免安裝版的程式檔案。</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>使用自訂資料資料夾時無法執行清理。</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>執行清理前，請先從系統匣結束 LightCrosshair。</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>LightCrosshair 設定視窗仍在執行。請關閉後再試一次。</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>另一個 LightCrosshair 處理程序正在執行。請結束後再試一次。</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows 未傳回漫遊應用程式資料路徑。</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows 未傳回本機應用程式資料路徑。</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>清理完成。現在可以解除安裝 LightCrosshair 或刪除免安裝版的程式檔案。</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>清理已中止或仍有檔案殘留。請保留 LightCrosshair 以便再試一次。</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>Windows 中登錄了位於其他位置的 LightCrosshair 安裝。其共用的已儲存資料已保留。</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows 仍讓 LightCrosshair 啟動工作保持啟用。</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>LightCrosshair 的 Run 值指向另一個複本或含有無法辨識的命令。其登錄與已儲存資料已保留。</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>{0} 仍有未完成的色彩復原檔案。請保留以供復原。</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>無法確認顯示器色彩已還原。復原資料仍保留在 {0}。</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>無法檢查 {0} 中的驅動程式設定。</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>移除這些資料前，請先還原您變更過的 NVIDIA 驅動程式 FPS 上限。</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>舊版的個別設定檔使用使用者自訂的名稱，需要手動檢查。</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>存取 {1} 時無法保護 {0}。</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>已拒絕周遊或移除 {0} 的重新分析點。</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>{0} 有未預期的檔案系統項目。</value></data>
+</root>
