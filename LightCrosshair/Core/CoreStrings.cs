@@ -7,9 +7,12 @@ namespace LightCrosshair.Core;
 internal static class CoreStrings
 {
     private static readonly ResourceManager Resources = new("LightCrosshair.Resources.Strings", typeof(CoreStrings).Assembly);
+    public static CultureInfo Culture(string language) => CultureInfo.GetCultureInfo(
+        language == "auto" ? LightCrosshair.Contracts.ContractInfo.MatchLanguage(CultureInfo.CurrentUICulture.Name) : language);
+    public static bool IsRightToLeft(string language) => Culture(language).TextInfo.IsRightToLeft;
     public static string Get(string language, string key, params object[] args)
     {
-        CultureInfo culture = language == "auto" ? CultureInfo.CurrentUICulture : CultureInfo.GetCultureInfo(language);
+        CultureInfo culture = Culture(language);
         string value = Resources.GetString(key, culture) ?? key;
         return args.Length == 0 ? value : string.Format(culture, value, args);
     }
@@ -27,7 +30,7 @@ internal static class StartupRegistration
         if (run?.GetValue("LightCrosshair", null, RegistryValueOptions.DoNotExpandEnvironmentNames) is not { } value)
             return;
         if (value is not string command || !OwnsRunCommand(command, Environment.ProcessPath!))
-            throw new IOException("The LightCrosshair Run value points to another copy or has an unrecognized command. Its registration and saved data were kept.");
+            throw new IOException(UserCleanup.T("CleanupRunValue"));
         run.DeleteValue("LightCrosshair", throwOnMissingValue: false);
     }
 

@@ -53,4 +53,29 @@
   <data name="FpsAccessDenied" xml:space="preserve"><value>获取FPS需要权限</value></data>
   <data name="FpsUnavailable" xml:space="preserve"><value>无法获取FPS</value></data>
   <data name="FpsNoForeground" xml:space="preserve"><value>请将游戏窗口置于前台</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>删除 LightCrosshair 数据并退出</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>清理详情</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>取消</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>确定</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>删除数据</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>是否删除此 Windows 账户中保存的设置、配置文件、托管图像、备份和日志？安装版和便携版可能共用这些文件。继续之前请关闭所有其他副本。请导出要保留的准星。清理完成后，你可以卸载应用或删除便携版程序文件。</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>使用自定义数据目录时无法执行清理。</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>运行清理前，请先从托盘退出 LightCrosshair。</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>LightCrosshair 设置窗口仍在运行。请关闭后重试。</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>另一个 LightCrosshair 进程正在运行。请退出后重试。</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows 未返回漫游应用数据路径。</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows 未返回本地应用数据路径。</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>清理完成。现在可以卸载 LightCrosshair 或删除便携版程序文件。</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>清理已中止或有文件残留。请保留 LightCrosshair 以便重试。</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>Windows 中注册了位于其他位置的 LightCrosshair 安装。其共享的已保存数据已保留。</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows 仍保持启用 LightCrosshair 的启动任务。</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>LightCrosshair 的 Run 值指向另一个副本或包含无法识别的命令。其注册信息和已保存数据已保留。</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>{0} 处仍有未完成的颜色恢复文件。请保留它以便恢复。</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>无法确认显示颜色已恢复。恢复数据仍保存在 {0}。</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>无法检查 {0} 中的驱动程序设置。</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>删除这些数据之前，请先还原你更改过的 NVIDIA 驱动 FPS 上限。</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>旧版的单独配置文件使用用户自定义的名称，需要手动检查。</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>访问 {1} 时无法保护 {0}。</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>已拒绝遍历或删除 {0} 处的重分析点。</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>{0} 处存在意外的文件系统条目。</value></data>
 </root>

@@ -125,7 +125,7 @@ public partial class LibraryPage : UserControl
     private void OpenMenu(FrameworkElement owner, LibraryCard card)
     {
         if (DataContext is not LibraryViewModel library) return;
-        var menu = new ContextMenu { PlacementTarget = owner };
+        var menu = new ContextMenu { FlowDirection = Localization.Loc.Instance.FlowDirection, PlacementTarget = owner };
         AutomationProperties.SetName(menu, Loc.Instance["Library_Actions"]);
         if (card.IsPreset)
         {

@@ -20,7 +20,19 @@ public static class ContractInfo
     public const string ShareCodePrefix = "LC2:";
 
     /// <summary>"auto" follows the Windows display language, falling back to "en".</summary>
-    public static readonly string[] SupportedLanguages = ["en", "it", "es", "zh-Hans", "ru", "ja"];
+    public static readonly string[] SupportedLanguages =
+        ["en", "vi", "zh-Hant", "zh-Hans", "ru", "fr", "de", "he", "ko", "es", "ja", "pl", "pt-BR", "tr", "ar", "id", "it", "fa", "hu", "uk"];
+
+    /// <summary>Maps a Windows culture name to the supported language "auto" shows.</summary>
+    public static string MatchLanguage(string cultureName)
+    {
+        var parts = cultureName.Split('-');
+        var language = parts[0].ToLowerInvariant() switch { "iw" => "he", "in" => "id", var other => other };
+        if (language == "zh")
+            return Array.IndexOf(parts, "Hans") < 0 && parts.Any(p => p is "Hant" or "TW" or "HK" or "MO") ? "zh-Hant" : "zh-Hans";
+        if (language == "pt") return "pt-BR";
+        return SupportedLanguages.Contains(language) ? language : "en";
+    }
 
     /// <summary>One pipe per interactive Windows session; created with PipeOptions.CurrentUserOnly.</summary>
     public static string PipeName(int windowsSessionId) => $"LightCrosshair.v2.{windowsSessionId}";

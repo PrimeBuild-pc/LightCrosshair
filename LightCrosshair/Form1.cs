@@ -20,6 +20,8 @@ internal sealed partial class Form1 : LayeredWindow
     {
         Renderer = new(Store.ImagesDirectory);
         var menu = TrayMenu.Create();
+        menu.RightToLeft = CoreStrings.IsRightToLeft("auto") ? RightToLeft.Yes : RightToLeft.No;
+        UserCleanup.Language = "auto";
         menu.Items.Add(TrayMenu.Item(CoreStrings.Get("auto", "HideCrosshair"), async (_, _) =>
         {
             try { await ToggleVisibilityAsync(); }
@@ -28,7 +30,7 @@ internal sealed partial class Form1 : LayeredWindow
         menu.Items.Add(TrayMenu.Item(CoreStrings.Get("auto", "Open"), (_, _) => OpenSettings()));
         menu.Items.Add(new ToolStripSeparator());
         menu.Items.Add(TrayMenu.Item(CoreStrings.Get("auto", "Exit"), (_, _) => Close()));
-        var cleanup = TrayMenu.Item(UserCleanup.Title, (_, _) =>
+        var cleanup = TrayMenu.Item(CoreStrings.Get("auto", "TrayCleanup"), (_, _) =>
         {
             if (!_ready || _closing || !UserCleanup.Confirm()) return;
             CleanupRequested = true;
@@ -125,6 +127,9 @@ internal sealed partial class Form1 : LayeredWindow
         var items = _tray.ContextMenuStrip!.Items;
         items[0].Text = TextFor(Document.Settings.CrosshairVisible ? "HideCrosshair" : "ShowCrosshair");
         items[1].Text = TextFor("Open"); items[3].Text = TextFor("Exit");
+        UserCleanup.Language = Document.Settings.Language;
+        items[4].Text = UserCleanup.Title;
+        _tray.ContextMenuStrip.RightToLeft = CoreStrings.IsRightToLeft(Document.Settings.Language) ? RightToLeft.Yes : RightToLeft.No;
     }
     protected override void Dispose(bool disposing)
     {

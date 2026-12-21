@@ -34,7 +34,8 @@ public class NumberSlider : StackPanel
         Margin = new Thickness(0, 6, 0, 6);
         var caption = new TextBlock { Style = TryStyle("LabelText") };
         caption.SetBinding(TextBlock.TextProperty, new Binding(nameof(Caption)) { Source = this });
-        var row = new Grid { MinHeight = 32 };
+        // Track, value and unit keep reading left to right in mirrored languages.
+        var row = new Grid { MinHeight = 32, FlowDirection = FlowDirection.LeftToRight };
         row.ColumnDefinitions.Add(new ColumnDefinition());
         row.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
         row.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
@@ -138,6 +139,7 @@ public class ColorField : StackPanel
         _swatch.BorderBrush = Application.Current?.TryFindResource("BorderStrongBrush") as Brush;
         _swatch.Margin = new Thickness(0, 0, 8, 0);
         row.Children.Add(_swatch);
+        _hex.FlowDirection = FlowDirection.LeftToRight;
         row.Children.Add(_hex);
         var presets = new WrapPanel { Margin = new Thickness(0, 8, 0, 0) };
         foreach (var preset in Presets)
@@ -287,7 +289,7 @@ public class BindingCaptureBox : Border
     private void OpenMouseMenu()
     {
         EndCapture();
-        var menu = new ContextMenu { PlacementTarget = this, Placement = System.Windows.Controls.Primitives.PlacementMode.Bottom };
+        var menu = new ContextMenu { FlowDirection = Loc.Instance.FlowDirection, PlacementTarget = this, Placement = System.Windows.Controls.Primitives.PlacementMode.Bottom };
         foreach (var key in MenuKeys)
         {
             var item = new MenuItem { Header = HotkeyRules.Format(new LightCrosshair.Contracts.InputBinding { Key = key }), IsChecked = Binding?.Key == key };

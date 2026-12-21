@@ -11,7 +11,10 @@ namespace LightCrosshair.Core;
 
 internal static class UserCleanup
 {
-    internal const string Title = "Remove LightCrosshair data and exit";
+    /// <summary>"en" until the tray or --cleanup picks the user's language.</summary>
+    internal static string Language = "en";
+    internal static string T(string key, params object[] args) => CoreStrings.Get(Language, key, args);
+    internal static string Title => T("TrayCleanup");
     private static readonly string[] LegacyNames = ["crosshair_settings.json", "current_state.json", "prefs.json", "profiles.json"];
     private const string Marker = "colors-applied.json";
     private static readonly Regex BackupName = new(@"\Astore-[0-9]{8}-[0-9]{6}-[0-9]{7}\.json\z", RegexOptions.CultureInvariant);
@@ -27,14 +30,10 @@ internal static class UserCleanup
     {
         if (UsesTestStorage)
         {
-            ShowNotice("Cleanup is unavailable with a custom data root.");
+            ShowNotice(T("CleanupCustomRoot"));
             return false;
         }
-        return ShowNotice(
-            "Remove the saved settings, profiles, managed images, backups and logs for this Windows account? " +
-            "Installer and portable copies can share these files. Close all other copies before continuing. " +
-            "Export any crosshairs you want to keep. After cleanup you can uninstall the app or remove the portable program files.",
-            confirm: true);
+        return ShowNotice(T("CleanupConfirm"), confirm: true);
     }
 
     internal static bool ShowNotice(string message, bool confirm = false)
@@ -43,7 +42,9 @@ internal static class UserCleanup
         {
             Text = Title, StartPosition = FormStartPosition.CenterScreen,
             FormBorderStyle = FormBorderStyle.FixedDialog, MaximizeBox = false, MinimizeBox = false,
-            AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink, Padding = new(16)
+            AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink, Padding = new(16),
+            RightToLeft = CoreStrings.IsRightToLeft(Language) ? RightToLeft.Yes : RightToLeft.No,
+            RightToLeftLayout = CoreStrings.IsRightToLeft(Language)
         };
         var content = new FlowLayoutPanel
         {
@@ -53,13 +54,13 @@ internal static class UserCleanup
         content.Controls.Add(new TextBox
         {
             Text = message, ReadOnly = true, Multiline = true, WordWrap = true, ScrollBars = ScrollBars.Vertical,
-            Size = new(420, 120), AccessibleName = "Cleanup details"
+            Size = new(420, 120), AccessibleName = T("CleanupDetails")
         });
         var buttons = new FlowLayoutPanel { AutoSize = true };
-        var cancel = new Button { Text = confirm ? "Cancel" : "OK", DialogResult = DialogResult.Cancel, AutoSize = true };
+        var cancel = new Button { Text = T(confirm ? "CleanupCancel" : "CleanupOk"), DialogResult = DialogResult.Cancel, AutoSize = true };
         buttons.Controls.Add(cancel);
         if (confirm)
-            buttons.Controls.Add(new Button { Text = "Remove data", DialogResult = DialogResult.Yes, AutoSize = true });
+            buttons.Controls.Add(new Button { Text = T("CleanupRemove"), DialogResult = DialogResult.Yes, AutoSize = true });
         content.Controls.Add(buttons);
         dialog.Controls.Add(content);
         dialog.AcceptButton = cancel;
@@ -76,7 +77,7 @@ internal static class UserCleanup
             try
             {
                 if (!ui.WaitOne(TimeSpan.FromSeconds(5)))
-                    throw new IOException("The LightCrosshair settings window is still running. Close it and retry.");
+                    throw new IOException(T("CleanupUiRunning"));
             }
             catch (AbandonedMutexException) { }
             try
@@ -84,23 +85,23 @@ internal static class UserCleanup
                 EnsureStopped();
                 EnsureNoOtherInstaller();
                 if (UsesTestStorage)
-                    throw new InvalidOperationException("Cleanup is unavailable with a custom data root.");
+                    throw new InvalidOperationException(T("CleanupCustomRoot"));
                 string root = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
-                if (string.IsNullOrEmpty(root)) throw new IOException("Windows did not return a roaming app data path.");
+                if (string.IsNullOrEmpty(root)) throw new IOException(T("CleanupNoRoaming"));
                 string local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
-                if (string.IsNullOrEmpty(local)) throw new IOException("Windows did not return a local app data path.");
+                if (string.IsNullOrEmpty(local)) throw new IOException(T("CleanupNoLocal"));
                 var failures = RemoveData(Path.Combine(root, "LightCrosshair"),
                     path => new ColorSession(path).RecoverAsync().GetAwaiter().GetResult(), RemoveStartup,
                     Path.Combine(local, "LightCrosshair"));
                 if (failures.Count != 0) throw new IOException(string.Join(Environment.NewLine, failures));
             }
             finally { ui.ReleaseMutex(); }
-            ShowNotice("Cleanup finished. You can now uninstall LightCrosshair or remove the portable program files.");
+            ShowNotice(T("CleanupDone"));
             return 0;
         }
         catch (Exception ex)
         {
-            ShowNotice($"Cleanup stopped or left files behind. Keep LightCrosshair installed so you can retry.\r\n\r\n{ex.Message}");
+            ShowNotice(T("CleanupFailed") + "\r\n\r\n" + ex.Message);
             return 1;
         }
     }
@@ -113,7 +114,7 @@ internal static class UserCleanup
             try
             {
                 if (processes.Any(process => process.Id != Environment.ProcessId && !process.HasExited))
-                    throw new IOException("Another LightCrosshair process is running. Exit it and retry.");
+                    throw new IOException(T("CleanupProcessRunning"));
             }
             finally
             {
@@ -134,7 +135,7 @@ internal static class UserCleanup
                 Path.IsPathFullyQualified(location) &&
                 string.Equals(Path.Combine(location, "LightCrosshair.exe"), Environment.ProcessPath, StringComparison.OrdinalIgnoreCase))
                 continue;
-            throw new IOException("Windows has a LightCrosshair installer registration for another location. Its shared saved data was kept.");
+            throw new IOException(T("CleanupOtherInstaller"));
         }
     }
 
@@ -144,7 +145,7 @@ internal static class UserCleanup
         {
             // The package owns this StartupTask. A policy-controlled enabled task fails cleanup.
             if (Task.Run(() => StartupRegistration.ApplyAsync(false)).GetAwaiter().GetResult())
-                throw new IOException("Windows kept the LightCrosshair startup task enabled.");
+                throw new IOException(T("CleanupStartupEnabled"));
         }
         else
         {
@@ -159,7 +160,7 @@ internal static class UserCleanup
         string marker = Path.Combine(v2, Marker);
         string temporaryMarker = marker + ".tmp";
         WithPlain(temporaryMarker, directory: false, () =>
-            throw new IOException($"An unfinished color recovery file remains at {temporaryMarker}. Keep it for recovery."));
+            throw new IOException(T("CleanupUnfinishedColors", temporaryMarker)));
         WithPlain(marker, directory: false, () =>
         {
             // Recovery owns marker removal. Validate its possible log targets before it runs.
@@ -167,15 +168,15 @@ internal static class UserCleanup
                 WithPlain(Path.Combine(v2, "logs", log), directory: false, () => { });
             restoreColors(v2);
             if (IsPlain(marker, directory: false))
-                throw new IOException($"Display color restoration could not be verified. Recovery data remains at {marker}.");
+                throw new IOException(T("CleanupColorsUnverified", marker));
         });
         string store = Path.Combine(v2, "store.json");
         WithPlain(store, directory: false, () =>
         {
             var document = JsonSerializer.Deserialize<StoreDocument>(File.ReadAllText(store), ContractJson.Options)
-                ?? throw new InvalidDataException($"Unable to inspect driver settings in {store}.");
+                ?? throw new InvalidDataException(T("CleanupInspectStore", store));
             if (document.GameProfiles.Any(profile => profile.NvidiaFpsCap.HasValue))
-                throw new IOException("Restore any NVIDIA driver FPS caps you changed before removing this data.");
+                throw new IOException(T("CleanupNvidiaCap"));
         });
 
         removeStartup();
@@ -191,7 +192,7 @@ internal static class UserCleanup
         Attempt(legacyProfiles, () => WithPlain(legacyProfiles, directory: true, () =>
         {
             if (Directory.EnumerateFileSystemEntries(legacyProfiles).Any())
-                throw new IOException("Legacy individual profile files have user-chosen names and need manual review.");
+                throw new IOException(T("CleanupLegacyProfiles"));
         }));
         if (localRoot is not null)
         {
@@ -264,7 +265,7 @@ internal static class UserCleanup
             using var handle = CreateFileW(parent, readAttributes, shareReadWrite, IntPtr.Zero,
                 openExisting, openReparseDirectory, IntPtr.Zero);
             if (handle.IsInvalid)
-                throw new IOException($"Unable to protect {parent} while accessing {path}.", new Win32Exception());
+                throw new IOException(T("CleanupProtect", parent, path), new Win32Exception());
             if (IsPlain(parent, directory: true) && IsPlain(path, directory)) action();
         });
     }
@@ -280,9 +281,9 @@ internal static class UserCleanup
         catch (FileNotFoundException) { return false; }
         catch (DirectoryNotFoundException) { return false; }
         if ((attributes & FileAttributes.ReparsePoint) != 0)
-            throw new IOException($"Refused to traverse or remove a reparse point at {path}.");
+            throw new IOException(T("CleanupReparse", path));
         if (((attributes & FileAttributes.Directory) != 0) != directory)
-            throw new IOException($"Unexpected filesystem entry at {path}.");
+            throw new IOException(T("CleanupUnexpected", path));
         return true;
     }
 }

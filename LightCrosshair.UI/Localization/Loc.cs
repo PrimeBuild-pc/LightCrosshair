@@ -23,6 +23,19 @@ public sealed class Loc : INotifyPropertyChanged
 
     public string Language => _language;
 
+    /// <summary>Hebrew, Arabic and Persian mirror the whole window.</summary>
+    public System.Windows.FlowDirection FlowDirection =>
+        _culture.TextInfo.IsRightToLeft ? System.Windows.FlowDirection.RightToLeft : System.Windows.FlowDirection.LeftToRight;
+
+    /// <summary>Segoe UI covers Latin, Cyrillic, Vietnamese, Arabic and Hebrew; the CJK face must follow the language.</summary>
+    public string UiFontFamily => "Segoe UI Variable, Segoe UI, " + _culture.Name switch
+    {
+        "zh-Hant" => "Microsoft JhengHei UI, Microsoft YaHei UI",
+        "ja" => "Yu Gothic UI, Microsoft YaHei UI",
+        "ko" => "Malgun Gothic, Microsoft YaHei UI",
+        _ => "Microsoft YaHei UI, Yu Gothic UI, Malgun Gothic",
+    };
+
     public string this[string key]
     {
         get
@@ -44,6 +57,8 @@ public sealed class Loc : INotifyPropertyChanged
         Version++;
         PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Version)));
         PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Language)));
+        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(FlowDirection)));
+        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(UiFontFamily)));
         Changed?.Invoke(this, EventArgs.Empty);
     }
 
@@ -55,14 +70,6 @@ public sealed class Loc : INotifyPropertyChanged
             catch (CultureNotFoundException) { return CultureInfo.GetCultureInfo("en"); }
         }
 
-        var name = CultureInfo.CurrentUICulture.Name;
-        if (name.StartsWith("zh", StringComparison.OrdinalIgnoreCase)) return CultureInfo.GetCultureInfo("zh-Hans");
-        foreach (var supported in ContractInfo.SupportedLanguages)
-        {
-            if (name.Equals(supported, StringComparison.OrdinalIgnoreCase) ||
-                name.StartsWith(supported + "-", StringComparison.OrdinalIgnoreCase))
-                return CultureInfo.GetCultureInfo(supported);
-        }
-        return CultureInfo.GetCultureInfo("en");
+        return CultureInfo.GetCultureInfo(ContractInfo.MatchLanguage(CultureInfo.CurrentUICulture.Name));
     }
 }

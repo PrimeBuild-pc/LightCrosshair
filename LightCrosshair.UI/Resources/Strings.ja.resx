@@ -233,12 +233,6 @@
   <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>背景の不透明度</value></data>
   <data name="Settings_Language" xml:space="preserve"><value>言語</value></data>
   <data name="Settings_LangAuto" xml:space="preserve"><value>Windows に合わせる</value></data>
-  <data name="Settings_LangEn" xml:space="preserve"><value>英語</value></data>
-  <data name="Settings_LangIt" xml:space="preserve"><value>イタリア語</value></data>
-  <data name="Settings_LangEs" xml:space="preserve"><value>スペイン語</value></data>
-  <data name="Settings_LangZh" xml:space="preserve"><value>中国語（簡体）</value></data>
-  <data name="Settings_LangRu" xml:space="preserve"><value>ロシア語</value></data>
-  <data name="Settings_LangJa" xml:space="preserve"><value>日本語</value></data>
   <data name="Settings_Updates" xml:space="preserve"><value>更新</value></data>
   <data name="Settings_CheckAuto" xml:space="preserve"><value>更新を確認</value></data>
   <data name="Settings_CheckNow" xml:space="preserve"><value>今すぐ確認</value></data>

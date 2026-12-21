@@ -233,12 +233,6 @@
   <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>Непрозрачность фона</value></data>
   <data name="Settings_Language" xml:space="preserve"><value>Язык</value></data>
   <data name="Settings_LangAuto" xml:space="preserve"><value>Как в Windows</value></data>
-  <data name="Settings_LangEn" xml:space="preserve"><value>Английский</value></data>
-  <data name="Settings_LangIt" xml:space="preserve"><value>Итальянский</value></data>
-  <data name="Settings_LangEs" xml:space="preserve"><value>Испанский</value></data>
-  <data name="Settings_LangZh" xml:space="preserve"><value>Китайский (упрощённый)</value></data>
-  <data name="Settings_LangRu" xml:space="preserve"><value>Русский</value></data>
-  <data name="Settings_LangJa" xml:space="preserve"><value>Японский</value></data>
   <data name="Settings_Updates" xml:space="preserve"><value>Обновления</value></data>
   <data name="Settings_CheckAuto" xml:space="preserve"><value>Проверять обновления</value></data>
   <data name="Settings_CheckNow" xml:space="preserve"><value>Проверить сейчас</value></data>

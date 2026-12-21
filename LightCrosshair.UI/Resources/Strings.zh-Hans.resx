@@ -233,12 +233,6 @@
   <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>背景不透明度</value></data>
   <data name="Settings_Language" xml:space="preserve"><value>语言</value></data>
   <data name="Settings_LangAuto" xml:space="preserve"><value>跟随 Windows</value></data>
-  <data name="Settings_LangEn" xml:space="preserve"><value>英语</value></data>
-  <data name="Settings_LangIt" xml:space="preserve"><value>意大利语</value></data>
-  <data name="Settings_LangEs" xml:space="preserve"><value>西班牙语</value></data>
-  <data name="Settings_LangZh" xml:space="preserve"><value>简体中文</value></data>
-  <data name="Settings_LangRu" xml:space="preserve"><value>俄语</value></data>
-  <data name="Settings_LangJa" xml:space="preserve"><value>日语</value></data>
   <data name="Settings_Updates" xml:space="preserve"><value>更新</value></data>
   <data name="Settings_CheckAuto" xml:space="preserve"><value>检查更新</value></data>
   <data name="Settings_CheckNow" xml:space="preserve"><value>立即检查</value></data>

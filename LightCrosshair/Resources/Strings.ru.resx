@@ -53,4 +53,29 @@
   <data name="FpsAccessDenied" xml:space="preserve"><value>Для FPS нужны права доступа</value></data>
   <data name="FpsUnavailable" xml:space="preserve"><value>Захват FPS недоступен</value></data>
   <data name="FpsNoForeground" xml:space="preserve"><value>Переключитесь на окно игры</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>Удалить данные LightCrosshair и выйти</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>Сведения об очистке</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>ОК</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Удалить данные</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>Удалить сохранённые настройки, профили, управляемые изображения, резервные копии и журналы этой учётной записи Windows? Установленная и переносная копии могут использовать эти файлы совместно. Перед продолжением закройте все остальные копии. Экспортируйте прицелы, которые хотите сохранить. После очистки можно удалить приложение или файлы переносной версии.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>Очистка недоступна при использовании пользовательской папки данных.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>Перед запуском очистки закройте LightCrosshair через значок в области уведомлений.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>Окно настроек LightCrosshair всё ещё открыто. Закройте его и повторите попытку.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>Запущен другой процесс LightCrosshair. Закройте его и повторите попытку.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows не вернула путь к перемещаемым данным приложений.</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows не вернула путь к локальным данным приложений.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>Очистка завершена. Теперь можно удалить LightCrosshair или файлы переносной версии.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>Очистка остановлена или оставила файлы. Не удаляйте LightCrosshair, чтобы можно было повторить попытку.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>В Windows зарегистрирована установка LightCrosshair в другой папке. Общие сохранённые данные оставлены.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows не отключила задачу автозапуска LightCrosshair.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>Значение Run для LightCrosshair указывает на другую копию или содержит неизвестную команду. Регистрация и сохранённые данные оставлены.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>Остался незавершённый файл восстановления цветов: {0}. Сохраните его для восстановления.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>Не удалось подтвердить восстановление цветов экрана. Данные для восстановления остаются в {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>Не удалось проверить настройки драйвера в {0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Перед удалением этих данных восстановите изменённые вами ограничения FPS в драйвере NVIDIA.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>Старые файлы отдельных профилей имеют заданные пользователем имена и требуют проверки вручную.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>Не удалось защитить {0} при доступе к {1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>Отклонён обход или удаление точки повторной обработки: {0}.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>Неожиданный объект файловой системы: {0}.</value></data>
 </root>

@@ -41,10 +41,11 @@ internal static class Program
         using var mutex = new Mutex(true, @"Local\LightCrosshair.Core" + TestSuffix, out bool created);
         bool cleanup = args is ["--cleanup"];
         if (cleanup && !Environment.UserInteractive) return 1;
+        if (cleanup) UserCleanup.Language = "auto";
         if (!created)
         {
             if (cleanup)
-                UserCleanup.ShowNotice("Exit LightCrosshair from the tray before running cleanup.");
+                UserCleanup.ShowNotice(UserCleanup.T("CleanupExitFirst"));
             return cleanup ? 1 : 0;
         }
         Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);

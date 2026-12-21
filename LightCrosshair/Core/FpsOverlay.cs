@@ -53,7 +53,8 @@ internal sealed class FpsOverlay : IDisposable
         string text = sample.HasData ? $"{sample.Fps:F0} FPS" : "– FPS";
         if (_settings.ShowFrametime) text += sample.HasData ? $"\n{sample.Frametime:F1} ms" : "\n– ms";
         if (_settings.Show1PercentLow) text += sample.HasData ? $"\n1% {sample.OnePercentLow:F0}" : "\n1% –";
-        if (!sample.HasData) text += "\n" + CoreStrings.Get(_language, sample.Reason ?? "FpsNoFrames");
+        // The overlay is never mirrored; the mark only keeps RTL punctuation at the sentence end.
+        if (!sample.HasData) text += "\n" + (CoreStrings.IsRightToLeft(_language) ? "\u200F" : "") + CoreStrings.Get(_language, sample.Reason ?? "FpsNoFrames");
         Rectangle monitor = OverlayMonitorSelector.ResolveBounds(_monitor);
         int textHeight = 12 + 16 * (1 + (_settings.ShowFrametime ? 1 : 0) + (_settings.Show1PercentLow ? 1 : 0) + (!sample.HasData ? 1 : 0));
         var bounds = new Rectangle(monitor.Left + _settings.OffsetX, monitor.Top + _settings.OffsetY, (int)(270 * _settings.Scale), (int)((textHeight + (graph ? 56 : 0)) * _settings.Scale));
