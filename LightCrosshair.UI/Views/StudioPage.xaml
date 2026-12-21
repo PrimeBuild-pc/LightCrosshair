@@ -55,13 +55,13 @@
           <Button Content="{loc:Tr Studio_BgCustom}" Command="{Binding SetBackgroundCommand}" CommandParameter="custom" AutomationProperties.Name="{loc:Tr Studio_BgCustom}"/>
           <controls:ColorField Margin="8,0,0,0" Caption="{loc:Tr Studio_BgCustom}" Value="{Binding CustomBackground}" Visibility="{Binding ShowCustomBackground, Converter={StaticResource Vis}}"/>
         </StackPanel>
-        <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+        <WrapPanel Margin="0,8,0,0">
           <CheckBox Style="{StaticResource Switch}" IsChecked="{Binding LiveInGame}" Content="{loc:Tr Studio_Live}" AutomationProperties.Name="{loc:Tr Studio_Live}" Margin="0,0,16,0"/>
           <Button Style="{StaticResource IconButton}" Content="{x:Static loc:Icons.Undo}" Command="{Binding UndoCommand}" AutomationProperties.Name="{loc:Tr Studio_Undo}" ToolTip="{loc:Tr Studio_Undo}"/>
           <Button Style="{StaticResource IconButton}" Content="{x:Static loc:Icons.Redo}" Command="{Binding RedoCommand}" AutomationProperties.Name="{loc:Tr Studio_Redo}" ToolTip="{loc:Tr Studio_Redo}"/>
-          <Button Content="{loc:Tr Studio_CopyCode}" Command="{Binding CopyCodeCommand}" Margin="12,0,8,0" AutomationProperties.Name="{loc:Tr Studio_CopyCode}"/>
+          <Button Content="{loc:Tr Studio_CopyCode}" Command="{Binding CopyCodeCommand}" Margin="12,0,8,4" AutomationProperties.Name="{loc:Tr Studio_CopyCode}"/>
           <Button Content="{loc:Tr Studio_PasteCode}" Command="{Binding PasteCodeCommand}" AutomationProperties.Name="{loc:Tr Studio_PasteCode}"/>
-        </StackPanel>
+        </WrapPanel>
       </StackPanel>
       <Grid>
         <Border Background="{StaticResource CheckerBrush}" CornerRadius="8" Visibility="{Binding CheckerPreview, Converter={StaticResource Vis}}"/>
@@ -98,7 +98,7 @@
         <Border Background="{DynamicResource SurfaceBrush}" CornerRadius="6" Padding="12,8" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" Visibility="{Binding AllLayersHidden, Converter={StaticResource Vis}}">
           <TextBlock Style="{StaticResource BodyText}" Text="{loc:Tr Studio_AllHidden}" AutomationProperties.Name="{loc:Tr Studio_AllHidden}"/>
         </Border>
-        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="8">
+        <StackPanel FlowDirection="LeftToRight" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="8">
           <Button Content="{loc:Tr Studio_ZoomFit}" Command="{Binding SetZoomCommand}" CommandParameter="fit" Margin="0,0,4,0" AutomationProperties.Name="{loc:Tr Studio_ZoomFit}">
             <Button.Style>
               <Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">

@@ -191,8 +191,8 @@
   <data name="Hotkeys_Press" xml:space="preserve"><value>Tekan tombol keyboard atau tombol mouse</value></data>
   <data name="Hotkeys_Mode" xml:space="preserve"><value>Mode</value></data>
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Alih</value></data>
-  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Tahan untuk menyembunyikan</value></data>
-  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Tahan untuk menampilkan</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Tahan: sembunyikan</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Tahan: tampilkan</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Belum diatur</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Bentrok dengan {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Pintasan ini dicadangkan oleh Windows atau aplikasi lain.</value></data>
