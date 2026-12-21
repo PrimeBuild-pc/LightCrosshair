@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>Nişangâhı göster</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>Nişangâhı gizle</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>LightCrosshair'i aç</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>Ayarlar uygulamasını LightCrosshair'in yanına yükleyin.</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>Kitaplığınız kurtarıldı.</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>{0} için profil oluşturulsun mu?</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>Özgün ekran renkleri geri yüklenemedi. Yeniden denemek için LightCrosshair'i yeniden başlatın.</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>Ekran renkleri uygulanamadı.</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>Bu atama birden fazla işleme verilmiş.</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>Windows bu kısayol tuşunu kaydedemedi.</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>Windows bir giriş kancası kaydedemedi.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>Kitaplığınız yüklenemedi. LightCrosshair geçici varsayılanlarla çalışıyor; dosyalarınız değiştirilmedi. Yeniden denemek için yeniden başlatın.</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>Son 2 sn içinde kare yok</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>FPS ölçümü için izin gerekiyor</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>FPS ölçümü kullanılamıyor</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>Bir oyun penceresine odaklanın</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>LightCrosshair verilerini kaldır ve çık</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>Temizlik ayrıntıları</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>Tamam</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Verileri kaldır</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>Bu Windows hesabının kayıtlı ayarları, profilleri, yönetilen görüntüleri, yedekleri ve günlükleri kaldırılsın mı? Yüklü ve taşınabilir kopyalar bu dosyaları paylaşabilir. Devam etmeden önce diğer tüm kopyaları kapatın. Saklamak istediğiniz nişangâhları dışa aktarın. Temizlikten sonra uygulamayı kaldırabilir veya taşınabilir program dosyalarını silebilirsiniz.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>Özel bir veri klasörüyle temizlik yapılamaz.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>Temizliği çalıştırmadan önce bildirim alanından LightCrosshair'den çıkın.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>LightCrosshair ayarlar penceresi hâlâ çalışıyor. Kapatıp yeniden deneyin.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>Başka bir LightCrosshair işlemi çalışıyor. Ondan çıkıp yeniden deneyin.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows dolaşımdaki uygulama verisi (Roaming) yolunu döndürmedi.</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows yerel uygulama verisi yolunu döndürmedi.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>Temizlik tamamlandı. Artık LightCrosshair'i kaldırabilir veya taşınabilir program dosyalarını silebilirsiniz.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>Temizlik durdu veya geride dosya kaldı. Yeniden deneyebilmek için LightCrosshair'i yüklü tutun.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>Windows'ta başka bir konumdaki bir LightCrosshair kurulumu kayıtlı. Ortak kayıtlı verileri korundu.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows, LightCrosshair başlangıç görevini etkin bıraktı.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>LightCrosshair'in Run değeri başka bir kopyayı gösteriyor veya tanınmayan bir komut içeriyor. Kaydı ve verileri korundu.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>Tamamlanmamış bir renk kurtarma dosyası {0} konumunda duruyor. Kurtarma için saklayın.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>Ekran renklerinin geri yüklendiği doğrulanamadı. Kurtarma verileri {0} konumunda duruyor.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>{0} içindeki sürücü ayarları incelenemiyor.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Bu verileri kaldırmadan önce değiştirdiğiniz NVIDIA sürücü FPS sınırlarını geri yükleyin.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>Eski tek tek profil dosyaları kullanıcının seçtiği adları taşır ve elle kontrol edilmelidir.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>{1} konumuna erişilirken {0} korunamıyor.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>{0} konumundaki bir yeniden ayrıştırma noktasında gezinme veya silme reddedildi.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>{0} konumunda beklenmeyen dosya sistemi girdisi.</value></data>
+</root>

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>Yeniden dene</value></data>
+  <data name="Ok" xml:space="preserve"><value>Tamam</value></data>
+  <data name="Cancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="Save" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="Discard" xml:space="preserve"><value>Vazgeç</value></data>
+  <data name="Delete" xml:space="preserve"><value>Sil</value></data>
+  <data name="Close" xml:space="preserve"><value>Kapat</value></data>
+  <data name="Edit" xml:space="preserve"><value>Düzenle</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>Çoğalt</value></data>
+  <data name="Export" xml:space="preserve"><value>Dışa aktar</value></data>
+  <data name="Import" xml:space="preserve"><value>İçe aktar</value></data>
+  <data name="Copy" xml:space="preserve"><value>Kopyala</value></data>
+  <data name="Paste" xml:space="preserve"><value>Yapıştır</value></data>
+  <data name="Apply" xml:space="preserve"><value>Uygula</value></data>
+  <data name="Search" xml:space="preserve"><value>Ara</value></data>
+  <data name="On" xml:space="preserve"><value>Açık</value></data>
+  <data name="Off" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="Browse" xml:space="preserve"><value>Gözat</value></data>
+  <data name="Add" xml:space="preserve"><value>Ekle</value></data>
+  <data name="None" xml:space="preserve"><value>Yok</value></data>
+  <data name="Default" xml:space="preserve"><value>Varsayılan</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>Stüdyo</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>Kitaplık</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>Oyunlar</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>Kısayollar</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>Nişangâhı göster</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>Bağlı</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>Yeniden bağlanılıyor</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>Bağlı değil</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>Simge durumuna küçült</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>Ekranı kapla</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>Geri yükle</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>Kapat</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>Bu istek anlaşılamadı.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>Bu öğe artık yok.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>Bazı değerler kaydedilemedi.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>Bu işlem burada desteklenmiyor.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>LightCrosshair'in yeniden yüklenmesi gerekiyor. Ayarlar uygulaması ile arka plan uygulaması farklı sürümlerde.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>Bir şeyler ters gitti. Yeniden deneyin.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>Arka plan uygulaması zamanında yanıt vermedi.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>LightCrosshair bağlantısı kesildi.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>LightCrosshair çalışmıyor. Başlatıp yeniden deneyin.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>Kaydedilmemiş değişiklikler</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>Stüdyodan çıkmadan önce nişangâh kaydedilsin mi?</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>Nişangâhı sil</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>{0} silinsin mi? Bu işlem geri alınamaz.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>Oyun profilini sil</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>{0} profili silinsin mi?</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>LightCrosshair'den çık</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>Bu işlem nişangâhı ve ayarlar penceresini kapatır.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>Ad</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>Yeni olarak kaydet</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>Oyunda canlı</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>Tüm katmanlar gizli</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>Geri al</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>Yinele</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>Paylaşım kodunu kopyala</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>Paylaşım kodunu yapıştır</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>Sığdır</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>Arka plan</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>Koyu</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>Orta</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>Açık</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>Damalı</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>Özel</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>Katmanlar</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>Katman ekle</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>Listenin en üstündeki en üstte çizilir.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>Katmanı göster</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>Katmanı gizle</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Katmanı çoğalt</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>Katmanı sil</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>Yukarı taşı</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>Aşağı taşı</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>Katman özellikleri</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>Şekil</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>Renk</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>Konum</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>Dış çizgi</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>Uzunluk</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>Çap</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>Kenar</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>Kalınlık</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>Boşluk</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>Kollar</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>Üst</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>Sağ</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>Alt</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>Sol</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>Renk</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>Dolgu</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>Opaklık</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>X kaydırması</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>Y kaydırması</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>Döndürme</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>Dış çizgi</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>Dış çizgi kalınlığı</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>Dış çizgi rengi</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>Görüntü ölçeği</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG içe aktar</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>Kenarları yumuşat</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>Bir nişangâhta en fazla 8 katman olabilir.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>Düzenlemek için bir katman ekleyin.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>Kaydedilmemiş değişiklikler</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>Onaltılık renk</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>Kollar</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>Nokta</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>Halka</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>Kutu</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>Görüntü</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>Nişangâh</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>Katman</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>derece</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>Nişangâhlarım</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>Hazır ayarlar</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>Henüz nişangâh yok.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>Eşleşen sonuç yok.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>Favorilere ekle</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>Favorilerden kaldır</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>Kopyayı düzenle</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>Varsayılan olarak uygula</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>Paylaşım kodunu yapıştır</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>Dosya içe aktar</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>İşlemler</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>Tümü</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>Nokta</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>Artı</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>Daire</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>Kutu</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>Sade</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>Dış çizgili</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>Yüksek görünürlük</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>İçe aktarılan nişangâh: {0}. Atlanan: {1}.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>Nişangâh ara</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>Oyun ekle</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>Henüz oyun profili yok.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>Etkin</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>İşlem</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>Nişangâh</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>Görünürlük kısayolu</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>Genel kısayolu kullan</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>FPS göstergesi</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>Genel ayarı izle</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>Ekran renkleri</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>Bu oyun için renkleri ayarla</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>Gama</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>Kontrast</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>Parlaklık</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>Canlılık</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA dijital canlılık</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA FPS sınırı</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>LightCrosshair'in yönettiği bir sınır yok</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>Profili kaydet</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>Çalışıyor</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>{0} için profil oluşturulsun mu?</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>Oluştur</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>Şimdi değil</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>Bu oyun için asla</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>Ekran rengi denetimleri bu bilgisayarda kullanılamıyor.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>NVIDIA dijital canlılık bu bilgisayarda kullanılamıyor.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>NVIDIA FPS sınırı bu bilgisayarda kullanılamıyor.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>NVIDIA sürücüsü denetleniyor…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>NVIDIA ekran kartı gerekir; bu bilgisayarda bulunamadı.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>NVIDIA sürücü arabirimi (NVAPI) yüklenemedi. NVIDIA sürücüsünü güncelleyin veya yeniden yükleyin.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>AMD renk denetimleri bu bilgisayarda kullanılamıyor.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>Çalışan bir program seçin veya bir exe dosyasına göz atın.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>Penceresi olan program bulunamadı.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>Profil adı</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>Sınır</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>Profili sil</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>Bir kısayola tıklayın, ardından bir tuşa veya fare düğmesine basın</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>Nişangâhı göster veya gizle</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>Sonraki nişangâh</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>Önceki nişangâh</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>Ayarları aç veya kapat</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>Bir tuşa veya fare düğmesine basın</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>Mod</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>Aç/kapat</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Gizlemek için basılı tut</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Göstermek için basılı tut</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>Ayarlanmadı</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>{0} ile çakışıyor.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>Bu kısayol Windows veya başka bir uygulama tarafından ayrılmış.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>Tekerlek yalnızca aç/kapat modunu destekler.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>Bu kısayol kaydedilemedi.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>Kısayolu temizle</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>Orta tık</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>Sağ tık</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>Fare 4</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>Fare 5</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>Tekerlek yukarı</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>Tekerlek aşağı</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Ctrl</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Shift</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>Ekran</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>Monitör</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>Birincil</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>Konum</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>Yatay kaydırma</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>Dikey kaydırma</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>Davranış</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>Yalnızca yapılandırılmış oyunlarda göster</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>Ekran kaydı sırasında gizle</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>Windows ile başlat</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>Windows LightCrosshair'i başlatmazsa Görev Yöneticisi &gt; Başlangıç uygulamaları bölümünden açın.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>Bilinen oyunlar için profil öner</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>FPS göstergesi</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>FPS göstergesini göster</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>Gösterge monitörü</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>Nişangâhla aynı</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>Ölçek</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>Kare süresini göster</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>1% low değerini göster</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>Metin rengi</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>Arka plan rengi</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>Arka plan opaklığı</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Dil</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>Windows ile aynı</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>Güncellemeler</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>Güncellemeleri denetle</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>Şimdi denetle</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>Güncellemeler denetleniyor</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>En son sürümü kullanıyorsunuz ({0}).</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Daha yeni bir sürüm var: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>Bu derleme ({0}) en son sürümden ({1}) daha yeni.</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>Güncellemeler denetlenemedi. Daha sonra yeniden deneyin.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>En son sürüm ({0}) bu derlemeyle ({1}) karşılaştırılamadı.</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>Hakkında</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>Sürüm {0}</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>Web sitesi</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>Kaynak kodu</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>Lisans</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Telif hakkı 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>LightCrosshair'den çık</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>Sürümler sayfasını aç</value></data>
+  <data name="File_Png" xml:space="preserve"><value>PNG görüntüsü|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>LightCrosshair nişangâhları|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>LightCrosshair nişangâhlarını içe aktar|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>Paylaşım kodu kopyalandı.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>Kaydedildi.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>Pano boş.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>LightCrosshair'e bağlanılıyor</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>Hazır renkler</value></data>
+  <data name="Common_More" xml:space="preserve"><value>Diğer</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>Bu nişangâhı kullan</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>Zaten Nişangâhlarım'da</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>Kullan</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>Mevcut olanı kullan</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>Bir kopya daha kaydet</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>Kullanımda</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>Kullan…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>Yeniden adlandır</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>Fare düğmesi</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · Ekran {1}</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>Hazır ayar kullan</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>Ekran renkleri uygulanamadı. Grafik sürücüsü değişikliği reddetti.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>Önceki ekran renkleri geri yüklenemedi.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>Bu ekran renk ayarını desteklemiyor.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>Tüm uygulamalar için varsayılan yap</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>Varsayılan</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>Kullanımda · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>Nişan alırken gizle</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>Nişan almak için bir tuş veya fare düğmesi seçin (tekerlek olmaz).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>Bu oyunda nişan alırken gizle</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>Bu oyunda kapalı</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>Özel atama</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>FPS göstergesi</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>FPS göstergesini göster</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>Kare süresi grafiği</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS, kare süresi ve 1% low. Oyun profilleri genel anahtarı geçersiz kılabilir.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>Masaüstünde ve uygulamalarda geçerlidir. Etkin bir oyun profili önceliklidir. Değişiklikler anında görünür ve kaydırıcıyı bıraktığınızda kaydedilir.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>Ekran renklerini ayarla</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>FPS göstergesini göster veya gizle</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>Geneli kullan</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>Özel</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>Genel kısayol: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>Grafik için farklı bir renk kullan</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>Grafik rengi</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>Pencereyi kapattığımda</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>Bildirim alanında çalışmaya devam et</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>LightCrosshair'den çık</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>Bildirim alanındayken nişangâh ve FPS göstergesi ekranda kalır.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>İletişim kutusunu kapat</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>Gizlemek / göstermek için bas</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>Bir düğme (genellikle sağ fare düğmesi) atayana kadar kapalıdır. Oyununuz nişan almayı aç/kapat olarak kullanıyorsa "Gizlemek / göstermek için bas" seçeneğini kullanın.</value></data>
+</root>
