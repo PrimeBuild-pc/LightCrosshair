@@ -20,7 +20,7 @@ public class LocalizationTests
         var baseline = resources.GetResourceSet(CultureInfo.InvariantCulture, true, true)!.Cast<DictionaryEntry>().Select(e => (string)e.Key).Order().ToArray();
         var translated = resources.GetResourceSet(CultureInfo.GetCultureInfo(language), true, false)!.Cast<DictionaryEntry>().Select(e => (string)e.Key).Order().ToArray();
         Assert.Equal(baseline, translated);
-        foreach (string key in baseline) Assert.False(string.IsNullOrWhiteSpace(CoreStrings.Get(language, key, "Example")));
+        foreach (string key in baseline) Assert.False(string.IsNullOrWhiteSpace(CoreStrings.Get(language, key, "Example", "1", "2", "3")));
         Assert.Contains("Example", CoreStrings.Get(language, "SuggestGame", "Example"));
         var english = resources.GetResourceSet(CultureInfo.InvariantCulture, true, true)!;
         var local = resources.GetResourceSet(CultureInfo.GetCultureInfo(language), true, false)!;
