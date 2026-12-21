@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>Pokaż celownik</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>Ukryj celownik</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Otwórz LightCrosshair</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Zakończ</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>Zainstaluj aplikację ustawień obok LightCrosshair.</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>Twoja biblioteka została odzyskana.</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>Utworzyć profil dla {0}?</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>Nie udało się przywrócić oryginalnych kolorów ekranu. Uruchom ponownie LightCrosshair, aby spróbować jeszcze raz.</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>Nie udało się zastosować kolorów ekranu.</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>To przypisanie jest używane przez więcej niż jedną czynność.</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>System Windows nie mógł zarejestrować tego skrótu.</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>System Windows nie mógł zarejestrować haka wejściowego.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>Nie udało się wczytać biblioteki. LightCrosshair działa z tymczasowymi ustawieniami domyślnymi; Twoje pliki nie zostały zmienione. Uruchom ponownie, aby spróbować jeszcze raz.</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>Brak klatek w ciągu ostatnich 2 s</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>Pomiar FPS wymaga uprawnień</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>Pomiar FPS niedostępny</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>Przejdź do okna gry</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>Usuń dane LightCrosshair i zakończ</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>Szczegóły czyszczenia</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>Anuluj</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>OK</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Usuń dane</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>Usunąć zapisane ustawienia, profile, zarządzane obrazy, kopie zapasowe i dzienniki tego konta Windows? Kopie zainstalowane i przenośne mogą współdzielić te pliki. Przed kontynuowaniem zamknij wszystkie inne kopie. Wyeksportuj celowniki, które chcesz zachować. Po czyszczeniu możesz odinstalować aplikację lub usunąć pliki programu przenośnego.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>Czyszczenie jest niedostępne przy niestandardowym folderze danych.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>Przed uruchomieniem czyszczenia zamknij LightCrosshair z zasobnika.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>Okno ustawień LightCrosshair nadal działa. Zamknij je i spróbuj ponownie.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>Działa inny proces LightCrosshair. Zakończ go i spróbuj ponownie.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>System Windows nie zwrócił ścieżki mobilnych danych aplikacji (Roaming).</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>System Windows nie zwrócił ścieżki lokalnych danych aplikacji.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>Czyszczenie zakończone. Możesz teraz odinstalować LightCrosshair lub usunąć pliki programu przenośnego.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>Czyszczenie przerwano lub pozostały pliki. Nie odinstalowuj LightCrosshair, aby móc spróbować ponownie.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>W systemie Windows zarejestrowano instalację LightCrosshair w innej lokalizacji. Jej wspólne zapisane dane zachowano.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>System Windows pozostawił zadanie autostartu LightCrosshair włączone.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>Wartość Run programu LightCrosshair wskazuje inną kopię lub zawiera nierozpoznane polecenie. Rejestrację i zapisane dane zachowano.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>Niedokończony plik odzyskiwania kolorów pozostał w {0}. Zachowaj go na potrzeby odzyskiwania.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>Nie udało się potwierdzić przywrócenia kolorów ekranu. Dane odzyskiwania pozostają w {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>Nie można sprawdzić ustawień sterownika w {0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Przed usunięciem tych danych przywróć zmienione przez siebie limity FPS sterownika NVIDIA.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>Starsze pojedyncze pliki profili mają nazwy wybrane przez użytkownika i wymagają ręcznego sprawdzenia.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>Nie można ochronić {0} podczas uzyskiwania dostępu do {1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>Odmówiono przechodzenia przez punkt ponownej analizy w {0} i jego usuwania.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>Nieoczekiwany element systemu plików w {0}.</value></data>
+</root>

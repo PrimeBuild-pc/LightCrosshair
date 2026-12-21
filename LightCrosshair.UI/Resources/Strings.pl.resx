@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>Ponów</value></data>
+  <data name="Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Anuluj</value></data>
+  <data name="Save" xml:space="preserve"><value>Zapisz</value></data>
+  <data name="Discard" xml:space="preserve"><value>Odrzuć</value></data>
+  <data name="Delete" xml:space="preserve"><value>Usuń</value></data>
+  <data name="Close" xml:space="preserve"><value>Zamknij</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edytuj</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>Duplikuj</value></data>
+  <data name="Export" xml:space="preserve"><value>Eksportuj</value></data>
+  <data name="Import" xml:space="preserve"><value>Importuj</value></data>
+  <data name="Copy" xml:space="preserve"><value>Kopiuj</value></data>
+  <data name="Paste" xml:space="preserve"><value>Wklej</value></data>
+  <data name="Apply" xml:space="preserve"><value>Zastosuj</value></data>
+  <data name="Search" xml:space="preserve"><value>Szukaj</value></data>
+  <data name="On" xml:space="preserve"><value>Wł.</value></data>
+  <data name="Off" xml:space="preserve"><value>Wył.</value></data>
+  <data name="Browse" xml:space="preserve"><value>Przeglądaj</value></data>
+  <data name="Add" xml:space="preserve"><value>Dodaj</value></data>
+  <data name="None" xml:space="preserve"><value>Brak</value></data>
+  <data name="Default" xml:space="preserve"><value>Domyślne</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>Studio</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>Biblioteka</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>Gry</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>Skróty</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Ustawienia</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>Pokaż celownik</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>Połączono</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>Ponowne łączenie</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>Brak połączenia</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>Minimalizuj</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>Maksymalizuj</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>Przywróć</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>Zamknij</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>Nie zrozumiano tego żądania.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>Ten element już nie istnieje.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>Nie udało się zapisać niektórych wartości.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>Ta czynność nie jest tutaj obsługiwana.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>LightCrosshair trzeba zainstalować ponownie. Aplikacja ustawień i aplikacja działająca w tle mają różne wersje.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>Coś poszło nie tak. Spróbuj ponownie.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>Aplikacja działająca w tle nie odpowiedziała na czas.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>Utracono połączenie z LightCrosshair.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>LightCrosshair nie jest uruchomiony. Uruchom go i spróbuj ponownie.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>Niezapisane zmiany</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>Zapisać celownik przed opuszczeniem studia?</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>Usuń celownik</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>Usunąć {0}? Tej czynności nie można cofnąć.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>Usuń profil gry</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>Usunąć profil dla {0}?</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>Zamknij LightCrosshair</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>To zamknie celownik i okno ustawień.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>Nazwa</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>Zapisz jako nowy</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>Na żywo w grze</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>Wszystkie warstwy są ukryte</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>Cofnij</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>Ponów</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>Kopiuj kod udostępniania</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>Wklej kod udostępniania</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>Dopasuj</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>Tło</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>Ciemne</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>Średnie</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>Jasne</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>Szachownica</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>Własne</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>Warstwy</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>Dodaj warstwę</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>Pozycja na górze listy jest rysowana na wierzchu.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>Pokaż warstwę</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>Ukryj warstwę</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplikuj warstwę</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>Usuń warstwę</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>W górę</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>W dół</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>Właściwości warstwy</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>Kształt</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>Kolor</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>Położenie</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>Obrys</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>Długość</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>Średnica</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>Bok</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>Grubość</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>Odstęp</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>Ramiona</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>Góra</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>Prawo</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>Dół</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>Lewo</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>Kolor</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>Wypełnienie</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>Krycie</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>Przesunięcie X</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>Przesunięcie Y</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>Obrót</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>Obrys</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>Grubość obrysu</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>Kolor obrysu</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>Skala obrazu</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Importuj PNG</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>Wygładzanie krawędzi</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>Celownik może mieć do 8 warstw.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>Dodaj warstwę, aby ją edytować.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>Niezapisane zmiany</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>Kolor szesnastkowy</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>Ramiona</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>Kropka</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>Pierścień</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>Ramka</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>Obraz</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>Celownik</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>Warstwa</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>st.</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>Moje celowniki</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>Gotowe zestawy</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>Nie ma jeszcze celowników.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>Brak wyników.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>Dodaj do ulubionych</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>Usuń z ulubionych</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>Edytuj kopię</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>Ustaw jako domyślny</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>Wklej kod udostępniania</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>Importuj plik</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>Czynności</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>Wszystkie</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>Kropka</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>Krzyż</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>Koło</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>Ramka</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>Minimalne</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>Z obrysem</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>Dobrze widoczne</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>Zaimportowane celowniki: {0}. Pominięte: {1}.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>Szukaj celowników</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>Dodaj grę</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>Nie ma jeszcze profili gier.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>Włączony</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>Proces</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>Celownik</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>Skrót widoczności</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>Użyj skrótu globalnego</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>Nakładka FPS</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>Jak globalnie</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>Kolory ekranu</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>Dostosuj kolory dla tej gry</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>Gamma</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>Kontrast</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>Jasność</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>Żywość kolorów</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Cyfrowa żywość kolorów NVIDIA</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>Limit FPS NVIDIA</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>Brak limitu zarządzanego przez LightCrosshair</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>Zapisz profil</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>Uruchomiona</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>Utworzyć profil dla {0}?</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>Utwórz</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>Nie teraz</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>Nigdy dla tej gry</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>Regulacja kolorów ekranu nie jest dostępna na tym komputerze.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>Cyfrowa żywość kolorów NVIDIA nie jest dostępna na tym komputerze.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>Limit FPS NVIDIA nie jest dostępny na tym komputerze.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>Sprawdzanie sterownika NVIDIA…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>Wymaga karty graficznej NVIDIA; na tym komputerze jej nie znaleziono.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>Nie udało się załadować interfejsu sterownika NVIDIA (NVAPI). Zaktualizuj lub zainstaluj ponownie sterownik NVIDIA.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>Regulacja kolorów AMD nie jest dostępna na tym komputerze.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>Wybierz działający program albo wskaż plik exe.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>Nie znaleziono programów z oknem.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>Nazwa profilu</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>Limit</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>Usuń profil</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>Kliknij skrót, a następnie naciśnij klawisz lub przycisk myszy</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>Pokaż lub ukryj celownik</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>Następny celownik</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>Poprzedni celownik</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>Otwórz lub zamknij ustawienia</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>Naciśnij klawisz lub przycisk myszy</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>Tryb</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>Przełączanie</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Przytrzymaj, aby ukryć</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Przytrzymaj, aby pokazać</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>Nie ustawiono</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>Konflikt z: {0}.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>Ten skrót jest zarezerwowany przez system Windows lub inną aplikację.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>Kółko obsługuje tylko przełączanie.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>Nie udało się zarejestrować tego skrótu.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>Wyczyść skrót</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>Środkowy przycisk</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>Prawy przycisk</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>Mysz 4</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>Mysz 5</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>Kółko w górę</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>Kółko w dół</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Ctrl</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Shift</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>Ekran</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>Monitor</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>Główny</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>Położenie</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>Przesunięcie w poziomie</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>Przesunięcie w pionie</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>Działanie</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>Pokazuj tylko w skonfigurowanych grach</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>Ukryj podczas nagrywania ekranu</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>Uruchamiaj z systemem Windows</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>Jeśli Windows nie uruchamia LightCrosshair, włącz go w Menedżer zadań &gt; Aplikacje autostartu.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>Proponuj profile dla znanych gier</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>Nakładka FPS</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>Pokaż nakładkę FPS</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>Monitor nakładki</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>Ten sam co celownik</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>Skala</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>Pokaż czas klatki</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>Pokaż 1% low</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>Kolor tekstu</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>Kolor tła</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>Krycie tła</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Język</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>Jak w systemie Windows</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>Aktualizacje</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>Sprawdź aktualizacje</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>Sprawdź teraz</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>Sprawdzanie aktualizacji</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>Masz najnowszą wersję ({0}).</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Dostępna jest nowsza wersja: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>Ta kompilacja ({0}) jest nowsza niż najnowsze wydanie ({1}).</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>Nie udało się sprawdzić aktualizacji. Spróbuj później.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>Nie udało się porównać najnowszego wydania ({0}) z tą kompilacją ({1}).</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>Informacje</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>Wersja {0}</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>Strona internetowa</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>Kod źródłowy</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>Licencja</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>Zamknij LightCrosshair</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>Otwórz stronę wydań</value></data>
+  <data name="File_Png" xml:space="preserve"><value>Obraz PNG|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>Celowniki LightCrosshair|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>Importuj celowniki LightCrosshair|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>Skopiowano kod udostępniania.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>Zapisano.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>Schowek jest pusty.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>Łączenie z LightCrosshair</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>Gotowe kolory</value></data>
+  <data name="Common_More" xml:space="preserve"><value>Więcej</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>Użyj tego celownika</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>Już jest w Moich celownikach</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>Użyj</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>Użyj istniejącego</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>Zapisz kolejną kopię</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>W użyciu</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>Użyj…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>Zmień nazwę</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>Przycisk myszy</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · Ekran {1}</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>Użyj gotowego zestawu</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>Nie udało się zastosować kolorów ekranu. Sterownik graficzny odrzucił zmianę.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>Nie udało się przywrócić poprzednich kolorów ekranu.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>Ten ekran nie obsługuje regulacji kolorów.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>Ustaw jako domyślny dla wszystkich aplikacji</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>Domyślny</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>W użyciu · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>Ukryj podczas celowania</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>Wybierz klawisz lub przycisk myszy do celowania (nie kółko).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>Ukryj podczas celowania w tej grze</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>Wyłączone w tej grze</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>Własne przypisanie</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>Nakładka FPS</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>Pokaż nakładkę FPS</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>Wykres czasu klatki</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS, czas klatki i 1% low. Profile gier mogą nadpisać przełącznik globalny.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>Działa na pulpicie i w aplikacjach. Włączony profil gry ma pierwszeństwo. Zmiany widać na żywo, a zapisują się po puszczeniu suwaka.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>Dostosuj kolory ekranu</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>Pokaż lub ukryj nakładkę FPS</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>Użyj globalnych</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>Własne</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>Skrót globalny: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>Inny kolor wykresu</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>Kolor wykresu</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>Gdy zamykam okno</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>Działaj dalej w zasobniku</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>Zamknij LightCrosshair</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>Podczas działania w zasobniku celownik i nakładka FPS pozostają na ekranie.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>Zamknij okno dialogowe</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>Naciśnij, aby ukryć / pokazać</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>Wyłączone, dopóki nie przypiszesz przycisku, zwykle prawego przycisku myszy. Jeśli gra używa celowania przełączanego, użyj opcji „Naciśnij, aby ukryć / pokazać”.</value></data>
+</root>
