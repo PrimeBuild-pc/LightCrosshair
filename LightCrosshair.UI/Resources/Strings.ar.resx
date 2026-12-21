@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>إعادة المحاولة</value></data>
+  <data name="Ok" xml:space="preserve"><value>موافق</value></data>
+  <data name="Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Save" xml:space="preserve"><value>حفظ</value></data>
+  <data name="Discard" xml:space="preserve"><value>تجاهل</value></data>
+  <data name="Delete" xml:space="preserve"><value>حذف</value></data>
+  <data name="Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="Edit" xml:space="preserve"><value>تعديل</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>تكرار</value></data>
+  <data name="Export" xml:space="preserve"><value>تصدير</value></data>
+  <data name="Import" xml:space="preserve"><value>استيراد</value></data>
+  <data name="Copy" xml:space="preserve"><value>نسخ</value></data>
+  <data name="Paste" xml:space="preserve"><value>لصق</value></data>
+  <data name="Apply" xml:space="preserve"><value>تطبيق</value></data>
+  <data name="Search" xml:space="preserve"><value>بحث</value></data>
+  <data name="On" xml:space="preserve"><value>تشغيل</value></data>
+  <data name="Off" xml:space="preserve"><value>إيقاف</value></data>
+  <data name="Browse" xml:space="preserve"><value>استعراض</value></data>
+  <data name="Add" xml:space="preserve"><value>إضافة</value></data>
+  <data name="None" xml:space="preserve"><value>بلا</value></data>
+  <data name="Default" xml:space="preserve"><value>الافتراضي</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>الاستوديو</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>المكتبة</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>الألعاب</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>الاختصارات</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>إظهار علامة التصويب</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>متصل</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>جارٍ إعادة الاتصال</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>غير متصل</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>تصغير</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>تكبير</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>استعادة</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>تعذّر فهم هذا الطلب.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>هذا العنصر لم يعد موجودًا.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>تعذّر حفظ بعض القيم.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>هذا الإجراء غير مدعوم هنا.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>يجب إعادة تثبيت LightCrosshair. إصدار تطبيق الإعدادات يختلف عن إصدار تطبيق الخلفية.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>حدث خطأ ما. حاول مرة أخرى.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>لم يستجب تطبيق الخلفية في الوقت المحدد.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>انقطع الاتصال بـ LightCrosshair.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>LightCrosshair غير قيد التشغيل. شغّله ثم حاول مرة أخرى.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>تغييرات غير محفوظة</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>هل تريد حفظ علامة التصويب قبل مغادرة الاستوديو؟</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>حذف علامة التصويب</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>حذف {0}؟ لا يمكن التراجع عن ذلك.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>حذف ملف تعريف اللعبة</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>حذف ملف التعريف الخاص بـ {0}؟</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>الخروج من LightCrosshair</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>سيؤدي هذا إلى إغلاق علامة التصويب ونافذة الإعدادات.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>الاسم</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>حفظ كنسخة جديدة</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>مباشر في اللعبة</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>جميع الطبقات مخفية</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>تراجع</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>إعادة</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>نسخ رمز المشاركة</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>لصق رمز المشاركة</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>ملاءمة</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>الخلفية</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>داكنة</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>متوسطة</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>فاتحة</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>مربعات</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>مخصصة</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>الطبقات</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>إضافة طبقة</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>يُرسم أعلى عنصر في القائمة فوق البقية.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>إظهار الطبقة</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>إخفاء الطبقة</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>تكرار الطبقة</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>حذف الطبقة</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>نقل لأعلى</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>نقل لأسفل</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>خصائص الطبقة</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>الشكل</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>اللون</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>الموضع</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>الحد الخارجي</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>الطول</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>القطر</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>الضلع</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>السُّمك</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>الفجوة</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>الأذرع</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>العلوي</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>الأيمن</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>السفلي</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>الأيسر</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>اللون</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>التعبئة</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>العتامة</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>الإزاحة X</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>الإزاحة Y</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>التدوير</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>الحد الخارجي</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>سُمك الحد</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>لون الحد</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>مقياس الصورة</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>استيراد PNG</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>تنعيم الحواف</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>يمكن أن تحتوي علامة التصويب على ما يصل إلى 8 طبقات.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>أضف طبقة لتعديلها.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>تغييرات غير محفوظة</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>لون سداسي عشري</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>أذرع</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>نقطة</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>حلقة</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>مربع</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>صورة</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>علامة تصويب</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>طبقة</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>درجة</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>علامات التصويب الخاصة بي</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>الإعدادات الجاهزة</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>لا توجد علامات تصويب بعد.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>لا توجد نتائج مطابقة.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>إضافة إلى المفضلة</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>إزالة من المفضلة</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>تعديل نسخة</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>تطبيق كافتراضي</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>لصق رمز المشاركة</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>استيراد ملف</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>إجراءات</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>الكل</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>نقطة</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>صليب</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>دائرة</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>مربع</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>بسيطة</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>بحدود</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>وضوح عالٍ</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>علامات التصويب المستوردة: {0}. المتخطاة: {1}.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>البحث في علامات التصويب</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>إضافة لعبة</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>لا توجد ملفات تعريف ألعاب بعد.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>مفعّل</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>العملية</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>علامة التصويب</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>اختصار الإظهار</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>استخدام الاختصار العام</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>عرض FPS</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>اتباع الإعداد العام</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>ألوان الشاشة</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>ضبط الألوان لهذه اللعبة</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>Gamma</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>التباين</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>السطوع</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>حيوية الألوان</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>الحيوية الرقمية من NVIDIA</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>حد FPS من NVIDIA</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>لا يوجد حد يديره LightCrosshair</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>حفظ ملف التعريف</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>قيد التشغيل</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>إنشاء ملف تعريف لـ {0}؟</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>إنشاء</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>ليس الآن</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>أبدًا لهذه اللعبة</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>عناصر التحكم في ألوان الشاشة غير متاحة على هذا الكمبيوتر.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>الحيوية الرقمية من NVIDIA غير متاحة على هذا الكمبيوتر.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>حد FPS من NVIDIA غير متاح على هذا الكمبيوتر.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>جارٍ فحص برنامج تشغيل NVIDIA…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>يتطلب بطاقة رسومات NVIDIA؛ لم يُعثر على أي منها على هذا الكمبيوتر.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>تعذّر تحميل واجهة برنامج تشغيل NVIDIA (NVAPI). حدّث برنامج تشغيل NVIDIA أو أعد تثبيته.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>عناصر التحكم في ألوان AMD غير متاحة على هذا الكمبيوتر.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>اختر برنامجًا قيد التشغيل، أو استعرض للعثور على ملف exe.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>لم يُعثر على برامج ذات نوافذ.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>اسم ملف التعريف</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>الحد</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>حذف ملف التعريف</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>انقر على اختصار، ثم اضغط مفتاحًا أو زر الفأرة</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>إظهار علامة التصويب أو إخفاؤها</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>علامة التصويب التالية</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>علامة التصويب السابقة</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>فتح الإعدادات أو إغلاقها</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>اضغط مفتاحًا أو زر الفأرة</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>الوضع</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>تبديل</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>اضغط مطوّلًا للإخفاء</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>اضغط مطوّلًا للإظهار</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>غير معيّن</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>يتعارض مع {0}.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>هذا الاختصار محجوز من Windows أو تطبيق آخر.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>عجلة الفأرة تدعم التبديل فقط.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>تعذّر تسجيل هذا الاختصار.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>مسح الاختصار</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>النقر الأوسط</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>النقر الأيمن</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>زر الفأرة 4</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>زر الفأرة 5</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>العجلة لأعلى</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>العجلة لأسفل</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Ctrl</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Shift</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>العرض</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>الشاشة</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>الأساسية</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>الموضع</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>الإزاحة الأفقية</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>الإزاحة الرأسية</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>السلوك</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>الإظهار في الألعاب المهيأة فقط</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>الإخفاء أثناء تسجيل الشاشة</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>التشغيل مع بدء Windows</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>إذا لم يشغّل Windows برنامج LightCrosshair، ففعّله من إدارة المهام &gt; تطبيقات بدء التشغيل.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>اقتراح ملفات تعريف للألعاب المعروفة</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>عرض FPS</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>إظهار عرض FPS</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>شاشة العرض المتراكب</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>نفس شاشة علامة التصويب</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>المقياس</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>إظهار زمن الإطار</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>إظهار 1% low</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>لون النص</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>لون الخلفية</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>عتامة الخلفية</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>اللغة</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>مطابقة Windows</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>التحديثات</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>التحقق من التحديثات</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>تحقق الآن</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>جارٍ التحقق من التحديثات</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>لديك أحدث إصدار ({0}).</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>يتوفر إصدار أحدث: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>هذه النسخة ({0}) أحدث من آخر إصدار منشور ({1}).</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>تعذّر التحقق من التحديثات. حاول لاحقًا.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>تعذّرت مقارنة آخر إصدار منشور ({0}) بهذه النسخة ({1}).</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>حول</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>الإصدار {0}</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>الموقع الإلكتروني</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>الشيفرة المصدرية</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>الترخيص</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. حقوق النشر 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>الخروج من LightCrosshair</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>فتح صفحة الإصدارات</value></data>
+  <data name="File_Png" xml:space="preserve"><value>صورة PNG|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>برنامج|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>علامات تصويب LightCrosshair|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>استيراد علامات تصويب LightCrosshair|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>تم نسخ رمز المشاركة.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>تم الحفظ.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>الحافظة فارغة.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>جارٍ الاتصال بـ LightCrosshair</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>ألوان جاهزة</value></data>
+  <data name="Common_More" xml:space="preserve"><value>المزيد</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>استخدام علامة التصويب هذه</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>موجودة بالفعل في علاماتي</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>استخدام</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>استخدام الموجودة</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>حفظ نسخة أخرى</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>قيد الاستخدام</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>استخدام…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>إعادة تسمية</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>زر الفأرة</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · العرض {1}</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>استخدام إعداد جاهز</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>تعذّر تطبيق ألوان الشاشة. رفض برنامج تشغيل الرسومات التغيير.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>تعذّرت استعادة ألوان الشاشة السابقة.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>هذه الشاشة لا تدعم ضبط الألوان.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>تعيين كافتراضي لكل التطبيقات</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>الافتراضي</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>قيد الاستخدام · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>الإخفاء أثناء التصويب</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>اختر مفتاحًا أو زر فأرة للتصويب (وليس العجلة).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>الإخفاء أثناء التصويب في هذه اللعبة</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>متوقف في هذه اللعبة</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>تعيين خاص</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>عرض FPS</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>إظهار عرض FPS</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>مخطط زمن الإطار</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS وزمن الإطار و1% low. يمكن لملفات تعريف الألعاب تجاوز المفتاح العام.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>يسري على سطح المكتب وفي التطبيقات. تكون الأولوية لملف تعريف اللعبة المفعّل. تظهر التغييرات مباشرة وتُحفظ عند ترك شريط التمرير.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>ضبط ألوان الشاشة</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>إظهار عرض FPS أو إخفاؤه</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>استخدام العام</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>مخصص</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>الاختصار العام: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>استخدام لون مختلف للمخطط</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>لون المخطط</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>عند إغلاق النافذة</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>متابعة التشغيل في منطقة الإعلام</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>الخروج من LightCrosshair</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>أثناء التشغيل في منطقة الإعلام تبقى علامة التصويب وعرض FPS على الشاشة.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>إغلاق مربع الحوار</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>اضغط للإخفاء / الإظهار</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>متوقف حتى تعيّن زرًا، وعادةً يكون زر الفأرة الأيمن. استخدم "اضغط للإخفاء / الإظهار" إذا كانت لعبتك تعتمد التصويب بالتبديل.</value></data>
+</root>
