@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>Coba lagi</value></data>
+  <data name="Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Batal</value></data>
+  <data name="Save" xml:space="preserve"><value>Simpan</value></data>
+  <data name="Discard" xml:space="preserve"><value>Buang</value></data>
+  <data name="Delete" xml:space="preserve"><value>Hapus</value></data>
+  <data name="Close" xml:space="preserve"><value>Tutup</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>Duplikat</value></data>
+  <data name="Export" xml:space="preserve"><value>Ekspor</value></data>
+  <data name="Import" xml:space="preserve"><value>Impor</value></data>
+  <data name="Copy" xml:space="preserve"><value>Salin</value></data>
+  <data name="Paste" xml:space="preserve"><value>Tempel</value></data>
+  <data name="Apply" xml:space="preserve"><value>Terapkan</value></data>
+  <data name="Search" xml:space="preserve"><value>Cari</value></data>
+  <data name="On" xml:space="preserve"><value>Aktif</value></data>
+  <data name="Off" xml:space="preserve"><value>Nonaktif</value></data>
+  <data name="Browse" xml:space="preserve"><value>Telusuri</value></data>
+  <data name="Add" xml:space="preserve"><value>Tambah</value></data>
+  <data name="None" xml:space="preserve"><value>Tidak ada</value></data>
+  <data name="Default" xml:space="preserve"><value>Default</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>Studio</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>Pustaka</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>Game</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>Pintasan</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Pengaturan</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>Tampilkan crosshair</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>Terhubung</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>Menghubungkan kembali</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>Tidak terhubung</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>Minimalkan</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>Maksimalkan</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>Pulihkan</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>Tutup</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>Permintaan itu tidak dipahami.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>Item itu sudah tidak ada.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>Beberapa nilai tidak dapat disimpan.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>Tindakan ini tidak didukung di sini.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>LightCrosshair perlu diinstal ulang. Aplikasi pengaturan dan aplikasi latar belakang berbeda versi.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>Terjadi kesalahan. Coba lagi.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>Aplikasi latar belakang tidak menjawab tepat waktu.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>Koneksi ke LightCrosshair terputus.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>LightCrosshair tidak berjalan. Jalankan lalu coba lagi.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>Perubahan belum disimpan</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>Simpan crosshair sebelum keluar dari Studio?</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>Hapus crosshair</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>Hapus {0}? Tindakan ini tidak dapat dibatalkan.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>Hapus profil game</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>Hapus profil untuk {0}?</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>Keluar dari LightCrosshair</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>Ini akan menutup crosshair dan jendela pengaturan.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>Nama</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>Simpan sebagai baru</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>Langsung di game</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>Semua lapisan disembunyikan</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>Urungkan</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>Ulangi</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>Salin kode berbagi</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>Tempel kode berbagi</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>Sesuaikan</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>Latar belakang</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>Gelap</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>Sedang</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>Terang</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>Kotak-kotak</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>Kustom</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>Lapisan</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>Tambah lapisan</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>Urutan teratas pada daftar digambar paling atas.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>Tampilkan lapisan</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>Sembunyikan lapisan</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplikat lapisan</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>Hapus lapisan</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>Pindah ke atas</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>Pindah ke bawah</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>Properti lapisan</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>Bentuk</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>Warna</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>Posisi</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>Garis tepi</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>Panjang</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>Diameter</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>Sisi</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>Ketebalan</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>Celah</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>Lengan</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>Atas</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>Kanan</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>Bawah</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>Kiri</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>Warna</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>Isian</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>Opasitas</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>Offset X</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>Offset Y</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>Rotasi</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>Garis tepi</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>Tebal garis tepi</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>Warna garis tepi</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>Skala gambar</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Impor PNG</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>Haluskan tepi</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>Satu crosshair dapat memiliki hingga 8 lapisan.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>Tambahkan lapisan untuk mengeditnya.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>Perubahan belum disimpan</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>Warna hex</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>Lengan</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>Titik</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>Cincin</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>Kotak</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>Gambar</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>Crosshair</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>Lapisan</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>derajat</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>Crosshair saya</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>Preset</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>Belum ada crosshair.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>Tidak ada yang cocok.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>Tambahkan ke favorit</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>Hapus dari favorit</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>Edit salinan</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>Terapkan sebagai default</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>Tempel kode berbagi</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>Impor file</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>Tindakan</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>Semua</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>Titik</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>Silang</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>Lingkaran</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>Kotak</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>Minimalis</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>Bergaris tepi</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>Visibilitas tinggi</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>Crosshair diimpor: {0}. Dilewati: {1}.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>Cari crosshair</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>Tambah game</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>Belum ada profil game.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>Diaktifkan</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>Proses</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>Crosshair</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>Pintasan visibilitas</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>Gunakan pintasan global</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>Overlay FPS</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>Ikuti global</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>Warna layar</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>Sesuaikan warna untuk game ini</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>Gamma</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>Kontras</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>Kecerahan</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>Kejenuhan warna</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Digital vibrance NVIDIA</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>Batas FPS NVIDIA</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>Tidak ada batas yang dikelola LightCrosshair</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>Simpan profil</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>Berjalan</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>Buat profil untuk {0}?</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>Buat</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>Nanti saja</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>Jangan pernah untuk game ini</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>Kontrol warna layar tidak tersedia di PC ini.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>Digital vibrance NVIDIA tidak tersedia di PC ini.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>Batas FPS NVIDIA tidak tersedia di PC ini.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>Memeriksa driver NVIDIA…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>Memerlukan kartu grafis NVIDIA; tidak ditemukan di PC ini.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>Antarmuka driver NVIDIA (NVAPI) tidak dapat dimuat. Perbarui atau instal ulang driver NVIDIA.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>Kontrol warna AMD tidak tersedia di PC ini.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>Pilih program yang sedang berjalan, atau telusuri file exe.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>Tidak ditemukan program berjendela.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>Nama profil</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>Batas</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>Hapus profil</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>Klik pintasan, lalu tekan tombol keyboard atau tombol mouse</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>Tampilkan atau sembunyikan crosshair</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>Crosshair berikutnya</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>Crosshair sebelumnya</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>Buka atau tutup pengaturan</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>Tekan tombol keyboard atau tombol mouse</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>Mode</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>Alih</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Tahan untuk menyembunyikan</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Tahan untuk menampilkan</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>Belum diatur</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>Bentrok dengan {0}.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>Pintasan ini dicadangkan oleh Windows atau aplikasi lain.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>Roda mouse hanya mendukung mode alih.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>Pintasan ini tidak dapat didaftarkan.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>Kosongkan pintasan</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>Klik tengah</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>Klik kanan</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>Mouse 4</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>Mouse 5</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>Roda ke atas</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>Roda ke bawah</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Ctrl</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Shift</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>Tampilan</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>Monitor</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>Utama</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>Posisi</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>Offset horizontal</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>Offset vertikal</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>Perilaku</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>Tampilkan hanya di game yang dikonfigurasi</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>Sembunyikan saat merekam layar</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>Jalankan bersama Windows</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>Jika Windows tidak menjalankan LightCrosshair, aktifkan di Task Manager &gt; Aplikasi startup.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>Sarankan profil untuk game yang dikenal</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>Overlay FPS</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>Tampilkan overlay FPS</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>Monitor overlay</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>Sama dengan crosshair</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>Skala</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>Tampilkan frametime</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>Tampilkan 1% low</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>Warna teks</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>Warna latar</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>Opasitas latar</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Bahasa</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>Ikuti Windows</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>Pembaruan</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>Periksa pembaruan</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>Periksa sekarang</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>Memeriksa pembaruan</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>Anda memakai versi terbaru ({0}).</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Versi yang lebih baru tersedia: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>Build ini ({0}) lebih baru daripada rilis terakhir ({1}).</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>Tidak dapat memeriksa pembaruan. Coba lagi nanti.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>Rilis terakhir ({0}) tidak dapat dibandingkan dengan build ini ({1}).</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>Tentang</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>Versi {0}</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>Situs web</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>Kode sumber</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>Lisensi</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Hak cipta 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>Keluar dari LightCrosshair</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>Buka halaman rilis</value></data>
+  <data name="File_Png" xml:space="preserve"><value>Gambar PNG|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>Crosshair LightCrosshair|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>Impor crosshair LightCrosshair|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>Kode berbagi disalin.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>Tersimpan.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>Papan klip kosong.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>Menghubungkan ke LightCrosshair</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>Warna preset</value></data>
+  <data name="Common_More" xml:space="preserve"><value>Lainnya</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>Gunakan crosshair ini</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>Sudah ada di Crosshair saya</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>Gunakan</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>Gunakan yang sudah ada</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>Simpan salinan lain</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>Sedang dipakai</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>Gunakan…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>Ganti nama</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>Tombol mouse</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · Layar {1}</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>Gunakan preset</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>Warna layar tidak dapat diterapkan. Driver grafis menolak perubahan itu.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>Warna layar sebelumnya tidak dapat dipulihkan.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>Layar ini tidak mendukung penyesuaian warna.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>Jadikan default untuk semua aplikasi</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>Default</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>Sedang dipakai · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>Sembunyikan saat membidik</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>Pilih tombol keyboard atau mouse untuk membidik (bukan roda).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>Sembunyikan saat membidik di game ini</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>Nonaktif di game ini</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>Tombol sendiri</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>Overlay FPS</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>Tampilkan overlay FPS</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>Grafik frametime</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS, frametime, dan 1% low. Profil game dapat menimpa sakelar global.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>Berlaku di desktop dan di aplikasi. Profil game yang aktif diprioritaskan. Perubahan langsung terlihat dan disimpan saat Anda melepas penggeser.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>Sesuaikan warna layar</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>Tampilkan atau sembunyikan overlay FPS</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>Pakai global</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>Kustom</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>Pintasan global: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>Gunakan warna berbeda untuk grafik</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>Warna grafik</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>Saat saya menutup jendela</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>Tetap berjalan di tray</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>Keluar dari LightCrosshair</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>Saat berjalan di tray, crosshair dan overlay FPS tetap ada di layar.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>Tutup dialog</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>Tekan untuk menyembunyikan / menampilkan</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>Nonaktif sampai Anda menetapkan tombol, biasanya tombol kanan mouse. Gunakan "Tekan untuk menyembunyikan / menampilkan" jika game Anda memakai bidikan mode alih.</value></data>
+</root>
