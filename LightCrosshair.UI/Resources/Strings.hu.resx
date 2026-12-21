@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>Újra</value></data>
+  <data name="Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Mégse</value></data>
+  <data name="Save" xml:space="preserve"><value>Mentés</value></data>
+  <data name="Discard" xml:space="preserve"><value>Elvetés</value></data>
+  <data name="Delete" xml:space="preserve"><value>Törlés</value></data>
+  <data name="Close" xml:space="preserve"><value>Bezárás</value></data>
+  <data name="Edit" xml:space="preserve"><value>Szerkesztés</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>Kettőzés</value></data>
+  <data name="Export" xml:space="preserve"><value>Exportálás</value></data>
+  <data name="Import" xml:space="preserve"><value>Importálás</value></data>
+  <data name="Copy" xml:space="preserve"><value>Másolás</value></data>
+  <data name="Paste" xml:space="preserve"><value>Beillesztés</value></data>
+  <data name="Apply" xml:space="preserve"><value>Alkalmazás</value></data>
+  <data name="Search" xml:space="preserve"><value>Keresés</value></data>
+  <data name="On" xml:space="preserve"><value>Be</value></data>
+  <data name="Off" xml:space="preserve"><value>Ki</value></data>
+  <data name="Browse" xml:space="preserve"><value>Tallózás</value></data>
+  <data name="Add" xml:space="preserve"><value>Hozzáadás</value></data>
+  <data name="None" xml:space="preserve"><value>Nincs</value></data>
+  <data name="Default" xml:space="preserve"><value>Alapértelmezett</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>Stúdió</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>Könyvtár</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>Játékok</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>Gyorsbillentyűk</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Beállítások</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>Célkereszt megjelenítése</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>Csatlakozva</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>Újracsatlakozás</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>Nincs kapcsolat</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>Kis méret</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>Teljes méret</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>Előző méret</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>Bezárás</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>A kérés nem értelmezhető.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>Ez az elem már nem létezik.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>Néhány érték mentése nem sikerült.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>Ez a művelet itt nem támogatott.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>A LightCrosshairt újra kell telepíteni. A beállításalkalmazás és a háttéralkalmazás verziója eltér.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>Hiba történt. Próbálja újra.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>A háttéralkalmazás nem válaszolt időben.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>Megszakadt a kapcsolat a LightCrosshairrel.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>A LightCrosshair nem fut. Indítsa el, és próbálja újra.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>Nem mentett módosítások</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>Menti a célkeresztet, mielőtt elhagyja a Stúdiót?</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>Célkereszt törlése</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>Törli ezt: {0}? A művelet nem vonható vissza.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>Játékprofil törlése</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>Törli a(z) {0} profilját?</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>Kilépés a LightCrosshairből</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>Ez bezárja a célkeresztet és a beállítások ablakát.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>Név</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>Mentés újként</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>Élőben a játékban</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>Minden réteg rejtett</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>Visszavonás</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>Mégis</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>Megosztási kód másolása</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>Megosztási kód beillesztése</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>Illesztés</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>Háttér</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>Sötét</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>Közepes</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>Világos</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>Kockás</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>Egyéni</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>Rétegek</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>Réteg hozzáadása</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>A lista tetején lévő elem rajzolódik legfelülre.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>Réteg megjelenítése</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>Réteg elrejtése</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Réteg kettőzése</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>Réteg törlése</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>Feljebb</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>Lejjebb</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>Réteg tulajdonságai</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>Alakzat</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>Szín</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>Helyzet</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>Körvonal</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>Hosszúság</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>Átmérő</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>Oldal</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>Vastagság</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>Rés</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>Szárak</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>Felső</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>Jobb</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>Alsó</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>Bal</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>Szín</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>Kitöltés</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>Átlátszatlanság</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>X eltolás</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>Y eltolás</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>Forgatás</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>Körvonal</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>Körvonal vastagsága</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>Körvonal színe</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>Kép méretaránya</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG importálása</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>Élsimítás</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>Egy célkeresztnek legfeljebb 8 rétege lehet.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>Szerkesztéshez adjon hozzá egy réteget.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>Nem mentett módosítások</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>Hexadecimális szín</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>Szárak</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>Pont</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>Gyűrű</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>Keret</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>Kép</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>Célkereszt</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>Réteg</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>fok</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>Saját célkeresztek</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>Sablonok</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>Még nincs célkereszt.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>Nincs találat.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>Hozzáadás a kedvencekhez</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>Eltávolítás a kedvencekből</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>Másolat szerkesztése</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>Alkalmazás alapértelmezettként</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>Megosztási kód beillesztése</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>Fájl importálása</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>Műveletek</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>Mind</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>Pont</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>Kereszt</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>Kör</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>Keret</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>Minimális</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>Körvonalas</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>Jól látható</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>Importált célkeresztek: {0}. Kihagyva: {1}.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>Célkeresztek keresése</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>Játék hozzáadása</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>Még nincs játékprofil.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>Engedélyezve</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>Folyamat</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>Célkereszt</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>Láthatóság gyorsbillentyűje</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>Globális gyorsbillentyű használata</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>FPS-kijelző</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>Globális beállítás követése</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>Kijelzőszínek</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>Színek módosítása ehhez a játékhoz</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>Gamma</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>Kontraszt</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>Fényerő</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>Élénkség</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA digitális élénkség</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA FPS-korlát</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>A LightCrosshair nem kezel korlátot</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>Profil mentése</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>Fut</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>Létrehoz profilt ehhez: {0}?</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>Létrehozás</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>Most nem</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>Ennél a játéknál soha</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>A kijelzőszínek vezérlése ezen a számítógépen nem érhető el.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>Az NVIDIA digitális élénkség ezen a számítógépen nem érhető el.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>Az NVIDIA FPS-korlát ezen a számítógépen nem érhető el.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>Az NVIDIA illesztőprogram ellenőrzése…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>NVIDIA videokártyát igényel; ezen a számítógépen nem található.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>Az NVIDIA illesztőprogram felülete (NVAPI) nem tölthető be. Frissítse vagy telepítse újra az NVIDIA illesztőprogramot.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>Az AMD színvezérlés ezen a számítógépen nem érhető el.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>Válasszon egy futó programot, vagy tallózzon egy exe fájlt.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>Nem található ablakos program.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>Profil neve</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>Korlát</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>Profil törlése</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>Kattintson egy gyorsbillentyűre, majd nyomjon le egy billentyűt vagy egérgombot</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>Célkereszt megjelenítése vagy elrejtése</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>Következő célkereszt</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>Előző célkereszt</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>Beállítások megnyitása vagy bezárása</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>Nyomjon le egy billentyűt vagy egérgombot</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>Mód</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>Váltás</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Nyomva tartás: elrejtés</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Nyomva tartás: megjelenítés</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>Nincs beállítva</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>Ütközik ezzel: {0}.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>Ezt a gyorsbillentyűt a Windows vagy egy másik alkalmazás foglalja.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>A görgő csak a váltást támogatja.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>A gyorsbillentyű regisztrálása nem sikerült.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>Gyorsbillentyű törlése</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>Középső kattintás</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>Jobb kattintás</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>4. egérgomb</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>5. egérgomb</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>Görgő fel</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>Görgő le</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Ctrl</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Shift</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>Kijelző</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>Monitor</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>Elsődleges</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>Helyzet</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>Vízszintes eltolás</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>Függőleges eltolás</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>Működés</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>Megjelenítés csak a beállított játékokban</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>Elrejtés képernyőfelvétel közben</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>Indítás a Windows-zal</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>Ha a Windows nem indítja el a LightCrosshairt, kapcsolja be a Feladatkezelő &gt; Indítási alkalmazások között.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>Profilok javaslása ismert játékokhoz</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>FPS-kijelző</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>FPS-kijelző megjelenítése</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>A kijelző monitora</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>Ugyanaz, mint a célkeresztnél</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>Méretarány</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>Képkockaidő megjelenítése</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>1% low megjelenítése</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>Szöveg színe</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>Háttér színe</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>Háttér átlátszatlansága</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Nyelv</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>A Windows szerint</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>Frissítések</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>Frissítések keresése</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>Keresés most</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>Frissítések keresése folyamatban</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>A legújabb verziót használja ({0}).</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Újabb verzió érhető el: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>Ez a build ({0}) újabb a legutóbbi kiadásnál ({1}).</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>Nem sikerült frissítéseket keresni. Próbálja meg később.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>A legutóbbi kiadás ({0}) nem hasonlítható össze ezzel a builddel ({1}).</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>Névjegy</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>{0} verzió</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>Webhely</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>Forráskód</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>Licenc</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>Kilépés a LightCrosshairből</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>Kiadások megnyitása</value></data>
+  <data name="File_Png" xml:space="preserve"><value>PNG-kép|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>LightCrosshair célkeresztek|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>LightCrosshair célkeresztek importálása|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>Megosztási kód másolva.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>Mentve.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>A vágólap üres.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>Csatlakozás a LightCrosshairhez</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>Előre beállított színek</value></data>
+  <data name="Common_More" xml:space="preserve"><value>Több</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>E célkereszt használata</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>Már szerepel a Saját célkeresztek között</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>Használat</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>Meglévő használata</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>Újabb másolat mentése</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>Használatban</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>Használat…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>Átnevezés</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>Egérgomb</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · {1}. kijelző</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>Sablon használata</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>A kijelzőszínek alkalmazása nem sikerült. A grafikus illesztőprogram elutasította a módosítást.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>A korábbi kijelzőszínek nem állíthatók vissza.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>Ez a kijelző nem támogatja a színmódosítást.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>Alapértelmezetté tétel minden alkalmazáshoz</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>Alapértelmezett</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>Használatban · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>Elrejtés célzás közben</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>Válasszon billentyűt vagy egérgombot a célzáshoz (görgőt ne).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>Elrejtés célzás közben ebben a játékban</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>Kikapcsolva ebben a játékban</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>Saját hozzárendelés</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>FPS-kijelző</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>FPS-kijelző megjelenítése</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>Képkockaidő-grafikon</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS, képkockaidő és 1% low. A játékprofilok felülbírálhatják a globális kapcsolót.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>Az asztalon és az alkalmazásokban érvényes. Az engedélyezett játékprofil elsőbbséget élvez. A módosítások azonnal látszanak, és a csúszka elengedésekor mentődnek.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>Kijelzőszínek módosítása</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>FPS-kijelző megjelenítése vagy elrejtése</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>Globális használata</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>Egyéni</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>Globális gyorsbillentyű: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>Eltérő szín a grafikonhoz</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>Grafikon színe</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>Az ablak bezárásakor</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>Fusson tovább a tálcán</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>Kilépés a LightCrosshairből</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>Tálcán futva a célkereszt és az FPS-kijelző a képernyőn marad.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>Párbeszédablak bezárása</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>Lenyomás: elrejtés / megjelenítés</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>Kikapcsolva, amíg nem rendel hozzá gombot, általában a jobb egérgombot. Ha a játék váltásos célzást használ, válassza a „Lenyomás: elrejtés / megjelenítés” lehetőséget.</value></data>
+</root>
