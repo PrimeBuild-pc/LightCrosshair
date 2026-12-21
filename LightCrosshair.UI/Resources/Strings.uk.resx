@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>Повторити</value></data>
+  <data name="Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Скасувати</value></data>
+  <data name="Save" xml:space="preserve"><value>Зберегти</value></data>
+  <data name="Discard" xml:space="preserve"><value>Відкинути</value></data>
+  <data name="Delete" xml:space="preserve"><value>Видалити</value></data>
+  <data name="Close" xml:space="preserve"><value>Закрити</value></data>
+  <data name="Edit" xml:space="preserve"><value>Змінити</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>Дублювати</value></data>
+  <data name="Export" xml:space="preserve"><value>Експорт</value></data>
+  <data name="Import" xml:space="preserve"><value>Імпорт</value></data>
+  <data name="Copy" xml:space="preserve"><value>Копіювати</value></data>
+  <data name="Paste" xml:space="preserve"><value>Вставити</value></data>
+  <data name="Apply" xml:space="preserve"><value>Застосувати</value></data>
+  <data name="Search" xml:space="preserve"><value>Пошук</value></data>
+  <data name="On" xml:space="preserve"><value>Увімк.</value></data>
+  <data name="Off" xml:space="preserve"><value>Вимк.</value></data>
+  <data name="Browse" xml:space="preserve"><value>Огляд</value></data>
+  <data name="Add" xml:space="preserve"><value>Додати</value></data>
+  <data name="None" xml:space="preserve"><value>Немає</value></data>
+  <data name="Default" xml:space="preserve"><value>Типово</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>Студія</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>Бібліотека</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>Ігри</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>Клавіші</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Налаштування</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>Показувати приціл</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>Підключено</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>Повторне підключення</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>Не підключено</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>Згорнути</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>Розгорнути</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>Відновити</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>Закрити</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>Запит не вдалося розпізнати.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>Цього елемента більше немає.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>Деякі значення не вдалося зберегти.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>Ця дія тут не підтримується.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>LightCrosshair потрібно перевстановити. Програма налаштувань і фонова програма мають різні версії.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>Щось пішло не так. Спробуйте ще раз.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>Фонова програма не відповіла вчасно.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>З’єднання з LightCrosshair втрачено.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>LightCrosshair не запущено. Запустіть його та спробуйте ще раз.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>Незбережені зміни</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>Зберегти приціл перед виходом зі Студії?</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>Видалити приціл</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>Видалити {0}? Цю дію не можна скасувати.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>Видалити профіль гри</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>Видалити профіль для {0}?</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>Вийти з LightCrosshair</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>Це закриє приціл і вікно налаштувань.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>Назва</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>Зберегти як новий</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>Наживо в грі</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>Усі шари приховано</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>Скасувати</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>Повернути</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>Копіювати код обміну</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>Вставити код обміну</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>Вмістити</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>Тло</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>Темне</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>Середнє</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>Світле</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>Шахівниця</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>Власне</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>Шари</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>Додати шар</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>Верхній елемент списку малюється поверх інших.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>Показати шар</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>Приховати шар</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Дублювати шар</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>Видалити шар</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>Перемістити вгору</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>Перемістити вниз</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>Властивості шару</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>Форма</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>Колір</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>Положення</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>Обведення</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>Довжина</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>Діаметр</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>Сторона</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>Товщина</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>Проміжок</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>Промені</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>Верхній</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>Правий</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>Нижній</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>Лівий</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>Колір</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>Заливка</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>Непрозорість</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>Зсув X</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>Зсув Y</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>Обертання</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>Обведення</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>Товщина обведення</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>Колір обведення</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>Масштаб зображення</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Імпортувати PNG</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>Згладжування країв</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>Приціл може мати до 8 шарів.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>Додайте шар, щоб редагувати його.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>Незбережені зміни</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>Шістнадцятковий колір</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>Промені</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>Крапка</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>Кільце</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>Рамка</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>Зображення</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>Приціл</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>Шар</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>град</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>Мої приціли</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>Набори</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>Прицілів ще немає.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>Нічого не знайдено.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>Додати в обране</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>Прибрати з обраного</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>Редагувати копію</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>Застосувати як типовий</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>Вставити код обміну</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>Імпортувати файл</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>Дії</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>Усі</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>Крапка</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>Хрест</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>Коло</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>Рамка</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>Мінімальний</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>З обведенням</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>Добре видимий</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>Імпортовано прицілів: {0}. Пропущено: {1}.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>Пошук прицілів</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>Додати гру</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>Профілів ігор ще немає.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>Увімкнено</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>Процес</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>Приціл</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>Клавіша видимості</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>Використовувати глобальну клавішу</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>Оверлей FPS</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>Як глобально</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>Кольори екрана</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>Налаштувати кольори для цієї гри</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>Гамма</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>Контраст</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>Яскравість</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>Насиченість</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Цифрова насиченість NVIDIA</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>Обмеження FPS NVIDIA</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>LightCrosshair не керує жодним обмеженням</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>Зберегти профіль</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>Запущено</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>Створити профіль для {0}?</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>Створити</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>Не зараз</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>Ніколи для цієї гри</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>Керування кольорами екрана недоступне на цьому ПК.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>Цифрова насиченість NVIDIA недоступна на цьому ПК.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>Обмеження FPS NVIDIA недоступне на цьому ПК.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>Перевірка драйвера NVIDIA…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>Потрібна відеокарта NVIDIA; на цьому ПК її не знайдено.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>Не вдалося завантажити інтерфейс драйвера NVIDIA (NVAPI). Оновіть або перевстановіть драйвер NVIDIA.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>Керування кольорами AMD недоступне на цьому ПК.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>Виберіть запущену програму або знайдіть exe-файл.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>Програм із вікнами не знайдено.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>Назва профілю</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>Обмеження</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>Видалити профіль</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>Клацніть сполучення, а потім натисніть клавішу або кнопку миші</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>Показати або приховати приціл</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>Наступний приціл</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>Попередній приціл</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>Відкрити або закрити налаштування</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>Натисніть клавішу або кнопку миші</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>Режим</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>Перемикання</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Утримувати, щоб сховати</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Утримувати, щоб показати</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>Не задано</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>Конфлікт із {0}.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>Це сполучення зарезервовано Windows або іншою програмою.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>Коліщатко підтримує лише перемикання.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>Не вдалося зареєструвати це сполучення.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>Очистити сполучення</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>Середня кнопка</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>Права кнопка</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>Миша 4</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>Миша 5</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>Коліщатко вгору</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>Коліщатко вниз</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Ctrl</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Shift</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>Екран</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>Монітор</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>Основний</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>Положення</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>Горизонтальний зсув</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>Вертикальний зсув</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>Поведінка</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>Показувати лише в налаштованих іграх</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>Ховати під час запису екрана</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>Запускати разом із Windows</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>Якщо Windows не запускає LightCrosshair, увімкніть його в Диспетчер завдань &gt; Автозавантажувані програми.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>Пропонувати профілі для відомих ігор</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>Оверлей FPS</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>Показувати оверлей FPS</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>Монітор оверлея</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>Той самий, що й для прицілу</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>Масштаб</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>Показувати час кадру</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>Показувати 1% low</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>Колір тексту</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>Колір тла</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>Непрозорість тла</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Мова</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>Як у Windows</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>Оновлення</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>Перевірити оновлення</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>Перевірити зараз</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>Перевірка оновлень</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>У вас найновіша версія ({0}).</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Доступна новіша версія: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>Ця збірка ({0}) новіша за останній випуск ({1}).</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>Не вдалося перевірити оновлення. Спробуйте пізніше.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>Не вдалося порівняти останній випуск ({0}) із цією збіркою ({1}).</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>Про програму</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>Версія {0}</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>Вебсайт</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>Вихідний код</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>Ліцензія</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>Вийти з LightCrosshair</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>Відкрити випуски</value></data>
+  <data name="File_Png" xml:space="preserve"><value>Зображення PNG|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>Програма|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>Приціли LightCrosshair|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>Імпортувати приціли LightCrosshair|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>Код обміну скопійовано.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>Збережено.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>Буфер обміну порожній.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>Підключення до LightCrosshair</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>Готові кольори</value></data>
+  <data name="Common_More" xml:space="preserve"><value>Ще</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>Використати цей приціл</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>Уже є в «Моїх прицілах»</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>Використати</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>Використати наявний</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>Зберегти ще одну копію</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>Використовується</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>Використати…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>Перейменувати</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>Кнопка миші</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · Дисплей {1}</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>Використати набір</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>Не вдалося застосувати кольори екрана. Графічний драйвер відхилив зміну.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>Не вдалося відновити попередні кольори екрана.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>Цей дисплей не підтримує налаштування кольорів.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>Зробити типовим для всіх програм</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>Типовий</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>Використовується · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>Ховати під час прицілювання</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>Виберіть клавішу або кнопку миші для прицілювання (не коліщатко).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>Ховати під час прицілювання в цій грі</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>Вимкнено в цій грі</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>Власна прив’язка</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>Оверлей FPS</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>Показувати оверлей FPS</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>Графік часу кадру</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS, час кадру та 1% low. Профілі ігор можуть перевизначати глобальний перемикач.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>Діє на робочому столі та в програмах. Увімкнений профіль гри має пріоритет. Зміни видно одразу, а зберігаються вони, коли ви відпускаєте повзунок.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>Налаштувати кольори екрана</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>Показати або приховати оверлей FPS</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>Як глобально</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>Власне</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>Глобальна клавіша: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>Інший колір для графіка</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>Колір графіка</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>Коли я закриваю вікно</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>Працювати далі в треї</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>Вийти з LightCrosshair</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>Під час роботи в треї приціл і оверлей FPS залишаються на екрані.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>Закрити діалогове вікно</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>Натиснути: сховати / показати</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>Вимкнено, доки ви не призначите кнопку, зазвичай праву кнопку миші. Якщо у вашій грі прицілювання працює перемиканням, використовуйте «Натиснути: сховати / показати».</value></data>
+</root>
