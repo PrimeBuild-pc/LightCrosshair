@@ -23,7 +23,7 @@ Layered crosshair editor · per-game profiles · about 15 MB of memory and no me
   <img alt="WinForms overlay" src="https://img.shields.io/badge/overlay-WinForms%20%C2%B7%20GDI%2B-0078D4?style=plastic">
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=plastic">
   <img alt="x64 and ARM64" src="https://img.shields.io/badge/arch-x64%20%7C%20ARM64-555?style=plastic">
-  <img alt="Six languages" src="https://img.shields.io/badge/languages-6-555?style=plastic">
+  <img alt="20 languages" src="https://img.shields.io/badge/languages-20-555?style=plastic">
 </p>
 
 <p>
@@ -100,7 +100,7 @@ The overlay runs in a tiny resident process that is separate from the settings w
 ### And also
 
 - Monitor selection by model name, position offsets, startup with Windows and automatic backups.
-- English, Italian, Spanish, Simplified Chinese, Russian and Japanese.
+- English, Tiếng Việt, 繁體中文, 简体中文, Русский, Français, Deutsch, עברית, 한국어, Español, 日本語, Polski, Português (Brasil), Türkçe, العربية, Bahasa Indonesia, Italiano, فارسی, Magyar and Українська (right-to-left layout for Arabic, Hebrew and Persian).
 
 ## Installation
 

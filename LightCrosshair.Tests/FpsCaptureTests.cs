@@ -99,7 +99,7 @@ public class FpsCaptureTests
     }
 
     [Theory]
-    [InlineData("en")] [InlineData("it")] [InlineData("es")] [InlineData("ru")] [InlineData("ja")] [InlineData("zh-Hans")]
+    [MemberData(nameof(LocalizationTests.Languages), MemberType = typeof(LocalizationTests))]
     public void EveryMissingDataReasonIsLocalized(string language)
     {
         foreach (string key in new[] { "FpsNoFrames", "FpsAccessDenied", "FpsUnavailable", "FpsNoForeground" }) Assert.NotEqual(key, CoreStrings.Get(language, key));

@@ -1,11 +1,12 @@
+using System.Text.RegularExpressions;
 using System.Xml.Linq;
+using LightCrosshair.Contracts;
 using Xunit;
 
 namespace LightCrosshair.UI.Tests;
 
 public class LocalizationTests
 {
-    private static readonly string[] Languages = ["", "it", "es", "zh-Hans", "ru", "ja"];
     private static readonly string[] VisibleAttributes = ["Text", "Content", "Header", "Title", "ToolTip", "PlaceholderText"];
 
     [Fact]
@@ -14,9 +15,9 @@ public class LocalizationTests
         var root = RepoRoot();
         var english = Keys(Path.Combine(root, "LightCrosshair.UI", "Resources", "Strings.resx"));
         Assert.NotEmpty(english);
-        foreach (var language in Languages)
+        foreach (var language in ContractInfo.SupportedLanguages)
         {
-            var file = language.Length == 0
+            var file = language == "en"
                 ? "Strings.resx"
                 : "Strings." + language + ".resx";
             var keys = Keys(Path.Combine(root, "LightCrosshair.UI", "Resources", file));
@@ -26,6 +27,8 @@ public class LocalizationTests
             Assert.True(missing.Length == 0, file + " missing " + string.Join(", ", missing));
             Assert.True(extra.Length == 0, file + " extra " + string.Join(", ", extra));
             Assert.True(empty.Length == 0, file + " empty " + string.Join(", ", empty));
+            var broken = english.Keys.Where(key => Placeholders(english[key]) != Placeholders(keys[key])).ToArray();
+            Assert.True(broken.Length == 0, file + " placeholders " + string.Join(", ", broken));
         }
     }
 
@@ -59,6 +62,16 @@ public class LocalizationTests
         }
         Assert.True(offenders.Count == 0, string.Join(Environment.NewLine, offenders));
     }
+
+    [Theory]
+    [InlineData("zh-TW", "zh-Hant")] [InlineData("zh-HK", "zh-Hant")] [InlineData("zh-Hant-CN", "zh-Hant")]
+    [InlineData("zh-CN", "zh-Hans")] [InlineData("zh-SG", "zh-Hans")] [InlineData("zh-Hans-HK", "zh-Hans")]
+    [InlineData("pt-PT", "pt-BR")] [InlineData("iw-IL", "he")] [InlineData("in-ID", "id")] [InlineData("uk-UA", "uk")] [InlineData("nl-NL", "en")]
+    public void SystemCultureMapsToSupportedLanguage(string culture, string expected) =>
+        Assert.Equal(expected, ContractInfo.MatchLanguage(culture));
+
+    private static string Placeholders(string value) =>
+        string.Join(",", Regex.Matches(value, @"\{\d+[^}]*\}").Select(match => match.Value).Order());
 
     private static bool IsMarkup(string value)
     {

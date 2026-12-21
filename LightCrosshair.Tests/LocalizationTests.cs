@@ -10,8 +10,10 @@ namespace LightCrosshair.Tests;
 
 public class LocalizationTests
 {
+    public static TheoryData<string> Languages => new(LightCrosshair.Contracts.ContractInfo.SupportedLanguages);
+
     [Theory]
-    [InlineData("en")] [InlineData("it")] [InlineData("es")] [InlineData("zh-Hans")] [InlineData("ru")] [InlineData("ja")]
+    [MemberData(nameof(Languages))]
     public void EveryCoreLocaleContainsEveryKey(string language)
     {
         var resources = new ResourceManager("LightCrosshair.Resources.Strings", typeof(CoreStrings).Assembly);
@@ -20,7 +22,13 @@ public class LocalizationTests
         Assert.Equal(baseline, translated);
         foreach (string key in baseline) Assert.False(string.IsNullOrWhiteSpace(CoreStrings.Get(language, key, "Example")));
         Assert.Contains("Example", CoreStrings.Get(language, "SuggestGame", "Example"));
+        var english = resources.GetResourceSet(CultureInfo.InvariantCulture, true, true)!;
+        var local = resources.GetResourceSet(CultureInfo.GetCultureInfo(language), true, false)!;
+        foreach (string key in baseline) Assert.Equal(Placeholders(english.GetString(key)!), Placeholders(local.GetString(key)!));
     }
+    private static string Placeholders(string value) =>
+        string.Join(",", System.Text.RegularExpressions.Regex.Matches(value, @"\{\d+[^}]*\}").Select(match => match.Value).Order());
+
     [Fact]
     public void CoreDoesNotReferenceWpf()
     {
