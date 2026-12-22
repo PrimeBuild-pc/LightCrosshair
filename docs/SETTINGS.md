@@ -120,7 +120,7 @@ Enable **Adjust display colors** in Settings to apply gamma, contrast, brightnes
 
 ### Language, updates and exit
 
-Choose Automatic or English, Italian, Spanish, Simplified Chinese, Russian or Japanese. The UI and Core tray text update without a restart.
+Choose Automatic or one of 20 languages: English, Vietnamese, Traditional Chinese, Simplified Chinese, Russian, French, German, Hebrew, Korean, Spanish, Japanese, Polish, Portuguese (Brazil), Turkish, Arabic, Indonesian, Italian, Persian, Hungarian or Ukrainian. Automatic follows the Windows language and falls back to English. The UI and Core tray text update without a restart.
 
 **Check now** queries the public GitHub release feed and opens the releases page when a newer version is found; it does not download or install an update. The automatic-check preference is saved, but the current UI performs checks through the explicit Check now action.
 
