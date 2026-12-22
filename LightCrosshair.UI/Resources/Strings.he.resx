@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>נסה שוב</value></data>
+  <data name="Ok" xml:space="preserve"><value>אישור</value></data>
+  <data name="Cancel" xml:space="preserve"><value>ביטול</value></data>
+  <data name="Save" xml:space="preserve"><value>שמירה</value></data>
+  <data name="Discard" xml:space="preserve"><value>מחיקת השינויים</value></data>
+  <data name="Delete" xml:space="preserve"><value>מחיקה</value></data>
+  <data name="Close" xml:space="preserve"><value>סגירה</value></data>
+  <data name="Edit" xml:space="preserve"><value>עריכה</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>שכפול</value></data>
+  <data name="Export" xml:space="preserve"><value>ייצוא</value></data>
+  <data name="Import" xml:space="preserve"><value>ייבוא</value></data>
+  <data name="Copy" xml:space="preserve"><value>העתקה</value></data>
+  <data name="Paste" xml:space="preserve"><value>הדבקה</value></data>
+  <data name="Apply" xml:space="preserve"><value>החלה</value></data>
+  <data name="Search" xml:space="preserve"><value>חיפוש</value></data>
+  <data name="On" xml:space="preserve"><value>פועל</value></data>
+  <data name="Off" xml:space="preserve"><value>כבוי</value></data>
+  <data name="Browse" xml:space="preserve"><value>עיון</value></data>
+  <data name="Add" xml:space="preserve"><value>הוספה</value></data>
+  <data name="None" xml:space="preserve"><value>ללא</value></data>
+  <data name="Default" xml:space="preserve"><value>ברירת מחדל</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>סטודיו</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>ספרייה</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>משחקים</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>קיצורי מקשים</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>הגדרות</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>הצגת הכוונת</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>מחובר</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>מתחבר מחדש</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>לא מחובר</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>מזעור</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>הגדלה</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>שחזור</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>סגירה</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>הבקשה לא הובנה.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>הפריט הזה כבר לא קיים.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>לא ניתן היה לשמור חלק מהערכים.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>הפעולה הזו אינה נתמכת כאן.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>יש להתקין מחדש את LightCrosshair. אפליקציית ההגדרות ואפליקציית הרקע הן בגרסאות שונות.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>משהו השתבש. נסו שוב.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>אפליקציית הרקע לא הגיבה בזמן.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>החיבור אל LightCrosshair אבד.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>LightCrosshair אינו פועל. הפעילו אותו ונסו שוב.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>שינויים שלא נשמרו</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>לשמור את הכוונת לפני היציאה מהסטודיו?</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>מחיקת כוונת</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>למחוק את {0}? לא ניתן לבטל פעולה זו.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>מחיקת פרופיל משחק</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>למחוק את הפרופיל של {0}?</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>יציאה מ-LightCrosshair</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>פעולה זו סוגרת את הכוונת ואת חלון ההגדרות.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>שם</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>שמירה כחדש</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>חי במשחק</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>כל השכבות מוסתרות</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>בטל</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>בצע שוב</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>העתקת קוד שיתוף</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>הדבקת קוד שיתוף</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>התאמה</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>רקע</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>כהה</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>בינוני</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>בהיר</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>משבצות</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>מותאם אישית</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>שכבות</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>הוספת שכבה</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>הפריט העליון ברשימה מצויר מעל כולם.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>הצגת שכבה</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>הסתרת שכבה</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>שכפול שכבה</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>מחיקת שכבה</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>הזזה למעלה</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>הזזה למטה</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>מאפייני שכבה</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>צורה</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>צבע</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>מיקום</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>מתאר</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>אורך</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>קוטר</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>צלע</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>עובי</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>מרווח</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>זרועות</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>עליון</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>ימין</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>תחתון</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>שמאל</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>צבע</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>מילוי</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>אטימות</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>היסט X</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>היסט Y</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>סיבוב</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>מתאר</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>עובי המתאר</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>צבע המתאר</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>קנה מידה של התמונה</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>ייבוא PNG</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>החלקת קצוות</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>כוונת יכולה לכלול עד 8 שכבות.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>הוסיפו שכבה כדי לערוך אותה.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>שינויים שלא נשמרו</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>צבע Hex</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>זרועות</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>נקודה</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>טבעת</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>ריבוע</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>תמונה</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>כוונת</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>שכבה</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>מעלות</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>הכוונות שלי</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>תבניות מוכנות</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>אין עדיין כוונות.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>אין תוצאות.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>הוספה למועדפים</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>הסרה מהמועדפים</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>עריכת עותק</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>החלה כברירת מחדל</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>הדבקת קוד שיתוף</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>ייבוא קובץ</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>פעולות</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>הכול</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>נקודה</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>צלב</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>עיגול</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>ריבוע</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>מינימלי</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>עם מתאר</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>נראות גבוהה</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>יובאו {0} כוונות. דולגו {1}.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>חיפוש כוונות</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>הוספת משחק</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>אין עדיין פרופילי משחק.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>מופעל</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>תהליך</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>כוונת</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>קיצור הצגה/הסתרה</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>שימוש בקיצור הגלובלי</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>תצוגת FPS</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>לפי ההגדרה הגלובלית</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>צבעי תצוגה</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>התאמת צבעים למשחק זה</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>Gamma</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>ניגודיות</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>בהירות</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>חיוּת צבע</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>חיוּת צבע דיגיטלית של NVIDIA</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>הגבלת FPS של NVIDIA</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>אין הגבלה המנוהלת על ידי LightCrosshair</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>שמירת פרופיל</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>פועל כעת</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>ליצור פרופיל עבור {0}?</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>יצירה</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>לא עכשיו</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>אף פעם עבור משחק זה</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>בקרות צבע התצוגה אינן זמינות במחשב זה.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>חיוּת הצבע הדיגיטלית של NVIDIA אינה זמינה במחשב זה.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>הגבלת ה-FPS של NVIDIA אינה זמינה במחשב זה.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>בודק את מנהל ההתקן של NVIDIA…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>נדרש כרטיס מסך של NVIDIA; לא נמצא כזה במחשב זה.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>לא ניתן היה לטעון את ממשק מנהל ההתקן של NVIDIA (NVAPI). עדכנו או התקינו מחדש את מנהל ההתקן של NVIDIA.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>בקרות הצבע של AMD אינן זמינות במחשב זה.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>בחרו תוכנית פועלת, או אתרו קובץ exe.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>לא נמצאו תוכניות עם חלון.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>שם הפרופיל</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>הגבלה</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>מחיקת פרופיל</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>לחצו על קיצור ואז הקישו מקש או לחצן עכבר</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>הצגה או הסתרה של הכוונת</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>הכוונת הבאה</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>הכוונת הקודמת</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>פתיחה או סגירה של ההגדרות</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>הקישו מקש או לחצן עכבר</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>מצב</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>החלפה</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>החזקה להסתרה</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>החזקה להצגה</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>לא הוגדר</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>מתנגש עם {0}.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>קיצור זה שמור על ידי Windows או אפליקציה אחרת.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>הגלגלת תומכת רק במצב החלפה.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>לא ניתן היה לרשום את הקיצור.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>ניקוי הקיצור</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>לחצן אמצעי</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>לחצן ימני</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>לחצן עכבר 4</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>לחצן עכבר 5</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>גלגלת למעלה</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>גלגלת למטה</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Ctrl</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Shift</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>תצוגה</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>מסך</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>ראשי</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>מיקום</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>היסט אופקי</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>היסט אנכי</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>התנהגות</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>הצגה רק במשחקים שהוגדרו</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>הסתרה בזמן הקלטת מסך</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>הפעלה עם Windows</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>אם Windows אינו מפעיל את LightCrosshair, הפעילו אותו במנהל המשימות &gt; אפליקציות הפעלה.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>הצעת פרופילים למשחקים מוכרים</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>תצוגת FPS</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>הצגת תצוגת ה-FPS</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>מסך התצוגה</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>אותו מסך של הכוונת</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>קנה מידה</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>הצגת זמן פריים</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>הצגת 1% low</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>צבע טקסט</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>צבע רקע</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>אטימות הרקע</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>שפה</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>לפי Windows</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>עדכונים</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>בדיקת עדכונים</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>בדיקה עכשיו</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>בודק אם יש עדכונים</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>יש לכם את הגרסה העדכנית ביותר ({0}).</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>קיימת גרסה חדשה יותר: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>הבנייה הזו ({0}) חדשה יותר מהמהדורה האחרונה ({1}).</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>לא ניתן היה לבדוק עדכונים. נסו שוב מאוחר יותר.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>לא ניתן היה להשוות את המהדורה האחרונה ({0}) לבנייה הזו ({1}).</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>אודות</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>גרסה {0}</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>אתר אינטרנט</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>קוד מקור</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>רישיון</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. כל הזכויות שמורות 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>יציאה מ-LightCrosshair</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>פתיחת דף המהדורות</value></data>
+  <data name="File_Png" xml:space="preserve"><value>תמונת PNG|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>תוכנית|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>כוונות LightCrosshair|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>ייבוא כוונות LightCrosshair|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>קוד השיתוף הועתק.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>נשמר.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>לוח הגזירים ריק.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>מתחבר אל LightCrosshair</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>צבעים מוכנים</value></data>
+  <data name="Common_More" xml:space="preserve"><value>עוד</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>שימוש בכוונת זו</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>כבר ב״הכוונות שלי״</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>שימוש</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>שימוש בקיימת</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>שמירת עותק נוסף</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>בשימוש</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>שימוש…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>שינוי שם</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>לחצן עכבר</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · תצוגה {1}</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>שימוש בתבנית מוכנה</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>לא ניתן היה להחיל את צבעי התצוגה. מנהל ההתקן הגרפי דחה את השינוי.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>לא ניתן היה לשחזר את צבעי התצוגה הקודמים.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>תצוגה זו אינה תומכת בהתאמת צבעים.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>הגדרה כברירת מחדל לכל האפליקציות</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>ברירת מחדל</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>בשימוש · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>הסתרה בזמן כיוון</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>בחרו מקש או לחצן עכבר לכיוון (לא את הגלגלת).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>הסתרה בזמן כיוון במשחק זה</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>כבוי במשחק זה</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>שיוך נפרד</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>תצוגת FPS</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>הצגת תצוגת ה-FPS</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>גרף זמני פריים</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS, זמן פריים ו-1% low. פרופילי משחק יכולים לעקוף את המתג הגלובלי.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>חל על שולחן העבודה ובאפליקציות. פרופיל משחק מופעל מקבל עדיפות. השינויים מוצגים בזמן אמת ונשמרים כשמשחררים את המחוון.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>התאמת צבעי התצוגה</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>הצגה או הסתרה של תצוגת ה-FPS</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>לפי הגלובלי</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>מותאם אישית</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>קיצור גלובלי: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>צבע נפרד לגרף</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>צבע הגרף</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>כשאני סוגר את החלון</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>להמשיך לפעול במגש המערכת</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>לצאת מ-LightCrosshair</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>במגש המערכת, הכוונת ותצוגת ה-FPS נשארות על המסך.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>סגירת תיבת הדו-שיח</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>לחיצה להסתרה / הצגה</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>כבוי עד שמשייכים לחצן, בדרך כלל הלחצן הימני בעכבר. אם במשחק הכיוון פועל בהחלפה, השתמשו ב״לחיצה להסתרה / הצגה״.</value></data>
+</root>

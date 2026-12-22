@@ -53,4 +53,29 @@
   <data name="FpsAccessDenied" xml:space="preserve"><value>Servono permessi per gli FPS</value></data>
   <data name="FpsUnavailable" xml:space="preserve"><value>Acquisizione FPS non disponibile</value></data>
   <data name="FpsNoForeground" xml:space="preserve"><value>Porta un gioco in primo piano</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>Rimuovi i dati di LightCrosshair ed esci</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>Dettagli della pulizia</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>Annulla</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>OK</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Rimuovi dati</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>Rimuovere impostazioni, profili, immagini gestite, backup e registri salvati per questo account Windows? Le copie installata e portatile possono condividere questi file. Chiudi tutte le altre copie prima di continuare. Esporta i mirini che vuoi conservare. Dopo la pulizia puoi disinstallare l'app o eliminare i file della versione portatile.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>La pulizia non è disponibile con una cartella dati personalizzata.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>Esci da LightCrosshair dall'area di notifica prima di avviare la pulizia.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>La finestra delle impostazioni di LightCrosshair è ancora aperta. Chiudila e riprova.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>È in esecuzione un altro processo di LightCrosshair. Chiudilo e riprova.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows non ha restituito il percorso dei dati app comuni (Roaming).</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows non ha restituito il percorso dei dati app locali.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>Pulizia completata. Ora puoi disinstallare LightCrosshair o eliminare i file della versione portatile.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>La pulizia si è interrotta o ha lasciato dei file. Mantieni installato LightCrosshair per poter riprovare.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>In Windows è registrata un'installazione di LightCrosshair in un altro percorso. I dati salvati condivisi sono stati conservati.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows ha lasciato attiva l'attività di avvio di LightCrosshair.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>Il valore Run di LightCrosshair punta a un'altra copia o contiene un comando non riconosciuto. La registrazione e i dati salvati sono stati conservati.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>Rimane un file incompleto di ripristino dei colori in {0}. Conservalo per il ripristino.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>Non è stato possibile verificare il ripristino dei colori dello schermo. I dati di ripristino restano in {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>Impossibile controllare le impostazioni del driver in {0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Ripristina i limiti FPS del driver NVIDIA che hai modificato prima di rimuovere questi dati.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>I vecchi file dei singoli profili hanno nomi scelti dall'utente e vanno controllati a mano.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>Impossibile proteggere {0} durante l'accesso a {1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>Rifiutato di attraversare o rimuovere un reparse point in {0}.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>Elemento imprevisto nel file system in {0}.</value></data>
 </root>

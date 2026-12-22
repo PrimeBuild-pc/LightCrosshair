@@ -53,4 +53,29 @@
   <data name="FpsAccessDenied" xml:space="preserve"><value>La captura FPS necesita permisos</value></data>
   <data name="FpsUnavailable" xml:space="preserve"><value>Captura FPS no disponible</value></data>
   <data name="FpsNoForeground" xml:space="preserve"><value>Enfoca la ventana de un juego</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>Eliminar los datos de LightCrosshair y salir</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>Detalles de la limpieza</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>Aceptar</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Eliminar datos</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>¿Eliminar la configuración, los perfiles, las imágenes gestionadas, las copias de seguridad y los registros guardados de esta cuenta de Windows? Las copias instalada y portátil pueden compartir estos archivos. Cierra todas las demás copias antes de continuar. Exporta las miras que quieras conservar. Después de la limpieza puedes desinstalar la aplicación o borrar los archivos de la versión portátil.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>La limpieza no está disponible con una carpeta de datos personalizada.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>Sal de LightCrosshair desde la bandeja antes de ejecutar la limpieza.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>La ventana de configuración de LightCrosshair sigue abierta. Ciérrala y vuelve a intentarlo.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>Hay otro proceso de LightCrosshair en ejecución. Ciérralo y vuelve a intentarlo.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows no ha devuelto la ruta de datos de aplicación móviles (Roaming).</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows no ha devuelto la ruta de datos de aplicación locales.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>Limpieza terminada. Ya puedes desinstalar LightCrosshair o borrar los archivos de la versión portátil.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>La limpieza se ha detenido o ha dejado archivos. Mantén LightCrosshair instalado para poder reintentarlo.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>Windows tiene registrada una instalación de LightCrosshair en otra ubicación. Se han conservado sus datos guardados compartidos.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows ha mantenido habilitada la tarea de inicio de LightCrosshair.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>El valor Run de LightCrosshair apunta a otra copia o contiene un comando no reconocido. Se han conservado el registro y los datos guardados.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>Queda un archivo incompleto de recuperación de color en {0}. Consérvalo para la recuperación.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>No se ha podido verificar la restauración de los colores de pantalla. Los datos de recuperación siguen en {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>No se puede comprobar la configuración del controlador en {0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Restaura los límites de FPS del controlador NVIDIA que hayas cambiado antes de eliminar estos datos.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>Los antiguos archivos de perfiles individuales tienen nombres elegidos por el usuario y requieren revisión manual.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>No se puede proteger {0} al acceder a {1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>Se ha rechazado recorrer o eliminar un punto de reanálisis en {0}.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>Elemento inesperado en el sistema de archivos en {0}.</value></data>
 </root>

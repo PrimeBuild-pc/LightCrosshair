@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>إظهار علامة التصويب</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>إخفاء علامة التصويب</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>فتح LightCrosshair</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>ثبّت تطبيق الإعدادات بجانب LightCrosshair.</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>تم استرداد مكتبتك.</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>إنشاء ملف تعريف لـ {0}؟</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>تعذّرت استعادة ألوان الشاشة الأصلية. أعد تشغيل LightCrosshair للمحاولة مرة أخرى.</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>تعذّر تطبيق ألوان الشاشة.</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>هذا التعيين مخصص لأكثر من إجراء.</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>تعذّر على Windows تسجيل مفتاح الاختصار هذا.</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>تعذّر على Windows تسجيل خطاف إدخال.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>تعذّر تحميل مكتبتك. يعمل LightCrosshair بإعدادات افتراضية مؤقتة، وملفاتك لم تتغير. أعد التشغيل للمحاولة مرة أخرى.</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>لا توجد إطارات خلال آخر ثانيتين</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>يحتاج قياس FPS إلى إذن</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>قياس FPS غير متاح</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>انتقل إلى نافذة لعبة</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>إزالة بيانات LightCrosshair والخروج</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>تفاصيل التنظيف</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>موافق</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>إزالة البيانات</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>هل تريد إزالة الإعدادات وملفات التعريف والصور المُدارة والنسخ الاحتياطية والسجلات المحفوظة لحساب Windows هذا؟ قد تتشارك النسخ المثبّتة والمحمولة هذه الملفات. أغلق كل النسخ الأخرى قبل المتابعة. صدّر أي علامات تصويب تريد الاحتفاظ بها. بعد التنظيف يمكنك إلغاء تثبيت التطبيق أو حذف ملفات البرنامج المحمول.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>التنظيف غير متاح عند استخدام مجلد بيانات مخصص.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>اخرج من LightCrosshair من منطقة الإعلام قبل تشغيل التنظيف.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>نافذة إعدادات LightCrosshair لا تزال قيد التشغيل. أغلقها ثم حاول مرة أخرى.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>توجد عملية أخرى لـ LightCrosshair قيد التشغيل. اخرج منها ثم حاول مرة أخرى.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>لم يُرجع Windows مسار بيانات التطبيقات المتجولة (Roaming).</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>لم يُرجع Windows مسار بيانات التطبيقات المحلية.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>اكتمل التنظيف. يمكنك الآن إلغاء تثبيت LightCrosshair أو حذف ملفات البرنامج المحمول.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>توقف التنظيف أو بقيت ملفات. أبقِ LightCrosshair مثبّتًا حتى تتمكن من إعادة المحاولة.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>يسجّل Windows تثبيتًا لـ LightCrosshair في موقع آخر. تم الإبقاء على بياناته المحفوظة المشتركة.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>أبقى Windows مهمة بدء تشغيل LightCrosshair مفعّلة.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>تشير قيمة Run الخاصة بـ LightCrosshair إلى نسخة أخرى أو تحتوي على أمر غير معروف. تم الإبقاء على تسجيلها وبياناتها.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>لا يزال هناك ملف استرداد ألوان غير مكتمل في {0}. احتفظ به للاسترداد.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>تعذّر التحقق من استعادة ألوان الشاشة. تبقى بيانات الاسترداد في {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>تعذّر فحص إعدادات برنامج التشغيل في {0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>استعد حدود FPS التي غيّرتها في برنامج تشغيل NVIDIA قبل إزالة هذه البيانات.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>ملفات التعريف الفردية القديمة تحمل أسماء اختارها المستخدم وتتطلب مراجعة يدوية.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>تعذّرت حماية {0} أثناء الوصول إلى {1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>رُفض اجتياز أو إزالة نقطة إعادة تحليل في {0}.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>عنصر غير متوقع في نظام الملفات عند {0}.</value></data>
+</root>

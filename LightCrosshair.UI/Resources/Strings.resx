@@ -233,12 +233,6 @@
   <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>Background opacity</value></data>
   <data name="Settings_Language" xml:space="preserve"><value>Language</value></data>
   <data name="Settings_LangAuto" xml:space="preserve"><value>Match Windows</value></data>
-  <data name="Settings_LangEn" xml:space="preserve"><value>English</value></data>
-  <data name="Settings_LangIt" xml:space="preserve"><value>Italian</value></data>
-  <data name="Settings_LangEs" xml:space="preserve"><value>Spanish</value></data>
-  <data name="Settings_LangZh" xml:space="preserve"><value>Chinese (Simplified)</value></data>
-  <data name="Settings_LangRu" xml:space="preserve"><value>Russian</value></data>
-  <data name="Settings_LangJa" xml:space="preserve"><value>Japanese</value></data>
   <data name="Settings_Updates" xml:space="preserve"><value>Updates</value></data>
   <data name="Settings_CheckAuto" xml:space="preserve"><value>Check for updates</value></data>
   <data name="Settings_CheckNow" xml:space="preserve"><value>Check now</value></data>

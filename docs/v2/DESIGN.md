@@ -85,7 +85,7 @@ Primary button (accent fill), secondary button (`SurfaceRaised` + border), ghost
 Icons: Segoe Fluent Icons only (ships with Windows 11; Windows 10 falls back to Segoe MDL2 Assets). No icon packs.
 
 ## 5. Writing and localization
-- English source strings in `Resources/Strings.resx`; `Strings.it.resx`, `.es`, `.zh-Hans`, `.ru`, `.ja`. Every key present in all six (enforced by a test).
+- English source strings in `Resources/Strings.resx`; plus 19 translated `Strings.<code>.resx` (codes in `ContractInfo.SupportedLanguages`). Every key and placeholder present in all 20 (enforced by a test).
 - Tone: short, plain, sentence case ("Show only in configured games"), no exclamation marks, no marketing.
 - Layout must survive 40 % longer strings (Russian, Spanish) without clipping; never fixed-width text buttons.
 - Language changes apply immediately without restart.

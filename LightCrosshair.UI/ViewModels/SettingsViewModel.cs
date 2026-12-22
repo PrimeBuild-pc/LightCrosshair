@@ -63,12 +63,27 @@ public sealed partial class SettingsViewModel : ObservableObject
     public IReadOnlyList<LanguageOption> Languages { get; } =
     [
         new() { Id = "auto", LabelKey = "Settings_LangAuto" },
-        new() { Id = "en", LabelKey = "Settings_LangEn" },
-        new() { Id = "it", LabelKey = "Settings_LangIt" },
-        new() { Id = "es", LabelKey = "Settings_LangEs" },
-        new() { Id = "zh-Hans", LabelKey = "Settings_LangZh" },
-        new() { Id = "ru", LabelKey = "Settings_LangRu" },
-        new() { Id = "ja", LabelKey = "Settings_LangJa" },
+        // Native names: a key missing from the resources is shown as written.
+        new() { Id = "en", LabelKey = "English" },
+        new() { Id = "vi", LabelKey = "Tiếng Việt" },
+        new() { Id = "zh-Hant", LabelKey = "繁體中文" },
+        new() { Id = "zh-Hans", LabelKey = "简体中文" },
+        new() { Id = "ru", LabelKey = "Русский" },
+        new() { Id = "fr", LabelKey = "Français" },
+        new() { Id = "de", LabelKey = "Deutsch" },
+        new() { Id = "he", LabelKey = "עברית" },
+        new() { Id = "ko", LabelKey = "한국어" },
+        new() { Id = "es", LabelKey = "Español" },
+        new() { Id = "ja", LabelKey = "日本語" },
+        new() { Id = "pl", LabelKey = "Polski" },
+        new() { Id = "pt-BR", LabelKey = "Português (Brasil)" },
+        new() { Id = "tr", LabelKey = "Türkçe" },
+        new() { Id = "ar", LabelKey = "العربية" },
+        new() { Id = "id", LabelKey = "Bahasa Indonesia" },
+        new() { Id = "it", LabelKey = "Italiano" },
+        new() { Id = "fa", LabelKey = "فارسی" },
+        new() { Id = "hu", LabelKey = "Magyar" },
+        new() { Id = "uk", LabelKey = "Українська" },
     ];
 
     public string VersionLabel { get; }

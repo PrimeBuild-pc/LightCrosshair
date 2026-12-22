@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>다시 시도</value></data>
+  <data name="Ok" xml:space="preserve"><value>확인</value></data>
+  <data name="Cancel" xml:space="preserve"><value>취소</value></data>
+  <data name="Save" xml:space="preserve"><value>저장</value></data>
+  <data name="Discard" xml:space="preserve"><value>버리기</value></data>
+  <data name="Delete" xml:space="preserve"><value>삭제</value></data>
+  <data name="Close" xml:space="preserve"><value>닫기</value></data>
+  <data name="Edit" xml:space="preserve"><value>편집</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>복제</value></data>
+  <data name="Export" xml:space="preserve"><value>내보내기</value></data>
+  <data name="Import" xml:space="preserve"><value>가져오기</value></data>
+  <data name="Copy" xml:space="preserve"><value>복사</value></data>
+  <data name="Paste" xml:space="preserve"><value>붙여넣기</value></data>
+  <data name="Apply" xml:space="preserve"><value>적용</value></data>
+  <data name="Search" xml:space="preserve"><value>검색</value></data>
+  <data name="On" xml:space="preserve"><value>켜짐</value></data>
+  <data name="Off" xml:space="preserve"><value>꺼짐</value></data>
+  <data name="Browse" xml:space="preserve"><value>찾아보기</value></data>
+  <data name="Add" xml:space="preserve"><value>추가</value></data>
+  <data name="None" xml:space="preserve"><value>없음</value></data>
+  <data name="Default" xml:space="preserve"><value>기본값</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>스튜디오</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>라이브러리</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>게임</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>단축키</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>설정</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>조준점 표시</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>연결됨</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>다시 연결 중</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>연결 안 됨</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>최소화</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>최대화</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>이전 크기로 복원</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>닫기</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>요청을 이해할 수 없습니다.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>해당 항목이 더 이상 없습니다.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>일부 값을 저장할 수 없습니다.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>여기서는 지원되지 않는 작업입니다.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>LightCrosshair를 다시 설치해야 합니다. 설정 앱과 백그라운드 앱의 버전이 다릅니다.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>문제가 발생했습니다. 다시 시도하세요.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>백그라운드 앱이 제시간에 응답하지 않았습니다.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>LightCrosshair와의 연결이 끊어졌습니다.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>LightCrosshair가 실행 중이 아닙니다. 실행한 후 다시 시도하세요.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>저장하지 않은 변경 사항</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>스튜디오를 나가기 전에 조준점을 저장할까요?</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>조준점 삭제</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>{0}을(를) 삭제할까요? 되돌릴 수 없습니다.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>게임 프로필 삭제</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>{0}의 프로필을 삭제할까요?</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>LightCrosshair 종료</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>조준점과 설정 창이 닫힙니다.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>이름</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>새로 저장</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>게임에 실시간 반영</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>모든 레이어가 숨겨져 있습니다</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>실행 취소</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>다시 실행</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>공유 코드 복사</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>공유 코드 붙여넣기</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>맞춤</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>배경</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>어둡게</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>중간</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>밝게</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>체크무늬</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>사용자 지정</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>레이어</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>레이어 추가</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>목록 맨 위의 항목이 가장 위에 그려집니다.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>레이어 표시</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>레이어 숨기기</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>레이어 복제</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>레이어 삭제</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>위로 이동</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>아래로 이동</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>레이어 속성</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>모양</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>색상</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>위치</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>외곽선</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>길이</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>지름</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>변</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>두께</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>간격</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>팔</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>위</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>오른쪽</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>아래</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>왼쪽</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>색상</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>채우기</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>불투명도</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>X 오프셋</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>Y 오프셋</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>회전</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>외곽선</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>외곽선 두께</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>외곽선 색상</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>이미지 배율</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG 가져오기</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>가장자리 부드럽게</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>조준점에는 레이어를 최대 8개까지 넣을 수 있습니다.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>편집하려면 레이어를 추가하세요.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>저장하지 않은 변경 사항</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>16진수 색상</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>십자선</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>점</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>원</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>사각형</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>이미지</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>조준점</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>레이어</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>도</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>내 조준점</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>프리셋</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>아직 조준점이 없습니다.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>일치하는 항목이 없습니다.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>즐겨찾기에 추가</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>즐겨찾기에서 제거</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>복사본 편집</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>기본값으로 적용</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>공유 코드 붙여넣기</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>파일 가져오기</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>작업</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>전체</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>점</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>십자</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T자</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X자</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>원</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>사각형</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>미니멀</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>외곽선</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>높은 시인성</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>조준점 {0}개를 가져왔습니다. {1}개는 건너뛰었습니다.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>조준점 검색</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>게임 추가</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>아직 게임 프로필이 없습니다.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>사용</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>프로세스</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>조준점</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>표시 전환 단축키</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>전역 단축키 사용</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>FPS 오버레이</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>전역 설정 따르기</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>화면 색상</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>이 게임의 색상 조정</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>감마</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>대비</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>밝기</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>색 선명도</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA 디지털 바이브런스</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA FPS 제한</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>LightCrosshair가 관리하는 제한 없음</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>프로필 저장</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>실행 중</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>{0}의 프로필을 만들까요?</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>만들기</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>나중에</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>이 게임은 다시 묻지 않기</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>이 PC에서는 화면 색상 제어를 사용할 수 없습니다.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>이 PC에서는 NVIDIA 디지털 바이브런스를 사용할 수 없습니다.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>이 PC에서는 NVIDIA FPS 제한을 사용할 수 없습니다.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>NVIDIA 드라이버 확인 중…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>NVIDIA 그래픽 카드가 필요합니다. 이 PC에서는 찾을 수 없습니다.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>NVIDIA 드라이버 인터페이스(NVAPI)를 불러올 수 없습니다. NVIDIA 드라이버를 업데이트하거나 다시 설치하세요.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>이 PC에서는 AMD 색상 제어를 사용할 수 없습니다.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>실행 중인 프로그램을 고르거나 exe 파일을 찾아보세요.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>창이 있는 프로그램을 찾지 못했습니다.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>프로필 이름</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>제한</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>프로필 삭제</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>단축키를 클릭한 다음 키나 마우스 버튼을 누르세요</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>조준점 표시/숨기기</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>다음 조준점</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>이전 조준점</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>설정 열기/닫기</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>키나 마우스 버튼을 누르세요</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>방식</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>전환</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>누르는 동안 숨기기</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>누르는 동안 표시</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>설정 안 됨</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>{0}과(와) 충돌합니다.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>이 단축키는 Windows 또는 다른 앱에서 사용 중입니다.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>휠은 전환 방식만 지원합니다.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>이 단축키를 등록할 수 없습니다.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>단축키 지우기</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>휠 클릭</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>오른쪽 클릭</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>마우스 4번</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>마우스 5번</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>휠 위로</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>휠 아래로</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Ctrl</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Shift</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>디스플레이</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>모니터</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>주 모니터</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>위치</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>가로 오프셋</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>세로 오프셋</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>동작</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>설정한 게임에서만 표시</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>화면 녹화 중 숨기기</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>Windows 시작 시 실행</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>Windows에서 LightCrosshair가 시작되지 않으면 작업 관리자 &gt; 시작 앱에서 켜세요.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>알려진 게임의 프로필 제안</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>FPS 오버레이</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>FPS 오버레이 표시</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>오버레이 모니터</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>조준점과 같은 모니터</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>배율</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>프레임 타임 표시</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>1% low 표시</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>글자 색상</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>배경 색상</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>배경 불투명도</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>언어</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>Windows 설정 따르기</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>업데이트</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>업데이트 확인</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>지금 확인</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>업데이트 확인 중</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>최신 버전({0})을 사용 중입니다.</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>새 버전이 있습니다: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>이 빌드({0})는 최신 릴리스({1})보다 새롭습니다.</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>업데이트를 확인할 수 없습니다. 나중에 다시 시도하세요.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>최신 릴리스({0})를 이 빌드({1})와 비교할 수 없습니다.</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>정보</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>버전 {0}</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>웹사이트</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>소스 코드</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>라이선스</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>LightCrosshair 종료</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>릴리스 페이지 열기</value></data>
+  <data name="File_Png" xml:space="preserve"><value>PNG 이미지|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>프로그램|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>LightCrosshair 조준점|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>LightCrosshair 조준점 가져오기|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>공유 코드를 복사했습니다.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>저장했습니다.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>클립보드가 비어 있습니다.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>LightCrosshair에 연결 중</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>기본 색상</value></data>
+  <data name="Common_More" xml:space="preserve"><value>더 보기</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>이 조준점 사용</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>이미 내 조준점에 있음</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>사용</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>기존 항목 사용</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>복사본 하나 더 저장</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>사용 중</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>사용…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>이름 바꾸기</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>마우스 버튼</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · 디스플레이 {1}</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>프리셋 사용</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>화면 색상을 적용할 수 없습니다. 그래픽 드라이버가 변경을 거부했습니다.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>이전 화면 색상을 복원할 수 없습니다.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>이 디스플레이는 색상 조정을 지원하지 않습니다.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>모든 앱의 기본값으로 설정</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>기본값</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>사용 중 · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>조준 중 숨기기</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>조준에 사용할 키나 마우스 버튼을 고르세요(휠 제외).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>이 게임에서 조준 중 숨기기</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>이 게임에서 끄기</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>개별 키 설정</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>FPS 오버레이</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>FPS 오버레이 표시</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>프레임 타임 그래프</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS, 프레임 타임, 1% low. 게임 프로필이 전역 스위치보다 우선할 수 있습니다.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>바탕 화면과 앱에 적용됩니다. 사용 중인 게임 프로필이 우선합니다. 변경 사항은 바로 보이고 슬라이더를 놓으면 저장됩니다.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>화면 색상 조정</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>FPS 오버레이 표시/숨기기</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>전역 설정 사용</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>사용자 지정</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>전역 단축키: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>그래프에 다른 색상 사용</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>그래프 색상</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>창을 닫을 때</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>트레이에서 계속 실행</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>LightCrosshair 종료</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>트레이에서 실행 중이면 조준점과 FPS 오버레이가 화면에 그대로 표시됩니다.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>대화 상자 닫기</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>눌러서 숨기기/표시</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>버튼(보통 마우스 오른쪽 버튼)을 지정하기 전에는 꺼져 있습니다. 게임이 전환식 조준을 사용하면 "눌러서 숨기기/표시"를 사용하세요.</value></data>
+</root>

@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- 14 more languages, 20 in total: Tiếng Việt, 繁體中文, Français, Deutsch, עברית, 한국어, Polski, Português (Brasil), Türkçe, العربية, Bahasa Indonesia, فارسی, Magyar and Українська. "Automatic" picks them from the Windows language.
+- Right-to-left layout for Arabic, Hebrew and Persian. The crosshair on screen is never mirrored.
+- The cleanup dialog and the tray menu are translated too.
+
 ## v2.0.2 — 2026-12-07
 
 ### Fixed

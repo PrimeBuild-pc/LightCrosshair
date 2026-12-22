@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>LightCrosshair</value></data>
+  <data name="Retry" xml:space="preserve"><value>Wiederholen</value></data>
+  <data name="Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Save" xml:space="preserve"><value>Speichern</value></data>
+  <data name="Discard" xml:space="preserve"><value>Verwerfen</value></data>
+  <data name="Delete" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Close" xml:space="preserve"><value>Schließen</value></data>
+  <data name="Edit" xml:space="preserve"><value>Bearbeiten</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>Duplizieren</value></data>
+  <data name="Export" xml:space="preserve"><value>Exportieren</value></data>
+  <data name="Import" xml:space="preserve"><value>Importieren</value></data>
+  <data name="Copy" xml:space="preserve"><value>Kopieren</value></data>
+  <data name="Paste" xml:space="preserve"><value>Einfügen</value></data>
+  <data name="Apply" xml:space="preserve"><value>Anwenden</value></data>
+  <data name="Search" xml:space="preserve"><value>Suchen</value></data>
+  <data name="On" xml:space="preserve"><value>Ein</value></data>
+  <data name="Off" xml:space="preserve"><value>Aus</value></data>
+  <data name="Browse" xml:space="preserve"><value>Durchsuchen</value></data>
+  <data name="Add" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="None" xml:space="preserve"><value>Keine</value></data>
+  <data name="Default" xml:space="preserve"><value>Standard</value></data>
+  <data name="Nav_Studio" xml:space="preserve"><value>Studio</value></data>
+  <data name="Nav_Library" xml:space="preserve"><value>Bibliothek</value></data>
+  <data name="Nav_Games" xml:space="preserve"><value>Spiele</value></data>
+  <data name="Nav_Hotkeys" xml:space="preserve"><value>Tastenkürzel</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Einstellungen</value></data>
+  <data name="Nav_Visibility" xml:space="preserve"><value>Fadenkreuz anzeigen</value></data>
+  <data name="Status_Connected" xml:space="preserve"><value>Verbunden</value></data>
+  <data name="Status_Reconnecting" xml:space="preserve"><value>Verbindung wird wiederhergestellt</value></data>
+  <data name="Status_Offline" xml:space="preserve"><value>Nicht verbunden</value></data>
+  <data name="Window_Minimize" xml:space="preserve"><value>Minimieren</value></data>
+  <data name="Window_Maximize" xml:space="preserve"><value>Maximieren</value></data>
+  <data name="Window_Restore" xml:space="preserve"><value>Wiederherstellen</value></data>
+  <data name="Window_Close" xml:space="preserve"><value>Schließen</value></data>
+  <data name="Error_BadRequest" xml:space="preserve"><value>Diese Anfrage wurde nicht verstanden.</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>Dieses Element ist nicht mehr vorhanden.</value></data>
+  <data name="Error_Validation" xml:space="preserve"><value>Einige Werte konnten nicht gespeichert werden.</value></data>
+  <data name="Error_Unsupported" xml:space="preserve"><value>Diese Aktion wird hier nicht unterstützt.</value></data>
+  <data name="Error_ProtocolMismatch" xml:space="preserve"><value>LightCrosshair muss neu installiert werden. Die Einstellungs-App und die Hintergrund-App haben unterschiedliche Versionen.</value></data>
+  <data name="Error_Internal" xml:space="preserve"><value>Etwas ist schiefgelaufen. Versuchen Sie es erneut.</value></data>
+  <data name="Error_Timeout" xml:space="preserve"><value>Die Hintergrund-App hat nicht rechtzeitig geantwortet.</value></data>
+  <data name="Error_Disconnected" xml:space="preserve"><value>Die Verbindung zu LightCrosshair wurde getrennt.</value></data>
+  <data name="Error_CoreMissing" xml:space="preserve"><value>LightCrosshair wird nicht ausgeführt. Starten Sie es und versuchen Sie es erneut.</value></data>
+  <data name="Unsaved_Title" xml:space="preserve"><value>Nicht gespeicherte Änderungen</value></data>
+  <data name="Unsaved_Message" xml:space="preserve"><value>Fadenkreuz vor dem Verlassen des Studios speichern?</value></data>
+  <data name="DeleteCrosshair_Title" xml:space="preserve"><value>Fadenkreuz löschen</value></data>
+  <data name="DeleteCrosshair_Message" xml:space="preserve"><value>{0} löschen? Dies kann nicht rückgängig gemacht werden.</value></data>
+  <data name="DeleteGame_Title" xml:space="preserve"><value>Spielprofil löschen</value></data>
+  <data name="DeleteGame_Message" xml:space="preserve"><value>Profil für {0} löschen?</value></data>
+  <data name="Exit_Title" xml:space="preserve"><value>LightCrosshair beenden</value></data>
+  <data name="Exit_Message" xml:space="preserve"><value>Dadurch werden das Fadenkreuz und das Einstellungsfenster geschlossen.</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Studio_SaveAs" xml:space="preserve"><value>Als neu speichern</value></data>
+  <data name="Studio_Live" xml:space="preserve"><value>Live im Spiel</value></data>
+  <data name="Studio_AllHidden" xml:space="preserve"><value>Alle Ebenen sind ausgeblendet</value></data>
+  <data name="Studio_Undo" xml:space="preserve"><value>Rückgängig</value></data>
+  <data name="Studio_Redo" xml:space="preserve"><value>Wiederholen</value></data>
+  <data name="Studio_CopyCode" xml:space="preserve"><value>Freigabecode kopieren</value></data>
+  <data name="Studio_PasteCode" xml:space="preserve"><value>Freigabecode einfügen</value></data>
+  <data name="Studio_ZoomFit" xml:space="preserve"><value>Einpassen</value></data>
+  <data name="Studio_Zoom1" xml:space="preserve"><value>1×</value></data>
+  <data name="Studio_Zoom2" xml:space="preserve"><value>2×</value></data>
+  <data name="Studio_Zoom4" xml:space="preserve"><value>4×</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>Hintergrund</value></data>
+  <data name="Studio_BgDark" xml:space="preserve"><value>Dunkel</value></data>
+  <data name="Studio_BgMid" xml:space="preserve"><value>Mittel</value></data>
+  <data name="Studio_BgLight" xml:space="preserve"><value>Hell</value></data>
+  <data name="Studio_BgChecker" xml:space="preserve"><value>Schachbrett</value></data>
+  <data name="Studio_BgCustom" xml:space="preserve"><value>Benutzerdefiniert</value></data>
+  <data name="Studio_Layers" xml:space="preserve"><value>Ebenen</value></data>
+  <data name="Studio_AddLayer" xml:space="preserve"><value>Ebene hinzufügen</value></data>
+  <data name="Studio_LayerOrder" xml:space="preserve"><value>Der oberste Eintrag der Liste wird ganz oben gezeichnet.</value></data>
+  <data name="Studio_ShowLayer" xml:space="preserve"><value>Ebene einblenden</value></data>
+  <data name="Studio_HideLayer" xml:space="preserve"><value>Ebene ausblenden</value></data>
+  <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Ebene duplizieren</value></data>
+  <data name="Studio_DeleteLayer" xml:space="preserve"><value>Ebene löschen</value></data>
+  <data name="Studio_MoveUp" xml:space="preserve"><value>Nach oben</value></data>
+  <data name="Studio_MoveDown" xml:space="preserve"><value>Nach unten</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>Ebeneneigenschaften</value></data>
+  <data name="Studio_Shape" xml:space="preserve"><value>Form</value></data>
+  <data name="Studio_ColorGroup" xml:space="preserve"><value>Farbe</value></data>
+  <data name="Studio_Position" xml:space="preserve"><value>Position</value></data>
+  <data name="Studio_OutlineGroup" xml:space="preserve"><value>Kontur</value></data>
+  <data name="Studio_Length" xml:space="preserve"><value>Länge</value></data>
+  <data name="Studio_Diameter" xml:space="preserve"><value>Durchmesser</value></data>
+  <data name="Studio_Side" xml:space="preserve"><value>Seite</value></data>
+  <data name="Studio_Thickness" xml:space="preserve"><value>Dicke</value></data>
+  <data name="Studio_Gap" xml:space="preserve"><value>Abstand</value></data>
+  <data name="Studio_Arms" xml:space="preserve"><value>Arme</value></data>
+  <data name="Studio_ArmTop" xml:space="preserve"><value>Oben</value></data>
+  <data name="Studio_ArmRight" xml:space="preserve"><value>Rechts</value></data>
+  <data name="Studio_ArmBottom" xml:space="preserve"><value>Unten</value></data>
+  <data name="Studio_ArmLeft" xml:space="preserve"><value>Links</value></data>
+  <data name="Studio_Color" xml:space="preserve"><value>Farbe</value></data>
+  <data name="Studio_Fill" xml:space="preserve"><value>Füllung</value></data>
+  <data name="Studio_Opacity" xml:space="preserve"><value>Deckkraft</value></data>
+  <data name="Studio_OffsetX" xml:space="preserve"><value>Versatz X</value></data>
+  <data name="Studio_OffsetY" xml:space="preserve"><value>Versatz Y</value></data>
+  <data name="Studio_Rotation" xml:space="preserve"><value>Drehung</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>Kontur</value></data>
+  <data name="Studio_OutlineThickness" xml:space="preserve"><value>Konturdicke</value></data>
+  <data name="Studio_OutlineColor" xml:space="preserve"><value>Konturfarbe</value></data>
+  <data name="Studio_ImageScale" xml:space="preserve"><value>Bildskalierung</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG importieren</value></data>
+  <data name="Studio_AntiAlias" xml:space="preserve"><value>Kanten glätten</value></data>
+  <data name="Studio_MaxLayers" xml:space="preserve"><value>Ein Fadenkreuz kann bis zu 8 Ebenen haben.</value></data>
+  <data name="Studio_NoLayer" xml:space="preserve"><value>Fügen Sie eine Ebene hinzu, um sie zu bearbeiten.</value></data>
+  <data name="Studio_Unsaved" xml:space="preserve"><value>Nicht gespeicherte Änderungen</value></data>
+  <data name="Studio_Hex" xml:space="preserve"><value>Hex-Farbwert</value></data>
+  <data name="Kind_Arms" xml:space="preserve"><value>Arme</value></data>
+  <data name="Kind_Dot" xml:space="preserve"><value>Punkt</value></data>
+  <data name="Kind_Ring" xml:space="preserve"><value>Ring</value></data>
+  <data name="Kind_Box" xml:space="preserve"><value>Rahmen</value></data>
+  <data name="Kind_Image" xml:space="preserve"><value>Bild</value></data>
+  <data name="Name_NewCrosshair" xml:space="preserve"><value>Fadenkreuz</value></data>
+  <data name="Name_Layer" xml:space="preserve"><value>Ebene</value></data>
+  <data name="Unit_Px" xml:space="preserve"><value>px</value></data>
+  <data name="Unit_Deg" xml:space="preserve"><value>Grad</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Library_Mine" xml:space="preserve"><value>Meine Fadenkreuze</value></data>
+  <data name="Library_Presets" xml:space="preserve"><value>Vorlagen</value></data>
+  <data name="Library_Empty" xml:space="preserve"><value>Noch keine Fadenkreuze.</value></data>
+  <data name="Library_NoMatches" xml:space="preserve"><value>Keine Treffer.</value></data>
+  <data name="Library_Favorite" xml:space="preserve"><value>Zu Favoriten hinzufügen</value></data>
+  <data name="Library_Unfavorite" xml:space="preserve"><value>Aus Favoriten entfernen</value></data>
+  <data name="Library_EditCopy" xml:space="preserve"><value>Kopie bearbeiten</value></data>
+  <data name="Library_ApplyDefault" xml:space="preserve"><value>Als Standard anwenden</value></data>
+  <data name="Library_PasteCode" xml:space="preserve"><value>Freigabecode einfügen</value></data>
+  <data name="Library_ImportFile" xml:space="preserve"><value>Datei importieren</value></data>
+  <data name="Library_Actions" xml:space="preserve"><value>Aktionen</value></data>
+  <data name="Library_TagAll" xml:space="preserve"><value>Alle</value></data>
+  <data name="Tag_dot" xml:space="preserve"><value>Punkt</value></data>
+  <data name="Tag_cross" xml:space="preserve"><value>Kreuz</value></data>
+  <data name="Tag_t" xml:space="preserve"><value>T</value></data>
+  <data name="Tag_x" xml:space="preserve"><value>X</value></data>
+  <data name="Tag_circle" xml:space="preserve"><value>Kreis</value></data>
+  <data name="Tag_box" xml:space="preserve"><value>Rahmen</value></data>
+  <data name="Tag_minimal" xml:space="preserve"><value>Minimal</value></data>
+  <data name="Tag_outlined" xml:space="preserve"><value>Mit Kontur</value></data>
+  <data name="Tag_highvisibility" xml:space="preserve"><value>Gut sichtbar</value></data>
+  <data name="Library_Imported" xml:space="preserve"><value>{0} Fadenkreuze importiert. {1} übersprungen.</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>Fadenkreuze suchen</value></data>
+  <data name="Games_Add" xml:space="preserve"><value>Spiel hinzufügen</value></data>
+  <data name="Games_Empty" xml:space="preserve"><value>Noch keine Spielprofile.</value></data>
+  <data name="Games_Enabled" xml:space="preserve"><value>Aktiviert</value></data>
+  <data name="Games_Process" xml:space="preserve"><value>Prozess</value></data>
+  <data name="Games_Crosshair" xml:space="preserve"><value>Fadenkreuz</value></data>
+  <data name="Games_VisibilityOverride" xml:space="preserve"><value>Sichtbarkeits-Tastenkürzel</value></data>
+  <data name="Games_UseGlobal" xml:space="preserve"><value>Globales Tastenkürzel verwenden</value></data>
+  <data name="Games_FpsOverlay" xml:space="preserve"><value>FPS-Anzeige</value></data>
+  <data name="Games_FollowGlobal" xml:space="preserve"><value>Wie global</value></data>
+  <data name="Games_DisplayColors" xml:space="preserve"><value>Bildschirmfarben</value></data>
+  <data name="Games_UseColors" xml:space="preserve"><value>Farben für dieses Spiel anpassen</value></data>
+  <data name="Games_Gamma" xml:space="preserve"><value>Gamma</value></data>
+  <data name="Games_Contrast" xml:space="preserve"><value>Kontrast</value></data>
+  <data name="Games_Brightness" xml:space="preserve"><value>Helligkeit</value></data>
+  <data name="Games_Vibrance" xml:space="preserve"><value>Farbintensität</value></data>
+  <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA Digital Vibrance</value></data>
+  <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA-FPS-Limit</value></data>
+  <data name="Games_NoCap" xml:space="preserve"><value>Kein von LightCrosshair verwaltetes Limit</value></data>
+  <data name="Games_Save" xml:space="preserve"><value>Profil speichern</value></data>
+  <data name="Games_Running" xml:space="preserve"><value>Läuft</value></data>
+  <data name="Games_Suggest" xml:space="preserve"><value>Ein Profil für {0} erstellen?</value></data>
+  <data name="Games_Create" xml:space="preserve"><value>Erstellen</value></data>
+  <data name="Games_NotNow" xml:space="preserve"><value>Nicht jetzt</value></data>
+  <data name="Games_Never" xml:space="preserve"><value>Nie für dieses Spiel</value></data>
+  <data name="Games_ReasonGamma" xml:space="preserve"><value>Farbeinstellungen für den Bildschirm sind auf diesem PC nicht verfügbar.</value></data>
+  <data name="Games_ReasonNvidiaColor" xml:space="preserve"><value>NVIDIA Digital Vibrance ist auf diesem PC nicht verfügbar.</value></data>
+  <data name="Games_ReasonNvidiaCap" xml:space="preserve"><value>Das NVIDIA-FPS-Limit ist auf diesem PC nicht verfügbar.</value></data>
+  <data name="Gpu_ReasonChecking" xml:space="preserve"><value>NVIDIA-Treiber wird geprüft…</value></data>
+  <data name="Gpu_ReasonNotNvidia" xml:space="preserve"><value>Erfordert eine NVIDIA-Grafikkarte; auf diesem PC wurde keine gefunden.</value></data>
+  <data name="Gpu_ReasonDriverApi" xml:space="preserve"><value>Die NVIDIA-Treiberschnittstelle (NVAPI) konnte nicht geladen werden. Aktualisieren oder installieren Sie den NVIDIA-Treiber neu.</value></data>
+  <data name="Games_ReasonAmd" xml:space="preserve"><value>AMD-Farbeinstellungen sind auf diesem PC nicht verfügbar.</value></data>
+  <data name="Games_PickProcess" xml:space="preserve"><value>Wählen Sie ein laufendes Programm oder suchen Sie nach einer exe-Datei.</value></data>
+  <data name="Games_NoProcesses" xml:space="preserve"><value>Keine Programme mit Fenster gefunden.</value></data>
+  <data name="Games_ProfileName" xml:space="preserve"><value>Profilname</value></data>
+  <data name="Games_CapValue" xml:space="preserve"><value>Limit</value></data>
+  <data name="Games_Delete" xml:space="preserve"><value>Profil löschen</value></data>
+  <data name="Hotkeys_Help" xml:space="preserve"><value>Klicken Sie auf ein Tastenkürzel und drücken Sie dann eine Taste oder Maustaste</value></data>
+  <data name="Hotkeys_ToggleVisibility" xml:space="preserve"><value>Fadenkreuz ein- oder ausblenden</value></data>
+  <data name="Hotkeys_Next" xml:space="preserve"><value>Nächstes Fadenkreuz</value></data>
+  <data name="Hotkeys_Previous" xml:space="preserve"><value>Vorheriges Fadenkreuz</value></data>
+  <data name="Hotkeys_OpenSettings" xml:space="preserve"><value>Einstellungen öffnen oder schließen</value></data>
+  <data name="Hotkeys_Press" xml:space="preserve"><value>Taste oder Maustaste drücken</value></data>
+  <data name="Hotkeys_Mode" xml:space="preserve"><value>Modus</value></data>
+  <data name="Hotkeys_Toggle" xml:space="preserve"><value>Umschalten</value></data>
+  <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Halten zum Ausblenden</value></data>
+  <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Halten zum Einblenden</value></data>
+  <data name="Hotkeys_Unbound" xml:space="preserve"><value>Nicht festgelegt</value></data>
+  <data name="Hotkeys_Conflict" xml:space="preserve"><value>Konflikt mit {0}.</value></data>
+  <data name="Hotkeys_Reserved" xml:space="preserve"><value>Dieses Tastenkürzel ist von Windows oder einer anderen App reserviert.</value></data>
+  <data name="Hotkeys_WheelOnly" xml:space="preserve"><value>Das Mausrad unterstützt nur Umschalten.</value></data>
+  <data name="Hotkeys_RegisterFailed" xml:space="preserve"><value>Dieses Tastenkürzel konnte nicht registriert werden.</value></data>
+  <data name="Hotkeys_Clear" xml:space="preserve"><value>Tastenkürzel löschen</value></data>
+  <data name="Key_MiddleClick" xml:space="preserve"><value>Mittelklick</value></data>
+  <data name="Key_RightClick" xml:space="preserve"><value>Rechtsklick</value></data>
+  <data name="Key_Mouse4" xml:space="preserve"><value>Maustaste 4</value></data>
+  <data name="Key_Mouse5" xml:space="preserve"><value>Maustaste 5</value></data>
+  <data name="Key_WheelUp" xml:space="preserve"><value>Mausrad hoch</value></data>
+  <data name="Key_WheelDown" xml:space="preserve"><value>Mausrad runter</value></data>
+  <data name="Key_Ctrl" xml:space="preserve"><value>Strg</value></data>
+  <data name="Key_Alt" xml:space="preserve"><value>Alt</value></data>
+  <data name="Key_Shift" xml:space="preserve"><value>Umschalt</value></data>
+  <data name="Key_Win" xml:space="preserve"><value>Win</value></data>
+  <data name="Settings_Display" xml:space="preserve"><value>Anzeige</value></data>
+  <data name="Settings_Monitor" xml:space="preserve"><value>Bildschirm</value></data>
+  <data name="Settings_Primary" xml:space="preserve"><value>Primär</value></data>
+  <data name="Settings_Position" xml:space="preserve"><value>Position</value></data>
+  <data name="Settings_OffsetX" xml:space="preserve"><value>Horizontaler Versatz</value></data>
+  <data name="Settings_OffsetY" xml:space="preserve"><value>Vertikaler Versatz</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>Verhalten</value></data>
+  <data name="Settings_OnlyGames" xml:space="preserve"><value>Nur in konfigurierten Spielen anzeigen</value></data>
+  <data name="Settings_HideRecording" xml:space="preserve"><value>Bei Bildschirmaufnahme ausblenden</value></data>
+  <data name="Settings_StartWindows" xml:space="preserve"><value>Mit Windows starten</value></data>
+  <data name="Settings_StartupStoreHelp" xml:space="preserve"><value>Falls Windows LightCrosshair nicht startet, aktivieren Sie es im Task-Manager &gt; Autostart-Apps.</value></data>
+  <data name="Settings_Suggestions" xml:space="preserve"><value>Profile für bekannte Spiele vorschlagen</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>FPS-Anzeige</value></data>
+  <data name="Settings_FpsOn" xml:space="preserve"><value>FPS-Anzeige einblenden</value></data>
+  <data name="Settings_FpsMonitor" xml:space="preserve"><value>Bildschirm der Anzeige</value></data>
+  <data name="Settings_SameMonitor" xml:space="preserve"><value>Wie das Fadenkreuz</value></data>
+  <data name="Settings_Scale" xml:space="preserve"><value>Skalierung</value></data>
+  <data name="Settings_Frametime" xml:space="preserve"><value>Frametime anzeigen</value></data>
+  <data name="Settings_Low" xml:space="preserve"><value>1% low anzeigen</value></data>
+  <data name="Settings_TextColor" xml:space="preserve"><value>Textfarbe</value></data>
+  <data name="Settings_BackgroundColor" xml:space="preserve"><value>Hintergrundfarbe</value></data>
+  <data name="Settings_BackgroundOpacity" xml:space="preserve"><value>Hintergrunddeckkraft</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Sprache</value></data>
+  <data name="Settings_LangAuto" xml:space="preserve"><value>Wie Windows</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>Updates</value></data>
+  <data name="Settings_CheckAuto" xml:space="preserve"><value>Nach Updates suchen</value></data>
+  <data name="Settings_CheckNow" xml:space="preserve"><value>Jetzt prüfen</value></data>
+  <data name="Settings_Checking" xml:space="preserve"><value>Suche nach Updates</value></data>
+  <data name="Settings_UpToDate" xml:space="preserve"><value>Sie haben die neueste Version ({0}).</value></data>
+  <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Eine neuere Version ist verfügbar: {0}.</value></data>
+  <data name="Settings_LocalNewer" xml:space="preserve"><value>Dieser Build ({0}) ist neuer als die letzte Veröffentlichung ({1}).</value></data>
+  <data name="Settings_CheckFailed" xml:space="preserve"><value>Updates konnten nicht gesucht werden. Versuchen Sie es später erneut.</value></data>
+  <data name="Settings_CompareFailed" xml:space="preserve"><value>Die letzte Veröffentlichung ({0}) konnte nicht mit diesem Build ({1}) verglichen werden.</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>Info</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="Settings_Website" xml:space="preserve"><value>Website</value></data>
+  <data name="Settings_Source" xml:space="preserve"><value>Quellcode</value></data>
+  <data name="Settings_License" xml:space="preserve"><value>Lizenz</value></data>
+  <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
+  <data name="Settings_Exit" xml:space="preserve"><value>LightCrosshair beenden</value></data>
+  <data name="Settings_OpenReleases" xml:space="preserve"><value>Veröffentlichungen öffnen</value></data>
+  <data name="File_Png" xml:space="preserve"><value>PNG-Bild|*.png</value></data>
+  <data name="File_Exe" xml:space="preserve"><value>Programm|*.exe</value></data>
+  <data name="File_Export" xml:space="preserve"><value>LightCrosshair-Fadenkreuze|*.lcx.json</value></data>
+  <data name="File_Import" xml:space="preserve"><value>LightCrosshair-Fadenkreuze importieren|*.lcx.json</value></data>
+  <data name="Toast_Copied" xml:space="preserve"><value>Freigabecode kopiert.</value></data>
+  <data name="Toast_Saved" xml:space="preserve"><value>Gespeichert.</value></data>
+  <data name="Toast_NoClipboard" xml:space="preserve"><value>Die Zwischenablage ist leer.</value></data>
+  <data name="Boot_Connecting" xml:space="preserve"><value>Verbindung zu LightCrosshair wird hergestellt</value></data>
+  <data name="Color_Presets" xml:space="preserve"><value>Vordefinierte Farben</value></data>
+  <data name="Common_More" xml:space="preserve"><value>Mehr</value></data>
+  <data name="Library_UseTitle" xml:space="preserve"><value>Dieses Fadenkreuz verwenden</value></data>
+  <data name="Library_AlreadySaved" xml:space="preserve"><value>Bereits in Meine Fadenkreuze</value></data>
+  <data name="Library_Use" xml:space="preserve"><value>Verwenden</value></data>
+  <data name="Library_UseExisting" xml:space="preserve"><value>Vorhandenes verwenden</value></data>
+  <data name="Library_SaveCopy" xml:space="preserve"><value>Weitere Kopie speichern</value></data>
+  <data name="Library_InUse" xml:space="preserve"><value>In Verwendung</value></data>
+  <data name="Library_UseMenu" xml:space="preserve"><value>Verwenden…</value></data>
+  <data name="Library_Rename" xml:space="preserve"><value>Umbenennen</value></data>
+  <data name="Hotkeys_MouseButton" xml:space="preserve"><value>Maustaste</value></data>
+  <data name="Settings_MonitorName" xml:space="preserve"><value>{0} · Bildschirm {1}</value></data>
+  <data name="Games_UsePreset" xml:space="preserve"><value>Vorlage verwenden</value></data>
+  <data name="Games_ColorApplyFailed" xml:space="preserve"><value>Die Bildschirmfarben konnten nicht angewendet werden. Der Grafiktreiber hat die Änderung abgelehnt.</value></data>
+  <data name="Games_ColorRestoreFailed" xml:space="preserve"><value>Die vorherigen Bildschirmfarben konnten nicht wiederhergestellt werden.</value></data>
+  <data name="Games_ColorUnsupported" xml:space="preserve"><value>Dieser Bildschirm unterstützt keine Farbanpassungen.</value></data>
+  <data name="Library_SetDefaultAll" xml:space="preserve"><value>Als Standard für alle Apps festlegen</value></data>
+  <data name="Library_Default" xml:space="preserve"><value>Standard</value></data>
+  <data name="Library_InUseGame" xml:space="preserve"><value>In Verwendung · {0}</value></data>
+  <data name="Hotkeys_WhileHeld" xml:space="preserve"><value>Beim Zielen ausblenden</value></data>
+  <data name="Hotkeys_HoldButtonsOnly" xml:space="preserve"><value>Wählen Sie eine Taste oder Maustaste zum Zielen (nicht das Mausrad).</value></data>
+  <data name="Games_HoldPolicy" xml:space="preserve"><value>In diesem Spiel beim Zielen ausblenden</value></data>
+  <data name="Games_HoldOff" xml:space="preserve"><value>In diesem Spiel aus</value></data>
+  <data name="Games_HoldOwn" xml:space="preserve"><value>Eigene Belegung</value></data>
+  <data name="Nav_FpsOverlay" xml:space="preserve"><value>FPS-Anzeige</value></data>
+  <data name="Nav_FpsVisible" xml:space="preserve"><value>FPS-Anzeige einblenden</value></data>
+  <data name="Fps_Graph" xml:space="preserve"><value>Frametime-Diagramm</value></data>
+  <data name="Fps_Help" xml:space="preserve"><value>FPS, Frametime und 1% low. Spielprofile können den globalen Schalter überschreiben.</value></data>
+  <data name="Settings_ColorsHelp" xml:space="preserve"><value>Gilt auf dem Desktop und in Apps. Ein aktiviertes Spielprofil hat Vorrang. Änderungen werden live angezeigt und beim Loslassen des Reglers gespeichert.</value></data>
+  <data name="Settings_UseColors" xml:space="preserve"><value>Bildschirmfarben anpassen</value></data>
+  <data name="Hotkeys_ToggleFps" xml:space="preserve"><value>FPS-Anzeige ein- oder ausblenden</value></data>
+  <data name="Override_Global" xml:space="preserve"><value>Global verwenden</value></data>
+  <data name="Override_Custom" xml:space="preserve"><value>Benutzerdefiniert</value></data>
+  <data name="Games_GlobalBinding" xml:space="preserve"><value>Globales Tastenkürzel: {0}</value></data>
+  <data name="Fps_GraphOwnColor" xml:space="preserve"><value>Andere Farbe für das Diagramm verwenden</value></data>
+  <data name="Fps_GraphColor" xml:space="preserve"><value>Diagrammfarbe</value></data>
+  <data name="Settings_CloseTitle" xml:space="preserve"><value>Beim Schließen des Fensters</value></data>
+  <data name="Settings_CloseKeep" xml:space="preserve"><value>Im Infobereich weiter ausführen</value></data>
+  <data name="Settings_CloseExit" xml:space="preserve"><value>LightCrosshair beenden</value></data>
+  <data name="Settings_CloseHelp" xml:space="preserve"><value>Im Infobereich bleiben Fadenkreuz und FPS-Anzeige auf dem Bildschirm.</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>Dialog schließen</value></data>
+  <data name="Hotkeys_PressHide" xml:space="preserve"><value>Drücken zum Aus-/Einblenden</value></data>
+  <data name="Hotkeys_AimHint" xml:space="preserve"><value>Aus, bis Sie eine Taste zuweisen, meist die rechte Maustaste. Verwenden Sie „Drücken zum Aus-/Einblenden“, wenn Ihr Spiel Zielen per Umschalten nutzt.</value></data>
+</root>

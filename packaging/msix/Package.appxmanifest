@@ -37,6 +37,20 @@
     <Resource Language="zh-Hans" />
     <Resource Language="ru-RU" />
     <Resource Language="ja-JP" />
+    <Resource Language="vi-VN" />
+    <Resource Language="zh-Hant" />
+    <Resource Language="fr-FR" />
+    <Resource Language="de-DE" />
+    <Resource Language="he-IL" />
+    <Resource Language="ko-KR" />
+    <Resource Language="pl-PL" />
+    <Resource Language="pt-BR" />
+    <Resource Language="tr-TR" />
+    <Resource Language="ar-SA" />
+    <Resource Language="id-ID" />
+    <Resource Language="fa-IR" />
+    <Resource Language="hu-HU" />
+    <Resource Language="uk-UA" />
   </Resources>
 
   <Applications>

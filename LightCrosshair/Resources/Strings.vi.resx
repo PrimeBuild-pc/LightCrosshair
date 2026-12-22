@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>Hiện tâm ngắm</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>Ẩn tâm ngắm</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Mở LightCrosshair</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Thoát</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>Hãy cài ứng dụng cài đặt vào cùng thư mục với LightCrosshair.</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>Thư viện của bạn đã được khôi phục.</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>Tạo hồ sơ cho {0}?</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>Không khôi phục được màu gốc của màn hình. Khởi động lại LightCrosshair để thử lại.</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>Không áp dụng được màu màn hình.</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>Phím gán này đang được dùng cho nhiều thao tác.</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>Windows không đăng ký được phím tắt này.</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>Windows không đăng ký được hook đầu vào.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>Không tải được thư viện của bạn. LightCrosshair đang chạy với cài đặt mặc định tạm thời; các tệp của bạn không bị thay đổi. Khởi động lại để thử lại.</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>Không có khung hình nào trong 2 giây qua</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>Cần cấp quyền để đo FPS</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>Không thể đo FPS</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>Hãy chuyển sang cửa sổ trò chơi</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>Xóa dữ liệu LightCrosshair và thoát</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>Chi tiết dọn dẹp</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>Hủy</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>OK</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Xóa dữ liệu</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>Xóa cài đặt, hồ sơ, ảnh được quản lý, bản sao lưu và nhật ký đã lưu của tài khoản Windows này? Bản cài đặt và bản portable có thể dùng chung các tệp này. Hãy đóng mọi bản khác trước khi tiếp tục. Xuất những tâm ngắm bạn muốn giữ lại. Sau khi dọn dẹp, bạn có thể gỡ cài đặt ứng dụng hoặc xóa các tệp chương trình của bản portable.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>Không thể dọn dẹp khi dùng thư mục dữ liệu tùy chỉnh.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>Hãy thoát LightCrosshair từ khay hệ thống trước khi chạy dọn dẹp.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>Cửa sổ cài đặt LightCrosshair vẫn đang chạy. Hãy đóng nó rồi thử lại.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>Một tiến trình LightCrosshair khác đang chạy. Hãy thoát tiến trình đó rồi thử lại.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows không trả về đường dẫn dữ liệu ứng dụng chuyển vùng (Roaming).</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows không trả về đường dẫn dữ liệu ứng dụng cục bộ.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>Đã dọn dẹp xong. Bây giờ bạn có thể gỡ cài đặt LightCrosshair hoặc xóa các tệp chương trình của bản portable.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>Việc dọn dẹp đã dừng hoặc còn sót tệp. Hãy giữ nguyên LightCrosshair để có thể thử lại.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>Windows có đăng ký một bản cài LightCrosshair ở vị trí khác. Dữ liệu dùng chung đã lưu được giữ lại.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows vẫn để tác vụ khởi động của LightCrosshair ở trạng thái bật.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>Giá trị Run của LightCrosshair trỏ đến một bản khác hoặc chứa lệnh không nhận dạng được. Đăng ký và dữ liệu đã lưu được giữ lại.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>Vẫn còn một tệp khôi phục màu chưa hoàn tất tại {0}. Hãy giữ lại để khôi phục.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>Không xác minh được việc khôi phục màu màn hình. Dữ liệu khôi phục vẫn nằm tại {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>Không kiểm tra được cài đặt trình điều khiển trong {0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Hãy khôi phục các giới hạn FPS của trình điều khiển NVIDIA mà bạn đã thay đổi trước khi xóa dữ liệu này.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>Các tệp hồ sơ riêng lẻ kiểu cũ có tên do người dùng đặt và cần được kiểm tra thủ công.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>Không thể bảo vệ {0} khi truy cập {1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>Đã từ chối duyệt qua hoặc xóa reparse point tại {0}.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>Mục không mong đợi trong hệ thống tệp tại {0}.</value></data>
+</root>

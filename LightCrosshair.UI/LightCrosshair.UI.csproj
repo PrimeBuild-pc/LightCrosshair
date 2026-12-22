@@ -18,7 +18,7 @@
     <Description>LightCrosshair settings</Description>
     <Copyright>Copyright © 2026</Copyright>
     <NeutralLanguage>en</NeutralLanguage>
-    <SatelliteResourceLanguages>en;it;es;zh-Hans;ru;ja</SatelliteResourceLanguages>
+    <SatelliteResourceLanguages>en;vi;zh-Hant;zh-Hans;ru;fr;de;he;ko;es;ja;pl;pt-BR;tr;ar;id;it;fa;hu;uk</SatelliteResourceLanguages>
     <SelfContained>false</SelfContained>
     <PublishReadyToRun>true</PublishReadyToRun>
     <PublishSingleFile>true</PublishSingleFile>

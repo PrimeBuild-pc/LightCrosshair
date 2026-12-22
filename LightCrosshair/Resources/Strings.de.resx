@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>Fadenkreuz anzeigen</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>Fadenkreuz ausblenden</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>LightCrosshair öffnen</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Beenden</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>Installieren Sie die Einstellungs-App neben LightCrosshair.</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>Ihre Bibliothek wurde wiederhergestellt.</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>Ein Profil für {0} erstellen?</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>Die ursprünglichen Bildschirmfarben konnten nicht wiederhergestellt werden. Starten Sie LightCrosshair neu, um es erneut zu versuchen.</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>Die Bildschirmfarben konnten nicht angewendet werden.</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>Diese Belegung ist mehreren Aktionen zugewiesen.</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>Windows konnte dieses Tastenkürzel nicht registrieren.</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>Windows konnte keinen Eingabe-Hook registrieren.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>Ihre Bibliothek konnte nicht geladen werden. LightCrosshair läuft mit vorübergehenden Standardwerten; Ihre Dateien sind unverändert. Starten Sie neu, um es erneut zu versuchen.</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>Keine Frames in den letzten 2 s</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>FPS-Erfassung benötigt Berechtigung</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>FPS-Erfassung nicht verfügbar</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>Spielfenster fokussieren</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>LightCrosshair-Daten entfernen und beenden</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>Details zur Bereinigung</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>OK</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Daten entfernen</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>Die gespeicherten Einstellungen, Profile, verwalteten Bilder, Sicherungen und Protokolle dieses Windows-Kontos entfernen? Installierte und portable Kopien können diese Dateien gemeinsam nutzen. Schließen Sie vor dem Fortfahren alle anderen Kopien. Exportieren Sie alle Fadenkreuze, die Sie behalten möchten. Nach der Bereinigung können Sie die App deinstallieren oder die portablen Programmdateien löschen.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>Die Bereinigung ist mit einem benutzerdefinierten Datenordner nicht verfügbar.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>Beenden Sie LightCrosshair über den Infobereich, bevor Sie die Bereinigung starten.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>Das Einstellungsfenster von LightCrosshair läuft noch. Schließen Sie es und versuchen Sie es erneut.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>Ein anderer LightCrosshair-Prozess läuft. Beenden Sie ihn und versuchen Sie es erneut.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows hat keinen Pfad für servergespeicherte App-Daten (Roaming) zurückgegeben.</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows hat keinen Pfad für lokale App-Daten zurückgegeben.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>Bereinigung abgeschlossen. Sie können LightCrosshair jetzt deinstallieren oder die portablen Programmdateien löschen.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>Die Bereinigung wurde abgebrochen oder hat Dateien zurückgelassen. Lassen Sie LightCrosshair installiert, damit Sie es erneut versuchen können.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>In Windows ist eine LightCrosshair-Installation an einem anderen Ort registriert. Deren gemeinsam gespeicherte Daten wurden beibehalten.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows hat die Autostart-Aufgabe von LightCrosshair aktiviert gelassen.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>Der Run-Wert von LightCrosshair verweist auf eine andere Kopie oder enthält einen unbekannten Befehl. Registrierung und gespeicherte Daten wurden beibehalten.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>Eine unvollständige Farbwiederherstellungsdatei verbleibt unter {0}. Bewahren Sie sie zur Wiederherstellung auf.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>Die Wiederherstellung der Bildschirmfarben konnte nicht bestätigt werden. Die Wiederherstellungsdaten verbleiben unter {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>Die Treibereinstellungen in {0} können nicht geprüft werden.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Setzen Sie von Ihnen geänderte FPS-Limits im NVIDIA-Treiber zurück, bevor Sie diese Daten entfernen.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>Alte einzelne Profildateien haben selbst gewählte Namen und müssen manuell geprüft werden.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>{0} kann beim Zugriff auf {1} nicht geschützt werden.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>Durchlaufen oder Entfernen eines Analysepunkts unter {0} wurde verweigert.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>Unerwarteter Dateisystemeintrag unter {0}.</value></data>
+</root>

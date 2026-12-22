@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>نمایش نشانگر هدف</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>پنهان کردن نشانگر هدف</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>باز کردن LightCrosshair</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>برنامهٔ تنظیمات را کنار LightCrosshair نصب کنید.</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>کتابخانهٔ شما بازیابی شد.</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>برای {0} نمایه ساخته شود؟</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>بازیابی رنگ‌های اصلی نمایشگر ممکن نشد. برای تلاش دوباره LightCrosshair را از نو اجرا کنید.</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>اعمال رنگ‌های نمایشگر ممکن نشد.</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>این کلید به بیش از یک کار اختصاص داده شده است.</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>Windows نتوانست این کلید میانبر را ثبت کند.</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>Windows نتوانست قلاب ورودی را ثبت کند.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>کتابخانهٔ شما بارگیری نشد. LightCrosshair با پیش‌فرض‌های موقت اجرا می‌شود؛ پرونده‌های شما تغییری نکرده‌اند. برای تلاش دوباره آن را از نو اجرا کنید.</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>در 2 ثانیهٔ گذشته فریمی نبود</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>سنجش FPS به مجوز نیاز دارد</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>سنجش FPS در دسترس نیست</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>به پنجرهٔ یک بازی بروید</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>حذف داده‌های LightCrosshair و خروج</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>جزئیات پاک‌سازی</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>لغو</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>تأیید</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>حذف داده‌ها</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>تنظیمات، نمایه‌ها، تصاویر مدیریت‌شده، پشتیبان‌ها و گزارش‌های ذخیره‌شدهٔ این حساب Windows حذف شوند؟ نسخه‌های نصب‌شده و قابل‌حمل ممکن است این پرونده‌ها را مشترک داشته باشند. پیش از ادامه همهٔ نسخه‌های دیگر را ببندید. نشانگرهایی را که می‌خواهید نگه دارید برون‌بری کنید. پس از پاک‌سازی می‌توانید برنامه را حذف نصب کنید یا پرونده‌های نسخهٔ قابل‌حمل را پاک کنید.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>با پوشهٔ دادهٔ سفارشی، پاک‌سازی در دسترس نیست.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>پیش از اجرای پاک‌سازی، از ناحیهٔ اعلان از LightCrosshair خارج شوید.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>پنجرهٔ تنظیمات LightCrosshair هنوز در حال اجراست. آن را ببندید و دوباره تلاش کنید.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>فرایند دیگری از LightCrosshair در حال اجراست. از آن خارج شوید و دوباره تلاش کنید.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows مسیر دادهٔ برنامهٔ Roaming را برنگرداند.</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows مسیر دادهٔ محلی برنامه را برنگرداند.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>پاک‌سازی کامل شد. اکنون می‌توانید LightCrosshair را حذف نصب کنید یا پرونده‌های نسخهٔ قابل‌حمل را پاک کنید.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>پاک‌سازی متوقف شد یا پرونده‌هایی باقی ماندند. LightCrosshair را نصب‌شده نگه دارید تا بتوانید دوباره تلاش کنید.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>در Windows نصبی از LightCrosshair در مکان دیگری ثبت شده است. داده‌های ذخیره‌شدهٔ مشترک آن حفظ شد.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows وظیفهٔ راه‌اندازی LightCrosshair را فعال باقی گذاشت.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>مقدار Run برای LightCrosshair به رونوشت دیگری اشاره می‌کند یا فرمانی ناشناخته دارد. ثبت و داده‌های آن حفظ شد.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>یک پروندهٔ ناتمام بازیابی رنگ در {0} باقی مانده است. آن را برای بازیابی نگه دارید.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>بازیابی رنگ نمایشگر تأیید نشد. داده‌های بازیابی در {0} باقی مانده‌اند.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>بررسی تنظیمات راه‌انداز در {0} ممکن نیست.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>پیش از حذف این داده‌ها، سقف‌های FPS راه‌انداز NVIDIA را که تغییر داده‌اید بازگردانید.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>پرونده‌های قدیمی و جداگانهٔ نمایه نام‌هایی به انتخاب کاربر دارند و باید دستی بررسی شوند.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>هنگام دسترسی به {1} محافظت از {0} ممکن نیست.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>پیمایش یا حذف یک reparse point در {0} رد شد.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>مورد غیرمنتظره‌ای در سامانهٔ پرونده در {0} وجود دارد.</value></data>
+</root>

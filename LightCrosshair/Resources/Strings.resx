@@ -53,4 +53,29 @@
   <data name="FpsAccessDenied" xml:space="preserve"><value>FPS capture needs permission</value></data>
   <data name="FpsUnavailable" xml:space="preserve"><value>FPS capture unavailable</value></data>
   <data name="FpsNoForeground" xml:space="preserve"><value>Focus a game window</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>Remove LightCrosshair data and exit</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>Cleanup details</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>OK</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Remove data</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>Remove the saved settings, profiles, managed images, backups and logs for this Windows account? Installer and portable copies can share these files. Close all other copies before continuing. Export any crosshairs you want to keep. After cleanup you can uninstall the app or remove the portable program files.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>Cleanup is unavailable with a custom data root.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>Exit LightCrosshair from the tray before running cleanup.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>The LightCrosshair settings window is still running. Close it and retry.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>Another LightCrosshair process is running. Exit it and retry.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows did not return a roaming app data path.</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows did not return a local app data path.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>Cleanup finished. You can now uninstall LightCrosshair or remove the portable program files.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>Cleanup stopped or left files behind. Keep LightCrosshair installed so you can retry.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>Windows has a LightCrosshair installer registration for another location. Its shared saved data was kept.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows kept the LightCrosshair startup task enabled.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>The LightCrosshair Run value points to another copy or has an unrecognized command. Its registration and saved data were kept.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>An unfinished color recovery file remains at {0}. Keep it for recovery.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>Display color restoration could not be verified. Recovery data remains at {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>Unable to inspect driver settings in {0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Restore any NVIDIA driver FPS caps you changed before removing this data.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>Legacy individual profile files have user-chosen names and need manual review.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>Unable to protect {0} while accessing {1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>Refused to traverse or remove a reparse point at {0}.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>Unexpected filesystem entry at {0}.</value></data>
 </root>

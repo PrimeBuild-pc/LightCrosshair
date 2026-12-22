@@ -68,7 +68,8 @@ internal static class TrayMenu
             e.Graphics.FillPath(raised, path);
             // A small accent marker, not a full accent fill.
             using var accent = new SolidBrush(Accent);
-            e.Graphics.FillRectangle(accent, bounds.X + 2, bounds.Y + bounds.Height / 2 - 6, 2, 12);
+            int x = e.ToolStrip?.RightToLeft == RightToLeft.Yes ? bounds.Right - 4 : bounds.X + 2;
+            e.Graphics.FillRectangle(accent, x, bounds.Y + bounds.Height / 2 - 6, 2, 12);
         }
 
         protected override void OnRenderItemText(ToolStripItemTextRenderEventArgs e)

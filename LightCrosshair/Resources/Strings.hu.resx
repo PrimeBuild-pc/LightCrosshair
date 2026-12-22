@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>Célkereszt megjelenítése</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>Célkereszt elrejtése</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>LightCrosshair megnyitása</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Kilépés</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>Telepítse a beállításalkalmazást a LightCrosshair mellé.</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>A könyvtárát helyreállítottuk.</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>Létrehoz profilt ehhez: {0}?</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>Az eredeti kijelzőszínek nem állíthatók vissza. Indítsa újra a LightCrosshairt az újrapróbáláshoz.</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>A kijelzőszínek alkalmazása nem sikerült.</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>Ez a hozzárendelés több művelethez is tartozik.</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>A Windows nem tudta regisztrálni ezt a gyorsbillentyűt.</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>A Windows nem tudott bemeneti hookot regisztrálni.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>A könyvtár nem tölthető be. A LightCrosshair ideiglenes alapértékekkel fut; a fájljai nem változtak. Indítsa újra az újrapróbáláshoz.</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>Nem volt képkocka az elmúlt 2 mp-ben</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>Az FPS-méréshez engedély szükséges</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>Az FPS-mérés nem érhető el</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>Váltson egy játék ablakára</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>LightCrosshair-adatok eltávolítása és kilépés</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>A tisztítás részletei</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>Mégse</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>OK</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>Adatok eltávolítása</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>Eltávolítja a Windows-fiók mentett beállításait, profiljait, kezelt képeit, biztonsági mentéseit és naplóit? A telepített és a hordozható példányok megoszthatják ezeket a fájlokat. Folytatás előtt zárjon be minden más példányt. Exportálja a megtartani kívánt célkereszteket. A tisztítás után eltávolíthatja az alkalmazást, vagy törölheti a hordozható program fájljait.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>Egyéni adatmappa használata esetén a tisztítás nem érhető el.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>A tisztítás futtatása előtt lépjen ki a LightCrosshairből a tálcáról.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>A LightCrosshair beállítások ablaka még fut. Zárja be, és próbálja újra.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>Egy másik LightCrosshair-folyamat fut. Lépjen ki belőle, és próbálja újra.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>A Windows nem adott vissza barangoló alkalmazásadat-útvonalat (Roaming).</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>A Windows nem adott vissza helyi alkalmazásadat-útvonalat.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>A tisztítás befejeződött. Most eltávolíthatja a LightCrosshairt, vagy törölheti a hordozható program fájljait.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>A tisztítás leállt, vagy fájlok maradtak. Hagyja telepítve a LightCrosshairt, hogy újra megpróbálhassa.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>A Windows egy máshol lévő LightCrosshair-telepítést tart nyilván. Annak közös mentett adatai megmaradtak.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>A Windows bekapcsolva hagyta a LightCrosshair indítási feladatát.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>A LightCrosshair Run értéke egy másik példányra mutat, vagy ismeretlen parancsot tartalmaz. A regisztráció és az adatok megmaradtak.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>Befejezetlen színhelyreállítási fájl maradt itt: {0}. Őrizze meg a helyreállításhoz.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>A kijelzőszínek visszaállítása nem ellenőrizhető. A helyreállítási adatok itt maradnak: {0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>Az illesztőprogram-beállítások nem vizsgálhatók itt: {0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>Az adatok eltávolítása előtt állítsa vissza az NVIDIA illesztőprogramban módosított FPS-korlátokat.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>A régi, egyenkénti profilfájlok a felhasználó által választott nevűek, ezért kézzel kell ellenőrizni őket.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>A(z) {0} nem védhető meg a következő elérésekor: {1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>Az újraelemzési pont bejárása vagy eltávolítása elutasítva itt: {0}.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>Váratlan fájlrendszer-bejegyzés itt: {0}.</value></data>
+</root>

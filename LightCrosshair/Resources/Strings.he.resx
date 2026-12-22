@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ShowCrosshair" xml:space="preserve">
+    <value>הצגת הכוונת</value>
+  </data>
+  <data name="HideCrosshair" xml:space="preserve">
+    <value>הסתרת הכוונת</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>פתיחת LightCrosshair</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>יציאה</value>
+  </data>
+  <data name="MissingUi" xml:space="preserve">
+    <value>התקינו את אפליקציית ההגדרות לצד LightCrosshair.</value>
+  </data>
+  <data name="Recovered" xml:space="preserve">
+    <value>הספרייה שלכם שוחזרה.</value>
+  </data>
+  <data name="SuggestGame" xml:space="preserve">
+    <value>ליצור פרופיל עבור {0}?</value>
+  </data>
+  <data name="ColorsRestoreFailed" xml:space="preserve">
+    <value>לא ניתן היה לשחזר את צבעי התצוגה המקוריים. הפעילו מחדש את LightCrosshair כדי לנסות שוב.</value>
+  </data>
+  <data name="ColorsApplyFailed" xml:space="preserve">
+    <value>לא ניתן היה להחיל את צבעי התצוגה.</value>
+  </data>
+  <data name="HotkeyConflict" xml:space="preserve">
+    <value>שיוך זה מוקצה ליותר מפעולה אחת.</value>
+  </data>
+  <data name="HotkeyRegistrationFailed" xml:space="preserve">
+    <value>Windows לא הצליח לרשום את מקש הקיצור.</value>
+  </data>
+  <data name="HookRegistrationFailed" xml:space="preserve">
+    <value>Windows לא הצליח לרשום hook לקלט.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve"><value>לא ניתן היה לטעון את הספרייה. LightCrosshair פועל עם ברירות מחדל זמניות; הקבצים שלכם לא שונו. הפעילו מחדש כדי לנסות שוב.</value></data>
+  <data name="FpsNoFrames" xml:space="preserve"><value>אין פריימים ב-2 השניות האחרונות</value></data>
+  <data name="FpsAccessDenied" xml:space="preserve"><value>לכידת FPS דורשת הרשאה</value></data>
+  <data name="FpsUnavailable" xml:space="preserve"><value>לכידת FPS אינה זמינה</value></data>
+  <data name="FpsNoForeground" xml:space="preserve"><value>עברו לחלון המשחק</value></data>
+  <data name="TrayCleanup" xml:space="preserve"><value>הסרת נתוני LightCrosshair ויציאה</value></data>
+  <data name="CleanupDetails" xml:space="preserve"><value>פרטי הניקוי</value></data>
+  <data name="CleanupCancel" xml:space="preserve"><value>ביטול</value></data>
+  <data name="CleanupOk" xml:space="preserve"><value>אישור</value></data>
+  <data name="CleanupRemove" xml:space="preserve"><value>הסרת הנתונים</value></data>
+  <data name="CleanupConfirm" xml:space="preserve"><value>להסיר את ההגדרות, הפרופילים, התמונות המנוהלות, הגיבויים והיומנים השמורים של חשבון Windows זה? עותקים מותקנים וניידים עשויים לשתף קבצים אלה. סגרו כל עותק אחר לפני שתמשיכו. ייצאו את הכוונות שברצונכם לשמור. אחרי הניקוי תוכלו להסיר את התקנת האפליקציה או למחוק את קובצי התוכנה הניידת.</value></data>
+  <data name="CleanupCustomRoot" xml:space="preserve"><value>הניקוי אינו זמין עם תיקיית נתונים מותאמת אישית.</value></data>
+  <data name="CleanupExitFirst" xml:space="preserve"><value>צאו מ-LightCrosshair דרך מגש המערכת לפני הפעלת הניקוי.</value></data>
+  <data name="CleanupUiRunning" xml:space="preserve"><value>חלון ההגדרות של LightCrosshair עדיין פועל. סגרו אותו ונסו שוב.</value></data>
+  <data name="CleanupProcessRunning" xml:space="preserve"><value>תהליך אחר של LightCrosshair פועל. צאו ממנו ונסו שוב.</value></data>
+  <data name="CleanupNoRoaming" xml:space="preserve"><value>Windows לא החזיר נתיב לנתוני אפליקציה נודדים (Roaming).</value></data>
+  <data name="CleanupNoLocal" xml:space="preserve"><value>Windows לא החזיר נתיב לנתוני אפליקציה מקומיים.</value></data>
+  <data name="CleanupDone" xml:space="preserve"><value>הניקוי הושלם. כעת תוכלו להסיר את התקנת LightCrosshair או למחוק את קובצי התוכנה הניידת.</value></data>
+  <data name="CleanupFailed" xml:space="preserve"><value>הניקוי נעצר או השאיר קבצים. השאירו את LightCrosshair מותקן כדי שתוכלו לנסות שוב.</value></data>
+  <data name="CleanupOtherInstaller" xml:space="preserve"><value>ב-Windows רשומה התקנה של LightCrosshair במיקום אחר. הנתונים המשותפים שלה נשמרו.</value></data>
+  <data name="CleanupStartupEnabled" xml:space="preserve"><value>Windows השאיר את משימת ההפעלה של LightCrosshair מופעלת.</value></data>
+  <data name="CleanupRunValue" xml:space="preserve"><value>ערך ה-Run של LightCrosshair מפנה לעותק אחר או מכיל פקודה לא מזוהה. הרישום והנתונים נשמרו.</value></data>
+  <data name="CleanupUnfinishedColors" xml:space="preserve"><value>קובץ שחזור צבעים שלא הושלם נשאר ב-{0}. שמרו אותו לצורך שחזור.</value></data>
+  <data name="CleanupColorsUnverified" xml:space="preserve"><value>לא ניתן היה לאמת את שחזור צבעי התצוגה. נתוני השחזור נשארים ב-{0}.</value></data>
+  <data name="CleanupInspectStore" xml:space="preserve"><value>לא ניתן לבדוק את הגדרות מנהל ההתקן ב-{0}.</value></data>
+  <data name="CleanupNvidiaCap" xml:space="preserve"><value>שחזרו את הגבלות ה-FPS של מנהל ההתקן של NVIDIA ששיניתם לפני הסרת הנתונים.</value></data>
+  <data name="CleanupLegacyProfiles" xml:space="preserve"><value>לקובצי פרופיל בודדים מגרסאות ישנות יש שמות שבחר המשתמש, ונדרשת בדיקה ידנית.</value></data>
+  <data name="CleanupProtect" xml:space="preserve"><value>לא ניתן להגן על {0} בעת הגישה ל-{1}.</value></data>
+  <data name="CleanupReparse" xml:space="preserve"><value>נדחתה סריקה או הסרה של נקודת ניתוח מחדש ב-{0}.</value></data>
+  <data name="CleanupUnexpected" xml:space="preserve"><value>פריט בלתי צפוי במערכת הקבצים ב-{0}.</value></data>
+</root>

@@ -37,7 +37,6 @@
   <SolidColorBrush x:Key="WarningBrush" Color="{StaticResource Warning}"/>
   <SolidColorBrush x:Key="ScrimBrush" Color="{StaticResource Scrim}"/>
 
-  <FontFamily x:Key="UiFont">Segoe UI Variable, Segoe UI, Microsoft YaHei UI, Yu Gothic UI</FontFamily>
   <FontFamily x:Key="IconFont">Segoe Fluent Icons, Segoe MDL2 Assets</FontFamily>
 
   <Thickness x:Key="Space4">4</Thickness>
