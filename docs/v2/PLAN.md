@@ -17,8 +17,8 @@ Related: [TODO.md](TODO.md) (checklist), [CONTRACT.md](CONTRACT.md) (Core ⇄ UI
 ### In
 | Area | What |
 |---|---|
-| Crosshair Studio | Layered editor: up to 8 layers of Arms (cross / T / X / single lines), Dot, Ring, Box (incl. corner brackets), Image (PNG). Per-layer color, opacity, offset, rotation, outline. Live in-game preview, undo/redo. |
-| Library | Bundled local presets (~30 original designs), user crosshairs, favorites, search/filter by tag, one-click apply. |
+| Crosshair Studio | Layered editor: up to 8 layers of Arms (cross / T / X / single lines), Dot, Ring, Box (incl. corner brackets), Chevron, Image (PNG). Per-layer color, opacity, offset, rotation, outline. Live in-game preview, undo/redo. |
+| Library | Bundled local presets (44 original designs), user crosshairs, favorites, search/filter by tag, one-click apply. |
 | Sharing | Text share code (`LC2:…`), JSON export/import (`*.lcx.json`, images embedded), local automatic backups. No cloud, accounts or server. |
 | Game profiles | Executable → crosshair + display colors + NVIDIA FPS cap + FPS overlay override + visibility binding override. Event-driven foreground detection, automatic switch, restore on leave. |
 | Default behavior | A default crosshair shows everywhere else; option "Show only in configured games". |

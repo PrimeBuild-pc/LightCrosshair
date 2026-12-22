@@ -90,8 +90,8 @@ public sealed partial class StudioViewModel : ObservableObject
     public bool CanAddLayer => _design.Layers.Count < ContractInfo.MaxLayers;
     public bool HasLayer => Selected != null;
     public bool ShowArms => Selected?.Layer.Kind == LayerKind.Arms;
-    public bool ShowGap => Selected?.Layer.Kind is LayerKind.Arms or LayerKind.Box;
-    public bool ShowThickness => Selected?.Layer.Kind is LayerKind.Arms or LayerKind.Ring or LayerKind.Box;
+    public bool ShowGap => Selected?.Layer.Kind is LayerKind.Arms or LayerKind.Box or LayerKind.Chevron;
+    public bool ShowThickness => Selected?.Layer.Kind is LayerKind.Arms or LayerKind.Ring or LayerKind.Box or LayerKind.Chevron;
     public bool ShowOutline => Selected?.Layer.Kind != LayerKind.Image;
     public bool ShowImage => Selected?.Layer.Kind == LayerKind.Image;
     public bool ShowShape => Selected != null && Selected.Layer.Kind != LayerKind.Image;
@@ -213,6 +213,18 @@ public sealed partial class StudioViewModel : ObservableObject
     public bool ArmRight { get => HasArm(ArmMask.Right); set => SetArm(ArmMask.Right, value); }
     public bool ArmBottom { get => HasArm(ArmMask.Bottom); set => SetArm(ArmMask.Bottom, value); }
     public bool ArmLeft { get => HasArm(ArmMask.Left); set => SetArm(ArmMask.Left, value); }
+
+    public bool CenterDot
+    {
+        get => HasPart(LayerKind.Dot);
+        set => SetPart(LayerKind.Dot, value);
+    }
+
+    public bool CenterRing
+    {
+        get => HasPart(LayerKind.Ring);
+        set => SetPart(LayerKind.Ring, value);
+    }
 
     public bool CheckerPreview => Background == "checker";
 
@@ -752,6 +764,8 @@ public sealed partial class StudioViewModel : ObservableObject
         OnPropertyChanged(nameof(LengthLabelKey));
         OnPropertyChanged(nameof(CanAddLayer));
         OnPropertyChanged(nameof(AllLayersHidden));
+        OnPropertyChanged(nameof(CenterDot));
+        OnPropertyChanged(nameof(CenterRing));
         NotifyUndo();
     }
 
@@ -769,11 +783,54 @@ public sealed partial class StudioViewModel : ObservableObject
         Selected.Layer.Arms = on ? Selected.Layer.Arms | mask : Selected.Layer.Arms & ~mask;
     });
 
+    private static bool IsPart(CrosshairLayer layer, LayerKind kind) => layer.Kind == kind && layer.OffsetX == 0 && layer.OffsetY == 0;
+
+    private bool HasPart(LayerKind kind) => _design.Layers.Exists(layer => layer.Visible && IsPart(layer, kind));
+
+    private void SetPart(LayerKind kind, bool on)
+    {
+        if (on == HasPart(kind)) return;
+        if (!on)
+        {
+            Edit(() => _design.Layers.RemoveAll(layer => layer.Visible && IsPart(layer, kind)));
+            RebuildRows();
+            return;
+        }
+        var index = _design.Layers.FindIndex(layer => IsPart(layer, kind));
+        if (index >= 0)
+        {
+            Edit(() => _design.Layers[index].Visible = true);
+            RebuildRows(index);
+            return;
+        }
+        if (_design.Layers.Count >= ContractInfo.MaxLayers)
+        {
+            Error = Loc.Instance["Studio_MaxLayers"];
+            NotifyAll();
+            return;
+        }
+        Edit(() => _design.Layers.Add(NewPart(kind)));
+        RebuildRows(_design.Layers.Count - 1);
+    }
+
+    /// <summary>A dot or ring that fits the current design: same color, around the arms, and odd or even like their thickness so the centers match.</summary>
+    private CrosshairLayer NewPart(LayerKind kind)
+    {
+        var part = NewLayer(kind);
+        var arms = _design.Layers.Find(layer => layer.Kind is LayerKind.Arms or LayerKind.Chevron);
+        part.Color = (Selected?.Layer ?? _design.Layers.LastOrDefault())?.Color ?? part.Color;
+        if (arms == null) return part;
+        if (kind == LayerKind.Ring) part.Length = Math.Clamp(2 * (arms.Gap + arms.Length + 2), 16, 254);
+        if (arms.Thickness % 2 != 0) part.Length += kind == LayerKind.Ring ? 1 : -1;
+        return part;
+    }
+
     private static CrosshairLayer NewLayer(LayerKind kind) => kind switch
     {
         LayerKind.Dot => new CrosshairLayer { Name = Loc.Instance["Kind_Dot"], Kind = kind, Length = 4, Thickness = 2, Gap = 0 },
         LayerKind.Ring => new CrosshairLayer { Name = Loc.Instance["Kind_Ring"], Kind = kind, Length = 16, Thickness = 2, Gap = 0 },
         LayerKind.Box => new CrosshairLayer { Name = Loc.Instance["Kind_Box"], Kind = kind, Length = 16, Thickness = 2, Gap = 6 },
+        LayerKind.Chevron => new CrosshairLayer { Name = Loc.Instance["Kind_Chevron"], Kind = kind, Length = 8, Thickness = 2, Gap = 0 },
         LayerKind.Image => new CrosshairLayer { Name = Loc.Instance["Kind_Image"], Kind = kind },
         _ => new CrosshairLayer { Name = Loc.Instance["Kind_Arms"], Kind = LayerKind.Arms, Length = 8, Thickness = 2, Gap = 4 },
     };

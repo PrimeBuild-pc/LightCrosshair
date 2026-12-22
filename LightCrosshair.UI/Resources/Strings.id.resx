@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Lapisan</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Tambah lapisan</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Urutan teratas pada daftar digambar paling atas.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Titik tengah</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Cincin</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Tampilkan lapisan</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Sembunyikan lapisan</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplikat lapisan</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Bawah</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Kiri</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Warna</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Pilih warna</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Rona</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Saturasi</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Kecerahan</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Isian</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opasitas</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Offset X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Titik</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Cincin</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Kotak</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Chevron</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Gambar</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Crosshair</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Lapisan</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Lingkaran</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Kotak</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Chevron</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Tidak biasa</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimalis</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Bergaris tepi</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Visibilitas tinggi</value></data>

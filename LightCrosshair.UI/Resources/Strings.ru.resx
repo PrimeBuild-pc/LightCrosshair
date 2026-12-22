@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Слои</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Добавить слой</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Верхний в списке рисуется поверх остальных.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Точка в центре</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Кольцо</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Показать слой</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Скрыть слой</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Дублировать слой</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Низ</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Лево</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Цвет</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Выбрать цвет</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Оттенок</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Насыщенность</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Яркость</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Заливка</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Непрозрачность</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Сдвиг X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Точка</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Кольцо</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Квадрат</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Шеврон</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Изображение</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Прицел</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Слой</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Круг</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Квадрат</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Шеврон</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Необычные</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Минимум</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>С обводкой</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Высокая видимость</value></data>

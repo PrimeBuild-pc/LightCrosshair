@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Lớp</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Thêm lớp</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Lớp ở đầu danh sách được vẽ trên cùng.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Chấm giữa</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Vòng tròn</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Hiện lớp</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Ẩn lớp</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Nhân bản lớp</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Dưới</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Trái</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Màu</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Chọn màu</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Sắc độ</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Độ bão hòa</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Độ sáng</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Tô</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Độ mờ đục</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Độ lệch X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Chấm</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Vòng tròn</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Hộp</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Mũi nhọn</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Hình ảnh</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Tâm ngắm</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Lớp</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>Chữ X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Tròn</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Hộp</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Mũi nhọn</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Khác lạ</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Tối giản</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Có viền</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Dễ nhìn</value></data>

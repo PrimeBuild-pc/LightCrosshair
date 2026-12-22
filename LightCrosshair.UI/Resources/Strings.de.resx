@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Ebenen</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Ebene hinzufügen</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Der oberste Eintrag der Liste wird ganz oben gezeichnet.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Mittelpunkt</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Ring</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Ebene einblenden</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Ebene ausblenden</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Ebene duplizieren</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Unten</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Links</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Farbe</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Farbe wählen</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Farbton</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Sättigung</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Helligkeit</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Füllung</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Deckkraft</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Versatz X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Punkt</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Ring</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Rahmen</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Winkel</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Bild</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Fadenkreuz</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Ebene</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Kreis</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Rahmen</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Winkel</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Ungewöhnlich</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimal</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Mit Kontur</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Gut sichtbar</value></data>

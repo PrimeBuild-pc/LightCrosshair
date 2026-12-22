@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>图层</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>添加图层</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>列表顶部的图层画在最上面。</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>中心点</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>圆环</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>显示图层</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>隐藏图层</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>复制图层</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>下</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>左</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>颜色</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>选择颜色</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>色相</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>饱和度</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>亮度</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>填充</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>不透明度</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>水平偏移</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>点</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>圆环</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>方框</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>尖角</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>图像</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>准星</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>图层</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X 形</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>圆</value></data>
   <data name="Tag_box" xml:space="preserve"><value>方框</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>尖角</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>特殊形状</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>简约</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>带轮廓</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>高可见</value></data>

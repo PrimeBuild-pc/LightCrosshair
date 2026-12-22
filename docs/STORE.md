@@ -142,7 +142,7 @@ The Store build collects no personal data and makes no network requests (the opt
 **Description:**
 > LightCrosshair draws a crosshair on top of your games. Build it in the editor, preview it in-game while you edit, and close the settings window: the small overlay process keeps running in the tray.
 >
-> Crosshairs are made of up to eight layers: arms, dots, rings, boxes, corner brackets and PNG images, each with its own color, opacity, position, rotation and outline. The overlay and the editor use the same renderer, so what you see in the preview is what you get in game.
+> Crosshairs are made of up to eight layers: arms, dots, rings, boxes, corner brackets, chevrons and PNG images, each with its own color, opacity, position, rotation and outline. The overlay and the editor use the same renderer, so what you see in the preview is what you get in game.
 >
 > Game profiles switch the crosshair, display colors and FPS overlay automatically when a game's executable is in the foreground. Everything is stored locally on your PC. No account, no cloud, no ads.
 >
@@ -150,8 +150,8 @@ The Store build collects no personal data and makes no network requests (the opt
 
 **Features** (one per line, up to 20):
 > Layered crosshair editor with live in-game preview
-> Arms, dots, rings, boxes, corner brackets and PNG images
-> 30 original presets, favorites, search and tags
+> Arms, dots, rings, boxes, corner brackets, chevrons and PNG images
+> 44 original presets, favorites, search and tags
 > Share codes and file import/export
 > Per-game profiles by executable
 > Hold a mouse button or key to hide or show the crosshair
@@ -177,7 +177,7 @@ The Store build collects no personal data and makes no network requests (the opt
 **Descrizione:**
 > LightCrosshair disegna un mirino sopra i tuoi giochi. Crealo nell'editor, guardalo in gioco mentre lo modifichi e chiudi le impostazioni: il piccolo processo dell'overlay resta attivo nell'area di notifica.
 >
-> Un mirino è composto da un massimo di otto livelli: bracci, punti, cerchi, riquadri, angoli e immagini PNG, ciascuno con colore, opacità, posizione, rotazione e contorno. Overlay ed editor usano lo stesso motore di disegno, quindi l'anteprima corrisponde a ciò che vedi in gioco.
+> Un mirino è composto da un massimo di otto livelli: bracci, punti, cerchi, riquadri, angoli, frecce e immagini PNG, ciascuno con colore, opacità, posizione, rotazione e contorno. Overlay ed editor usano lo stesso motore di disegno, quindi l'anteprima corrisponde a ciò che vedi in gioco.
 >
 > I profili per gioco cambiano automaticamente mirino, colori dello schermo e overlay FPS quando l'eseguibile del gioco è in primo piano. Tutto resta salvato sul tuo PC. Nessun account, nessun cloud, nessuna pubblicità.
 >
@@ -185,8 +185,8 @@ The Store build collects no personal data and makes no network requests (the opt
 
 **Caratteristiche:**
 > Editor di mirini a livelli con anteprima dal vivo in gioco
-> Bracci, punti, cerchi, riquadri, angoli e immagini PNG
-> 30 preset originali, preferiti, ricerca e tag
+> Bracci, punti, cerchi, riquadri, angoli, frecce e immagini PNG
+> 44 preset originali, preferiti, ricerca e tag
 > Codici di condivisione e importazione/esportazione su file
 > Profili per gioco in base all'eseguibile
 > Tieni premuto un tasto o un pulsante del mouse per nascondere o mostrare il mirino

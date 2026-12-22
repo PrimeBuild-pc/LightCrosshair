@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Camadas</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Adicionar camada</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>O topo da lista é desenhado por cima.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Ponto central</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Anel</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Mostrar camada</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Ocultar camada</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplicar camada</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Inferior</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Esquerdo</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Cor</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Escolher cor</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Matiz</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Saturação</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Brilho</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Preenchimento</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opacidade</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Deslocamento X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Ponto</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Anel</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Caixa</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Seta</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Imagem</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Mira</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Camada</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Círculo</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Caixa</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Seta</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Incomuns</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimalista</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Com contorno</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Alta visibilidade</value></data>

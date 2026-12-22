@@ -142,9 +142,11 @@ internal sealed class LayerRenderer(string imagesDirectory)
     {
         private readonly List<RectangleF> _rects = [];
         private float _round, _cx, _cy, _outerRadius = -1, _innerRadius = -1;
-        private bool _euclid, _ringInterior;
+        private bool _euclid, _ringInterior, _chevron;
+        private float _tip, _reach, _half;
+        private int _turns;
         private RectangleF? _interior;
-        internal bool Empty => _rects.Count == 0 && _outerRadius < 0;
+        internal bool Empty => _rects.Count == 0 && _outerRadius < 0 && !_chevron;
         internal RectangleF Bounds { get; private set; }
 
         internal static Shape For(CrosshairLayer layer, bool smooth)
@@ -194,7 +196,17 @@ internal sealed class LayerRenderer(string imagesDirectory)
                         }
                     }
                     break;
+                case LayerKind.Chevron:
+                    s._chevron = true;
+                    s._cx = s._cy = Center(layer);
+                    s._turns = ((int)Math.Round(layer.Rotation / 90) % 4 + 4) % 4;
+                    (s._tip, s._reach, s._half) = ChevronSpan(layer);
+                    // Every quarter turn fits this square; half the outline covers its mitered corners.
+                    float far = s._tip + 2 * s._reach + (layer.Outline ? layer.OutlineThickness / 2f : 0);
+                    s.Bounds = new(s._cx - far, s._cy - far, 2 * far, 2 * far);
+                    break;
             }
+            if (s._chevron) return s;
             if (s._outerRadius >= 0) s.Bounds = new(s._cx - s._outerRadius, s._cy - s._outerRadius, 2 * s._outerRadius, 2 * s._outerRadius);
             else if (s._rects.Count > 0) s.Bounds = s._rects.Aggregate(RectangleF.Union);
             return s;
@@ -202,6 +214,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
 
         internal float Distance(float x, float y)
         {
+            if (_chevron) return Chevron(x - _cx, y - _cy);
             if (_outerRadius >= 0)
             {
                 float r = MathF.Sqrt((x - _cx) * (x - _cx) + (y - _cy) * (y - _cy));
@@ -216,6 +229,20 @@ internal sealed class LayerRenderer(string imagesDirectory)
         {
             if (_ringInterior) return MathF.Sqrt((x - _cx) * (x - _cx) + (y - _cy) * (y - _cy)) - _outerRadius;
             return _interior is { } rect ? Box(rect, x, y, 0) : float.MaxValue;
+        }
+
+        // Folding the x axis makes both legs one 45-degree band, so the shape mirrors exactly.
+        private float Chevron(float x, float y)
+        {
+            for (int i = 0; i < _turns; i++) (x, y) = (y, -x);
+            x = Math.Abs(x); y -= _tip;
+            float across = Math.Abs((y - x) * Sqrt1_2 - _half), along = (x + y) * Sqrt1_2, end = 2 * _reach * Sqrt1_2;
+            if (!_euclid) return Math.Max(across - _half, along - end);
+            // Smooth edges: a round-capped stroke along the same center line.
+            float past = Math.Max(along - (end - _half), 0);
+            // Before the tip the nearest point is where the two center lines meet.
+            float before = Math.Max(_half - along, 0);
+            return MathF.Sqrt(across * across + past * past + before * before) - _half;
         }
 
         // Rounded (Euclidean) or square (Chebyshev, like a mitered pen) distance to an axis-aligned box.
@@ -253,7 +280,14 @@ internal sealed class LayerRenderer(string imagesDirectory)
         g.Restore(state);
     }
     /// <summary>The shape's true center: a pixel center (.5) for odd strokes/sizes, the pixel corner (1) for even ones.</summary>
-    internal static float Center(CrosshairLayer layer) => ((layer.Kind == LayerKind.Arms ? layer.Thickness : layer.Length) & 1) == 1 ? .5f : 1f;
+    internal static float Center(CrosshairLayer layer) => ((layer.Kind is LayerKind.Arms or LayerKind.Chevron ? layer.Thickness : layer.Length) & 1) == 1 ? .5f : 1f;
+    private const float Sqrt1_2 = .70710678f;
+    /// <summary>Chevron: distance from the shape's center to its tip, width of each leg from the center line, and half the stroke (a stroke too thick for its legs makes a diamond).</summary>
+    private static (float Tip, float Reach, float HalfStroke) ChevronSpan(CrosshairLayer layer)
+    {
+        float odd = (layer.Thickness & 1) * .5f, reach = layer.Length - odd;
+        return (layer.Gap - odd, reach, Math.Min(layer.Thickness / 2f, reach * Sqrt1_2));
+    }
     internal GraphicsPath Geometry(CrosshairLayer layer, bool filled = false, bool smooth = false)
     {
         var path = new GraphicsPath(FillMode.Winding);
@@ -317,6 +351,23 @@ internal sealed class LayerRenderer(string imagesDirectory)
                     }
                 }
                 break;
+            case LayerKind.Chevron:
+                var (tip, reach, halfStroke) = ChevronSpan(layer);
+                float c = Center(layer), top = c + tip, half = 2 * halfStroke * Sqrt1_2, leg = reach - half;
+                if (smooth && leg < .01f) path.AddEllipse(c - halfStroke, top + half - halfStroke, 2 * halfStroke, 2 * halfStroke);
+                else if (smooth)
+                {
+                    path.AddLines(new PointF[] { new(c - leg, top + half + leg), new(c, top + half), new(c + leg, top + half + leg) });
+                    using var stroked = new Pen(Color.Black, 2 * halfStroke) { StartCap = LineCap.Round, EndCap = LineCap.Round, LineJoin = LineJoin.Round };
+                    path.Widen(stroked, null, .1f);
+                    path.FillMode = FillMode.Winding;
+                }
+                else path.AddPolygon(new PointF[]
+                {
+                    new(c, top), new(c + reach, top + reach), new(c + leg, top + reach + half), new(c, top + 2 * half),
+                    new(c - leg, top + reach + half), new(c - reach, top + reach),
+                });
+                break;
             case LayerKind.Image:
                 using (var image = Image.FromFile(Path.Combine(imagesDirectory, layer.ImageFile!)))
                 {
@@ -328,7 +379,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
         using var transform = new Matrix();
         transform.Translate(layer.OffsetX, layer.OffsetY);
         if (layer.Kind == LayerKind.Image) transform.RotateAt((float)layer.Rotation, new(.5f, .5f));
-        else if (!quarter) transform.RotateAt((float)layer.Rotation, new(Center(layer), Center(layer)));
+        else if (!quarter || layer.Kind == LayerKind.Chevron) transform.RotateAt((float)layer.Rotation, new(Center(layer), Center(layer)));
         path.Transform(transform);
         if (quarter && layer.Kind == LayerKind.Image && path.PointCount > 0)
         {

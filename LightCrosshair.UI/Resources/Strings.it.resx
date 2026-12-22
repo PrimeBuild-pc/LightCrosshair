@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Livelli</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Aggiungi livello</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Il primo della lista sta sopra gli altri.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Punto centrale</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Anello</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Mostra livello</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Nascondi livello</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplica livello</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Basso</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Sinistra</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Colore</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Scegli colore</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Tonalità</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Saturazione</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Luminosità</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Riempimento</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opacità</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Scostamento X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Punto</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Anello</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Riquadro</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Freccia</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Immagine</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Mirino</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Livello</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Cerchio</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Riquadro</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Freccia</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Insoliti</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimo</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Contorno</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Alta visibilità</value></data>

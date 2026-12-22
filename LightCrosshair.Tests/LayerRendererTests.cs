@@ -32,7 +32,7 @@ public class LayerRendererTests
         Assert.Equal(255, b.GetPixel(20, 16).A); Assert.Equal(255, b.GetPixel(20, 17).A); Assert.Equal(0, b.GetPixel(20, 15).A);
     }
     [Theory]
-    [InlineData(LayerKind.Arms)] [InlineData(LayerKind.Dot)] [InlineData(LayerKind.Ring)] [InlineData(LayerKind.Box)]
+    [InlineData(LayerKind.Arms)] [InlineData(LayerKind.Dot)] [InlineData(LayerKind.Ring)] [InlineData(LayerKind.Box)] [InlineData(LayerKind.Chevron)]
     public void GeometryAndOutlineFitTheirBoundsAndRenderDeterministically(LayerKind kind)
     {
         var d = new CrosshairDesign { AntiAlias = true, Layers = [new() { Kind = kind, Length = 17, Gap = 2, Thickness = 3, Outline = true, OutlineThickness = 2, Rotation = 37, OffsetX = 3, OffsetY = -5 }] };

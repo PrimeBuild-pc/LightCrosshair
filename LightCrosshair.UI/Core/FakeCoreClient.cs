@@ -583,6 +583,7 @@ public sealed class FakeCoreClient : ICoreClient
             Preset("Thin ring", "thin-ring", ["circle", "minimal"], new CrosshairLayer { Name = "Ring", Kind = LayerKind.Ring, Length = 16, Thickness = 1, Color = "#FFFFFF" }),
             Preset("Dot in ring", "dot-ring", ["dot", "circle"], new CrosshairLayer { Name = "Ring", Kind = LayerKind.Ring, Length = 20, Thickness = 1, Color = "#FFFFFF" }, new CrosshairLayer { Name = "Dot", Kind = LayerKind.Dot, Length = 2, Color = "#FFFFFF" }),
             Preset("Corner box", "corner-box", ["box", "minimal"], new CrosshairLayer { Name = "Box", Kind = LayerKind.Box, Length = 16, Thickness = 2, Gap = 8, Color = "#FFFFFF" }),
+            Preset("Chevron", "chevron", ["chevron", "minimal"], new CrosshairLayer { Name = "Chevron", Kind = LayerKind.Chevron, Length = 8, Thickness = 2, Gap = 0, Color = "#FFFFFF" }),
         ];
     }
 }
