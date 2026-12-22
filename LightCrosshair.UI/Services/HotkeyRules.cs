@@ -64,6 +64,8 @@ public static class HotkeyRules
         yield return ("OpenSettings", hotkeys.OpenSettings);
         yield return ("HoldVisibility", hotkeys.HoldVisibility);
         yield return ("ToggleFpsOverlay", hotkeys.ToggleFpsOverlay);
+        yield return ("Zoom", hotkeys.Zoom);
+        yield return ("DarkBoost", hotkeys.DarkBoost);
         foreach (var item in gameOverrides)
             yield return item;
     }

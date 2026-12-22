@@ -3,6 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:loc="clr-namespace:LightCrosshair.UI.Localization"
              xmlns:controls="clr-namespace:LightCrosshair.UI.Controls"
+             xmlns:views="clr-namespace:LightCrosshair.UI.Views"
              xmlns:contracts="clr-namespace:LightCrosshair.Contracts;assembly=LightCrosshair.Contracts">
   <Grid>
     <DockPanel>
@@ -124,6 +125,7 @@
           <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Games_UseColors}" IsChecked="{Binding UseColors}" IsEnabled="{Binding GammaSupported}" AutomationProperties.Name="{loc:Tr Games_UseColors}"/>
           <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Games_ReasonGamma}" Visibility="{Binding GammaSupported, Converter={StaticResource VisInv}}" Margin="0,4,0,8"/>
           <StackPanel Visibility="{Binding UseColors, Converter={StaticResource Vis}}">
+            <views:ColorLooksPanel/>
             <controls:NumberSlider Caption="{loc:Tr Games_Gamma}" Value="{Binding Gamma}" Minimum="50" Maximum="150"/>
             <controls:NumberSlider Caption="{loc:Tr Games_Contrast}" Value="{Binding Contrast}" Minimum="50" Maximum="150"/>
             <controls:NumberSlider Caption="{loc:Tr Games_Brightness}" Value="{Binding Brightness}" Minimum="50" Maximum="150"/>

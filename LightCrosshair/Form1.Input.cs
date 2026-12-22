@@ -108,7 +108,7 @@ internal sealed partial class Form1
             {
                 if (action.Binding.Input == BindingInput.Keyboard && action.Binding.Mode == BindingMode.Toggle) continue;
                 var state = _bindingStates[action.HotkeyId];
-                if (state.Process(action.Binding, input, key, modifiers, down, action.HotkeyId == 9004)) _ = RunInputActionAsync(action.HotkeyId);
+                if (state.Process(action.Binding, input, key, modifiers, down, action.HotkeyId is 9004 or 9006 or 9007)) _ = RunInputActionAsync(action.HotkeyId);
             }
             _holdOverride = HoldOverride();
             RefreshOverlay(); QueueRuntimeEvent(); return;
@@ -124,6 +124,7 @@ internal sealed partial class Form1
         }
         base.WndProc(ref m);
     }
+    private bool EffectActive(int id) => _bindingStates.GetValueOrDefault(id)?.Override is not null;
     private bool? HoldOverride() => _bindingStates.GetValueOrDefault(9004)?.Override ?? _bindingStates.GetValueOrDefault(9000)?.Override;
     private void ReleaseHolds()
     {
@@ -144,6 +145,10 @@ internal sealed partial class Form1
                 case 9004: // aim binding in toggle mode
                     if (_bindingStates.TryGetValue(9004, out var aim)) aim.Flip();
                     _holdOverride = HoldOverride(); RefreshOverlay(); QueueRuntimeEvent();
+                    break;
+                case 9006: case 9007: // zoom and Dark Boost in toggle mode; holds change state without coming here
+                    if (_bindingStates.TryGetValue(id, out var effect)) effect.Flip();
+                    RefreshOverlay();
                     break;
                 case 9005:
                     await MutateAsync(next => { next.Settings.FpsOverlay.Enabled = !next.Settings.FpsOverlay.Enabled; return Task.FromResult<object?>(null); });

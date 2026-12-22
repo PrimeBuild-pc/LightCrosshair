@@ -172,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>亮度</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>鮮豔度</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA 數位鮮豔度</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>起始方案</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>鮮豔</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>柔和</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>暗場景</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>重設</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>按住以與原始效果比較</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA FPS 上限</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>LightCrosshair 未管理任何上限</value></data>
   <data name="Games_Save" xml:space="preserve"><value>儲存設定檔</value></data>
@@ -202,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>切換</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>按住時隱藏</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>按住時顯示</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>放大</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>按住時</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>按一下開啟 / 關閉</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>請選擇按鍵或滑鼠按鈕（不能是滾輪）。</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>未設定</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>與 {0} 衝突。</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>此快速鍵已由 Windows 或其他應用程式保留。</value></data>
@@ -224,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>位置</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>水平偏移</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>垂直偏移</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>以準星所在螢幕的中心為基準放大整個畫面，包括準星。滑鼠維持正常位置，因此在桌面上點擊時，會點到未放大時的位置。請在「快速鍵」中設定按鍵。</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>倍率</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>平滑影像</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows 拒絕了放大。HDR 或其他放大鏡可能已開啟。</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>在目前顯示色彩的基礎上提亮暗部，關閉後恢復為這些色彩。請在「快速鍵」中設定按鍵。</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>強度</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>色調</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>自然色彩</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>綠色</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>琥珀色</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>青色</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>某些遊戲的規則禁止使用此功能。請先查看遊戲規則。</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>行為</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>僅在已設定的遊戲中顯示</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>錄製螢幕時隱藏</value></data>

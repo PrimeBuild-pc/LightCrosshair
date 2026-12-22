@@ -14,7 +14,8 @@ internal sealed partial class Form1
     private int _foregroundPid;
     private DisplayColorSettings? _colorPreview;
     private bool? _holdOverride;
-    private bool _reapplyColors;
+    private bool _reapplyColors, _compareOriginal;
+    private DesktopZoom? _zoom;
     private readonly HashSet<string> _suggested = new();
     private bool _closing, _allowClose;
     internal event Action? RuntimeUpdated;
@@ -65,14 +66,40 @@ internal sealed partial class Form1
         Runtime.ActiveCrosshairId = _context.CrosshairId;
         if (Runtime.Monitors.Count == 0)
             Runtime.Monitors = MonitorNames.Populate(Screen.AllScreens.Select(s => new MonitorInfo { DeviceName = s.DeviceName, IsPrimary = s.Primary, Width = s.Bounds.Width, Height = s.Bounds.Height }));
-        var colors = _colorPreview ?? _context.DisplayColors;
-        string colorsKey = (_context.Game?.Id ?? "") + ":" + System.Text.Json.JsonSerializer.Serialize(colors, ContractJson.Options);
-        if (_colorsKey != colorsKey) { _colorsKey = colorsKey; Runtime.DisplayColorsError = null; _ = _colors.SetAsync(colors); }
-        else if (_reapplyColors && colors is not null) _ = _colors.SetAsync(colors);
-        _reapplyColors = false;
         _fps.Configure(_context.FpsEnabled, _foregroundPid, Document.Settings.FpsOverlay, Document.Settings.MonitorDeviceName, Document.Settings.Language);
         ConfigureInput(); ConfigureRecording(); UpdateTrayText();
         RefreshOverlay(); RuntimeUpdated?.Invoke();
+    }
+    // Called by RefreshOverlay, where every change of context, binding state, settings and monitors already ends.
+    private void ApplyDisplayEffects()
+    {
+        if (_context is null || _closing) return;
+        _ = ApplyColorsAsync(_reapplyColors);
+        _reapplyColors = false;
+        var settings = Document.Settings;
+        var zoom = EffectActive(9006) ? DesktopZoom.Around(OverlayMonitorSelector.ResolveBounds(settings.MonitorDeviceName), settings.Zoom.Level, settings.Zoom.Smooth) : null;
+        if (_zoom == zoom) return;
+        _zoom = zoom;
+        _ = ApplyZoomAsync(zoom);
+    }
+    private Task ApplyColorsAsync(bool force)
+    {
+        if (_closing) return Task.CompletedTask; // A late preview must not undo the restore on exit.
+        var colors = _compareOriginal ? null : _colorPreview ?? _context?.DisplayColors;
+        var tint = DarkBoostTint.Neutral;
+        if (EffectActive(9007) && !_compareOriginal) (colors, tint) = DarkBoost.Apply(colors, Document.Settings.DarkBoost);
+        string key = (_context?.Game?.Id ?? "") + ":" + tint + System.Text.Json.JsonSerializer.Serialize(colors, ContractJson.Options);
+        if (_colorsKey != key) { _colorsKey = key; Runtime.DisplayColorsError = null; }
+        else if (!force || colors is null) return Task.CompletedTask;
+        return _colors.SetAsync(colors, tint);
+    }
+    private async Task ApplyZoomAsync(DesktopZoom? zoom)
+    {
+        string? error = await _colors.ZoomAsync(zoom);
+        if (error is not null) Program.WriteLog("Zoom: " + error);
+        if (IsDisposed || _closing || _zoom != zoom || (zoom is null && error is null) || Runtime.ZoomFailed == error is not null) return;
+        Runtime.ZoomFailed = error is not null; QueueRuntimeEvent();
+        if (error is not null) _tray.ShowBalloonTip(5000, "LightCrosshair", TextFor("ZoomFailed"), ToolTipIcon.Warning);
     }
     internal async Task ApplyDriverCapAsync(GameProfile? old, GameProfile? next)
     {
@@ -99,8 +126,8 @@ internal sealed partial class Form1
         if (_closing) return;
         _closing = true; _foreground?.Dispose(); _foreground = null;
         _pipe?.Publish(IpcEvents.CloseRequested, null);
+        Task restoreColors = Task.WhenAll(_colors.ZoomAsync(null), _colors.SetAsync(null));
         await _fps.StopAsync();
-        Task restoreColors = _colors.SetAsync(null);
         // Never turn a failed migration/load into a successful default-store marker.
         await _mutations.WaitAsync();
         try { if (_ready) await Store.SaveAsync(Document); }

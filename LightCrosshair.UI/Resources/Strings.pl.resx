@@ -172,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Jasność</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Żywość kolorów</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Cyfrowa żywość kolorów NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Punkty wyjścia</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Żywe</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Łagodne</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Ciemne sceny</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Resetuj</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Przytrzymaj, aby porównać z oryginałem</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>Limit FPS NVIDIA</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>Brak limitu zarządzanego przez LightCrosshair</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Zapisz profil</value></data>
@@ -202,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Przełączanie</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Przytrzymaj, aby ukryć</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Przytrzymaj, aby pokazać</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Podczas przytrzymania</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Naciśnij, aby włączyć / wyłączyć</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Wybierz klawisz lub przycisk myszy (nie kółko).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Nie ustawiono</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Konflikt z: {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Ten skrót jest zarezerwowany przez system Windows lub inną aplikację.</value></data>
@@ -224,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Położenie</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Przesunięcie w poziomie</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Przesunięcie w pionie</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Powiększa cały ekran wokół środka monitora z celownikiem, razem z celownikiem. Mysz zachowuje zwykłe położenie, więc kliknięcia na pulpicie trafiają tam, gdzie elementy są bez powiększenia. Ustaw klawisz w sekcji Skróty.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Poziom</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Wygładzanie obrazu</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>System Windows odrzucił powiększenie. HDR lub inna lupa mogą być aktywne.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Rozjaśnia ciemne obszary na bazie bieżących kolorów ekranu i wraca do nich po wyłączeniu. Ustaw klawisz w sekcji Skróty.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Siła</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Odcień</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Naturalne kolory</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Zielony</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Bursztynowy</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Cyjan</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Zasady niektórych gier tego zabraniają. Najpierw sprawdź zasady swojej gry.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Działanie</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Pokazuj tylko w skonfigurowanych grach</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Ukryj podczas nagrywania ekranu</value></data>

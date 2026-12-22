@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>Display colors could not be applied.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows refused the zoom. HDR or another magnifier may be active.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>This binding is assigned to more than one action.</value>
   </data>

@@ -172,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Độ sáng</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Độ rực màu</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Độ rực màu kỹ thuật số NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Điểm khởi đầu</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Rực rỡ</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Dịu</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Cảnh tối</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Đặt lại</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Giữ để so sánh với bản gốc</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>Giới hạn FPS NVIDIA</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>LightCrosshair không quản lý giới hạn nào</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Lưu hồ sơ</value></data>
@@ -202,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Bật/tắt</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Giữ để ẩn</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Giữ để hiện</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Thu phóng</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Trong khi giữ</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Nhấn để bật / tắt</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Chọn một phím hoặc nút chuột (không phải con lăn).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Chưa đặt</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Xung đột với {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Phím tắt này đã được Windows hoặc ứng dụng khác dành riêng.</value></data>
@@ -224,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Vị trí</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Độ lệch ngang</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Độ lệch dọc</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Phóng to toàn bộ màn hình quanh tâm của màn hình chứa tâm ngắm, gồm cả tâm ngắm. Chuột giữ vị trí bình thường, nên cú nhấp trên màn hình nền rơi vào chỗ các mục nằm khi không thu phóng. Đặt phím trong Phím tắt.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Mức</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Làm mịn hình ảnh</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows đã từ chối thu phóng. HDR hoặc một kính lúp khác có thể đang bật.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Làm sáng vùng tối dựa trên màu màn hình đang dùng và trở lại màu đó khi tắt. Đặt phím trong Phím tắt.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Cường độ</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Sắc thái</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Màu tự nhiên</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Xanh lá</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Hổ phách</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Xanh lơ</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Quy định của một số trò chơi cấm điều này. Hãy kiểm tra quy định của trò chơi trước.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Hành vi</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Chỉ hiện trong các trò chơi đã cấu hình</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Ẩn khi đang quay màn hình</value></data>

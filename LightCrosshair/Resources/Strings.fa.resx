@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>اعمال رنگ‌های نمایشگر ممکن نشد.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows بزرگ‌نمایی را نپذیرفت. شاید HDR یا ذره‌بین دیگری فعال باشد.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>این کلید به بیش از یک کار اختصاص داده شده است.</value>
   </data>

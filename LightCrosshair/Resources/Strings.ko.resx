@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>화면 색상을 적용할 수 없습니다.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows에서 확대를 거부했습니다. HDR 또는 다른 돋보기가 켜져 있을 수 있습니다.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>이 키 설정이 둘 이상의 동작에 지정되어 있습니다.</value>
   </data>

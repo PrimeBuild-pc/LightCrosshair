@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>Ekran renkleri uygulanamadı.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows yakınlaştırmayı reddetti. HDR veya başka bir büyüteç etkin olabilir.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>Bu atama birden fazla işleme verilmiş.</value>
   </data>
