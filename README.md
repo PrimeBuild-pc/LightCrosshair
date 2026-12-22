@@ -42,6 +42,7 @@ Layered crosshair editor · per-game profiles · about 15 MB of memory and no me
   <a href="#features">Features</a> ·
   <a href="#performance">Performance</a> ·
   <a href="docs/SETTINGS.md">Settings guide</a> ·
+  <a href="docs/HOW-IT-WORKS.md">How it works</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
@@ -166,7 +167,7 @@ Charts and the table use decimal MB and CPU as a percentage of one logical core;
 ## Limitations and safety
 
 - Use windowed or borderless mode. Exclusive fullscreen can hide desktop overlays.
-- LightCrosshair does not inject into games, read game memory, capture the screen or install a kernel driver. Still, check the rules of each game and anti-cheat system: this does not guarantee that overlays are allowed.
+- LightCrosshair does not inject into games, read game memory, capture the screen or install a kernel driver. Still, check the rules of each game and anti-cheat system: this does not guarantee that overlays are allowed. [How it works](docs/HOW-IT-WORKS.md) lists what the app changes, reads and connects to.
 - NVIDIA Digital Vibrance and per-app FPS caps are **not yet verified on NVIDIA hardware**.
 - Display-color support depends on the driver and display mode, and colors apply to the whole display. Failures are reported in the app and logged.
 - The FPS overlay reads ETW present events and is not a frame-generation detector. When no frames arrive for two seconds it shows “–” with the reason; permissions or the game's presentation path can prevent capture.
@@ -174,7 +175,7 @@ Charts and the table use decimal MB and CPU as a percentage of one logical core;
 
 ## Documentation
 
-[Settings guide](docs/SETTINGS.md) · [Changelog](CHANGELOG.md) · [Performance data](docs/perf/README.md) · [Third-party notices](docs/THIRD_PARTY_NOTICES.md)
+[Settings guide](docs/SETTINGS.md) · [How it works](docs/HOW-IT-WORKS.md) · [Changelog](CHANGELOG.md) · [Performance data](docs/perf/README.md) · [Third-party notices](docs/THIRD_PARTY_NOTICES.md)
 
 To build from source, install the .NET 10 SDK and run `dotnet build -c Release` and `dotnet test -c Release`; `pwsh scripts/build-release.ps1` produces the x64 and ARM64 packages.
 
