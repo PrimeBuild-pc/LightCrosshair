@@ -8,6 +8,10 @@
 - Right-to-left layout for Arabic, Hebrew and Persian. The crosshair on screen is never mirrored.
 - The cleanup dialog and the tray menu are translated too.
 
+### Fixed
+
+- **Vibrance** now changes real color saturation on any GPU. Before, without driver support it was only an extra contrast curve. 0 is grayscale, 50 is neutral and grays stay gray. Saved values keep working but look different, because the extra contrast is gone. See [Display colors](docs/SETTINGS.md#display-colors) for limits and latency.
+
 ## v2.0.2 — 2026-12-07
 
 ### Fixed

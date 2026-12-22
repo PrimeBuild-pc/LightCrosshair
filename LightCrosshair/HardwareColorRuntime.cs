@@ -419,6 +419,16 @@ namespace LightCrosshair
         public string AvailabilityMessage { get; }
 
         public bool HasCapturedOriginalState => _originalValues.Count > 0;
+        public bool SaturationApplied { get; private set; }
+
+        // The baseline only holds channels the driver accepted a write for.
+        public bool SaturatesEveryDisplay(int attachedDisplays) => SaturatesEveryDisplay(CaptureRecovery(), attachedDisplays);
+        internal static bool SaturatesEveryDisplay(List<AmdChannelSnapshot> channels, int attachedDisplays)
+        {
+            var displays = channels.GroupBy(c => (c.Adapter, c.Display)).ToList();
+            return displays.All(d => d.Any(c => c.Type == ADL_DISPLAY_COLOR_SATURATION)) &&
+                displays.Select(d => d.Key.Display).Distinct().Count() >= attachedDisplays;
+        }
 
         public bool TryCaptureOriginalState(out string? error)
         {
@@ -529,6 +539,7 @@ namespace LightCrosshair
                 }
 
                 int updatedDisplays = 0;
+                SaturationApplied = true;
                 try
                 {
                     if (writableDisplays.Count == 0)
@@ -542,7 +553,9 @@ namespace LightCrosshair
                         bool anyUpdated = false;
                         anyUpdated |= TryApplyChannel(context, displayKey.AdapterIndex, displayKey.DisplayIndex, "brightness", BrightnessTypeCandidates, adjustment.Brightness, 100, 50, 150);
                         anyUpdated |= TryApplyChannel(context, displayKey.AdapterIndex, displayKey.DisplayIndex, "contrast", ContrastTypeCandidates, adjustment.Contrast, 100, 50, 150);
-                        anyUpdated |= TryApplyChannel(context, displayKey.AdapterIndex, displayKey.DisplayIndex, "saturation", SaturationTypeCandidates, adjustment.Vibrance, 50, 0, 100);
+                        bool saturated = TryApplyChannel(context, displayKey.AdapterIndex, displayKey.DisplayIndex, "saturation", SaturationTypeCandidates, adjustment.Vibrance, 50, 0, 100);
+                        SaturationApplied &= saturated;
+                        anyUpdated |= saturated;
 
                         if (anyUpdated)
                         {
