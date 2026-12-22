@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>레이어</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>레이어 추가</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>목록 맨 위의 항목이 가장 위에 그려집니다.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>가운데 점</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>원</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>레이어 표시</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>레이어 숨기기</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>레이어 복제</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>아래</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>왼쪽</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>색상</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>색상 선택</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>색조</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>채도</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>밝기</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>채우기</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>불투명도</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>X 오프셋</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>점</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>원</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>사각형</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>갈매기형</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>이미지</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>조준점</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>레이어</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X자</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>원</value></data>
   <data name="Tag_box" xml:space="preserve"><value>사각형</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>갈매기형</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>독특한 모양</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>미니멀</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>외곽선</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>높은 시인성</value></data>

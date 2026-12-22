@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Rétegek</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Réteg hozzáadása</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>A lista tetején lévő elem rajzolódik legfelülre.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Középső pont</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Gyűrű</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Réteg megjelenítése</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Réteg elrejtése</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Réteg kettőzése</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Alsó</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Bal</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Szín</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Szín választása</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Árnyalat</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Telítettség</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Fényerő</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Kitöltés</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Átlátszatlanság</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>X eltolás</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Pont</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Gyűrű</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Keret</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Nyílhegy</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Kép</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Célkereszt</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Réteg</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Kör</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Keret</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Nyílhegy</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Szokatlan</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimális</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Körvonalas</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Jól látható</value></data>

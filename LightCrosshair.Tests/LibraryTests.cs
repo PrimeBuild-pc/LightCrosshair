@@ -21,14 +21,29 @@ public sealed class LibraryTests : IDisposable
     [Fact]
     public void PresetsAreOriginalEditableTaggedAndHaveUniqueIds()
     {
-        Assert.Equal(30, PresetCatalog.Entries.Count);
-        Assert.Equal(30, PresetCatalog.Entries.Select(p => p.Design.Id).Distinct().Count());
+        Assert.Equal(44, PresetCatalog.Entries.Count);
+        Assert.Equal(44, PresetCatalog.Entries.Select(p => p.Design.Id).Distinct().Count());
         foreach (var preset in PresetCatalog.Entries)
         {
             var design = Validation.Design(preset.Design, Images);
             Assert.NotEmpty(preset.Tags); Assert.NotEmpty(design.Layers);
             Assert.Equal(design.Id, design.SourcePresetId);
         }
+        // Saved copies refer to preset ids, and colors follow the position: the original 30 must not move.
+        Assert.Equal("vertical-guide", PresetCatalog.Entries[29].Design.Id[^14..]);
+        Assert.All(PresetCatalog.Entries.Where(p => p.Tags.Contains("chevron")), p => Assert.Contains(p.Design.Layers, l => l.Kind == LayerKind.Chevron));
+        Assert.Equal(3, PresetCatalog.Entries.Count(p => p.Tags.Contains("chevron")));
+    }
+    [Fact]
+    public void ChevronSurvivesAShareCodeAndOlderDesignsStillLoad()
+    {
+        var chevron = new CrosshairDesign { Name = "V", Layers = [new() { Kind = LayerKind.Chevron, Length = 9, Thickness = 3, Gap = 4, Rotation = 180, Outline = true }] };
+        var layer = Assert.Single(ShareCode.Decode(ShareCode.Encode(chevron, Images), Images).Layers);
+        Assert.Equal((LayerKind.Chevron, 9d, 3d, 4d, 180d, true), (layer.Kind, layer.Length, layer.Thickness, layer.Gap, layer.Rotation, layer.Outline));
+        const string saved = """{"id":"old","name":"Old","layers":[{"id":"a","name":"A","kind":"arms"},{"id":"b","name":"B","kind":"image"}]}""";
+        var old = JsonSerializer.Deserialize<CrosshairDesign>(saved, ContractJson.Options)!;
+        Assert.Equal([LayerKind.Arms, LayerKind.Image], old.Layers.Select(l => l.Kind));
+        Assert.Equal(4, (int)LayerKind.Image);
     }
     [Fact]
     public void ShareCodeMatchesRawDeflateContractAndDropsPersonalMetadata()

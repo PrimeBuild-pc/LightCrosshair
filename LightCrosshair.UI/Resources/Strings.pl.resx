@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Warstwy</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Dodaj warstwę</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Pozycja na górze listy jest rysowana na wierzchu.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Kropka w środku</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Pierścień</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Pokaż warstwę</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Ukryj warstwę</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplikuj warstwę</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Dół</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Lewo</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Kolor</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Wybierz kolor</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Odcień</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Nasycenie</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Jasność</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Wypełnienie</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Krycie</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Przesunięcie X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Kropka</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Pierścień</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Ramka</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Strzałka</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Obraz</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Celownik</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Warstwa</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Koło</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Ramka</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Strzałka</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Nietypowe</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimalne</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Z obrysem</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Dobrze widoczne</value></data>

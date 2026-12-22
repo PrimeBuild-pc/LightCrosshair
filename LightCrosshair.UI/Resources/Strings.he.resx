@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>שכבות</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>הוספת שכבה</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>הפריט העליון ברשימה מצויר מעל כולם.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>נקודה במרכז</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>טבעת</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>הצגת שכבה</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>הסתרת שכבה</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>שכפול שכבה</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>תחתון</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>שמאל</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>צבע</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>בחירת צבע</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>גוון</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>רוויה</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>בהירות</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>מילוי</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>אטימות</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>היסט X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>נקודה</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>טבעת</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>ריבוע</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>חץ</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>תמונה</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>כוונת</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>שכבה</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>עיגול</value></data>
   <data name="Tag_box" xml:space="preserve"><value>ריבוע</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>חץ</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>יוצאי דופן</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>מינימלי</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>עם מתאר</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>נראות גבוהה</value></data>

@@ -67,13 +67,14 @@ The overlay runs in a tiny resident process that is separate from the settings w
 
 ### Crosshair Studio
 
-- Up to eight layers: arms, dots, rings, boxes, corner brackets and PNG images, each with position, rotation, opacity and outline. Rings and boxes can have a separate fill.
+- Up to eight layers: arms, dots, rings, boxes, corner brackets, chevrons and PNG images, each with position, rotation, opacity and outline. Rings and boxes can have a separate fill.
 - One renderer for the overlay, the editor and the Library thumbnails, so what you see while editing is exactly what appears in game, pixel for pixel, at any window size and screen scale. Every shape is drawn symmetric around its center.
+- One-click center dot and ring, and a visual color picker next to the hex field.
 - Live in-game preview, undo/redo and layer reordering.
 
 ### Library and sharing
 
-- 30 original presets to start from. Pick one, name your copy and use it right away.
+- 44 original presets to start from. Pick one, name your copy and use it right away.
 - Favorites, search and tag filters. Next/previous hotkeys cycle through your favorites, or through all saved crosshairs when you have fewer than two favorites.
 - `LC2:` share codes for vector designs and `.lcx.json` import/export with embedded images.
 

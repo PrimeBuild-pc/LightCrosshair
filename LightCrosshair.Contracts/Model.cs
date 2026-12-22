@@ -15,6 +15,8 @@ public enum LayerKind
     Box,
     /// <summary>PNG from the images folder, centered, scaled by ImageScale.</summary>
     Image,
+    /// <summary>A "^" with a right-angle tip pointing at the center: each leg spans Length sideways and down, stroke Thickness, tip Gap below the center. Rotation 180 = inverted.</summary>
+    Chevron,
 }
 
 [Flags]
@@ -43,11 +45,11 @@ public sealed class CrosshairLayer
     /// <summary>Degrees, clockwise.</summary>
     public double Rotation { get; set; }
 
-    /// <summary>Arms: arm length. Dot: diameter. Ring: outer diameter. Box: side. Range 1..256.</summary>
+    /// <summary>Arms: arm length. Dot: diameter. Ring: outer diameter. Box: side. Chevron: width of each leg. Range 1..256.</summary>
     public int Length { get; set; } = 8;
-    /// <summary>Arms: arm width. Ring/Box: stroke. Ignored for Dot/Image. Range 1..64.</summary>
+    /// <summary>Arms: arm width. Ring/Box/Chevron: stroke. Ignored for Dot/Image. Range 1..64.</summary>
     public int Thickness { get; set; } = 2;
-    /// <summary>Arms: distance from center to arm start. Box: cut in the middle of each side. Range 0..128.</summary>
+    /// <summary>Arms: distance from center to arm start. Box: cut in the middle of each side. Chevron: distance from center to tip. Range 0..128.</summary>
     public int Gap { get; set; } = 4;
     public ArmMask Arms { get; set; } = ArmMask.All;
 

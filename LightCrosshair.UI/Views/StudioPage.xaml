@@ -152,6 +152,10 @@
     </DockPanel>
     <Border Grid.Column="1" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1,0,0,0" Padding="16,0,0,0">
       <DockPanel>
+        <UniformGrid DockPanel.Dock="Top" Columns="2" Margin="0,0,0,8">
+          <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Studio_CenterDot}" IsChecked="{Binding CenterDot}" Margin="0,4,8,4" AutomationProperties.Name="{loc:Tr Studio_CenterDot}"/>
+          <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Studio_CenterRing}" IsChecked="{Binding CenterRing}" Margin="0,4,8,4" AutomationProperties.Name="{loc:Tr Studio_CenterRing}"/>
+        </UniformGrid>
         <Grid DockPanel.Dock="Top" Margin="0,0,0,8">
           <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Studio_Layers}"/>
           <ToggleButton HorizontalAlignment="Right" IsChecked="{Binding AddOpen}" Style="{StaticResource IconButton}" Content="{x:Static loc:Icons.Add}" AutomationProperties.Name="{loc:Tr Studio_AddLayer}" FontFamily="{DynamicResource IconFont}"/>
@@ -162,6 +166,7 @@
                 <Button Content="{loc:Tr Kind_Dot}" Command="{Binding AddLayerCommand}" CommandParameter="Dot" AutomationProperties.Name="{loc:Tr Kind_Dot}"/>
                 <Button Content="{loc:Tr Kind_Ring}" Command="{Binding AddLayerCommand}" CommandParameter="Ring" AutomationProperties.Name="{loc:Tr Kind_Ring}"/>
                 <Button Content="{loc:Tr Kind_Box}" Command="{Binding AddLayerCommand}" CommandParameter="Box" AutomationProperties.Name="{loc:Tr Kind_Box}"/>
+                <Button Content="{loc:Tr Kind_Chevron}" Command="{Binding AddLayerCommand}" CommandParameter="Chevron" AutomationProperties.Name="{loc:Tr Kind_Chevron}"/>
                 <Button Content="{loc:Tr Kind_Image}" Command="{Binding AddLayerCommand}" CommandParameter="Image" AutomationProperties.Name="{loc:Tr Kind_Image}"/>
               </StackPanel>
             </Border>
@@ -215,10 +220,10 @@
                 <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Studio_ArmLeft}" IsChecked="{Binding ArmLeft}" Margin="0,4,8,4" AutomationProperties.Name="{loc:Tr Studio_ArmLeft}"/>
               </UniformGrid>
               <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Studio_ColorGroup}"/>
-              <controls:ColorField Caption="{loc:Tr Studio_Color}" Value="{Binding Color}"/>
+              <controls:ColorField Caption="{loc:Tr Studio_Color}" Value="{Binding Color}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
               <StackPanel Visibility="{Binding ShowFill, Converter={StaticResource Vis}}">
                 <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Studio_Fill}" IsChecked="{Binding Fill}" Margin="0,8,0,4" AutomationProperties.Name="{loc:Tr Studio_Fill}"/>
-                <controls:ColorField Caption="{loc:Tr Studio_Fill}" Value="{Binding FillColor}" Visibility="{Binding Fill, Converter={StaticResource Vis}}"/>
+                <controls:ColorField Caption="{loc:Tr Studio_Fill}" Value="{Binding FillColor}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}" Visibility="{Binding Fill, Converter={StaticResource Vis}}"/>
               </StackPanel>
               <controls:NumberSlider Caption="{loc:Tr Studio_Opacity}" Value="{Binding OpacityPercent}" Minimum="0" Maximum="100" Unit="{loc:Tr Unit_Percent}" Integer="False" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
               <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Studio_Position}"/>
@@ -229,7 +234,7 @@
                 <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Studio_OutlineGroup}"/>
                 <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Studio_Outline}" IsChecked="{Binding Outline}" AutomationProperties.Name="{loc:Tr Studio_Outline}" Margin="0,0,0,8"/>
                 <controls:NumberSlider Caption="{loc:Tr Studio_OutlineThickness}" Value="{Binding OutlineThickness}" Minimum="1" Maximum="8" Unit="{loc:Tr Unit_Px}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
-                <controls:ColorField Caption="{loc:Tr Studio_OutlineColor}" Value="{Binding OutlineColor}"/>
+                <controls:ColorField Caption="{loc:Tr Studio_OutlineColor}" Value="{Binding OutlineColor}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
               </StackPanel>
               <StackPanel Visibility="{Binding ShowImage, Converter={StaticResource Vis}}">
                 <controls:NumberSlider Caption="{loc:Tr Studio_ImageScale}" Value="{Binding ImageScale}" Minimum="0.1" Maximum="4" Integer="False" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>

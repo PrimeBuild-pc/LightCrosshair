@@ -39,6 +39,69 @@ public class CrosshairSymmetryTests
                 }
     }
 
+    // A chevron mirrors across its axis only: left/right when upright or inverted, up/down on its side.
+    [Theory]
+    [InlineData(false)] [InlineData(true)]
+    public void ChevronsMirrorAcrossTheirAxisAndTurnWithoutDistortion(bool smooth)
+    {
+        foreach (int thickness in new[] { 1, 2, 3, 4, 5, 6, 20 })
+            foreach (int gap in new[] { 0, 3 })
+                foreach (int length in new[] { 1, 5, 8 })
+                {
+                    var layer = new CrosshairLayer { Kind = LayerKind.Chevron, Thickness = thickness, Gap = gap, Length = length, Outline = gap == 3, OutlineThickness = 2 };
+                    var design = new CrosshairDesign { AntiAlias = smooth, Layers = [layer] };
+                    var turns = new Bitmap[4];
+                    try
+                    {
+                        for (int i = 0; i < 4; i++)
+                        {
+                            layer.Rotation = i * 90;
+                            turns[i] = _renderer.Render(design, 128);
+                            var bounds = _renderer.Bounds(design);
+                            for (int y = 0; y < 128; y++) for (int x = 0; x < 128; x++)
+                                if (turns[i].GetPixel(x, y).A > 0) Assert.True(bounds.Contains(x - 64, y - 64), $"t={thickness} gap={gap} len={length} turn={i}: ({x},{y}) outside {bounds}");
+                        }
+                        int twice = 2 * 64 + (int)(LayerRenderer.Center(layer) * 2) - 1, drawn = 0;
+                        for (int y = 2; y < 128; y++)
+                            for (int x = 2; x < 128; x++)
+                            {
+                                var pixel = turns[0].GetPixel(x, y);
+                                if (pixel.A > 0) drawn++;
+                                Assert.Equal(pixel, turns[0].GetPixel(twice - x, y));
+                                Assert.Equal(pixel, turns[1].GetPixel(twice - y, x));
+                                Assert.Equal(pixel, turns[2].GetPixel(twice - x, twice - y));
+                                Assert.Equal(pixel, turns[3].GetPixel(y, twice - x));
+                            }
+                        Assert.True(drawn > 0);
+                    }
+                    finally { foreach (var bitmap in turns) bitmap?.Dispose(); }
+                }
+    }
+
+    [Fact]
+    public void ChevronTipSitsGapPixelsBelowTheCenter()
+    {
+        using var bitmap = _renderer.Render(new CrosshairDesign { AntiAlias = false, Layers = [new() { Kind = LayerKind.Chevron, Length = 4, Thickness = 1, Gap = 0 }] }, 32);
+        for (int y = 0; y < 32; y++) for (int x = 0; x < 32; x++)
+        {
+            int leg = Math.Abs(x - 16);
+            Assert.Equal(leg < 4 && y == 16 + leg ? 255 : 0, bitmap.GetPixel(x, y).A);
+        }
+    }
+
+    [Theory]
+    [InlineData(2, 40)] [InlineData(20, 40)] [InlineData(64, 60)] [InlineData(64, 8)]
+    public void ChevronTipKeepsTheGapWithAndWithoutSmoothEdges(int thickness, int length)
+    {
+        foreach (bool smooth in new[] { false, true })
+        {
+            using var bitmap = _renderer.Render(new CrosshairDesign { AntiAlias = smooth, Layers = [new() { Kind = LayerKind.Chevron, Length = length, Thickness = thickness, Gap = 4 }] }, 256);
+            int top = 0;
+            while (bitmap.GetPixel(128, top).A == 0) top++;
+            Assert.Equal(129 + 4, top);
+        }
+    }
+
     [Fact]
     public void EvenStrokeArmsKeepTheSameGapOnBothSides()
     {

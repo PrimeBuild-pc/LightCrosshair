@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Calques</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Ajouter un calque</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Le haut de la liste est dessiné au premier plan.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Point central</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Anneau</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Afficher le calque</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Masquer le calque</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Dupliquer le calque</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Bas</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Gauche</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Couleur</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Choisir une couleur</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Teinte</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Saturation</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Luminosité</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Remplissage</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opacité</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Décalage X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Point</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Anneau</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Carré</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Chevron</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Image</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Viseur</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Calque</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Cercle</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Carré</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Chevron</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Originaux</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimaliste</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Avec contour</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Haute visibilité</value></data>

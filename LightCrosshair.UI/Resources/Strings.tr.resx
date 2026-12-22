@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Katmanlar</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Katman ekle</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Listenin en üstündeki en üstte çizilir.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Orta nokta</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Halka</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Katmanı göster</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Katmanı gizle</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Katmanı çoğalt</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Alt</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Sol</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Renk</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Renk seç</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Ton</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Doygunluk</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Parlaklık</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Dolgu</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opaklık</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>X kaydırması</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Nokta</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Halka</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Kutu</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Ok ucu</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Görüntü</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Nişangâh</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Katman</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Daire</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Kutu</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Ok ucu</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Sıra dışı</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Sade</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Dış çizgili</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Yüksek görünürlük</value></data>

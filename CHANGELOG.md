@@ -4,6 +4,10 @@
 
 ### Added
 
+- New Studio shape: **Chevron**, a "^" with adjustable length, thickness and gap; rotate it 180° to invert it.
+- 14 more presets, 44 in total: chevrons, diamond and halo dots, stub cross, single arm, corner, side bars, inverted T, half X, X in ring, ring with T and target. New Library tags: Chevron and Unusual.
+- Visual color picker: click the color next to any hex field to choose hue, saturation and brightness with the mouse or the keyboard. In Studio the preview follows while you drag, and one Undo reverts the whole drag.
+- **Center dot** and **Ring** switches in Studio add or remove those parts in one click, matched to the current design.
 - 14 more languages, 20 in total: Tiếng Việt, 繁體中文, Français, Deutsch, עברית, 한국어, Polski, Português (Brasil), Türkçe, العربية, Bahasa Indonesia, فارسی, Magyar and Українська. "Automatic" picks them from the Windows language.
 - Right-to-left layout for Arabic, Hebrew and Persian. The crosshair on screen is never mirrored.
 - The cleanup dialog and the tray menu are translated too.
@@ -14,6 +18,10 @@
 ### Fixed
 
 - **Vibrance** now changes real color saturation on any GPU. Before, without driver support it was only an extra contrast curve. 0 is grayscale, 50 is neutral and grays stay gray. Saved values keep working but look different, because the extra contrast is gone. See [Display colors](docs/SETTINGS.md#display-colors) for limits and latency.
+
+### Fixed
+
+- Studio: deleting the only layer of a crosshair no longer causes an error.
 
 ## v2.0.2 — 2026-12-07
 

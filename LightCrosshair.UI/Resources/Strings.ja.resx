@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>レイヤー</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>レイヤーを追加</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>一覧の上が最前面に描画されます。</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>中央のドット</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>リング</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>レイヤーを表示</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>レイヤーを隠す</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>レイヤーを複製</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>下</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>左</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>色</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>色を選択</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>色相</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>彩度</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>明るさ</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>塗り</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>不透明度</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>オフセット X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>ドット</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>リング</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>ボックス</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>山形</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>画像</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>クロスヘア</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>レイヤー</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>円</value></data>
   <data name="Tag_box" xml:space="preserve"><value>ボックス</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>山形</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>個性的</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>ミニマル</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>アウトライン</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>視認性重視</value></data>

@@ -83,7 +83,15 @@ public class NumberSlider : StackPanel
     public ICommand? DragStartedCommand { get => (ICommand?)GetValue(DragStartedCommandProperty); set => SetValue(DragStartedCommandProperty, value); }
     public ICommand? DragCompletedCommand { get => (ICommand?)GetValue(DragCompletedCommandProperty); set => SetValue(DragCompletedCommandProperty, value); }
 
-    private static void OnValueChanged(DependencyObject d, DependencyPropertyChangedEventArgs e) => ((NumberSlider)d).SyncFromValue();
+    public event EventHandler? ValueChanged;
+
+    private static void OnValueChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+    {
+        var field = (NumberSlider)d;
+        field.SyncFromValue();
+        field.ValueChanged?.Invoke(field, EventArgs.Empty);
+    }
+
     private static void OnRangeChanged(DependencyObject d, DependencyPropertyChangedEventArgs e) => ((NumberSlider)d).SyncFromValue();
     private static void OnCaptionChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
         => System.Windows.Automation.AutomationProperties.SetName((NumberSlider)d, e.NewValue as string ?? "");
@@ -136,9 +144,14 @@ public class ColorField : StackPanel
     public static readonly DependencyProperty ValueProperty = DependencyProperty.Register(
         nameof(Value), typeof(string), typeof(ColorField),
         new FrameworkPropertyMetadata("#FFFFFF", FrameworkPropertyMetadataOptions.BindsTwoWayByDefault, OnValueChanged));
-    public static readonly DependencyProperty CaptionProperty = DependencyProperty.Register(nameof(Caption), typeof(string), typeof(ColorField), new PropertyMetadata(""));
+    public static readonly DependencyProperty CaptionProperty = DependencyProperty.Register(nameof(Caption), typeof(string), typeof(ColorField), new PropertyMetadata("", OnValueChanged));
+    public static readonly DependencyProperty DragStartedCommandProperty = DependencyProperty.Register(nameof(DragStartedCommand), typeof(ICommand), typeof(ColorField), new PropertyMetadata(null));
+    public static readonly DependencyProperty DragCompletedCommandProperty = DependencyProperty.Register(nameof(DragCompletedCommand), typeof(ICommand), typeof(ColorField), new PropertyMetadata(null));
 
-    private readonly Border _swatch = new() { Width = 32, Height = 32, CornerRadius = new CornerRadius(6), BorderThickness = new Thickness(1) };
+    private readonly Button _swatch = new() { Width = 32, Height = 32, Padding = new Thickness(0) };
+    private readonly Border _swatchColor = new() { Width = 30, Height = 30, CornerRadius = new CornerRadius(5) };
+    private Popup? _popup;
+    private ColorPicker? _picker;
     private readonly TextBox _hex = new() { MinWidth = 96, MinHeight = 32, CharacterCasing = CharacterCasing.Upper };
     private bool _internal;
 
@@ -148,8 +161,9 @@ public class ColorField : StackPanel
         var caption = new TextBlock { Style = Application.Current?.TryFindResource("LabelText") as Style };
         caption.SetBinding(TextBlock.TextProperty, new Binding(nameof(Caption)) { Source = this });
         var row = new StackPanel { Orientation = Orientation.Horizontal };
-        _swatch.BorderBrush = Application.Current?.TryFindResource("BorderStrongBrush") as Brush;
+        _swatch.Content = _swatchColor;
         _swatch.Margin = new Thickness(0, 0, 8, 0);
+        _swatch.Click += (_, _) => OpenPicker();
         row.Children.Add(_swatch);
         _hex.FlowDirection = FlowDirection.LeftToRight;
         row.Children.Add(_hex);
@@ -184,17 +198,54 @@ public class ColorField : StackPanel
 
     public string Value { get => (string)GetValue(ValueProperty); set => SetValue(ValueProperty, value); }
     public string Caption { get => (string)GetValue(CaptionProperty); set => SetValue(CaptionProperty, value); }
+    public ICommand? DragStartedCommand { get => (ICommand?)GetValue(DragStartedCommandProperty); set => SetValue(DragStartedCommandProperty, value); }
+    public ICommand? DragCompletedCommand { get => (ICommand?)GetValue(DragCompletedCommandProperty); set => SetValue(DragCompletedCommandProperty, value); }
 
     private static void OnValueChanged(DependencyObject d, DependencyPropertyChangedEventArgs e) => ((ColorField)d).Sync();
+
+    // Built on first use: most color fields are never opened.
+    private void OpenPicker()
+    {
+        if (_popup == null)
+        {
+            _picker = new ColorPicker();
+            _picker.Picked += hex => Value = hex;
+            _picker.EditStarted += () => DragStartedCommand?.Execute(null);
+            _picker.EditCompleted += () => DragCompletedCommand?.Execute(null);
+            var frame = new Border { BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(8), Padding = new Thickness(12), Child = _picker };
+            frame.SetResourceReference(Border.BackgroundProperty, "SurfaceRaisedBrush");
+            frame.SetResourceReference(Border.BorderBrushProperty, "BorderBrush");
+            _popup = new Popup { PlacementTarget = _swatch, Placement = PlacementMode.Bottom, StaysOpen = false, AllowsTransparency = true, Child = frame };
+            frame.PreviewKeyDown += (_, e) =>
+            {
+                if (e.Key != Key.Escape) return;
+                _popup.IsOpen = false;
+                _swatch.Focus();
+                e.Handled = true;
+            };
+            _popup.Opened += (_, _) => _picker.MoveFocus(new TraversalRequest(FocusNavigationDirection.First));
+            _popup.Closed += (_, _) => DragCompletedCommand?.Execute(null);
+            Children.Add(_popup);
+        }
+        _picker!.Localize();
+        _picker.Show(Hex);
+        _popup.IsOpen = true;
+    }
+
+    private string Hex => StudioViewModel.NormalizeHex(Value) ?? "#FFFFFF";
 
     private void Sync()
     {
         if (_swatch == null) return;
+        _picker?.Show(Hex);
         _internal = true;
-        _swatch.Background = BrushOf(Value);
+        _swatchColor.Background = BrushOf(Value);
         if (!_hex.IsKeyboardFocused) _hex.Text = Value;
         System.Windows.Automation.AutomationProperties.SetName(this, Caption);
         System.Windows.Automation.AutomationProperties.SetName(_hex, Caption);
+        var choose = Loc.Instance["Studio_PickColor"];
+        _swatch.ToolTip = choose;
+        System.Windows.Automation.AutomationProperties.SetName(_swatch, $"{Caption}, {choose}");
         _internal = false;
     }
 
