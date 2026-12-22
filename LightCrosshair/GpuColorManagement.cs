@@ -28,6 +28,8 @@ namespace LightCrosshair
         GpuVendor Vendor { get; }
         string AdapterDescription { get; }
         bool IsVendorDriverPath { get; }
+        // The last TryApply already saturated every display in the driver.
+        bool DriverSaturation => false;
         string StatusMessage { get; }
         bool TryCaptureOriginalState(out string? error);
         bool TryApply(ColorAdjustment adjustment, out string? error);
@@ -242,7 +244,6 @@ namespace LightCrosshair
             double gammaPower = Math.Clamp(adjustment.Gamma / 100.0, 0.1, 3.0);
             double contrastScale = Math.Clamp(adjustment.Contrast / 100.0, 0.5, 1.5);
             double brightnessShift = Math.Clamp((adjustment.Brightness - 100) / 100.0, -0.5, 0.5);
-            double vibranceNormalized = Math.Clamp((adjustment.Vibrance - 50) / 50.0, -1.0, 1.0);
 
             var ramp = new GammaRamp
             {
@@ -257,13 +258,10 @@ namespace LightCrosshair
                 double gammaCorrected = Math.Pow(n, gammaPower);
                 double luma = Math.Clamp((((gammaCorrected - 0.5) * contrastScale) + 0.5) + brightnessShift, 0.0, 1.0);
 
-                // Neutral vibrance proxy: increase/decrease local color intensity without hue shift.
-                double saturationScale = 1.0 + (vibranceNormalized * 0.35);
-                double neutral = Math.Clamp(0.5 + ((luma - 0.5) * saturationScale), 0.0, 1.0);
-
-                ramp.Red[i] = ToUShort(neutral);
-                ramp.Green[i] = ToUShort(neutral);
-                ramp.Blue[i] = ToUShort(neutral);
+                // A per-channel ramp cannot change saturation: DesktopSaturation or the driver handles vibrance.
+                ramp.Red[i] = ToUShort(luma);
+                ramp.Green[i] = ToUShort(luma);
+                ramp.Blue[i] = ToUShort(luma);
             }
 
             // Some drivers reject non-monotonic ramps.
@@ -315,6 +313,7 @@ namespace LightCrosshair
         public abstract GpuVendor Vendor { get; }
         public abstract string AdapterDescription { get; }
         public abstract bool IsVendorDriverPath { get; }
+        public virtual bool DriverSaturation => false;
         public abstract string StatusMessage { get; }
 
         protected IGpuColorManager Fallback => _fallback;
@@ -942,6 +941,7 @@ namespace LightCrosshair
         private readonly AmdAdlColorManager _adlColorManager;
         private string _lastRuntimeState = "Runtime not sampled yet.";
         private bool _lastAppliedViaDriverPath;
+        private bool _driverSaturation;
         private bool _win32FallbackPathTouched;
 
         public AmdColorManager(GpuDetectionResult detection, IGpuColorManager fallback)
@@ -961,6 +961,7 @@ namespace LightCrosshair
         public override GpuVendor Vendor => _detection.Vendor;
         public override string AdapterDescription => _detection.AdapterDescription;
         public override bool IsVendorDriverPath => _adlColorManager.IsAvailable;
+        public override bool DriverSaturation => _driverSaturation;
         public override string StatusMessage => _adlxRuntimeAvailable
             ? $"AMD driver runtime detected. {_adlColorManager.AvailabilityMessage} {_lastRuntimeState}"
             : "AMD driver runtime not found; using global Win32 gamma ramp.";
@@ -995,9 +996,13 @@ namespace LightCrosshair
 
             string? adlError = null;
             bool adlCaptureOk = _adlColorManager.TryCaptureOriginalState(out var adlCaptureError);
-            if (adlCaptureOk && _adlColorManager.TryApply(adjustment, out adlError))
+            // All displays or none: a partial driver saturation plus the desktop effect would apply twice.
+            _driverSaturation = adlCaptureOk && _adlColorManager.SaturatesEveryDisplay(System.Windows.Forms.SystemInformation.MonitorCount);
+            if (adlCaptureOk && _adlColorManager.TryApply(_driverSaturation ? adjustment : adjustment with { Vibrance = DesktopSaturation.Neutral }, out adlError))
             {
                 _lastAppliedViaDriverPath = true;
+                if (_driverSaturation && !_adlColorManager.SaturationApplied)
+                { error = "AMD driver refused saturation on a display that supports it."; return false; }
 
                 // A neutral gamma must preserve the existing calibration and needs
                 // no Win32 gamma support. Some modern AMD outputs expose ADL color
@@ -1035,6 +1040,7 @@ namespace LightCrosshair
             }
 
             _lastAppliedViaDriverPath = false;
+            _driverSaturation = false;
 
             if (Fallback.TryApply(adjustment, out var win32Error))
             {

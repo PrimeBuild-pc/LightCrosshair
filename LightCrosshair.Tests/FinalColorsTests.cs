@@ -28,6 +28,12 @@ public class FinalColorsTests
         Assert.Equal((ushort)456,devices.Current["B"].Red[128]);
     }
     [Fact]
+    public void VibranceNeverChangesTheRamp()
+    {
+        Win32GammaColorManager.GammaRamp Ramp(int vibrance)=>Win32GammaColorManager.BuildRamp(new(120,110,105,vibrance));
+        foreach(int vibrance in new[]{0,100}) Assert.True(Win32GammaColorManager.RampsMatch(Ramp(50),Ramp(vibrance)));
+    }
+    [Fact]
     public void IncompleteBaselineNeverWritesAnyDisplay()
     {
         var devices=new Devices(){FailRead=true}; var manager=new Win32GammaColorManager(new(GpuVendor.Amd,"fake"),devices);

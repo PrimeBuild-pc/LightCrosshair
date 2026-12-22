@@ -68,13 +68,13 @@ Select a profile to edit its name, colors and other options, then **Save profile
 | FPS overlay | Follow the global setting, force On or force Off |
 | Use display colors | Apply saved values while this game is active; switching off retains the values |
 | Gamma / Contrast / Brightness | Display adjustments, 50–150; 100 is neutral |
-| Vibrance | Display vibrance, 0–100; 50 is neutral |
+| Vibrance | Color saturation, 0–100; 0 is grayscale on the Windows path, 50 is neutral. See [Display colors](#display-colors) |
 | NVIDIA Digital Vibrance | Optional driver adjustment, 0–100, when supported |
 | NVIDIA FPS cap | Optional per-app driver cap; slider range 30–480 FPS |
 
 Display colors affect the display, not just the crosshair. Leaving a game restores default crosshair rules and global display colors when enabled, otherwise the original display colors; working in LightCrosshair settings preserves the current game context. Driver-specific controls depend on the available hardware and display mode. NVIDIA features are **not yet verified on NVIDIA hardware**.
 
-AMD uses driver brightness, contrast and vibrance plus a per-display GDI gamma ramp. Gamma 100 preserves the existing calibration. Unsupported driver requests are reported inline and logged with the vendor's reason. Success clears an apply error; a failed restoration keeps its recovery journal for retry. NVIDIA features remain hardware-dependent.
+AMD uses driver brightness and contrast, driver saturation when every display supports it, and a per-display GDI gamma ramp. Gamma 100 preserves the existing calibration. Unsupported driver requests are reported inline and logged with the vendor's reason. Success clears an apply error; a failed restoration keeps its recovery journal for retry. NVIDIA features remain hardware-dependent.
 
 Moving a color slider previews the value live, without flashing the old colors in between. Preview requests are limited to 20 per second and always send the final value. In Games the released value stays on screen until you **Save profile**, pick another profile, leave the page, close the window or disconnect; Save then applies the saved colors at once in the current context (the game, if it is the last foreground app), no game restart needed. Settings saves automatically on release. Colors are re-applied whenever the foreground app changes, so a game that resets the display on focus gets them back.
 
@@ -107,6 +107,14 @@ Choose the overlay monitor by model name, for example **DELL S2721DGF · Display
 ### Display colors
 
 Enable **Adjust display colors** in Settings to apply gamma, contrast, brightness and vibrance on the desktop and in apps. Controls and ranges match Games. Optional NVIDIA Digital Vibrance is enabled only when the GPU reports support. An active game's enabled, configured colors override globals. With neither enabled, original display values are restored. Global settings save automatically; the released value is saved and stays applied unless an enabled game profile has priority. These changes affect the whole display, including other apps.
+
+**Vibrance** changes color saturation; grays stay gray. AMD drivers that offer saturation on every connected display do it themselves. Otherwise LightCrosshair uses the Windows full-screen color effect, which works on any GPU:
+
+- It covers all displays. Windows removes it when LightCrosshair closes or crashes.
+- While it is on, Windows composes the screen, so a borderless game can lose its direct path to the display. One test at 360 Hz with V-Sync measured about 5 ms more latency without a crosshair on screen, and no difference with the crosshair visible, because Windows was already composing. At 50 the effect is not used at all.
+- It is not applied while HDR is active, or when another app is already changing screen colors through the same Windows effect. The app then reports that color adjustments are not supported, and restores the original colors.
+- If NVIDIA Digital Vibrance is set to anything other than 50, the driver handles saturation and Vibrance is not added on top.
+- Old exclusive fullscreen games are not verified.
 
 ### Behavior
 
