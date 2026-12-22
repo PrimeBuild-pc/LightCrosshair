@@ -200,7 +200,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
                     s._chevron = true;
                     s._cx = s._cy = Center(layer);
                     s._turns = ((int)Math.Round(layer.Rotation / 90) % 4 + 4) % 4;
-                    (s._tip, s._reach, s._half) = ChevronSpan(layer);
+                    (s._tip, s._reach, s._half) = ChevronSpan(layer, smooth);
                     // Every quarter turn fits this square; half the outline covers its mitered corners.
                     float far = s._tip + 2 * s._reach + (layer.Outline ? layer.OutlineThickness / 2f : 0);
                     s.Bounds = new(s._cx - far, s._cy - far, 2 * far, 2 * far);
@@ -283,10 +283,12 @@ internal sealed class LayerRenderer(string imagesDirectory)
     internal static float Center(CrosshairLayer layer) => ((layer.Kind is LayerKind.Arms or LayerKind.Chevron ? layer.Thickness : layer.Length) & 1) == 1 ? .5f : 1f;
     private const float Sqrt1_2 = .70710678f;
     /// <summary>Chevron: distance from the shape's center to its tip, width of each leg from the center line, and half the stroke (a stroke too thick for its legs makes a diamond).</summary>
-    private static (float Tip, float Reach, float HalfStroke) ChevronSpan(CrosshairLayer layer)
+    private static (float Tip, float Reach, float HalfStroke) ChevronSpan(CrosshairLayer layer, bool smooth)
     {
         float odd = (layer.Thickness & 1) * .5f, reach = layer.Length - odd;
-        return (layer.Gap - odd, reach, Math.Min(layer.Thickness / 2f, reach * Sqrt1_2));
+        float half = Math.Min(layer.Thickness / 2f, reach * Sqrt1_2);
+        // A round join ends short of the mitered tip, so smooth shapes move up to keep the visible tip at the gap.
+        return (layer.Gap - odd - (smooth ? half * (1 / Sqrt1_2 - 1) : 0), reach, half);
     }
     internal GraphicsPath Geometry(CrosshairLayer layer, bool filled = false, bool smooth = false)
     {
@@ -352,7 +354,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
                 }
                 break;
             case LayerKind.Chevron:
-                var (tip, reach, halfStroke) = ChevronSpan(layer);
+                var (tip, reach, halfStroke) = ChevronSpan(layer, smooth);
                 float c = Center(layer), top = c + tip, half = 2 * halfStroke * Sqrt1_2, leg = reach - half;
                 if (smooth && leg < .01f) path.AddEllipse(c - halfStroke, top + half - halfStroke, 2 * halfStroke, 2 * halfStroke);
                 else if (smooth)

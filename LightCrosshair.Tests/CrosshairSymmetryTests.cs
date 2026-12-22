@@ -89,6 +89,19 @@ public class CrosshairSymmetryTests
         }
     }
 
+    [Theory]
+    [InlineData(2, 40)] [InlineData(20, 40)] [InlineData(64, 60)] [InlineData(64, 8)]
+    public void ChevronTipKeepsTheGapWithAndWithoutSmoothEdges(int thickness, int length)
+    {
+        foreach (bool smooth in new[] { false, true })
+        {
+            using var bitmap = _renderer.Render(new CrosshairDesign { AntiAlias = smooth, Layers = [new() { Kind = LayerKind.Chevron, Length = length, Thickness = thickness, Gap = 4 }] }, 256);
+            int top = 0;
+            while (bitmap.GetPixel(128, top).A == 0) top++;
+            Assert.Equal(129 + 4, top);
+        }
+    }
+
     [Fact]
     public void EvenStrokeArmsKeepTheSameGapOnBothSides()
     {
