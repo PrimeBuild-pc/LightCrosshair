@@ -244,6 +244,85 @@ public sealed class ColorRecoveryTests : IDisposable
         var boosted = Map(80, .6f, .4f, .4f);
         Assert.True(boosted[0] - boosted[1] > .2f);
     }
+    [Fact]
+    public async Task ZoomSharesOneSessionWithColorsAndEachRestoresAlone()
+    {
+        var api = new FakeEffect(); var session = new ColorSession(_directory, () => new FakeColors(), null, api);
+        Assert.Null(await session.ZoomAsync(null)); Assert.Empty(api.Calls);
+        await session.SetAsync(new() { Vibrance = 80 });
+        Assert.Null(await session.ZoomAsync(new(2, 640, 360, true)));
+        Assert.Equal((2f, 640, 360), api.Zoom); Assert.True(api.Smoothed);
+        await session.SetAsync(null);
+        Assert.Equal((2f, 640, 360), api.Zoom); Assert.DoesNotContain("stop", api.Calls);
+        Assert.Null(await session.ZoomAsync(new(3, 853, 480, false))); Assert.False(api.Smoothed);
+        Assert.Null(await session.ZoomAsync(null));
+        Assert.Equal((1f, 0, 0), api.Zoom);
+        Assert.Single(api.Calls, "start"); Assert.Single(api.Calls, "stop"); Assert.Equal("stop", api.Calls.Last());
+        Assert.Single(api.Threads.Distinct());
+        // The session starts again after it was closed.
+        Assert.Null(await session.ZoomAsync(new(2, 640, 360, false))); Assert.Null(await session.ZoomAsync(null)); Assert.Equal((1f, 0, 0), api.Zoom);
+    }
+    [Fact]
+    public async Task AnotherMagnifierIsNeitherReplacedNorResetAndARefusedZoomClosesTheSession()
+    {
+        var api = new FakeEffect { Zoom = (3, 10, 20) }; var session = new ColorSession(_directory, () => new FakeColors(), null, api);
+        Assert.NotNull(await session.ZoomAsync(new(2, 640, 360, false)));
+        Assert.Equal((3f, 10, 20), api.Zoom); Assert.Equal("stop", api.Calls.Last());
+        api.Zoom = (1, 0, 0); Assert.Null(await session.ZoomAsync(new(2, 640, 360, false)));
+        api.Zoom = (3, 10, 20); Assert.Null(await session.ZoomAsync(null)); Assert.Equal((3f, 10, 20), api.Zoom);
+        api.Zoom = (1, 0, 0); api.ZoomSucceeds = false;
+        Assert.NotNull(await session.ZoomAsync(new(2, 640, 360, true)));
+        Assert.False(api.Smoothed); Assert.Equal("stop", api.Calls.Last());
+    }
+    [Fact]
+    public async Task AFailedZoomRemovalIsReportedAndCanBeRetried()
+    {
+        var api = new FakeEffect(); var session = new ColorSession(_directory, () => new FakeColors(), null, api);
+        await session.ZoomAsync(new(2, 640, 360, false)); api.ZoomSucceeds = false;
+        Assert.NotNull(await session.ZoomAsync(null));
+        api.ZoomSucceeds = true;
+        Assert.Null(await session.ZoomAsync(null)); Assert.Equal((1f, 0, 0), api.Zoom);
+    }
+    [Fact]
+    public void ZoomKeepsTheCenterOfTheChosenMonitorInPlace()
+    {
+        foreach (var monitor in new System.Drawing.Rectangle[] { new(0, 0, 2560, 1440), new(-1080, -704, 1080, 1920) })
+            foreach (double level in new[] { 1.5, 2, 4 })
+            {
+                var zoom = DesktopZoom.Around(monitor, level, false);
+                Assert.InRange((monitor.X + monitor.Width / 2.0 - zoom.X) * level, monitor.X + monitor.Width / 2.0 - level, monitor.X + monitor.Width / 2.0 + level);
+                Assert.InRange((monitor.Y + monitor.Height / 2.0 - zoom.Y) * level, monitor.Y + monitor.Height / 2.0 - level, monitor.Y + monitor.Height / 2.0 + level);
+            }
+    }
+    [Fact]
+    public async Task DarkBoostComposesWithTheActiveColorsAndTurningItOffReturnsToThem()
+    {
+        var api = new FakeEffect(); var fake = new FakeColors(); var session = new ColorSession(_directory, () => fake, null, api);
+        var colors = new DisplayColorSettings { Gamma = 110, Contrast = 105, Vibrance = 80 };
+        await session.SetAsync(colors); var before = fake.Last;
+        var (boosted, tint) = DarkBoost.Apply(colors, new() { Strength = 60 });
+        await session.SetAsync(boosted, tint);
+        Assert.Equal(80, boosted.Gamma); Assert.Equal(105, boosted.Contrast); Assert.NotEqual(before, fake.Last);
+        Assert.Equal(DesktopSaturation.Matrix(80), api.Effect); // neutral tint keeps Vibrance
+        (boosted, tint) = DarkBoost.Apply(colors, new() { Strength = 60, Tint = DarkBoostTint.Green });
+        await session.SetAsync(boosted, tint);
+        Assert.Equal(DesktopSaturation.Matrix(DarkBoostTint.Green), api.Effect);
+        Assert.Equal((110, 80), (colors.Gamma, colors.Vibrance));
+        await session.SetAsync(colors);
+        Assert.Equal(before, fake.Last); Assert.Equal(DesktopSaturation.Matrix(80), api.Effect);
+        await session.SetAsync(null);
+        Assert.Equal(DesktopSaturation.Matrix(50), api.Effect); Assert.False(File.Exists(Path.Combine(_directory, "colors-applied.json")));
+        Assert.Equal(50, DarkBoost.Apply(new() { Gamma = 60 }, new() { Strength = 100 }).Colors.Gamma);
+        Assert.Null(DarkBoost.Apply(null, new() { Tint = DarkBoostTint.Amber }).Colors.NvidiaDigitalVibrance);
+    }
+    [Fact]
+    public async Task ARefusedTintRollsTheGammaBack()
+    {
+        var api = new FakeEffect { SetSucceeds = false }; var fake = new FakeColors(); var session = new ColorSession(_directory, () => fake, null, api);
+        var (boosted, tint) = DarkBoost.Apply(null, new() { Tint = DarkBoostTint.Cyan });
+        await session.SetAsync(boosted, tint);
+        Assert.Equal(1, fake.Restores); Assert.False(File.Exists(Path.Combine(_directory, "colors-applied.json")));
+    }
     private sealed class FakeEffect : DesktopSaturation.IApi
     {
         public System.Collections.Generic.List<string> Calls = new(); public System.Collections.Generic.List<int> Threads = new();
@@ -252,6 +331,10 @@ public sealed class ColorRecoveryTests : IDisposable
         public string? Start() { Call("start"); return null; }
         public float[]? Get() => Effect;
         public bool Set(float[] effect) { Call("set"); if (SetSucceeds) Effect = effect; return SetSucceeds; }
+        public (float Level, int X, int Y) Zoom = (1, 0, 0); public bool ZoomSucceeds = true; public bool Smoothed;
+        public (float Level, int X, int Y)? GetZoom() => Zoom;
+        public bool SetZoom(float level, int x, int y) { Call("zoom"); if (ZoomSucceeds) Zoom = (level, x, y); return ZoomSucceeds; }
+        public void Smooth(bool on) => Smoothed = on;
         public void Stop() => Call("stop");
     }
     private sealed class FakeColors : IGpuColorManager

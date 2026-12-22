@@ -119,6 +119,34 @@ public sealed class HotkeySettings
     public InputBinding HoldVisibility { get; set; } = new() { Key = "", Mode = BindingMode.HoldToHide };
     /// <summary>Toggles AppSettings.FpsOverlay.Enabled (the same setting as the UI's "Show FPS overlay" switch). Toggle only.</summary>
     public InputBinding ToggleFpsOverlay { get; set; } = new() { Key = "F", Modifiers = KeyModifiers.Alt };
+    /// <summary>AppSettings.Zoom while held (HoldToHide = hold), or on/off per press (Toggle). Never the wheel. Empty Key = off (default).</summary>
+    public InputBinding Zoom { get; set; } = new() { Key = "", Mode = BindingMode.HoldToHide };
+    /// <summary>AppSettings.DarkBoost, same modes and rules as Zoom. Empty Key = off (default).</summary>
+    public InputBinding DarkBoost { get; set; } = new() { Key = "", Mode = BindingMode.HoldToHide };
+}
+
+public sealed class ZoomSettings
+{
+    /// <summary>Range 1.5..4.</summary>
+    public double Level { get; set; } = 2;
+    /// <summary>Smooth instead of blocky pixels, where Windows supports it.</summary>
+    public bool Smooth { get; set; }
+}
+
+public enum DarkBoostTint
+{
+    /// <summary>Keep the colors on screen.</summary>
+    Neutral,
+    Green,
+    Amber,
+    Cyan,
+}
+
+public sealed class DarkBoostSettings
+{
+    /// <summary>How much dark areas are lifted. Range 10..100.</summary>
+    public int Strength { get; set; } = 50;
+    public DarkBoostTint Tint { get; set; }
 }
 
 public sealed class FpsOverlaySettings
@@ -196,6 +224,10 @@ public sealed class AppSettings
     /// <summary>Display colors applied everywhere a game profile doesn't set its own (v1 parity). Values kept while disabled.</summary>
     public DisplayColorSettings? DisplayColors { get; set; }
     public bool DisplayColorsEnabled { get; set; }
+    /// <summary>Used only while HotkeySettings.Zoom is active; never applied on its own.</summary>
+    public ZoomSettings Zoom { get; set; } = new();
+    /// <summary>Used only while HotkeySettings.DarkBoost is active, on top of the display colors in effect.</summary>
+    public DarkBoostSettings DarkBoost { get; set; } = new();
     public bool SuggestKnownGames { get; set; } = true;
     /// <summary>Process names the user said "no" to.</summary>
     public List<string> DismissedSuggestions { get; set; } = [];
@@ -216,7 +248,7 @@ public sealed class StoreDocument
 
 public sealed class HotkeyError
 {
-    /// <summary>"ToggleVisibility", "NextCrosshair", "PreviousCrosshair", "OpenSettings", "HoldVisibility", "ToggleFpsOverlay", "GameProfile:{id}" or "GameHold:{id}".</summary>
+    /// <summary>"ToggleVisibility", "NextCrosshair", "PreviousCrosshair", "OpenSettings", "HoldVisibility", "ToggleFpsOverlay", "Zoom", "DarkBoost", "GameProfile:{id}" or "GameHold:{id}".</summary>
     public string Action { get; set; } = "";
     public InputBinding Binding { get; set; } = new();
     public string Message { get; set; } = "";
@@ -277,6 +309,8 @@ public sealed class RuntimeState
     public GameSuggestion? PendingSuggestion { get; set; }
     /// <summary>Last display-color failure for the current context: "apply_failed", "restore_failed" or "unsupported"; null when fine.</summary>
     public string? DisplayColorsError { get; set; }
+    /// <summary>True when Windows refused the last zoom (HDR, or another magnifier in use).</summary>
+    public bool ZoomFailed { get; set; }
     public GpuCapabilities Gpu { get; set; } = new();
     public List<MonitorInfo> Monitors { get; set; } = [];
 }

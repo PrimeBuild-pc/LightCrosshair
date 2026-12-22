@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>Nie udało się zastosować kolorów ekranu.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>System Windows odrzucił powiększenie. HDR lub inna lupa mogą być aktywne.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>To przypisanie jest używane przez więcej niż jedną czynność.</value>
   </data>

@@ -163,6 +163,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>السطوع</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>حيوية الألوان</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>الحيوية الرقمية من NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>نقاط انطلاق</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>زاهية</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>ناعمة</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>مشاهد مظلمة</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>إعادة ضبط</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>اضغط مطولًا للمقارنة بالأصل</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>حد FPS من NVIDIA</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>لا يوجد حد يديره LightCrosshair</value></data>
   <data name="Games_Save" xml:space="preserve"><value>حفظ ملف التعريف</value></data>
@@ -193,6 +199,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>تبديل</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>اضغط مطوّلًا للإخفاء</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>اضغط مطوّلًا للإظهار</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>تكبير</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>أثناء الضغط</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>اضغط للتشغيل / الإيقاف</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>اختر مفتاحًا أو زر فأرة (وليس العجلة).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>غير معيّن</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>يتعارض مع {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>هذا الاختصار محجوز من Windows أو تطبيق آخر.</value></data>
@@ -215,6 +226,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>الموضع</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>الإزاحة الأفقية</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>الإزاحة الرأسية</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>يكبّر الشاشة كلها حول مركز شاشة علامة التصويب، بما في ذلك العلامة. تحتفظ الفأرة بموضعها المعتاد، لذا تقع النقرات على سطح المكتب حيث توجد العناصر من دون تكبير. عيّن المفتاح في الاختصارات.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>المستوى</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>تنعيم الصورة</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>رفض Windows التكبير. قد يكون HDR أو مكبّر آخر نشطًا.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>يفتّح المناطق المظلمة انطلاقًا من ألوان العرض المستخدمة، ويعود إليها عند إيقافه. عيّن المفتاح في الاختصارات.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>القوة</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>الصبغة</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>ألوان طبيعية</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>أخضر</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>كهرماني</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>سماوي</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>قواعد بعض الألعاب تمنع هذا. تحقق أولًا من قواعد لعبتك.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>السلوك</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>الإظهار في الألعاب المهيأة فقط</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>الإخفاء أثناء تسجيل الشاشة</value></data>

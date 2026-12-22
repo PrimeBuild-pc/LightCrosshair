@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>Không áp dụng được màu màn hình.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows đã từ chối thu phóng. HDR hoặc một kính lúp khác có thể đang bật.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>Phím gán này đang được dùng cho nhiều thao tác.</value>
   </data>

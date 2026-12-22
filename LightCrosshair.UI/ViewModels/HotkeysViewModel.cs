@@ -13,6 +13,9 @@ public sealed partial class HotkeyRow : ObservableObject
     public required string LabelKey { get; init; }
     public bool AllowsHold { get; init; }
     public bool HoldOnly { get; init; }
+    /// <summary>Zoom and Dark Boost: held or pressed on/off, instead of hiding the crosshair.</summary>
+    public bool IsEffect { get; init; }
+    public bool IsAim => HoldOnly && !IsEffect;
     public bool AllowWheel => !HoldOnly;
     [ObservableProperty] private InputBinding _binding = new();
     [ObservableProperty] private string _display = "";
@@ -51,6 +54,8 @@ public sealed partial class HotkeysViewModel : ObservableObject
             new HotkeyRow { Action = "PreviousCrosshair", LabelKey = "Hotkeys_Previous" },
             new HotkeyRow { Action = "OpenSettings", LabelKey = "Hotkeys_OpenSettings" },
             new HotkeyRow { Action = "ToggleFpsOverlay", LabelKey = "Hotkeys_ToggleFps" },
+            new HotkeyRow { Action = "Zoom", LabelKey = "Hotkeys_Zoom", AllowsHold = true, HoldOnly = true, IsEffect = true },
+            new HotkeyRow { Action = "DarkBoost", LabelKey = "Hotkeys_DarkBoost", AllowsHold = true, HoldOnly = true, IsEffect = true },
         ];
         Loc.Instance.Changed += (_, _) =>
         {
@@ -71,6 +76,8 @@ public sealed partial class HotkeysViewModel : ObservableObject
         Set("OpenSettings", _hotkeys.OpenSettings);
         Set("HoldVisibility", _hotkeys.HoldVisibility);
         Set("ToggleFpsOverlay", _hotkeys.ToggleFpsOverlay);
+        Set("Zoom", _hotkeys.Zoom);
+        Set("DarkBoost", _hotkeys.DarkBoost);
         ApplyErrors(snapshot);
     }
 
@@ -81,7 +88,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
     {
         if (commit == null) return;
         var row = Rows.First(item => item.Action == commit.Action);
-        if (row.HoldOnly && HotkeyRules.IsWheel(commit.Binding.Key)) { row.Warning = Loc.Instance["Hotkeys_HoldButtonsOnly"]; return; }
+        if (row.HoldOnly && HotkeyRules.IsWheel(commit.Binding.Key)) { row.Warning = Loc.Instance[row.IsEffect ? "Hotkeys_NoWheel" : "Hotkeys_HoldButtonsOnly"]; return; }
         var binding = HotkeyRules.Copy(commit.Binding);
         if (!row.AllowsHold) binding.Mode = BindingMode.Toggle;
         if (HotkeyRules.IsWheel(binding.Key) && binding.Mode != BindingMode.Toggle)
@@ -184,6 +191,8 @@ public sealed partial class HotkeysViewModel : ObservableObject
             case "OpenSettings": _hotkeys.OpenSettings = copy; break;
             case "HoldVisibility": _hotkeys.HoldVisibility = copy; break;
             case "ToggleFpsOverlay": _hotkeys.ToggleFpsOverlay = copy; break;
+            case "Zoom": _hotkeys.Zoom = copy; break;
+            case "DarkBoost": _hotkeys.DarkBoost = copy; break;
             default: _hotkeys.ToggleVisibility = copy; break;
         }
     }
@@ -198,6 +207,8 @@ public sealed partial class HotkeysViewModel : ObservableObject
             case "OpenSettings": copy.OpenSettings = candidate; break;
             case "HoldVisibility": copy.HoldVisibility = candidate; break;
             case "ToggleFpsOverlay": copy.ToggleFpsOverlay = candidate; break;
+            case "Zoom": copy.Zoom = candidate; break;
+            case "DarkBoost": copy.DarkBoost = candidate; break;
             default: copy.ToggleVisibility = candidate; break;
         }
         return copy;
@@ -221,6 +232,8 @@ public sealed partial class HotkeysViewModel : ObservableObject
         "OpenSettings" => Loc.Instance["Hotkeys_OpenSettings"],
         "HoldVisibility" => Loc.Instance["Hotkeys_WhileHeld"],
         "ToggleFpsOverlay" => Loc.Instance["Hotkeys_ToggleFps"],
+        "Zoom" => Loc.Instance["Hotkeys_Zoom"],
+        "DarkBoost" => Loc.Instance["Hotkeys_DarkBoost"],
         _ when action.StartsWith("GameProfile:", StringComparison.Ordinal) => Loc.Instance["Games_VisibilityOverride"],
         _ => action,
     };

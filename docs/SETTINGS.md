@@ -91,10 +91,12 @@ Known-game suggestions offer **Create**, **Not now** and **Never for this game**
 | Alt+V | Previous favorite when at least two exist; otherwise previous saved crosshair |
 | Alt+L | Open or close settings |
 | Alt+F | Show or hide the FPS overlay (same setting as the sidebar switch; a game's FPS override still wins) |
+| Not set | [Zoom](#zoom) |
+| Not set | [Dark Boost](#dark-boost) |
 
 Every binding is one field. Click it and press a key, a key with Alt/Ctrl/Shift/Win, or a mouse button (Middle, Right, Mouse4, Mouse5, wheel); Esc cancels. Or open the field's ▾ menu (Alt+Down) and pick a mouse button; the current modifiers stay. **Clear** removes a binding.
 
-**Hide while aiming** is a separate action, off (unbound) initially, with Hold to hide / Press to hide / show / Hold to show modes. For example, select Right click and Hold to hide to hide while aiming; if your game uses toggle aim, choose Press to hide / show: one press hides the crosshair, the next brings it back. Aiming also works while other modifiers are held (sprinting with Shift, crouching with Ctrl); other toggles need their exact chord. **Show or hide crosshair** is always a toggle. Mouse buttons are read from raw input, the same stream games read, so a game's own raw-input mode does not hide them. The visibility toggle keeps Alt+X. A game can inherit, disable or replace the global hold binding. Other actions and all wheel bindings use Toggle. Releasing a hold, losing focus, switching windows or starting binding capture restores the underlying visibility state; the temporary hold is never saved. Core actions are paused during binding capture and resume when it ends. Input still reaches other applications; a bound mouse button keeps its normal game behavior.
+**Hide while aiming** is a separate action, off (unbound) initially, with Hold to hide / Press to hide / show / Hold to show modes. For example, select Right click and Hold to hide to hide while aiming; if your game uses toggle aim, choose Press to hide / show: one press hides the crosshair, the next brings it back. Aiming also works while other modifiers are held (sprinting with Shift, crouching with Ctrl); other toggles need their exact chord. **Show or hide crosshair** is always a toggle. Mouse buttons are read from raw input, the same stream games read, so a game's own raw-input mode does not hide them. The visibility toggle keeps Alt+X. A game can inherit, disable or replace the global hold binding. **Zoom** and **Dark Boost** can be on while held (default) or switched on and off with a press; they accept the same keys and mouse buttons, not the wheel, and also work while other modifiers are held. Losing focus or switching windows turns both off. Other actions and all wheel bindings use Toggle. Releasing a hold, losing focus, switching windows or starting binding capture restores the underlying visibility state; the temporary hold is never saved. Core actions are paused during binding capture and resume when it ends. Input still reaches other applications; a bound mouse button keeps its normal game behavior.
 
 Conflicts and Core registration failures appear under the affected action. Choose another binding if Windows or another application already owns it.
 
@@ -115,6 +117,28 @@ Enable **Adjust display colors** in Settings to apply gamma, contrast, brightnes
 - It is not applied while HDR is active, or when another app is already changing screen colors through the same Windows effect. The app then reports that color adjustments are not supported, and restores the original colors.
 - If NVIDIA Digital Vibrance is set to anything other than 50, the driver handles saturation and Vibrance is not added on top.
 - Old exclusive fullscreen games are not verified.
+
+**Starting points** fill the sliders with Vivid, Soft or Dark scenes values, and you can adjust them from there. They are not saved by name. **Reset** puts the sliders back to neutral. **Hold to compare with the original** shows the screen without any adjustment until you release it. In Games they replace all color values of the profile, including NVIDIA Digital Vibrance, which goes back to unset.
+
+### Zoom
+
+Set its key in Hotkeys. The level goes from 1.5x to 4x (default 2x); **Smooth image** softens the pixels and is off by default. Zoom uses the Windows Magnification API, without drivers, injection or screen capture.
+
+- It enlarges the whole desktop around the center of the monitor the crosshair is on. The crosshair is enlarged with everything else, and the point at the center of the monitor stays in place. If you moved the crosshair with an offset, the offset grows too. Other monitors show an enlarged part of the desktop as well.
+- Mouse input does not change, so aiming feels as it does without zoom, only larger. On the desktop, clicks land where things are without zoom, not where you see them.
+- Releasing the key, switching windows, changing game or closing LightCrosshair returns to 1x. If LightCrosshair crashes, Windows removes the zoom.
+- It is not applied while HDR is active, or while Windows Magnifier or another app is already magnifying the screen. The app then says so.
+- Old exclusive fullscreen games are not verified. Smoothing relies on a Windows function Microsoft does not document; where it is missing, zoom works without it.
+
+### Dark Boost
+
+Set its key in Hotkeys. **Strength** goes from 10 to 100 (default 50). It lowers the gamma value of the display colors in use, which brightens dark areas and keeps black and white. The lowest gamma value is 50, so with an already low gamma there is less left to lift.
+
+**Tint** can be neutral, green, amber or cyan. A color tint shows the picture in that single color and replaces Vibrance while it is on; it uses the Windows full-screen color effect, with the same HDR and other-app limits described above. If the tint cannot be applied, the brightening is not applied either.
+
+Turning it off, or anything that ends Zoom, returns to the colors that were in use. The original colors are recovered after a crash in the same way as other display colors.
+
+Some games' rules forbid zoom or brightening dark scenes. Check your game's rules before using either.
 
 ### Behavior
 

@@ -83,6 +83,12 @@ internal static partial class Validation
         settings.Hotkeys.OpenSettings = Binding(settings.Hotkeys.OpenSettings, false);
         settings.Hotkeys.HoldVisibility = HoldBinding(settings.Hotkeys.HoldVisibility);
         settings.Hotkeys.ToggleFpsOverlay = Binding(settings.Hotkeys.ToggleFpsOverlay ?? new(), false);
+        settings.Hotkeys.Zoom = EffectBinding(settings.Hotkeys.Zoom);
+        settings.Hotkeys.DarkBoost = EffectBinding(settings.Hotkeys.DarkBoost);
+        settings.Zoom ??= new(); settings.DarkBoost ??= new();
+        settings.Zoom.Level = Range(settings.Zoom.Level, 1.5, 4);
+        settings.DarkBoost.Strength = Math.Clamp(settings.DarkBoost.Strength, 10, 100);
+        if (!Enum.IsDefined(settings.DarkBoost.Tint)) throw Invalid("Invalid tint.");
         var fps = settings.FpsOverlay;
         fps.Scale = Range(fps.Scale, .5, 3); fps.BackgroundOpacity = Range(fps.BackgroundOpacity, 0, 1);
         fps.TextColor = Color(fps.TextColor); fps.BackgroundColor = Color(fps.BackgroundColor);
@@ -97,7 +103,14 @@ internal static partial class Validation
     {
         var result = Binding(binding);
         if (result.Key.Length == 0) result.Mode = Contracts.BindingMode.HoldToHide;
-        if (result.Key is "WheelUp" or "WheelDown") throw Invalid("Hide while aiming requires a key or button.");
+        if (result.Key is "WheelUp" or "WheelDown") throw Invalid("This action requires a key or button, not the wheel.");
+        return result;
+    }
+    // Zoom and Dark Boost only know hold and toggle, so both hold modes mean the same.
+    private static InputBinding EffectBinding(InputBinding? binding)
+    {
+        var result = HoldBinding(binding ?? new());
+        if (result.Mode == Contracts.BindingMode.HoldToShow) result.Mode = Contracts.BindingMode.HoldToHide;
         return result;
     }
     public static GameProfile Game(GameProfile? game, StoreDocument store)

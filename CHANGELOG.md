@@ -7,6 +7,9 @@
 - 14 more languages, 20 in total: Tiếng Việt, 繁體中文, Français, Deutsch, עברית, 한국어, Polski, Português (Brasil), Türkçe, العربية, Bahasa Indonesia, فارسی, Magyar and Українська. "Automatic" picks them from the Windows language.
 - Right-to-left layout for Arabic, Hebrew and Persian. The crosshair on screen is never mirrored.
 - The cleanup dialog and the tray menu are translated too.
+- **Zoom**: a key or mouse button, held or pressed on/off, enlarges the screen 1.5x to 4x around the center of the crosshair's monitor. Off and unbound by default. See [Zoom](docs/SETTINGS.md#zoom).
+- **Dark Boost**: a key or mouse button lifts dark areas, optionally with a green, amber or cyan picture. It works on top of the display colors in use and returns to them when off. Off and unbound by default. See [Dark Boost](docs/SETTINGS.md#dark-boost).
+- Display colors: three starting points (Vivid, Soft, Dark scenes), a reset, and a button to hold to compare with the original, in Settings and Games.
 
 ### Fixed
 

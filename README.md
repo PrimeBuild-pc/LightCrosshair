@@ -90,6 +90,7 @@ The overlay runs in a tiny resident process that is separate from the settings w
 ### Display colors
 
 - Global and per-game gamma, contrast, brightness and vibrance, previewed live while you drag and applied immediately when saved, even with the game running.
+- Optional Zoom and Dark Boost on a key or mouse button you choose, off by default. Some games' rules forbid them: check first.
 - Original values are restored on exit and recovered after a crash. AMD color support; NVIDIA Digital Vibrance and per-app driver FPS caps on supported hardware.
 
 ### FPS overlay

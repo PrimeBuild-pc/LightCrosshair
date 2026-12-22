@@ -163,6 +163,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Helligkeit</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Farbintensität</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA Digital Vibrance</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Ausgangspunkte</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Lebendig</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Weich</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Dunkle Szenen</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Zurücksetzen</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Zum Vergleich mit dem Original gedrückt halten</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA-FPS-Limit</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>Kein von LightCrosshair verwaltetes Limit</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Profil speichern</value></data>
@@ -193,6 +199,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Umschalten</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Halten zum Ausblenden</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Halten zum Einblenden</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Solange gedrückt</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Drücken zum Ein-/Ausschalten</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Wählen Sie eine Taste oder Maustaste (nicht das Mausrad).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Nicht festgelegt</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Konflikt mit {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Dieses Tastenkürzel ist von Windows oder einer anderen App reserviert.</value></data>
@@ -215,6 +226,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Position</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Horizontaler Versatz</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Vertikaler Versatz</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Vergrößert den ganzen Bildschirm um die Mitte des Monitors mit dem Fadenkreuz, einschließlich Fadenkreuz. Die Maus behält ihre normale Position, Klicks auf dem Desktop landen also dort, wo die Elemente ohne Zoom liegen. Legen Sie die Taste unter „Tastenkürzel“ fest.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Stufe</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Bild glätten</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows hat den Zoom abgelehnt. Möglicherweise ist HDR oder eine andere Bildschirmlupe aktiv.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Hellt dunkle Bereiche auf Basis der aktuellen Anzeigefarben auf und kehrt beim Ausschalten zu ihnen zurück. Legen Sie die Taste unter „Tastenkürzel“ fest.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Stärke</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Farbton</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Natürliche Farben</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Grün</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Bernstein</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Cyan</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Die Regeln mancher Spiele verbieten dies. Prüfen Sie zuerst die Regeln Ihres Spiels.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Verhalten</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Nur in konfigurierten Spielen anzeigen</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Bei Bildschirmaufnahme ausblenden</value></data>

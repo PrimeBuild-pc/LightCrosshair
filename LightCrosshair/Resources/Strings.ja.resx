@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>表示色を適用できませんでした。</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows がズームを拒否しました。HDR または別の拡大鏡が有効な可能性があります。</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>この割り当ては複数の操作で使用されています。</value>
   </data>

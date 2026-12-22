@@ -18,7 +18,7 @@ internal sealed partial class Form1
     {
         _pipe = new(Program.PipeName,
             request => OnUiAsync(() => HandleRequestAsync(request)),
-            () => OnUiAsync(() => { _renders.DropPending(); _colorPreview = null; RefreshContext(); EndPreview(); SetInputCapture(false); return Task.FromResult<object?>(null); }));
+            () => OnUiAsync(() => { _renders.DropPending(); _colorPreview = null; _compareOriginal = false; RefreshContext(); EndPreview(); SetInputCapture(false); return Task.FromResult<object?>(null); }));
         RuntimeUpdated += QueueRuntimeEvent;
     }
     private Task<object?> OnUiAsync(Func<Task<object?>> action)
@@ -161,10 +161,9 @@ internal sealed partial class Form1
                 }
                 return savedSettings;
             case IpcMethods.PreviewDisplayColors:
-                _colorPreview = Validation.Colors(Payload<DisplayColorsPreviewRequest>(request).Colors);
-                var effectiveColors = _colorPreview ?? _context?.DisplayColors;
-                _colorsKey = (_context?.Game?.Id ?? "") + ":" + JsonSerializer.Serialize(effectiveColors, ContractJson.Options);
-                await _colors.SetAsync(effectiveColors);
+                var colorsPreview = Payload<DisplayColorsPreviewRequest>(request);
+                _colorPreview = Validation.Colors(colorsPreview.Colors); _compareOriginal = colorsPreview.Original;
+                await ApplyColorsAsync(force: true);
                 return null;
             case IpcMethods.Preview:
                 var preview = Payload<PreviewRequest>(request).Design;

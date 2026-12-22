@@ -12,6 +12,18 @@ using LightCrosshair.UI.ViewModels;
 
 namespace LightCrosshair.UI.Controls;
 
+/// <summary>Runs PressedCommand with true on press and false on release, also when focus or capture is lost.</summary>
+public class HoldButton : Button
+{
+    public static readonly DependencyProperty PressedCommandProperty = DependencyProperty.Register(nameof(PressedCommand), typeof(ICommand), typeof(HoldButton));
+    public ICommand? PressedCommand { get => (ICommand?)GetValue(PressedCommandProperty); set => SetValue(PressedCommandProperty, value); }
+    protected override void OnIsPressedChanged(DependencyPropertyChangedEventArgs e)
+    {
+        base.OnIsPressedChanged(e);
+        PressedCommand?.Execute(IsPressed);
+    }
+}
+
 public class NumberSlider : StackPanel
 {
     public static readonly DependencyProperty ValueProperty = DependencyProperty.Register(

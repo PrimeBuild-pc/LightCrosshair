@@ -163,6 +163,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>روشنایی</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>سرزندگی رنگ</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>سرزندگی دیجیتال NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>نقطه‌های شروع</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>زنده</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>ملایم</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>صحنه‌های تاریک</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>بازنشانی</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>برای مقایسه با حالت اصلی نگه دارید</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>سقف FPS انویدیا (NVIDIA)</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>سقفی زیر مدیریت LightCrosshair نیست</value></data>
   <data name="Games_Save" xml:space="preserve"><value>ذخیرهٔ نمایه</value></data>
@@ -193,6 +199,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>تغییر وضعیت</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>نگه‌داشتن برای پنهان کردن</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>نگه‌داشتن برای نمایش</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>بزرگ‌نمایی</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>تا وقتی نگه داشته شود</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>برای روشن / خاموش کردن فشار دهید</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>یک کلید یا دکمهٔ ماوس انتخاب کنید (نه چرخ).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>تنظیم نشده</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>با {0} تداخل دارد.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>این میانبر را Windows یا برنامهٔ دیگری رزرو کرده است.</value></data>
@@ -215,6 +226,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>موقعیت</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>جابه‌جایی افقی</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>جابه‌جایی عمودی</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>کل صفحه را حول مرکز نمایشگر نشانگر، همراه با خود نشانگر، بزرگ می‌کند. ماوس در جای عادی خود می‌ماند، پس کلیک‌های دسکتاپ به جایی می‌خورند که موارد بدون بزرگ‌نمایی قرار دارند. کلید آن را در میانبرها تنظیم کنید.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>میزان</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>نرم کردن تصویر</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows بزرگ‌نمایی را نپذیرفت. شاید HDR یا ذره‌بین دیگری فعال باشد.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>بخش‌های تاریک را بر پایهٔ رنگ‌های فعلی نمایشگر روشن‌تر می‌کند و با خاموش شدن به همان رنگ‌ها برمی‌گردد. کلید آن را در میانبرها تنظیم کنید.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>شدت</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>ته‌رنگ</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>رنگ‌های طبیعی</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>سبز</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>کهربایی</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>فیروزه‌ای</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>قوانین برخی بازی‌ها این را ممنوع می‌کند. ابتدا قوانین بازی خود را بررسی کنید.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>رفتار</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>نمایش فقط در بازی‌های پیکربندی‌شده</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>پنهان کردن هنگام ضبط صفحه</value></data>

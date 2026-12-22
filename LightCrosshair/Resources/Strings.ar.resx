@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>تعذّر تطبيق ألوان الشاشة.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>رفض Windows التكبير. قد يكون HDR أو مكبّر آخر نشطًا.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>هذا التعيين مخصص لأكثر من إجراء.</value>
   </data>
