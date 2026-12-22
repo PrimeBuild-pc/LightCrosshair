@@ -62,6 +62,25 @@ public class StudioPartsTests
         Assert.Single(only.Rows);
     }
 
+    [Fact]
+    public void DeletingTheOnlyLayerLeavesAUsableEmptyDesign()
+    {
+        var studio = Studio(new CrosshairLayer { Kind = LayerKind.Arms, Length = 9 });
+        studio.DeleteLayerCommand.Execute(studio.Rows[0]);
+        Assert.Empty(studio.Rows);
+        Assert.Null(studio.Selected);
+        Assert.False(studio.HasLayer);
+
+        studio.UndoCommand.Execute(null);
+        Assert.Equal(9, Assert.Single(studio.Rows).Layer.Length);
+        Assert.Same(studio.Rows[0], studio.Selected);
+
+        studio.DeleteLayerCommand.Execute(null);
+        studio.CenterDot = true;
+        Assert.Equal(LayerKind.Dot, Assert.Single(studio.Rows).Layer.Kind);
+        Assert.Same(studio.Rows[0], studio.Selected);
+    }
+
     [Theory]
     [InlineData("#000000")] [InlineData("#FFFFFF")] [InlineData("#808080")] [InlineData("#FF0000")] [InlineData("#00FF00")]
     [InlineData("#0000FF")] [InlineData("#12AB9F")] [InlineData("#FE01FD")] [InlineData("#7F3A02")]

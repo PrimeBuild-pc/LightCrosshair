@@ -375,7 +375,7 @@ public sealed partial class StudioViewModel : ObservableObject
         if (Selected == null) return;
         var index = _design.Layers.IndexOf(Selected.Layer);
         Edit(() => _design.Layers.RemoveAt(index));
-        RebuildRows(Math.Clamp(index, 0, _design.Layers.Count - 1));
+        RebuildRows(Math.Min(index, _design.Layers.Count - 1));
     }
 
     [RelayCommand]

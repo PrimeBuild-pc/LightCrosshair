@@ -12,6 +12,10 @@
 - Right-to-left layout for Arabic, Hebrew and Persian. The crosshair on screen is never mirrored.
 - The cleanup dialog and the tray menu are translated too.
 
+### Fixed
+
+- Studio: deleting the only layer of a crosshair no longer causes an error.
+
 ## v2.0.2 — 2026-12-07
 
 ### Fixed
