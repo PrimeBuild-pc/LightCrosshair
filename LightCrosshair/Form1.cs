@@ -82,6 +82,7 @@ internal sealed partial class Form1 : LayeredWindow
     internal void RefreshOverlay()
     {
         if (!_ready || IsDisposed) return;
+        ApplyDisplayEffects();
         var settings = Document.Settings;
         var design = PreviewDesign ?? Document.Crosshairs.FirstOrDefault(d => d.Id == Runtime.ActiveCrosshairId) ?? Document.Crosshairs.First(d => d.Id == settings.DefaultCrosshairId);
         bool visible = PreviewDesign is not null || ((_holdOverride ?? _manualVisibility ?? settings.CrosshairVisible) &&

@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>Não foi possível aplicar as cores da tela.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>O Windows recusou o zoom. O HDR ou outra lupa pode estar ativo.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>Este atalho está atribuído a mais de uma ação.</value>
   </data>

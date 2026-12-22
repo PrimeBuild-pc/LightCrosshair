@@ -163,6 +163,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Fényerő</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Élénkség</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA digitális élénkség</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Kiindulópontok</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Élénk</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Lágy</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Sötét jelenetek</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Visszaállítás</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Tartsa lenyomva az eredetivel való összehasonlításhoz</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA FPS-korlát</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>A LightCrosshair nem kezel korlátot</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Profil mentése</value></data>
@@ -193,6 +199,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Váltás</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Nyomva tartás: elrejtés</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Nyomva tartás: megjelenítés</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Nagyítás</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Lenyomva tartás közben</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Megnyomás a be- / kikapcsoláshoz</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Válasszon billentyűt vagy egérgombot (ne a görgőt).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Nincs beállítva</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Ütközik ezzel: {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Ezt a gyorsbillentyűt a Windows vagy egy másik alkalmazás foglalja.</value></data>
@@ -215,6 +226,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Helyzet</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Vízszintes eltolás</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Függőleges eltolás</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>A teljes képernyőt nagyítja a célkeresztet mutató monitor közepe körül, a célkereszttel együtt. Az egér megtartja a szokásos helyzetét, ezért az asztali kattintások oda esnek, ahol az elemek nagyítás nélkül vannak. A billentyűt a Gyorsbillentyűk oldalon állíthatja be.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Mérték</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Kép simítása</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>A Windows elutasította a nagyítást. Lehet, hogy a HDR vagy egy másik nagyító aktív.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Kivilágosítja a sötét területeket az éppen használt képernyőszínekre építve, kikapcsoláskor pedig visszatér azokhoz. A billentyűt a Gyorsbillentyűk oldalon állíthatja be.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Erősség</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Árnyalat</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Természetes színek</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Zöld</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Borostyán</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Cián</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Egyes játékok szabályai ezt tiltják. Előbb ellenőrizze a játék szabályait.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Működés</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Megjelenítés csak a beállított játékokban</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Elrejtés képernyőfelvétel közben</value></data>

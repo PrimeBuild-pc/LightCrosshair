@@ -5,10 +5,10 @@ namespace LightCrosshair.UI.Services;
 // UI-thread coordinator: one in-flight request and one replaceable latest value.
 public sealed class DisplayColorsPreview(ICoreClient core)
 {
-    private DisplayColorSettings? _latest;
+    private DisplayColorSettings? _latest, _shown;
     private Task _pending = Task.CompletedTask;
     private long _lastSent;
-    private bool _active, _draining;
+    private bool _active, _draining, _original;
     public event Action? Failed;
     public void Begin() => _active = true;
     public void Update(DisplayColorSettings colors)
@@ -28,7 +28,8 @@ public sealed class DisplayColorsPreview(ICoreClient core)
                 if (delay > 0) await Task.Delay(delay).ConfigureAwait(true);
                 var colors = _latest; _latest = null;
                 _lastSent = Environment.TickCount64;
-                await core.PreviewDisplayColorsAsync(colors).ConfigureAwait(true);
+                _shown = colors;
+                await core.PreviewDisplayColorsAsync(colors, _original).ConfigureAwait(true);
             }
         }
         catch (Exception) { _latest = null; Failed?.Invoke(); }
@@ -44,7 +45,16 @@ public sealed class DisplayColorsPreview(ICoreClient core)
         if (delay > 0) await Task.Delay(delay).ConfigureAwait(true);
         if (_active) return;
         _lastSent = Environment.TickCount64;
-        try { await core.PreviewDisplayColorsAsync(null).ConfigureAwait(true); }
+        _shown = null;
+        try { await core.PreviewDisplayColorsAsync(null, _original).ConfigureAwait(true); }
+        catch (Exception) { Failed?.Invoke(); }
+    }
+    // Every other request carries _original too, so a slider losing focus does not end the comparison.
+    public async Task CompareAsync(bool original)
+    {
+        _original = original;
+        await _pending.ConfigureAwait(true);
+        try { await core.PreviewDisplayColorsAsync(_shown, _original).ConfigureAwait(true); }
         catch (Exception) { Failed?.Invoke(); }
     }
 }

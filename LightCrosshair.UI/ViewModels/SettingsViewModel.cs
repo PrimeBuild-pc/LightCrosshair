@@ -98,11 +98,13 @@ public sealed partial class SettingsViewModel : ObservableObject
     [ObservableProperty] private IReadOnlyList<MonitorInfo> _monitors = [];
 
     [ObservableProperty] private string _displayColorsMessage = "";
+    [ObservableProperty] private bool _zoomFailed;
     public bool NvidiaColorSupported { get; private set; }
     private GpuCapabilities _gpu = new();
     public string NvidiaColorReason => GpuCapabilityText.For(_gpu.NvidiaDigitalVibrance, _gpu.NvidiaDigitalVibranceReason, "Games_ReasonNvidiaColor");
     public void ApplyRuntime(RuntimeState runtime)
     {
+        ZoomFailed = runtime.ZoomFailed;
         DisplayColorsMessage = DisplayColorText.For(runtime.DisplayColorsError);
         NvidiaColorSupported = runtime.Gpu.NvidiaDigitalVibrance; OnPropertyChanged(nameof(NvidiaColorSupported));
         _gpu = runtime.Gpu; OnPropertyChanged(nameof(NvidiaColorReason));
@@ -116,6 +118,8 @@ public sealed partial class SettingsViewModel : ObservableObject
     public int NvidiaVibrance { get => _settings.DisplayColors?.NvidiaDigitalVibrance ?? 50; set { Colors().NvidiaDigitalVibrance = value; ColorTouched(); } }
     private void ColorTouched() { Touch(); NotifyColors(); if (UseColors) _colorPreview.Update(Colors()); }
     private void NotifyColors() { foreach (var name in new[] { nameof(NvidiaVibrance), nameof(UseColors), nameof(Gamma), nameof(Contrast), nameof(Brightness), nameof(Vibrance) }) OnPropertyChanged(name); }
+    [RelayCommand] private void ApplyLook(string look) { _settings.DisplayColors = ColorLooks.For(look); ColorTouched(); }
+    [RelayCommand] private void Compare(bool original) => _ = _colorPreview.CompareAsync(original);
     [RelayCommand] private void BeginColors() => _colorPreview.Begin();
     [RelayCommand] private async Task EndColorsAsync() { await FlushAsync(); await _colorPreview.EndAsync(); }
 
@@ -135,6 +139,10 @@ public sealed partial class SettingsViewModel : ObservableObject
     }
     public int OffsetX { get => _settings.OffsetX; set { if (_settings.OffsetX == value) return; _settings.OffsetX = value; OnPropertyChanged(); Touch(); } }
     public int OffsetY { get => _settings.OffsetY; set { if (_settings.OffsetY == value) return; _settings.OffsetY = value; OnPropertyChanged(); Touch(); } }
+    public double ZoomLevel { get => _settings.Zoom.Level; set { value = Math.Round(value, 1); if (_settings.Zoom.Level == value) return; _settings.Zoom.Level = value; OnPropertyChanged(); Touch(); } }
+    public bool ZoomSmooth { get => _settings.Zoom.Smooth; set { if (_settings.Zoom.Smooth == value) return; _settings.Zoom.Smooth = value; OnPropertyChanged(); Touch(); } }
+    public int BoostStrength { get => _settings.DarkBoost.Strength; set { if (_settings.DarkBoost.Strength == value) return; _settings.DarkBoost.Strength = value; OnPropertyChanged(); Touch(); } }
+    public DarkBoostTint BoostTint { get => _settings.DarkBoost.Tint; set { if (_settings.DarkBoost.Tint == value) return; _settings.DarkBoost.Tint = value; OnPropertyChanged(); Touch(); } }
     public bool ShowOnlyInConfiguredGames { get => _settings.ShowOnlyInConfiguredGames; set { if (_settings.ShowOnlyInConfiguredGames == value) return; _settings.ShowOnlyInConfiguredGames = value; OnPropertyChanged(); Touch(); } }
     public bool HideDuringScreenRecording { get => _settings.HideDuringScreenRecording; set { if (_settings.HideDuringScreenRecording == value) return; _settings.HideDuringScreenRecording = value; OnPropertyChanged(); Touch(); } }
     public bool StartWithWindows { get => _settings.StartWithWindows; set { if (_settings.StartWithWindows == value) return; _settings.StartWithWindows = value; OnPropertyChanged(); Touch(); } }
@@ -319,7 +327,7 @@ public sealed partial class SettingsViewModel : ObservableObject
             nameof(FpsMonitor), nameof(FpsOffsetX), nameof(FpsOffsetY), nameof(FpsScale), nameof(ShowFrametime),
             nameof(Show1PercentLow), nameof(ShowFrametimeGraph), nameof(TextColor), nameof(BackgroundColor), nameof(BackgroundOpacityPercent),
             nameof(CheckForUpdates), nameof(MonitorWidth), nameof(MonitorHeight), nameof(UseGraphColor), nameof(GraphColor),
-            nameof(CloseButtonExits), nameof(CloseKeepsRunning),
+            nameof(CloseButtonExits), nameof(CloseKeepsRunning), nameof(ZoomLevel), nameof(ZoomSmooth), nameof(BoostStrength), nameof(BoostTint),
         })
             OnPropertyChanged(name);
     }

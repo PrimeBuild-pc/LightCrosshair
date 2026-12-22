@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>No se han podido aplicar los colores de pantalla.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows rechazó el zoom. Puede que el HDR u otra lupa estén activos.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>Esta combinación está asignada a más de una acción.</value>
   </data>

@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>Не удалось применить цвета экрана.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows отклонила увеличение. Возможно, включён HDR или другая экранная лупа.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>Это сочетание назначено нескольким действиям.</value>
   </data>

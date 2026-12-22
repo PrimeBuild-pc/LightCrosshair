@@ -2,7 +2,9 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:loc="clr-namespace:LightCrosshair.UI.Localization"
-             xmlns:controls="clr-namespace:LightCrosshair.UI.Controls">
+             xmlns:controls="clr-namespace:LightCrosshair.UI.Controls"
+             xmlns:views="clr-namespace:LightCrosshair.UI.Views"
+             xmlns:contracts="clr-namespace:LightCrosshair.Contracts;assembly=LightCrosshair.Contracts">
   <ScrollViewer VerticalScrollBarVisibility="Auto">
     <StackPanel MaxWidth="640" HorizontalAlignment="Left">
       <TextBlock Style="{StaticResource WarningText}" Text="{Binding Error}" Visibility="{Binding Error, Converter={StaticResource NullVis}}"/>
@@ -20,6 +22,7 @@
       <TextBlock Style="{StaticResource WarningText}" Text="{Binding DisplayColorsMessage}" TextWrapping="Wrap" Visibility="{Binding DisplayColorsMessage, Converter={StaticResource NullVis}}"/>
       <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Settings_UseColors}" IsChecked="{Binding UseColors}" AutomationProperties.Name="{loc:Tr Settings_UseColors}"/>
       <StackPanel Visibility="{Binding UseColors, Converter={StaticResource Vis}}">
+        <views:ColorLooksPanel/>
         <controls:NumberSlider Caption="{loc:Tr Games_Gamma}" Value="{Binding Gamma}" Minimum="50" Maximum="150" DragStartedCommand="{Binding BeginColorsCommand}" DragCompletedCommand="{Binding EndColorsCommand}"/>
         <controls:NumberSlider Caption="{loc:Tr Games_Contrast}" Value="{Binding Contrast}" Minimum="50" Maximum="150" DragStartedCommand="{Binding BeginColorsCommand}" DragCompletedCommand="{Binding EndColorsCommand}"/>
         <controls:NumberSlider Caption="{loc:Tr Games_Brightness}" Value="{Binding Brightness}" Minimum="50" Maximum="150" DragStartedCommand="{Binding BeginColorsCommand}" DragCompletedCommand="{Binding EndColorsCommand}"/>
@@ -27,6 +30,25 @@
         <TextBlock Style="{StaticResource LabelText}" Text="{Binding NvidiaColorReason}" TextWrapping="Wrap" Visibility="{Binding NvidiaColorSupported, Converter={StaticResource VisInv}}"/>
         <controls:NumberSlider Caption="{loc:Tr Games_NvidiaVibrance}" Value="{Binding NvidiaVibrance}" Minimum="0" Maximum="100" IsEnabled="{Binding NvidiaColorSupported}" DragStartedCommand="{Binding BeginColorsCommand}" DragCompletedCommand="{Binding EndColorsCommand}"/>
       </StackPanel>
+
+      <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Hotkeys_Zoom}"/>
+      <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_ZoomHelp}" TextWrapping="Wrap" Margin="0,0,0,8"/>
+      <TextBlock Style="{StaticResource WarningText}" Text="{loc:Tr Settings_ZoomFailed}" TextWrapping="Wrap" Visibility="{Binding ZoomFailed, Converter={StaticResource Vis}}"/>
+      <controls:NumberSlider Caption="{loc:Tr Settings_ZoomLevel}" Value="{Binding ZoomLevel}" Minimum="1.5" Maximum="4" Integer="False" Unit="×"/>
+      <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Settings_ZoomSmooth}" IsChecked="{Binding ZoomSmooth}" Margin="0,4" AutomationProperties.Name="{loc:Tr Settings_ZoomSmooth}"/>
+      <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_EffectRules}" TextWrapping="Wrap" Margin="0,4,0,12"/>
+
+      <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Hotkeys_DarkBoost}"/>
+      <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_BoostHelp}" TextWrapping="Wrap" Margin="0,0,0,8"/>
+      <controls:NumberSlider Caption="{loc:Tr Settings_BoostStrength}" Value="{Binding BoostStrength}" Minimum="10" Maximum="100"/>
+      <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_BoostTint}"/>
+      <ComboBox SelectedValuePath="Tag" SelectedValue="{Binding BoostTint}" Margin="0,4,0,4" AutomationProperties.Name="{loc:Tr Settings_BoostTint}">
+        <ComboBoxItem Tag="{x:Static contracts:DarkBoostTint.Neutral}" Content="{loc:Tr Settings_TintNeutral}"/>
+        <ComboBoxItem Tag="{x:Static contracts:DarkBoostTint.Green}" Content="{loc:Tr Settings_TintGreen}"/>
+        <ComboBoxItem Tag="{x:Static contracts:DarkBoostTint.Amber}" Content="{loc:Tr Settings_TintAmber}"/>
+        <ComboBoxItem Tag="{x:Static contracts:DarkBoostTint.Cyan}" Content="{loc:Tr Settings_TintCyan}"/>
+      </ComboBox>
+      <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_EffectRules}" TextWrapping="Wrap" Margin="0,4,0,12"/>
 
       <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_Position}"/>
       <controls:OffsetDiagram OffsetX="{Binding OffsetX}" OffsetY="{Binding OffsetY}"/>

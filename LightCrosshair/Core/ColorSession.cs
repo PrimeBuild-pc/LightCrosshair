@@ -52,7 +52,9 @@ namespace Core
         private readonly Func<NvidiaHelperRequest, NvidiaHelperResponse> _helper = helper ?? (request => new NvidiaHelperProcessClient().Run(request));
         private readonly DesktopSaturation _saturation = new(magnification);
         private string Marker => Path.Combine(directory, "colors-applied.json");
-        public Task SetAsync(DisplayColorSettings? colors)
+        /// <summary>Zoom shares the saturation's Magnification session: Windows allows one per process.</summary>
+        internal Task<string?> ZoomAsync(DesktopZoom? zoom) => _saturation.ZoomAsync(zoom);
+        public Task SetAsync(DisplayColorSettings? colors, DarkBoostTint tint = DarkBoostTint.Neutral)
         {
             var copy = colors is null ? null : Validation.Copy(colors);
             lock (_gate)
@@ -61,14 +63,14 @@ namespace Core
                 return _tail = _tail.ContinueWith(_ =>
                 {
                     // A slow vendor call must not leave a backlog of obsolete game colors.
-                    if (revision == Volatile.Read(ref _revision)) Transition(copy, revision);
+                    if (revision == Volatile.Read(ref _revision)) Transition(copy, tint, revision);
                 }, CancellationToken.None, TaskContinuationOptions.None, TaskScheduler.Default);
             }
         }
         public Task RecoverAsync() => SetAsync(null);
         private void Notify(long revision, string? code)
         { if (revision == Revision) StatusChanged?.Invoke(revision, code); }
-        private void Transition(DisplayColorSettings? colors, long revision, bool rollback = false)
+        private void Transition(DisplayColorSettings? colors, DarkBoostTint tint, long revision, bool rollback = false)
         {
             bool restoring = colors is null;
             try
@@ -138,7 +140,7 @@ namespace Core
                         throw new BackendFailure("unsupported", $"{manager.BackendName}: Color apply failed: {applyError ?? "driver refused the request without details"}");
                     // Only one saturation at a time: the driver's own (AMD channel or NVIDIA Digital Vibrance) wins.
                     bool driverSaturates = manager.DriverSaturation || colors.NvidiaDigitalVibrance is not (null or DesktopSaturation.Neutral);
-                    saturationError = _saturation.Apply(driverSaturates ? DesktopSaturation.Neutral : colors.Vibrance);
+                    saturationError = _saturation.Apply(driverSaturates ? DesktopSaturation.Neutral : colors.Vibrance, tint);
                     if (saturationError is not null) throw new BackendFailure("unsupported", $"Saturation apply failed: {saturationError}");
                     if (colors.NvidiaDigitalVibrance.HasValue && !_helper(NvidiaHelperRequest.SetVibrance(colors.NvidiaDigitalVibrance.Value)).Success)
                         throw new BackendFailure("unsupported", "NVIDIA vibrance apply failed");
@@ -155,7 +157,7 @@ namespace Core
                 if (_lastFailure != signature) { Program.LogError(ex, "Display color transaction (" + code + ")", directory); _lastFailure = signature; }
                 Notify(revision, code);
                 // Partial apply must immediately try to restore. Leave the marker on failure.
-                if (colors is not null && !restoring && File.Exists(Marker)) Transition(null, revision, rollback: true);
+                if (colors is not null && !restoring && File.Exists(Marker)) Transition(null, DarkBoostTint.Neutral, revision, rollback: true);
                 if (!File.Exists(Marker)) { _manager?.Dispose(); _manager = null; }
             }
         }

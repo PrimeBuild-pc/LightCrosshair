@@ -41,6 +41,29 @@ public class HoldVisibilityTests
         Assert.True(store.Settings.CrosshairVisible);
         Assert.Equal("RightClick", InputBindings.Resolve(store.Settings, GameRules.Evaluate(store, "other.exe")).Single(b => b.HotkeyId == 9004).Input.Key);
     }
+    [Fact]
+    public void ZoomAndDarkBoostAreUnboundByDefaultAlsoInOlderFilesAndTheirValuesAreValidated()
+    {
+        var store = LegacyMigration.Defaults();
+        var json = System.Text.Json.Nodes.JsonNode.Parse(System.Text.Json.JsonSerializer.Serialize(store.Settings, ContractJson.Options))!;
+        Assert.True(json.AsObject().Remove("zoom") && json.AsObject().Remove("darkBoost"));
+        Assert.True(json["hotkeys"]!.AsObject().Remove("zoom") && json["hotkeys"]!.AsObject().Remove("darkBoost"));
+        var settings = Validation.Settings(System.Text.Json.JsonSerializer.Deserialize<AppSettings>(json.ToJsonString(), ContractJson.Options)!, store.Crosshairs);
+        Assert.Equal((2.0, false, 50, DarkBoostTint.Neutral), (settings.Zoom.Level, settings.Zoom.Smooth, settings.DarkBoost.Strength, settings.DarkBoost.Tint));
+        Assert.DoesNotContain(InputBindings.Resolve(settings, GameRules.Evaluate(store, "game.exe")), b => b.HotkeyId is 9006 or 9007);
+
+        settings.Zoom.Level = 9; settings.DarkBoost.Strength = 0;
+        settings.Hotkeys.Zoom = new() { Key = "Mouse5", Mode = Contracts.BindingMode.HoldToShow };
+        settings.Hotkeys.DarkBoost = new() { Key = "B", Modifiers = KeyModifiers.Alt, Mode = Contracts.BindingMode.Toggle };
+        settings = Validation.Settings(settings, store.Crosshairs);
+        Assert.Equal((4.0, 10), (settings.Zoom.Level, settings.DarkBoost.Strength));
+        Assert.Equal(Contracts.BindingMode.HoldToHide, settings.Hotkeys.Zoom.Mode); Assert.Equal(Contracts.BindingMode.Toggle, settings.Hotkeys.DarkBoost.Mode);
+        store.Settings = settings;
+        Assert.Equal(new[] { 9006, 9007 }, InputBindings.Resolve(settings, GameRules.Evaluate(store, "game.exe")).Select(b => b.HotkeyId).Where(id => id is 9006 or 9007));
+
+        settings.Hotkeys.Zoom = new() { Key = "WheelUp" }; Assert.Throws<CoreException>(() => Validation.Settings(settings, store.Crosshairs));
+        settings.Hotkeys.Zoom = new(); settings.DarkBoost.Tint = (DarkBoostTint)9; Assert.Throws<CoreException>(() => Validation.Settings(settings, store.Crosshairs));
+    }
     [Theory]
     [InlineData("WheelUp", Contracts.BindingMode.HoldToHide)]
     [InlineData("WheelDown", Contracts.BindingMode.Toggle)]

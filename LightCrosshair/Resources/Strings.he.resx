@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>לא ניתן היה להחיל את צבעי התצוגה.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows דחה את הזום. ייתכן ש-HDR או מגדיל אחר פעיל.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>שיוך זה מוקצה ליותר מפעולה אחת.</value>
   </data>

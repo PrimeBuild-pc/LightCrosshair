@@ -87,7 +87,7 @@ public static class IpcMethods
     /// <summary>InputCaptureRequest -> null. While Active, Core suspends every hotkey and hook action so the UI can capture a new binding. Reset on disconnect and after 60 s without a renewal.</summary>
     public const string SetInputCapture = "setInputCapture";
 
-    /// <summary>DisplayColorsPreviewRequest -> null. Applies colors live while the user drags sliders; Colors = null ends the preview and restores the context's colors. Ends on disconnect and when the UI parks.</summary>
+    /// <summary>DisplayColorsPreviewRequest -> null. Applies colors live while the user drags sliders; Original = true shows the untouched screen; Colors = null ends the preview and restores the context's colors. Ends on disconnect and when the UI parks.</summary>
     public const string PreviewDisplayColors = "previewDisplayColors";
 
     /// <summary>null -> null. Exits Core (and therefore the app).</summary>
@@ -157,6 +157,8 @@ public sealed class ExportRequest
 public sealed class DisplayColorsPreviewRequest
 {
     public DisplayColorSettings? Colors { get; set; }
+    /// <summary>Compare: show the screen without any LightCrosshair colors until the next request. Colors stays the preview to go back to.</summary>
+    public bool Original { get; set; }
 }
 
 public sealed class InputCaptureRequest
