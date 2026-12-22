@@ -177,8 +177,9 @@ public sealed class FakeCoreClient : ICoreClient
     }
 
     public List<DisplayColorSettings?> ColorPreviews { get; } = new();
-    public Task PreviewDisplayColorsAsync(DisplayColorSettings? colors, CancellationToken cancellationToken = default)
-    { ColorPreviews.Add(colors is null ? null : JsonClone.Clone(colors)); return Task.CompletedTask; }
+    public List<bool> OriginalPreviews { get; } = new();
+    public Task PreviewDisplayColorsAsync(DisplayColorSettings? colors, bool original = false, CancellationToken cancellationToken = default)
+    { OriginalPreviews.Add(original); ColorPreviews.Add(colors is null ? null : JsonClone.Clone(colors)); return Task.CompletedTask; }
     public Task PreviewAsync(CrosshairDesign? design, CancellationToken cancellationToken = default)
     {
         lock (_gate)
@@ -583,6 +584,7 @@ public sealed class FakeCoreClient : ICoreClient
             Preset("Thin ring", "thin-ring", ["circle", "minimal"], new CrosshairLayer { Name = "Ring", Kind = LayerKind.Ring, Length = 16, Thickness = 1, Color = "#FFFFFF" }),
             Preset("Dot in ring", "dot-ring", ["dot", "circle"], new CrosshairLayer { Name = "Ring", Kind = LayerKind.Ring, Length = 20, Thickness = 1, Color = "#FFFFFF" }, new CrosshairLayer { Name = "Dot", Kind = LayerKind.Dot, Length = 2, Color = "#FFFFFF" }),
             Preset("Corner box", "corner-box", ["box", "minimal"], new CrosshairLayer { Name = "Box", Kind = LayerKind.Box, Length = 16, Thickness = 2, Gap = 8, Color = "#FFFFFF" }),
+            Preset("Chevron", "chevron", ["chevron", "minimal"], new CrosshairLayer { Name = "Chevron", Kind = LayerKind.Chevron, Length = 8, Thickness = 2, Gap = 0, Color = "#FFFFFF" }),
         ];
     }
 }

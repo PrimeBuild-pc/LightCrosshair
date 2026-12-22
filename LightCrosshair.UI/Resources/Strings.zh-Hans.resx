@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>图层</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>添加图层</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>列表顶部的图层画在最上面。</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>中心点</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>圆环</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>显示图层</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>隐藏图层</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>复制图层</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>下</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>左</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>颜色</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>选择颜色</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>色相</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>饱和度</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>亮度</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>填充</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>不透明度</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>水平偏移</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>点</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>圆环</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>方框</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>尖角</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>图像</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>准星</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>图层</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X 形</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>圆</value></data>
   <data name="Tag_box" xml:space="preserve"><value>方框</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>尖角</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>特殊形状</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>简约</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>带轮廓</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>高可见</value></data>
@@ -163,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>亮度</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>自然饱和度</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA 数字振动</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>起始方案</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>鲜艳</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>柔和</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>暗场景</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>重置</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>按住以与原始效果对比</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA FPS 上限</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>不由 LightCrosshair 限制</value></data>
   <data name="Games_Save" xml:space="preserve"><value>保存配置</value></data>
@@ -193,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>切换</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>按住隐藏</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>按住显示</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>放大</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>按住时</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>按一下开启 / 关闭</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>请选择按键或鼠标按钮（不能是滚轮）。</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>未设置</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>与{0}冲突。</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>此快捷键已被 Windows 或其他应用占用。</value></data>
@@ -215,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>位置</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>水平偏移</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>垂直偏移</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>以准星所在显示器的中心为基准放大整个屏幕，包括准星。鼠标保持正常位置，因此在桌面上点击时，会点到未放大时的位置。请在“热键”中设置按键。</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>倍率</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>平滑图像</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows 拒绝了放大。HDR 或其他放大镜可能已开启。</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>在当前显示颜色的基础上提亮暗部，关闭后恢复到这些颜色。请在“热键”中设置按键。</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>强度</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>色调</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>自然色彩</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>绿色</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>琥珀色</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>青色</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>某些游戏的规则禁止使用此功能。请先查看游戏规则。</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>行为</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>仅在已配置的游戏中显示</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>录屏时隐藏</value></data>

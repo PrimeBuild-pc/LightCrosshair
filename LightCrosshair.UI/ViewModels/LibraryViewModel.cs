@@ -61,7 +61,7 @@ public sealed partial class LibraryViewModel : ObservableObject
     public ObservableCollection<LibraryCard> Mine { get; } = new();
     public ObservableCollection<LibraryCard> Presets { get; } = new();
     public IReadOnlyList<string> TagKeys { get; } =
-        ["Library_TagAll", "Tag_dot", "Tag_cross", "Tag_t", "Tag_x", "Tag_circle", "Tag_box", "Tag_minimal", "Tag_outlined", "Tag_highvisibility"];
+        ["Library_TagAll", "Tag_dot", "Tag_cross", "Tag_t", "Tag_x", "Tag_circle", "Tag_box", "Tag_chevron", "Tag_unusual", "Tag_minimal", "Tag_outlined", "Tag_highvisibility"];
 
     [ObservableProperty] private string _search = "";
     [ObservableProperty] private string _tagKey = "Library_TagAll";
@@ -420,6 +420,8 @@ public sealed partial class LibraryViewModel : ObservableObject
         if (design.Layers.Exists(layer => layer.Kind == LayerKind.Arms && Math.Abs(layer.Rotation % 180) is > 20 and < 70)) tags.Add("x");
         if (design.Layers.Exists(layer => layer.Kind == LayerKind.Arms && layer.Arms.HasFlag(ArmMask.Left) && layer.Arms.HasFlag(ArmMask.Right) && layer.Arms.HasFlag(ArmMask.Bottom) && !layer.Arms.HasFlag(ArmMask.Top))) tags.Add("t");
         if (design.Layers.Exists(layer => layer.Kind == LayerKind.Arms && layer.Arms == ArmMask.All)) tags.Add("cross");
+        if (design.Layers.Exists(layer => layer.Kind == LayerKind.Chevron)) tags.Add("chevron");
+        if (design.Layers.Exists(layer => layer.Kind == LayerKind.Arms && System.Numerics.BitOperations.PopCount((uint)layer.Arms) < 3)) tags.Add("unusual");
         if (design.Layers.Exists(layer => layer.Outline)) tags.Add("outlined");
         if (design.Layers.Count <= 2) tags.Add("minimal");
         return tags;

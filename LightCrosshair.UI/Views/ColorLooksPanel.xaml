@@ -1,0 +1,16 @@
+<UserControl x:Class="LightCrosshair.UI.Views.ColorLooksPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:LightCrosshair.UI.Localization"
+             xmlns:controls="clr-namespace:LightCrosshair.UI.Controls">
+  <StackPanel Margin="0,8,0,0">
+    <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Games_Looks}" Margin="0,0,0,4"/>
+    <WrapPanel>
+      <Button Style="{StaticResource GhostButton}" Content="{loc:Tr Games_LookVivid}" Command="{Binding ApplyLookCommand}" CommandParameter="Vivid" Margin="0,0,6,6" AutomationProperties.Name="{loc:Tr Games_LookVivid}"/>
+      <Button Style="{StaticResource GhostButton}" Content="{loc:Tr Games_LookSoft}" Command="{Binding ApplyLookCommand}" CommandParameter="Soft" Margin="0,0,6,6" AutomationProperties.Name="{loc:Tr Games_LookSoft}"/>
+      <Button Style="{StaticResource GhostButton}" Content="{loc:Tr Games_LookDark}" Command="{Binding ApplyLookCommand}" CommandParameter="Dark" Margin="0,0,6,6" AutomationProperties.Name="{loc:Tr Games_LookDark}"/>
+      <Button Style="{StaticResource GhostButton}" Content="{loc:Tr Games_LookReset}" Command="{Binding ApplyLookCommand}" CommandParameter="" Margin="0,0,6,6" AutomationProperties.Name="{loc:Tr Games_LookReset}"/>
+      <controls:HoldButton Style="{StaticResource GhostButton}" Content="{loc:Tr Games_Compare}" PressedCommand="{Binding CompareCommand}" Margin="0,0,6,6" AutomationProperties.Name="{loc:Tr Games_Compare}"/>
+    </WrapPanel>
+  </StackPanel>
+</UserControl>

@@ -441,6 +441,14 @@ public sealed partial class GamesViewModel : ObservableObject
     // The preview stays on after a slider is released (the released value must stay on screen) and
     // ends on Save, on another profile, on page change and when the window parks.
     [RelayCommand] private Task EndColorsAsync() => _colorPreview.EndAsync();
+    [RelayCommand] private void ApplyLook(string look) { _working.DisplayColors = ColorLooks.For(look); ColorTouched(); }
+    [RelayCommand]
+    private void Compare(bool original)
+    {
+        // Releasing shows this profile's colors, also before any slider was moved.
+        if (original) { _colorPreview.Begin(); _colorPreview.Update(Colors()); }
+        _ = _colorPreview.CompareAsync(original);
+    }
     private void ColorTouched() { Touch(); if (UseColors) { _colorPreview.Begin(); _colorPreview.Update(Colors()); } }
     private DisplayColorSettings Colors() => _working.DisplayColors ??= new DisplayColorSettings();
 

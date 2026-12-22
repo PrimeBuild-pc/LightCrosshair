@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>A kijelzőszínek alkalmazása nem sikerült.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>A Windows elutasította a nagyítást. Lehet, hogy a HDR vagy egy másik nagyító aktív.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>Ez a hozzárendelés több művelethez is tartozik.</value>
   </data>

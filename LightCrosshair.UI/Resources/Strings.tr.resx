@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Katmanlar</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Katman ekle</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Listenin en üstündeki en üstte çizilir.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Orta nokta</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Halka</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Katmanı göster</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Katmanı gizle</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Katmanı çoğalt</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Alt</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Sol</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Renk</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Renk seç</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Ton</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Doygunluk</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Parlaklık</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Dolgu</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opaklık</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>X kaydırması</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Nokta</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Halka</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Kutu</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Ok ucu</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Görüntü</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Nişangâh</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Katman</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Daire</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Kutu</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Ok ucu</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Sıra dışı</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Sade</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Dış çizgili</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Yüksek görünürlük</value></data>
@@ -163,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Parlaklık</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Canlılık</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA dijital canlılık</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Başlangıç noktaları</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Canlı</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Yumuşak</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Karanlık sahneler</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Sıfırla</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Orijinalle karşılaştırmak için basılı tutun</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA FPS sınırı</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>LightCrosshair'in yönettiği bir sınır yok</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Profili kaydet</value></data>
@@ -193,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Aç/kapat</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Gizlemek için basılı tut</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Göstermek için basılı tut</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Yakınlaştırma</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Basılı tutarken</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Açmak / kapatmak için basın</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Bir tuş veya fare düğmesi seçin (tekerlek değil).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Ayarlanmadı</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>{0} ile çakışıyor.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Bu kısayol Windows veya başka bir uygulama tarafından ayrılmış.</value></data>
@@ -215,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Konum</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Yatay kaydırma</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Dikey kaydırma</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Nişangâhın bulunduğu monitörün merkezi çevresinde, nişangâh dahil tüm ekranı büyütür. Fare normal konumunu korur; bu yüzden masaüstündeki tıklamalar öğelerin yakınlaştırma olmadan bulunduğu yere gider. Tuşunu Kısayollar bölümünde ayarlayın.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Düzey</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Görüntüyü yumuşat</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows yakınlaştırmayı reddetti. HDR veya başka bir büyüteç etkin olabilir.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Kullanılan ekran renklerinin üzerine karanlık alanları aydınlatır ve kapatılınca o renklere döner. Tuşunu Kısayollar bölümünde ayarlayın.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Güç</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Renk tonu</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Doğal renkler</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Yeşil</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Kehribar</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Camgöbeği</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Bazı oyunların kuralları bunu yasaklar. Önce oyununuzun kurallarını kontrol edin.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Davranış</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Yalnızca yapılandırılmış oyunlarda göster</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Ekran kaydı sırasında gizle</value></data>

@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Layers</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Add layer</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>The top of the list is drawn on top.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Center dot</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Ring</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Show layer</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Hide layer</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplicate layer</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Bottom</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Left</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Color</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Choose color</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Hue</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Saturation</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Brightness</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Fill</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opacity</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Offset X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Dot</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Ring</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Box</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Chevron</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Image</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Crosshair</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Layer</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Circle</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Box</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Chevron</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Unusual</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimal</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Outlined</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>High visibility</value></data>
@@ -163,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Brightness</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Vibrance</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>NVIDIA digital vibrance</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Starting points</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Vivid</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Soft</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Dark scenes</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Reset</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Hold to compare with the original</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>NVIDIA FPS cap</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>No cap managed by LightCrosshair</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Save profile</value></data>
@@ -193,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Toggle</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Hold to hide</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Hold to show</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>While held</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Press to turn on / off</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Choose a key or mouse button (not the wheel).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Not set</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Conflicts with {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>This shortcut is reserved by Windows or another app.</value></data>
@@ -215,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Position</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Horizontal offset</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Vertical offset</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Enlarges the whole screen around the center of the crosshair's monitor, crosshair included. The mouse keeps its normal position, so desktop clicks land where things are without zoom. Set its key in Hotkeys.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Level</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Smooth image</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows refused the zoom. HDR or another magnifier may be active.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Lifts dark areas on top of the display colors in use, and returns to them when off. Set its key in Hotkeys.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Strength</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Tint</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Natural colors</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Green</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Amber</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Cyan</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Some games' rules forbid this. Check your game's rules first.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Behavior</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Show only in configured games</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Hide while screen recording</value></data>

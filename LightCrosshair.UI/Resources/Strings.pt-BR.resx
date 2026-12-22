@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Camadas</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Adicionar camada</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>O topo da lista é desenhado por cima.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Ponto central</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Anel</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Mostrar camada</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Ocultar camada</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplicar camada</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Inferior</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Esquerdo</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Cor</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Escolher cor</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Matiz</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Saturação</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Brilho</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Preenchimento</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opacidade</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Deslocamento X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Ponto</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Anel</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Caixa</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Seta</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Imagem</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Mira</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Camada</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Círculo</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Caixa</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Seta</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Incomuns</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimalista</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Com contorno</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Alta visibilidade</value></data>
@@ -163,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Brilho</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Vibração</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Vibração digital NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Pontos de partida</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Vívido</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Suave</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Cenas escuras</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Redefinir</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Segure para comparar com o original</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>Limite de FPS NVIDIA</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>Nenhum limite gerenciado pelo LightCrosshair</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Salvar perfil</value></data>
@@ -193,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Alternar</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Segurar para ocultar</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Segurar para mostrar</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Enquanto pressionado</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Pressione para ligar / desligar</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Escolha uma tecla ou um botão do mouse (não a roda).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Não definido</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Conflita com {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Este atalho é reservado pelo Windows ou por outro aplicativo.</value></data>
@@ -215,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Posição</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Deslocamento horizontal</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Deslocamento vertical</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Amplia a tela inteira em torno do centro do monitor da mira, incluindo a mira. O mouse mantém a posição normal, então os cliques na área de trabalho caem onde as coisas estão sem zoom. Defina a tecla em Atalhos.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Nível</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Suavizar imagem</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>O Windows recusou o zoom. O HDR ou outra lupa pode estar ativo.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Clareia as áreas escuras a partir das cores de tela em uso e volta a elas ao ser desligado. Defina a tecla em Atalhos.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Intensidade</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Tonalidade</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Cores naturais</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Verde</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Âmbar</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Ciano</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>As regras de alguns jogos proíbem isso. Verifique antes as regras do seu jogo.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Comportamento</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Mostrar apenas nos jogos configurados</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Ocultar durante a gravação de tela</value></data>

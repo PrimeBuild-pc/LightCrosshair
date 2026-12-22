@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>無法套用顯示器色彩。</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows 拒絕了放大。HDR 或其他放大鏡可能已開啟。</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>此按鍵已指定給多個動作。</value>
   </data>

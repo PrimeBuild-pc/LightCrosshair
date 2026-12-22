@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>שכבות</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>הוספת שכבה</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>הפריט העליון ברשימה מצויר מעל כולם.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>נקודה במרכז</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>טבעת</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>הצגת שכבה</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>הסתרת שכבה</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>שכפול שכבה</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>תחתון</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>שמאל</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>צבע</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>בחירת צבע</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>גוון</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>רוויה</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>בהירות</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>מילוי</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>אטימות</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>היסט X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>נקודה</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>טבעת</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>ריבוע</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>חץ</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>תמונה</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>כוונת</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>שכבה</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>עיגול</value></data>
   <data name="Tag_box" xml:space="preserve"><value>ריבוע</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>חץ</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>יוצאי דופן</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>מינימלי</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>עם מתאר</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>נראות גבוהה</value></data>
@@ -163,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>בהירות</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>חיוּת צבע</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>חיוּת צבע דיגיטלית של NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>נקודות התחלה</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>עז</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>רך</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>סצנות חשוכות</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>איפוס</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>החזיקו להשוואה עם המקור</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>הגבלת FPS של NVIDIA</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>אין הגבלה המנוהלת על ידי LightCrosshair</value></data>
   <data name="Games_Save" xml:space="preserve"><value>שמירת פרופיל</value></data>
@@ -193,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>החלפה</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>החזקה להסתרה</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>החזקה להצגה</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>זום</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>בזמן החזקה</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>לחיצה להפעלה / כיבוי</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>בחרו מקש או לחצן עכבר (לא הגלגלת).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>לא הוגדר</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>מתנגש עם {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>קיצור זה שמור על ידי Windows או אפליקציה אחרת.</value></data>
@@ -215,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>מיקום</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>היסט אופקי</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>היסט אנכי</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>מגדיל את כל המסך סביב מרכז הצג של הכוונת, כולל הכוונת. העכבר נשאר במיקומו הרגיל, ולכן לחיצות בשולחן העבודה פוגעות במקום שבו הפריטים נמצאים ללא זום. הגדירו את המקש בקיצורי מקשים.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>רמה</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>החלקת התמונה</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows דחה את הזום. ייתכן ש-HDR או מגדיל אחר פעיל.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>מבהיר אזורים כהים על בסיס צבעי התצוגה הנוכחיים, וחוזר אליהם כשהוא כבוי. הגדירו את המקש בקיצורי מקשים.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>עוצמה</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>גוון</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>צבעים טבעיים</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>ירוק</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>ענבר</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>ציאן</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>הכללים של חלק מהמשחקים אוסרים זאת. בדקו קודם את כללי המשחק שלכם.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>התנהגות</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>הצגה רק במשחקים שהוגדרו</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>הסתרה בזמן הקלטת מסך</value></data>

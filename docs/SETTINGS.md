@@ -14,20 +14,22 @@ Choose a design name, edit its layers and use **Save** or **Save as new**. Undo/
 
 The layer list supports adding, selecting, hiding, duplicating, deleting and reordering up to eight layers. Drag a layer, use the move buttons, or press Ctrl+Up/Ctrl+Down while the list is focused. Draw order matters when layers overlap.
 
+**Center dot** and **Ring** above the list add or remove those parts in one click. They are ordinary layers: a new one takes the color of the selected layer and a size that fits the arms, and can then be edited like any other. Turning a switch off removes every visible layer of that kind at the center; Undo brings them back.
+
 ### Layer controls
 
 | Control | Effect |
 |---|---|
-| Kind | Arms, Dot, Ring, Box or PNG Image |
-| Length / diameter | Size in physical pixels, 1–256; arm length for Arms, diameter/side for other vector shapes |
-| Thickness | Stroke width for Arms, Ring and Box, 1–64 px |
-| Gap | Empty center for Arms; open sections of a Box create corner brackets, 0–128 px |
+| Kind | Arms, Dot, Ring, Box, Chevron (a "^" pointing up) or PNG Image |
+| Length / diameter | Size in physical pixels, 1–256; arm length for Arms, leg extent for Chevron, diameter/side for other vector shapes |
+| Thickness | Stroke width for Arms, Ring, Box and Chevron, 1–64 px |
+| Gap | Empty center for Arms; distance of the Chevron tip below the center; open sections of a Box create corner brackets, 0–128 px |
 | Arms | Enable Top, Right, Bottom and Left independently; rotation can produce an X |
-| Color | Vector fill/stroke color in hexadecimal RGB; images retain their PNG colors. The 12 swatches are high-contrast crosshair colors (neon green, neon yellow, cyan, fuchsia, red, electric blue, chartreuse, hot pink, neon orange, electric purple, white, black) |
+| Color | Vector fill/stroke color in hexadecimal RGB; images retain their PNG colors. Click the color square to pick hue, saturation and brightness visually; Esc closes the picker. The 12 swatches are high-contrast crosshair colors (neon green, neon yellow, cyan, fuchsia, red, electric blue, chartreuse, hot pink, neon orange, electric purple, white, black) |
 | Fill | Optional independent interior color for Ring and Box |
 | Opacity | Whole layer opacity, 0–100%, including its outline and fill |
 | Offset X / Y | Layer position relative to the crosshair center; editor range −128 to +128 px |
-| Rotation | Layer rotation; editor range −180° to +180° |
+| Rotation | Layer rotation; editor range −180° to +180°. 180° turns a Chevron upside down |
 | Outline | Enable an outline, choose its color and thickness, 1–8 px |
 | Image scale / Import image | Scale a PNG from 0.1× to 4×, or choose its source image |
 | Smooth edges | Rounds and antialiases arm ends and outline corners, and antialiases rings, dots and rotated shapes. Off: crisp, square integer-pixel geometry |
@@ -44,7 +46,7 @@ PNG import accepts a PNG file up to 2 MiB and 512 pixels on either side. It is c
 
 ## Library and sharing
 
-Card thumbnails show each crosshair at its real in-game size, pixel for pixel (very large designs are reduced to fit). **My crosshairs** contains saved designs; **Presets** is a gallery of 30 bundled designs. Search by name and use tag filters to narrow the lists. Click a preset to **Use** it: accept or change the suggested name and press Enter to save and activate your copy; Esc cancels. The bundled original stays unchanged. If a copy of that preset already exists, you can reuse it.
+Card thumbnails show each crosshair at its real in-game size, pixel for pixel (very large designs are reduced to fit). **My crosshairs** contains saved designs; **Presets** is a gallery of 44 bundled designs. Search by name and use tag filters to narrow the lists. Click a preset to **Use** it: accept or change the suggested name and press Enter to save and activate your copy; Esc cancels. The bundled original stays unchanged. If a copy of that preset already exists, you can reuse it.
 
 Click a saved crosshair to use it in the current context; cards show **In use · game name** and **Default** assignments. **Set as default for all apps** deliberately changes the default even while a game is active. The pencil, Edit in the menu, or a double-click opens that crosshair in Studio (asking first if Studio has unsaved changes). The saved-card menu offers Use, Set as default for all apps, Edit, Duplicate, Favorite, Export and Delete. A crosshair used as the default or assigned to a game cannot be deleted until its assignments are changed.
 
@@ -68,13 +70,13 @@ Select a profile to edit its name, colors and other options, then **Save profile
 | FPS overlay | Follow the global setting, force On or force Off |
 | Use display colors | Apply saved values while this game is active; switching off retains the values |
 | Gamma / Contrast / Brightness | Display adjustments, 50–150; 100 is neutral |
-| Vibrance | Display vibrance, 0–100; 50 is neutral |
+| Vibrance | Color saturation, 0–100; 0 is grayscale on the Windows path, 50 is neutral. See [Display colors](#display-colors) |
 | NVIDIA Digital Vibrance | Optional driver adjustment, 0–100, when supported |
 | NVIDIA FPS cap | Optional per-app driver cap; slider range 30–480 FPS |
 
 Display colors affect the display, not just the crosshair. Leaving a game restores default crosshair rules and global display colors when enabled, otherwise the original display colors; working in LightCrosshair settings preserves the current game context. Driver-specific controls depend on the available hardware and display mode. NVIDIA features are **not yet verified on NVIDIA hardware**.
 
-AMD uses driver brightness, contrast and vibrance plus a per-display GDI gamma ramp. Gamma 100 preserves the existing calibration. Unsupported driver requests are reported inline and logged with the vendor's reason. Success clears an apply error; a failed restoration keeps its recovery journal for retry. NVIDIA features remain hardware-dependent.
+AMD uses driver brightness and contrast, driver saturation when every display supports it, and a per-display GDI gamma ramp. Gamma 100 preserves the existing calibration. Unsupported driver requests are reported inline and logged with the vendor's reason. Success clears an apply error; a failed restoration keeps its recovery journal for retry. NVIDIA features remain hardware-dependent.
 
 Moving a color slider previews the value live, without flashing the old colors in between. Preview requests are limited to 20 per second and always send the final value. In Games the released value stays on screen until you **Save profile**, pick another profile, leave the page, close the window or disconnect; Save then applies the saved colors at once in the current context (the game, if it is the last foreground app), no game restart needed. Settings saves automatically on release. Colors are re-applied whenever the foreground app changes, so a game that resets the display on focus gets them back.
 
@@ -91,10 +93,12 @@ Known-game suggestions offer **Create**, **Not now** and **Never for this game**
 | Alt+V | Previous favorite when at least two exist; otherwise previous saved crosshair |
 | Alt+L | Open or close settings |
 | Alt+F | Show or hide the FPS overlay (same setting as the sidebar switch; a game's FPS override still wins) |
+| Not set | [Zoom](#zoom) |
+| Not set | [Dark Boost](#dark-boost) |
 
 Every binding is one field. Click it and press a key, a key with Alt/Ctrl/Shift/Win, or a mouse button (Middle, Right, Mouse4, Mouse5, wheel); Esc cancels. Or open the field's ▾ menu (Alt+Down) and pick a mouse button; the current modifiers stay. **Clear** removes a binding.
 
-**Hide while aiming** is a separate action, off (unbound) initially, with Hold to hide / Press to hide / show / Hold to show modes. For example, select Right click and Hold to hide to hide while aiming; if your game uses toggle aim, choose Press to hide / show: one press hides the crosshair, the next brings it back. Aiming also works while other modifiers are held (sprinting with Shift, crouching with Ctrl); other toggles need their exact chord. **Show or hide crosshair** is always a toggle. Mouse buttons are read from raw input, the same stream games read, so a game's own raw-input mode does not hide them. The visibility toggle keeps Alt+X. A game can inherit, disable or replace the global hold binding. Other actions and all wheel bindings use Toggle. Releasing a hold, losing focus, switching windows or starting binding capture restores the underlying visibility state; the temporary hold is never saved. Core actions are paused during binding capture and resume when it ends. Input still reaches other applications; a bound mouse button keeps its normal game behavior.
+**Hide while aiming** is a separate action, off (unbound) initially, with Hold to hide / Press to hide / show / Hold to show modes. For example, select Right click and Hold to hide to hide while aiming; if your game uses toggle aim, choose Press to hide / show: one press hides the crosshair, the next brings it back. Aiming also works while other modifiers are held (sprinting with Shift, crouching with Ctrl); other toggles need their exact chord. **Show or hide crosshair** is always a toggle. Mouse buttons are read from raw input, the same stream games read, so a game's own raw-input mode does not hide them. The visibility toggle keeps Alt+X. A game can inherit, disable or replace the global hold binding. **Zoom** and **Dark Boost** can be on while held (default) or switched on and off with a press; they accept the same keys and mouse buttons, not the wheel, and also work while other modifiers are held. Losing focus or switching windows turns both off. Other actions and all wheel bindings use Toggle. Releasing a hold, losing focus, switching windows or starting binding capture restores the underlying visibility state; the temporary hold is never saved. Core actions are paused during binding capture and resume when it ends. Input still reaches other applications; a bound mouse button keeps its normal game behavior.
 
 Conflicts and Core registration failures appear under the affected action. Choose another binding if Windows or another application already owns it.
 
@@ -107,6 +111,36 @@ Choose the overlay monitor by model name, for example **DELL S2721DGF · Display
 ### Display colors
 
 Enable **Adjust display colors** in Settings to apply gamma, contrast, brightness and vibrance on the desktop and in apps. Controls and ranges match Games. Optional NVIDIA Digital Vibrance is enabled only when the GPU reports support. An active game's enabled, configured colors override globals. With neither enabled, original display values are restored. Global settings save automatically; the released value is saved and stays applied unless an enabled game profile has priority. These changes affect the whole display, including other apps.
+
+**Vibrance** changes color saturation; grays stay gray. AMD drivers that offer saturation on every connected display do it themselves. Otherwise LightCrosshair uses the Windows full-screen color effect, which works on any GPU:
+
+- It covers all displays. Windows removes it when LightCrosshair closes or crashes.
+- While it is on, Windows composes the screen, so a borderless game can lose its direct path to the display. One test at 360 Hz with V-Sync measured about 5 ms more latency without a crosshair on screen, and no difference with the crosshair visible, because Windows was already composing. At 50 the effect is not used at all.
+- It is not applied while HDR is active, or when another app is already changing screen colors through the same Windows effect. The app then reports that color adjustments are not supported, and restores the original colors.
+- If NVIDIA Digital Vibrance is set to anything other than 50, the driver handles saturation and Vibrance is not added on top.
+- Old exclusive fullscreen games are not verified.
+
+**Starting points** fill the sliders with Vivid, Soft or Dark scenes values, and you can adjust them from there. They are not saved by name. **Reset** puts the sliders back to neutral. **Hold to compare with the original** shows the screen without any adjustment until you release it. In Games they replace all color values of the profile, including NVIDIA Digital Vibrance, which goes back to unset.
+
+### Zoom
+
+Set its key in Hotkeys. The level goes from 1.5x to 4x (default 2x); **Smooth image** softens the pixels and is off by default. Zoom uses the Windows Magnification API, without drivers, injection or screen capture.
+
+- It enlarges the whole desktop around the center of the monitor the crosshair is on. The crosshair is enlarged with everything else, and the point at the center of the monitor stays in place. If you moved the crosshair with an offset, the offset grows too. Other monitors show an enlarged part of the desktop as well.
+- Mouse input does not change, so aiming feels as it does without zoom, only larger. On the desktop, clicks land where things are without zoom, not where you see them.
+- Releasing the key, switching windows, changing game or closing LightCrosshair returns to 1x. If LightCrosshair crashes, Windows removes the zoom.
+- It is not applied while HDR is active, or while Windows Magnifier or another app is already magnifying the screen. The app then says so.
+- Old exclusive fullscreen games are not verified. Smoothing relies on a Windows function Microsoft does not document; where it is missing, zoom works without it.
+
+### Dark Boost
+
+Set its key in Hotkeys. **Strength** goes from 10 to 100 (default 50). It lowers the gamma value of the display colors in use, which brightens dark areas and keeps black and white. The lowest gamma value is 50, so with an already low gamma there is less left to lift.
+
+**Tint** can be neutral, green, amber or cyan. A color tint shows the picture in that single color and replaces Vibrance while it is on; it uses the Windows full-screen color effect, with the same HDR and other-app limits described above. If the tint cannot be applied, the brightening is not applied either.
+
+Turning it off, or anything that ends Zoom, returns to the colors that were in use. The original colors are recovered after a crash in the same way as other display colors.
+
+Some games' rules forbid zoom or brightening dark scenes. Check your game's rules before using either.
 
 ### Behavior
 

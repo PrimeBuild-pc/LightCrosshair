@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Lapisan</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Tambah lapisan</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Urutan teratas pada daftar digambar paling atas.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Titik tengah</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Cincin</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Tampilkan lapisan</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Sembunyikan lapisan</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Duplikat lapisan</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Bawah</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Kiri</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Warna</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Pilih warna</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Rona</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Saturasi</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Kecerahan</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Isian</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opasitas</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Offset X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Titik</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Cincin</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Kotak</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Chevron</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Gambar</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Crosshair</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Lapisan</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Lingkaran</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Kotak</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Chevron</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Tidak biasa</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimalis</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Bergaris tepi</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Visibilitas tinggi</value></data>
@@ -163,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Kecerahan</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Kejenuhan warna</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Digital vibrance NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Titik awal</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Cerah</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Lembut</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Adegan gelap</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Atur ulang</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Tahan untuk membandingkan dengan aslinya</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>Batas FPS NVIDIA</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>Tidak ada batas yang dikelola LightCrosshair</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Simpan profil</value></data>
@@ -193,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Alih</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Tahan: sembunyikan</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Tahan: tampilkan</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Selama ditahan</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Tekan untuk menyalakan / mematikan</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Pilih tombol keyboard atau tombol mouse (bukan roda).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Belum diatur</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Bentrok dengan {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Pintasan ini dicadangkan oleh Windows atau aplikasi lain.</value></data>
@@ -215,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Posisi</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Offset horizontal</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Offset vertikal</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Memperbesar seluruh layar di sekitar pusat monitor crosshair, termasuk crosshair. Mouse tetap di posisi normalnya, jadi klik di desktop mengenai tempat benda berada tanpa zoom. Atur tombolnya di Pintasan.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Tingkat</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Haluskan gambar</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows menolak zoom. HDR atau kaca pembesar lain mungkin aktif.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Mencerahkan area gelap di atas warna layar yang sedang dipakai, lalu kembali ke warna itu saat dimatikan. Atur tombolnya di Pintasan.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Kekuatan</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Rona</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Warna alami</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Hijau</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Kuning sawo</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Sian</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Aturan beberapa game melarang ini. Periksa dulu aturan game Anda.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Perilaku</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Tampilkan hanya di game yang dikonfigurasi</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Sembunyikan saat merekam layar</value></data>

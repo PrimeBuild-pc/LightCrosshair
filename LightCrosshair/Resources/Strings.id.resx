@@ -39,6 +39,9 @@
   <data name="ColorsApplyFailed" xml:space="preserve">
     <value>Warna layar tidak dapat diterapkan.</value>
   </data>
+  <data name="ZoomFailed" xml:space="preserve">
+    <value>Windows menolak zoom. HDR atau kaca pembesar lain mungkin aktif.</value>
+  </data>
   <data name="HotkeyConflict" xml:space="preserve">
     <value>Tombol ini ditetapkan ke lebih dari satu tindakan.</value>
   </data>

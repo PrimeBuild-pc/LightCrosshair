@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Calques</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Ajouter un calque</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Le haut de la liste est dessiné au premier plan.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Point central</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Anneau</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Afficher le calque</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Masquer le calque</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Dupliquer le calque</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Bas</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Gauche</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Couleur</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Choisir une couleur</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Teinte</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Saturation</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Luminosité</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Remplissage</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Opacité</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Décalage X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Point</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Anneau</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Carré</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Chevron</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Image</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Viseur</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Calque</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Cercle</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Carré</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Chevron</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Originaux</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimaliste</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Avec contour</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Haute visibilité</value></data>
@@ -163,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Luminosité</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Vibrance</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Vibrance numérique NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Points de départ</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Vif</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>Doux</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Scènes sombres</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Réinitialiser</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Maintenir pour comparer avec l'original</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>Limite de FPS NVIDIA</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>Aucune limite gérée par LightCrosshair</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Enregistrer le profil</value></data>
@@ -193,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Bascule</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Maintenir pour masquer</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Maintenir pour afficher</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Tant que la touche est maintenue</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Appuyer pour activer / désactiver</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Choisissez une touche ou un bouton de souris (pas la molette).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Non défini</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>En conflit avec {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Ce raccourci est réservé par Windows ou une autre application.</value></data>
@@ -215,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Position</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Décalage horizontal</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Décalage vertical</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Agrandit tout l'écran autour du centre du moniteur du viseur, viseur compris. La souris garde sa position normale : sur le bureau, les clics tombent là où se trouvent les éléments sans zoom. Définissez sa touche dans Raccourcis.</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Niveau</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Lisser l'image</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows a refusé le zoom. Le HDR ou une autre loupe est peut-être actif.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Éclaircit les zones sombres à partir des couleurs d'affichage en cours, puis y revient une fois désactivé. Définissez sa touche dans Raccourcis.</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Intensité</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Teinte</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Couleurs naturelles</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Vert</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Ambre</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Cyan</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Les règles de certains jeux l'interdisent. Vérifiez d'abord celles de votre jeu.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Comportement</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Afficher uniquement dans les jeux configurés</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Masquer pendant l'enregistrement de l'écran</value></data>

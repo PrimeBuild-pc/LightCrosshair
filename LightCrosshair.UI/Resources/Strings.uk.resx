@@ -77,6 +77,8 @@
   <data name="Studio_Layers" xml:space="preserve"><value>Шари</value></data>
   <data name="Studio_AddLayer" xml:space="preserve"><value>Додати шар</value></data>
   <data name="Studio_LayerOrder" xml:space="preserve"><value>Верхній елемент списку малюється поверх інших.</value></data>
+  <data name="Studio_CenterDot" xml:space="preserve"><value>Крапка в центрі</value></data>
+  <data name="Studio_CenterRing" xml:space="preserve"><value>Кільце</value></data>
   <data name="Studio_ShowLayer" xml:space="preserve"><value>Показати шар</value></data>
   <data name="Studio_HideLayer" xml:space="preserve"><value>Приховати шар</value></data>
   <data name="Studio_DuplicateLayer" xml:space="preserve"><value>Дублювати шар</value></data>
@@ -99,6 +101,10 @@
   <data name="Studio_ArmBottom" xml:space="preserve"><value>Нижній</value></data>
   <data name="Studio_ArmLeft" xml:space="preserve"><value>Лівий</value></data>
   <data name="Studio_Color" xml:space="preserve"><value>Колір</value></data>
+  <data name="Studio_PickColor" xml:space="preserve"><value>Вибрати колір</value></data>
+  <data name="Studio_Hue" xml:space="preserve"><value>Відтінок</value></data>
+  <data name="Studio_Saturation" xml:space="preserve"><value>Насиченість</value></data>
+  <data name="Studio_Brightness" xml:space="preserve"><value>Яскравість</value></data>
   <data name="Studio_Fill" xml:space="preserve"><value>Заливка</value></data>
   <data name="Studio_Opacity" xml:space="preserve"><value>Непрозорість</value></data>
   <data name="Studio_OffsetX" xml:space="preserve"><value>Зсув X</value></data>
@@ -118,6 +124,7 @@
   <data name="Kind_Dot" xml:space="preserve"><value>Крапка</value></data>
   <data name="Kind_Ring" xml:space="preserve"><value>Кільце</value></data>
   <data name="Kind_Box" xml:space="preserve"><value>Рамка</value></data>
+  <data name="Kind_Chevron" xml:space="preserve"><value>Шеврон</value></data>
   <data name="Kind_Image" xml:space="preserve"><value>Зображення</value></data>
   <data name="Name_NewCrosshair" xml:space="preserve"><value>Приціл</value></data>
   <data name="Name_Layer" xml:space="preserve"><value>Шар</value></data>
@@ -142,6 +149,8 @@
   <data name="Tag_x" xml:space="preserve"><value>X</value></data>
   <data name="Tag_circle" xml:space="preserve"><value>Коло</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Рамка</value></data>
+  <data name="Tag_chevron" xml:space="preserve"><value>Шеврон</value></data>
+  <data name="Tag_unusual" xml:space="preserve"><value>Незвичні</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Мінімальний</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>З обведенням</value></data>
   <data name="Tag_highvisibility" xml:space="preserve"><value>Добре видимий</value></data>
@@ -163,6 +172,12 @@
   <data name="Games_Brightness" xml:space="preserve"><value>Яскравість</value></data>
   <data name="Games_Vibrance" xml:space="preserve"><value>Насиченість</value></data>
   <data name="Games_NvidiaVibrance" xml:space="preserve"><value>Цифрова насиченість NVIDIA</value></data>
+  <data name="Games_Looks" xml:space="preserve"><value>Відправні точки</value></data>
+  <data name="Games_LookVivid" xml:space="preserve"><value>Яскраві</value></data>
+  <data name="Games_LookSoft" xml:space="preserve"><value>М'які</value></data>
+  <data name="Games_LookDark" xml:space="preserve"><value>Темні сцени</value></data>
+  <data name="Games_LookReset" xml:space="preserve"><value>Скинути</value></data>
+  <data name="Games_Compare" xml:space="preserve"><value>Утримуйте, щоб порівняти з оригіналом</value></data>
   <data name="Games_FpsCap" xml:space="preserve"><value>Обмеження FPS NVIDIA</value></data>
   <data name="Games_NoCap" xml:space="preserve"><value>LightCrosshair не керує жодним обмеженням</value></data>
   <data name="Games_Save" xml:space="preserve"><value>Зберегти профіль</value></data>
@@ -193,6 +208,11 @@
   <data name="Hotkeys_Toggle" xml:space="preserve"><value>Перемикання</value></data>
   <data name="Hotkeys_HoldHide" xml:space="preserve"><value>Утримувати, щоб сховати</value></data>
   <data name="Hotkeys_HoldShow" xml:space="preserve"><value>Утримувати, щоб показати</value></data>
+  <data name="Hotkeys_Zoom" xml:space="preserve"><value>Збільшення</value></data>
+  <data name="Hotkeys_DarkBoost" xml:space="preserve"><value>Dark Boost</value></data>
+  <data name="Hotkeys_HoldUse" xml:space="preserve"><value>Поки утримується</value></data>
+  <data name="Hotkeys_PressUse" xml:space="preserve"><value>Натиснути, щоб увімкнути / вимкнути</value></data>
+  <data name="Hotkeys_NoWheel" xml:space="preserve"><value>Виберіть клавішу або кнопку миші (не коліщатко).</value></data>
   <data name="Hotkeys_Unbound" xml:space="preserve"><value>Не задано</value></data>
   <data name="Hotkeys_Conflict" xml:space="preserve"><value>Конфлікт із {0}.</value></data>
   <data name="Hotkeys_Reserved" xml:space="preserve"><value>Це сполучення зарезервовано Windows або іншою програмою.</value></data>
@@ -215,6 +235,18 @@
   <data name="Settings_Position" xml:space="preserve"><value>Положення</value></data>
   <data name="Settings_OffsetX" xml:space="preserve"><value>Горизонтальний зсув</value></data>
   <data name="Settings_OffsetY" xml:space="preserve"><value>Вертикальний зсув</value></data>
+  <data name="Settings_ZoomHelp" xml:space="preserve"><value>Збільшує весь екран навколо центру монітора з прицілом, включно із самим прицілом. Миша зберігає звичайне положення, тому клацання на робочому столі потрапляють туди, де елементи розташовані без збільшення. Призначте клавішу в розділі «Клавіші».</value></data>
+  <data name="Settings_ZoomLevel" xml:space="preserve"><value>Кратність</value></data>
+  <data name="Settings_ZoomSmooth" xml:space="preserve"><value>Згладжувати зображення</value></data>
+  <data name="Settings_ZoomFailed" xml:space="preserve"><value>Windows відхилила збільшення. Можливо, увімкнено HDR або іншу екранну лупу.</value></data>
+  <data name="Settings_BoostHelp" xml:space="preserve"><value>Освітлює темні ділянки поверх поточних кольорів екрана й повертається до них після вимкнення. Призначте клавішу в розділі «Клавіші».</value></data>
+  <data name="Settings_BoostStrength" xml:space="preserve"><value>Сила</value></data>
+  <data name="Settings_BoostTint" xml:space="preserve"><value>Відтінок</value></data>
+  <data name="Settings_TintNeutral" xml:space="preserve"><value>Природні кольори</value></data>
+  <data name="Settings_TintGreen" xml:space="preserve"><value>Зелений</value></data>
+  <data name="Settings_TintAmber" xml:space="preserve"><value>Бурштиновий</value></data>
+  <data name="Settings_TintCyan" xml:space="preserve"><value>Блакитний</value></data>
+  <data name="Settings_EffectRules" xml:space="preserve"><value>Правила деяких ігор це забороняють. Спершу перевірте правила своєї гри.</value></data>
   <data name="Settings_Behavior" xml:space="preserve"><value>Поведінка</value></data>
   <data name="Settings_OnlyGames" xml:space="preserve"><value>Показувати лише в налаштованих іграх</value></data>
   <data name="Settings_HideRecording" xml:space="preserve"><value>Ховати під час запису екрана</value></data>

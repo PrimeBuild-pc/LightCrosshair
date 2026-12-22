@@ -123,6 +123,13 @@ internal static class FakeRenderer
                 var side = Math.Clamp(16 * layer.ImageScale, 2, 128) + grow;
                 return Math.Abs(x) <= side / 2 && Math.Abs(y) <= side / 2;
             }
+            case LayerKind.Chevron:
+            {
+                var side = Math.Abs(x);
+                var drop = y - gap;
+                var margin = grow * Math.Sqrt(2);
+                return drop - side >= -margin && drop - side <= thickness * Math.Sqrt(2) + margin && drop + side <= 2 * length + margin;
+            }
             default:
                 return HitArms(layer.Arms, x, y, length, thickness, gap, grow);
         }

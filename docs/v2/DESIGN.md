@@ -63,6 +63,7 @@ Typography: `Segoe UI Variable` (fallback `Segoe UI`); CJK falls back to `Micros
 │         │  share code: [Copy] [Paste]       │                         │
 └─────────┴───────────────────────────────────┴─────────────────────────┘
 ```
+- Quick parts above the layer list: Center dot and Ring switches that add or remove an ordinary centered layer.
 - Preview renders via Core `render` at 1:1 pixels with integer zoom (nearest neighbor, `RenderOptions.BitmapScalingMode="NearestNeighbor"`), plus a faint pixel grid at 4x.
 - "Live in game" streams `preview` while on; turning it off or leaving the page ends the preview.
 - Unsaved changes: dot next to the name; leaving the page asks Save / Discard / Cancel.
@@ -80,7 +81,7 @@ Rows: action, binding capture field, mode (Toggle / Hold to hide / Hold to show 
 Sections: Display (monitor, position offset with a small screen diagram), Behavior (show only in configured games, hide while recording, start with Windows, game suggestions), FPS overlay (on/off, monitor, position, scale, frametime, 1% low, colors), Language, Updates, About (version, links, licenses), Exit LightCrosshair (sends `quit`).
 
 ## 4. Components
-Primary button (accent fill), secondary button (`SurfaceRaised` + border), ghost button (text only), icon button (24 px glyph, Segoe Fluent Icons), toggle switch, slider + numeric box pair, segmented control, text box, combo box, color field (swatch + hex input + 12 preset swatches + Windows color picker fallback not required), list row, card, banner, inline message, toast (bottom-right, 4 s, no stacking beyond 3), modal dialog (only for destructive confirmations and unsaved changes).
+Primary button (accent fill), secondary button (`SurfaceRaised` + border), ghost button (text only), icon button (24 px glyph, Segoe Fluent Icons), toggle switch, slider + numeric box pair, segmented control, text box, combo box, color field (swatch button that opens the color picker + hex input + 12 preset swatches), color picker popup (saturation/brightness pad, hue strip, three sliders for keyboard and screen readers), list row, card, banner, inline message, toast (bottom-right, 4 s, no stacking beyond 3), modal dialog (only for destructive confirmations and unsaved changes).
 
 Icons: Segoe Fluent Icons only (ships with Windows 11; Windows 10 falls back to Segoe MDL2 Assets). No icon packs.
 
