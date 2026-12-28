@@ -1,9 +1,9 @@
 ; LightCrosshair Installer (requires .NET 10 Desktop Runtime installed)
 #ifndef AppVersion
-  #define AppVersion "2.0.2"
+  #define AppVersion "2.1.0"
 #endif
 #ifndef SourceDir
-  #define SourceDir "..\releases\LightCrosshair-v2.0.2-win-x64"
+  #define SourceDir "..\releases\LightCrosshair-v2.1.0-win-x64"
 #endif
 [Setup]
 AppId=LightCrosshair

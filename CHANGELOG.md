@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v2.1.0 — 2026-12-28
 
 ### Added
 
@@ -14,14 +14,17 @@
 - **Zoom**: a key or mouse button, held or pressed on/off, enlarges the screen 1.5x to 4x around the center of the crosshair's monitor. Off and unbound by default. See [Zoom](docs/SETTINGS.md#zoom).
 - **Dark Boost**: a key or mouse button lifts dark areas, optionally with a green, amber or cyan picture. It works on top of the display colors in use and returns to them when off. Off and unbound by default. See [Dark Boost](docs/SETTINGS.md#dark-boost).
 - Display colors: three starting points (Vivid, Soft, Dark scenes), a reset, and a button to hold to compare with the original, in Settings and Games.
+- **Remove LightCrosshair data and exit** in the tray menu (also `--cleanup`) and an explicit choice during uninstall delete saved crosshairs, settings and logs. Uninstall keeps them by default. See [Uninstall](docs/UNINSTALL.md).
 
 ### Fixed
 
 - **Vibrance** now changes real color saturation on any GPU. Before, without driver support it was only an extra contrast curve. 0 is grayscale, 50 is neutral and grays stay gray. Saved values keep working but look different, because the extra contrast is gone. See [Display colors](docs/SETTINGS.md#display-colors) for limits and latency.
-
-### Fixed
-
 - Studio: deleting the only layer of a crosshair no longer causes an error.
+
+### Changed
+
+- The license changed from MIT to GPL-3.0-only. Versions released under MIT remain available under those terms.
+- Display color restoration is read back from the driver and reported when it cannot be verified.
 
 ## v2.0.2 — 2026-12-07
 
