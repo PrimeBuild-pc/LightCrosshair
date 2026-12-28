@@ -100,21 +100,21 @@ Product: **LightCrosshair**, Store ID `9MZ2872MWBJL` (<https://apps.microsoft.co
    - `Package/Properties/PublisherDisplayName` → `PublisherDisplayName`
 
    This is the only place to edit. The build script warns while the placeholders are still there.
-4. **Build** with `./scripts/build-msix.ps1 -Version 2.0.0` (no `-Sign`). The version must increase for every upload; the fourth number stays 0.
+4. **Build** with `./scripts/build-msix.ps1 -Version X.Y.Z` (no `-Sign`), or run the **Validate Microsoft Store package** workflow on `main` and download its artifact. The version must increase for every upload; the fourth number stays 0.
 5. **Start a submission.**
    - *Pricing and availability*: Free, all markets (or your choice). Visibility public.
    - *Properties*: Category **Utilities & tools** (subcategory none). System requirements: keyboard and mouse recommended. Do not tick "requires a game controller". Product declarations: none apply.
    - *Age ratings*: answer the IARC questionnaire (below).
-   - *Packages*: upload `LightCrosshair_2.0.0.0.msixbundle`. Device families: Windows 10/11 Desktop only.
-   - *Store listings*: add English (United States) and Italian; paste the texts below. Screenshots: at least one 1366×768 or larger PNG per language; `docs/images/ui-*.png` can be used.
+   - *Packages*: upload `LightCrosshair_X.Y.Z.0.msixbundle`. Device families: Windows 10/11 Desktop only.
+   - *Store listings*: one per app language, with the texts in [`store-listings.json`](store-listings.json). Screenshots: at least one 1366×768 or larger PNG per language; `docs/images/ui-*.png` can be used.
    - *Submission options > Notes for certification*: paste the restricted-capability justification and the testing note below.
 6. **Submit.** Certification usually takes 1–3 working days. If it fails, the report names the policy; fix, increase the version and resubmit.
 
-Updates later: increase `-Version`, rebuild, create a new submission and replace the package.
+Updates later: increase `-Version`, rebuild, create a new submission and replace the package. A submission in certification is read-only: cancel it or wait before editing.
 
 ### Restricted capability justification (`runFullTrust`)
 
-> LightCrosshair is a classic Win32 desktop application (WinForms and WPF on .NET 10) packaged with MSIX. It needs runFullTrust because it runs as a standard desktop process: it shows a click-through, always-on-top layered window that draws a crosshair at the screen center, a notification-area icon, global hotkeys (RegisterHotKey and a low-level keyboard hook, used only to detect the user's configured hotkeys; keystrokes are passed on and never stored or sent), raw mouse input for "hold to hide" bindings, foreground-window detection to switch per-game profiles, optional display gamma/vibrance through the Windows GDI gamma ramp and the AMD/NVIDIA display driver APIs, and an optional FPS counter based on Windows ETW present events. The settings window is a second executable in the same package that talks to the main process through a named pipe restricted to the current user. The app does not inject code into other processes, does not read or write game memory, does not capture the screen, installs no drivers or services, and makes no network requests.
+> LightCrosshair is a classic Win32 desktop application (WinForms and WPF on .NET 10) packaged with MSIX. It needs runFullTrust because it runs as a standard desktop process: it shows a click-through, always-on-top layered window that draws a crosshair at the screen center, a notification-area icon, global hotkeys (RegisterHotKey and a low-level keyboard hook, used only to detect the user's configured hotkeys; keystrokes are passed on and never stored or sent), raw mouse input for "hold to hide" bindings, foreground-window detection to switch per-game profiles, optional display gamma/vibrance through the Windows GDI gamma ramp and the AMD/NVIDIA display driver APIs, optional full-screen zoom and color effects through the Windows Magnification API, and an optional FPS counter based on Windows ETW present events. The settings window is a second executable in the same package that talks to the main process through a named pipe restricted to the current user. The app does not inject code into other processes, does not read or write game memory, does not capture the screen, installs no drivers or services, and makes no network requests.
 
 ### Notes for certification (testing)
 
@@ -130,72 +130,10 @@ The Store build collects no personal data and makes no network requests (the opt
 
 > LightCrosshair does not collect, store or transmit personal data. All settings, crosshairs and game profiles are saved locally on your PC in your user folder. The Microsoft Store version makes no network connections. Uninstalling the app removes its data, except data in %AppData%\LightCrosshair created by an earlier non-Store version.
 
-## Store listing draft
+## Store listings
 
-### English (United States)
+The texts for all 20 app languages (description, what's new, features, short description, keywords) are in [`store-listings.json`](store-listings.json), keyed by Store language code. Update that file with each release.
 
-**Product name:** LightCrosshair
-
-**Short description** (≤ 100 characters):
-> Crosshair overlay for Windows games, with a layered editor, presets and per-game profiles.
-
-**Description:**
-> LightCrosshair draws a crosshair on top of your games. Build it in the editor, preview it in-game while you edit, and close the settings window: the small overlay process keeps running in the tray.
->
-> Crosshairs are made of up to eight layers: arms, dots, rings, boxes, corner brackets, chevrons and PNG images, each with its own color, opacity, position, rotation and outline. The overlay and the editor use the same renderer, so what you see in the preview is what you get in game.
->
-> Game profiles switch the crosshair, display colors and FPS overlay automatically when a game's executable is in the foreground. Everything is stored locally on your PC. No account, no cloud, no ads.
->
-> LightCrosshair does not inject into games, read game memory, capture the screen or install drivers. It works with borderless and windowed games; exclusive fullscreen games may draw over it.
-
-**Features** (one per line, up to 20):
-> Layered crosshair editor with live in-game preview
-> Arms, dots, rings, boxes, corner brackets, chevrons and PNG images
-> 44 original presets, favorites, search and tags
-> Share codes and file import/export
-> Per-game profiles by executable
-> Hold a mouse button or key to hide or show the crosshair
-> Global hotkeys for show/hide and next/previous crosshair
-> Gamma, contrast, brightness and vibrance, global or per game
-> Optional FPS overlay with frametime and 1% low
-> Multi-monitor support and position offsets
-> English, Italian, Spanish, Simplified Chinese, Russian and Japanese
-> Lightweight: the overlay process stays idle while nothing changes
-
-**Keywords** (up to 7):
-> crosshair, overlay, reticle, aim, fps, gaming, hud
-
-**Copyright:** © 2026 PrimeBuild
-
-### Italiano
-
-**Nome prodotto:** LightCrosshair
-
-**Descrizione breve:**
-> Mirino in sovrimpressione per i giochi su Windows, con editor a livelli, preset e profili per gioco.
-
-**Descrizione:**
-> LightCrosshair disegna un mirino sopra i tuoi giochi. Crealo nell'editor, guardalo in gioco mentre lo modifichi e chiudi le impostazioni: il piccolo processo dell'overlay resta attivo nell'area di notifica.
->
-> Un mirino è composto da un massimo di otto livelli: bracci, punti, cerchi, riquadri, angoli, frecce e immagini PNG, ciascuno con colore, opacità, posizione, rotazione e contorno. Overlay ed editor usano lo stesso motore di disegno, quindi l'anteprima corrisponde a ciò che vedi in gioco.
->
-> I profili per gioco cambiano automaticamente mirino, colori dello schermo e overlay FPS quando l'eseguibile del gioco è in primo piano. Tutto resta salvato sul tuo PC. Nessun account, nessun cloud, nessuna pubblicità.
->
-> LightCrosshair non si inietta nei giochi, non legge la memoria dei giochi, non cattura lo schermo e non installa driver. Funziona con i giochi in finestra e in finestra senza bordi; i giochi a schermo intero esclusivo possono coprirlo.
-
-**Caratteristiche:**
-> Editor di mirini a livelli con anteprima dal vivo in gioco
-> Bracci, punti, cerchi, riquadri, angoli, frecce e immagini PNG
-> 44 preset originali, preferiti, ricerca e tag
-> Codici di condivisione e importazione/esportazione su file
-> Profili per gioco in base all'eseguibile
-> Tieni premuto un tasto o un pulsante del mouse per nascondere o mostrare il mirino
-> Tasti rapidi globali per mostrare/nascondere e passare al mirino successivo/precedente
-> Gamma, contrasto, luminosità e vividezza, globali o per gioco
-> Overlay FPS opzionale con frametime e 1% low
-> Supporto multi-monitor e spostamento della posizione
-> Italiano, inglese, spagnolo, cinese semplificato, russo e giapponese
-> Leggero: il processo dell'overlay resta inattivo quando nulla cambia
-
-**Parole chiave:**
-> mirino, crosshair, overlay, reticolo, fps, gaming, hud
+- Product name `LightCrosshair`, copyright `© 2026 PrimeBuild` in every language.
+- A package declares its languages, so Partner Center lists each of them as **Incomplete** until it has a listing: fill it or remove it before submitting.
+- To edit many languages at once use **Export listings** / **Import listings** (CSV) on the submission overview.
