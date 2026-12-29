@@ -57,8 +57,6 @@ public sealed partial class StudioViewModel : ObservableObject
         _previews = new PreviewScheduler<CrosshairDesign?>(gap);
         _renders = new PreviewScheduler<CrosshairDesign>(gap);
         Loc.Instance.Changed += (_, _) => OnPropertyChanged(nameof(LengthLabelKey));
-        OnPropertyChanged(nameof(ShowLengthHint));
-        OnPropertyChanged(nameof(ShowThicknessHint));
     }
 
     public ObservableCollection<LayerRow> Rows { get; } = new();
@@ -512,7 +510,10 @@ public sealed partial class StudioViewModel : ObservableObject
     {
         try
         {
-            using var png = ImageToPng.Convert(path);
+            // Large photos take seconds to decode, so off the UI thread; SVG is rendered by WPF and stays on it.
+            using var png = path.EndsWith(".svg", StringComparison.OrdinalIgnoreCase)
+                ? ImageToPng.Convert(path)
+                : await Task.Run(() => ImageToPng.Convert(path)).ConfigureAwait(true);
             return await _core.ImportImageAsync(png.Path).ConfigureAwait(true);
         }
         catch (ImageImportException ex) { Error = Loc.Instance[ex.MessageKey]; }
@@ -831,6 +832,8 @@ public sealed partial class StudioViewModel : ObservableObject
         OnPropertyChanged(nameof(ShowShape));
         OnPropertyChanged(nameof(ShowFill));
         OnPropertyChanged(nameof(LengthLabelKey));
+        OnPropertyChanged(nameof(ShowLengthHint));
+        OnPropertyChanged(nameof(ShowThicknessHint));
         OnPropertyChanged(nameof(CanAddLayer));
         OnPropertyChanged(nameof(AllLayersHidden));
         OnPropertyChanged(nameof(CenterDot));

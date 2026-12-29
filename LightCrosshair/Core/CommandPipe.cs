@@ -92,6 +92,8 @@ internal sealed class CommandPipe : IDisposable
                 using var timeout = CancellationTokenSource.CreateLinkedTokenSource(_stop.Token);
                 timeout.CancelAfter(ReadTimeout);
                 if (await ReadLineAsync(pipe, timeout.Token).ConfigureAwait(false) is not { Length: > 0 } line) continue;
+                // Running the command and replying get as long as the client waits, not the short read limit.
+                timeout.CancelAfter(ReplyTimeout);
                 int space = line.IndexOf(' ');
                 string reply = await _run(space < 0 ? line : line[..space], space < 0 ? null : line[(space + 1)..]).ConfigureAwait(false);
                 await pipe.WriteAsync(Utf8.GetBytes(reply + "\n"), timeout.Token).ConfigureAwait(false);

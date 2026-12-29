@@ -32,7 +32,7 @@ public sealed class ImageToPng : IDisposable
     public static bool IsSupported(string path)
         => System.IO.Path.GetExtension(path).ToLowerInvariant() is ".png" or ".jpg" or ".jpeg" or ".bmp" or ".webp" or ".svg";
 
-    /// <summary>Call from the UI thread (WPF rendering).</summary>
+    /// <summary>SVG must be converted on the UI thread (WPF rendering); raster formats on any thread.</summary>
     /// <exception cref="ImageImportException">The file cannot be read; carries the message to show.</exception>
     public static ImageToPng Convert(string path)
     {
