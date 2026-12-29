@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; script-src 'self'">
+<title>LightCrosshair code gallery</title>
+<style>
+  body { margin: 0; padding: 24px; background: #0e0f11; color: #e8eaed; font: 14px/1.5 system-ui, sans-serif; }
+  header, main, footer { max-width: 960px; margin: 0 auto; }
+  a { color: #5fd3e8; }
+  input { width: 100%; max-width: 320px; box-sizing: border-box; padding: 8px; margin: 8px 0 16px; background: #17191d; color: inherit; border: 1px solid #33373e; border-radius: 6px; }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+  article { background: #17191d; border: 1px solid #262a30; border-radius: 8px; padding: 12px; text-align: center; }
+  img { width: 128px; height: 128px; image-rendering: pixelated; background: #0e0f11; border-radius: 4px; }
+  h2 { font-size: 14px; margin: 8px 0 2px; }
+  p.tags { margin: 0 0 8px; color: #9aa0a9; font-size: 12px; }
+  button { padding: 6px 12px; background: #262a30; color: inherit; border: 1px solid #3a3f47; border-radius: 6px; cursor: pointer; }
+  footer { margin-top: 24px; color: #9aa0a9; }
+</style>
+</head>
+<body>
+<header>
+  <h1>LightCrosshair code gallery</h1>
+  <p>Copy a code, then choose <b>Paste share code</b> in LightCrosshair's Library or Studio.</p>
+  <input id="search" type="search" placeholder="Search by name or tag" aria-label="Search by name or tag">
+</header>
+<main id="list" aria-live="polite"></main>
+<footer><p>Want to add a crosshair? <a href="https://github.com/PrimeBuild-pc/LightCrosshair/blob/main/docs/gallery/README.md">Propose it with a pull request</a>.</p></footer>
+<script src="gallery.js"></script>
+</body>
+</html>
