@@ -27,7 +27,7 @@ The binaries are identical; the app checks its package identity at run time (`Ge
 | Area | ZIP / installer | Store package |
 |---|---|---|
 | Start with Windows | `HKCU\...\Run` value | `windows.startupTask` in the manifest (`LightCrosshairStartup`, off by default). The Settings switch shows the real Windows state: if the user turns LightCrosshair off in Task Manager > Startup apps, the switch shows off, and the app cannot turn it back on (Windows rule); a line under the switch says where to turn it on. |
-| Updates | Settings > Updates checks GitHub on request | The Updates section is hidden; the Store updates the app. The packaged app makes no network requests. |
+| Updates | Checks GitHub daily (can be switched off) and on request; can install the new release | The Updates section is hidden; the Store updates the app. The packaged app makes no network requests. |
 | Data | `%AppData%\LightCrosshair\v2` | See below. |
 
 ### Data location and 1.9 migration

@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Đã có phiên bản mới hơn: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Bản dựng này ({0}) mới hơn bản phát hành mới nhất ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Không kiểm tra được bản cập nhật. Hãy thử lại sau.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Không so sánh được bản phát hành mới nhất ({0}) với bản dựng này ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Giới thiệu</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Phiên bản {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Trang web</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Đóng hộp thoại</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Nhấn để ẩn / hiện</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Tắt cho đến khi bạn gán một nút, thường là chuột phải. Dùng "Nhấn để ẩn / hiện" nếu trò chơi của bạn ngắm theo kiểu bật/tắt.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Cập nhật ngay</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Mở trang tải xuống</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Cập nhật bằng lệnh này: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Đang tải bản cập nhật</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Trình cài đặt đã chạy. LightCrosshair sẽ khởi động lại.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Không thể tải xuống, xác minh hoặc cài đặt bản cập nhật.</value></data>
 </root>

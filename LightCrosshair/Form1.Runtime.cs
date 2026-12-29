@@ -54,7 +54,7 @@ internal sealed partial class Form1
             !Document.GameProfiles.Any(g => g.ProcessName == process) && !Document.Settings.DismissedSuggestions.Contains(process) && _suggested.Add(process))
         {
             Runtime.PendingSuggestion = new() { ProcessName = process, DisplayName = name };
-            _tray.ShowBalloonTip(4000, "LightCrosshair", TextFor("SuggestGame", name), ToolTipIcon.Info);
+            Balloon(4000, TextFor("SuggestGame", name), ToolTipIcon.Info);
             RuntimeUpdated?.Invoke();
         }
     }
@@ -99,7 +99,7 @@ internal sealed partial class Form1
         if (error is not null) Program.WriteLog("Zoom: " + error);
         if (IsDisposed || _closing || _zoom != zoom || (zoom is null && error is null) || Runtime.ZoomFailed == error is not null) return;
         Runtime.ZoomFailed = error is not null; QueueRuntimeEvent();
-        if (error is not null) _tray.ShowBalloonTip(5000, "LightCrosshair", TextFor("ZoomFailed"), ToolTipIcon.Warning);
+        if (error is not null) Balloon(5000, TextFor("ZoomFailed"), ToolTipIcon.Warning);
     }
     internal async Task ApplyDriverCapAsync(GameProfile? old, GameProfile? next)
     {

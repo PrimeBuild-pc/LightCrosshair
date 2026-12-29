@@ -343,6 +343,26 @@ public sealed class FakeCoreClient : ICoreClient
         return Task.CompletedTask;
     }
 
+    public Task CheckForUpdatesAsync(CancellationToken cancellationToken = default)
+    {
+        SetUpdate(new() { State = UpdateState.UpToDate });
+        return Task.CompletedTask;
+    }
+
+    public Task InstallUpdateAsync(CancellationToken cancellationToken = default)
+    {
+        InstallRequests++;
+        return Task.CompletedTask;
+    }
+
+    public int InstallRequests { get; private set; }
+
+    public void SetUpdate(UpdateInfo update)
+    {
+        lock (_gate) _runtime.Update = update;
+        PublishRuntime();
+    }
+
     public void SetSuggestion(GameSuggestion? suggestion)
     {
         lock (_gate) _runtime.PendingSuggestion = suggestion;

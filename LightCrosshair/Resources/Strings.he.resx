@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>לא ניתן להגן על {0} בעת הגישה ל-{1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>נדחתה סריקה או הסרה של נקודת ניתוח מחדש ב-{0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>פריט בלתי צפוי במערכת הקבצים ב-{0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} זמין.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>עדכון ל-{0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>לא ניתן היה להתקין את העדכון.</value></data>
 </root>

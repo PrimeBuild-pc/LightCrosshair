@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Dostępna jest nowsza wersja: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Ta kompilacja ({0}) jest nowsza niż najnowsze wydanie ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Nie udało się sprawdzić aktualizacji. Spróbuj później.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Nie udało się porównać najnowszego wydania ({0}) z tą kompilacją ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Informacje</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Wersja {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Strona internetowa</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Zamknij okno dialogowe</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Naciśnij, aby ukryć / pokazać</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Wyłączone, dopóki nie przypiszesz przycisku, zwykle prawego przycisku myszy. Jeśli gra używa celowania przełączanego, użyj opcji „Naciśnij, aby ukryć / pokazać”.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Zaktualizuj teraz</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Otwórz stronę pobierania</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Zaktualizuj tym poleceniem: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Pobieranie aktualizacji</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Uruchomiono instalator. LightCrosshair uruchomi się ponownie.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Nie można pobrać, zweryfikować lub zainstalować aktualizacji.</value></data>
 </root>

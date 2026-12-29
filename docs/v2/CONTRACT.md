@@ -25,6 +25,7 @@ Request → response payloads are documented on each constant in `IpcMethods` (I
 - `preview` is transient: never persisted, ends on `preview {design:null}`, on disconnect, or after 10 minutes without a new preview request. While a preview is active the overlay shows it even if the crosshair is hidden.
 - `render` must take < 5 ms for a 128 px canvas. The UI throttles `preview` and `render` to ≤ 30 per second while dragging and always sends the final value.
 - `setInputCapture {active:true}` suspends every Core hotkey and input-hook action until `{active:false}`, disconnect, or 60 s without a renewed `true`. The UI sends `true` when a binding field enters capture and `false` on capture end, cancel, page change and window deactivation.
+- `checkForUpdates` and `installUpdate` (no payload, `null` result) start the work and return at once; progress arrives in `RuntimeState.Update`. Only Core contacts GitHub. `installUpdate` does nothing unless `Update.Action` is `install`.
 - Errors: `bad_request` (malformed payload), `not_found`, `validation`, `unsupported` (e.g. NVIDIA feature on a non-NVIDIA PC, image in a share code), `internal` (logged by Core). The UI maps codes to localized messages and never shows `Message` to users.
 
 ## 4. Storage (Core only)

@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Доступна новіша версія: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Ця збірка ({0}) новіша за останній випуск ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Не вдалося перевірити оновлення. Спробуйте пізніше.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Не вдалося порівняти останній випуск ({0}) із цією збіркою ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Про програму</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Версія {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Вебсайт</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Закрити діалогове вікно</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Натиснути: сховати / показати</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Вимкнено, доки ви не призначите кнопку, зазвичай праву кнопку миші. Якщо у вашій грі прицілювання працює перемиканням, використовуйте «Натиснути: сховати / показати».</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Оновити зараз</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Відкрити сторінку завантаження</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Оновіть цією командою: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Завантаження оновлення</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Інсталятор запущено. LightCrosshair перезапуститься.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Не вдалося завантажити, перевірити або встановити оновлення.</value></data>
 </root>

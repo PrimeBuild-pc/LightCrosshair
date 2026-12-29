@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>{1}에 접근하는 동안 {0}을(를) 보호할 수 없습니다.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>{0}의 재분석 지점은 탐색하거나 삭제하지 않습니다.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>{0}에 예상하지 못한 파일 시스템 항목이 있습니다.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0}을(를) 사용할 수 있습니다.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>{0}(으)로 업데이트</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>업데이트를 설치할 수 없습니다.</value></data>
 </root>

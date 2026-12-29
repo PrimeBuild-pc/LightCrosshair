@@ -92,6 +92,10 @@ public static class IpcMethods
 
     /// <summary>null -> null. Exits Core (and therefore the app).</summary>
     public const string Quit = "quit";
+    /// <summary>null -> null. Result arrives in RuntimeState.Update.</summary>
+    public const string CheckForUpdates = "checkForUpdates";
+    /// <summary>null -> null. Downloads, verifies and runs the installer; progress in RuntimeState.Update.</summary>
+    public const string InstallUpdate = "installUpdate";
 }
 
 /// <summary>Core -> UI notifications.</summary>

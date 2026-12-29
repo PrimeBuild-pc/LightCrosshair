@@ -156,7 +156,7 @@ Some games' rules forbid zoom or brightening dark scenes. Check your game's rule
 
 Choose Automatic or one of 20 languages: English, Vietnamese, Traditional Chinese, Simplified Chinese, Russian, French, German, Hebrew, Korean, Spanish, Japanese, Polish, Portuguese (Brazil), Turkish, Arabic, Indonesian, Italian, Persian, Hungarian or Ukrainian. Automatic follows the Windows language and falls back to English. The UI and Core tray text update without a restart.
 
-**Check now** queries the public GitHub release feed and opens the releases page when a newer version is found; it does not download or install an update. The automatic-check preference is saved, but the current UI performs checks through the explicit Check now action.
+With **Check for updates** on (the default), Core asks GitHub for the latest release 60 seconds after it starts and then every 24 hours; failures are silent. A newer version raises one notification, adds **Update to X.Y.Z** to the tray menu and shows a notice at the top of Settings. **Check now** runs the same check immediately. **Update now** downloads the installer, verifies its SHA-256 and runs it; portable and ARM64 copies get **Open download page**, and Chocolatey installations the upgrade command. The Store version has none of this. See [Network connections](HOW-IT-WORKS.md#network-connections).
 
 About shows the version, website/source links and license information. **Exit LightCrosshair** asks for confirmation, closes settings and stops Core, restoring display colors.
 

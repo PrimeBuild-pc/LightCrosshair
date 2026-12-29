@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Újabb verzió érhető el: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Ez a build ({0}) újabb a legutóbbi kiadásnál ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Nem sikerült frissítéseket keresni. Próbálja meg később.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>A legutóbbi kiadás ({0}) nem hasonlítható össze ezzel a builddel ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Névjegy</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>{0} verzió</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Webhely</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Párbeszédablak bezárása</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Lenyomás: elrejtés / megjelenítés</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Kikapcsolva, amíg nem rendel hozzá gombot, általában a jobb egérgombot. Ha a játék váltásos célzást használ, válassza a „Lenyomás: elrejtés / megjelenítés” lehetőséget.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Frissítés most</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Letöltési oldal megnyitása</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Frissítsen ezzel a paranccsal: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>A frissítés letöltése</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>A telepítő elindult. A LightCrosshair újraindul.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>A frissítést nem sikerült letölteni, ellenőrizni vagy telepíteni.</value></data>
 </root>

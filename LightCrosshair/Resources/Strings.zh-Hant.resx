@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>存取 {1} 時無法保護 {0}。</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>已拒絕周遊或移除 {0} 的重新分析點。</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>{0} 有未預期的檔案系統項目。</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} 已推出。</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>更新至 {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>無法安裝更新。</value></data>
 </root>

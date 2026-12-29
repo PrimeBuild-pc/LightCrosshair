@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Impossibile proteggere {0} durante l'accesso a {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Rifiutato di attraversare o rimuovere un reparse point in {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Elemento imprevisto nel file system in {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} è disponibile.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Aggiorna a {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Impossibile installare l'aggiornamento.</value></data>
 </root>

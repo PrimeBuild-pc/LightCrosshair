@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>A newer version is available: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>This build ({0}) is newer than the latest release ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Could not check for updates. Try again later.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>The latest release ({0}) could not be compared with this build ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>About</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Version {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Website</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Close dialog</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Press to hide / show</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Off until you assign a button, usually the right mouse button. Use "Press to hide / show" if your game uses toggle aim.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Update now</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Open download page</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Update with this command: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Downloading the update</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Installer started. LightCrosshair will restart.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>The update could not be downloaded, verified or installed.</value></data>
 </root>

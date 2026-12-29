@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Не удалось защитить {0} при доступе к {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Отклонён обход или удаление точки повторной обработки: {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Неожиданный объект файловой системы: {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>Доступна версия LightCrosshair {0}.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Обновить до {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Не удалось установить обновление.</value></data>
 </root>

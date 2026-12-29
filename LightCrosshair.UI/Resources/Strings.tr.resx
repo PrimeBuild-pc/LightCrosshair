@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Daha yeni bir sürüm var: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Bu derleme ({0}) en son sürümden ({1}) daha yeni.</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Güncellemeler denetlenemedi. Daha sonra yeniden deneyin.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>En son sürüm ({0}) bu derlemeyle ({1}) karşılaştırılamadı.</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Hakkında</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Sürüm {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Web sitesi</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>İletişim kutusunu kapat</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Gizlemek / göstermek için bas</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Bir düğme (genellikle sağ fare düğmesi) atayana kadar kapalıdır. Oyununuz nişan almayı aç/kapat olarak kullanıyorsa "Gizlemek / göstermek için bas" seçeneğini kullanın.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Şimdi güncelle</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>İndirme sayfasını aç</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Bu komutla güncelleyin: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Güncelleştirme indiriliyor</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Yükleyici başlatıldı. LightCrosshair yeniden başlayacak.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Güncelleştirme indirilemedi, doğrulanamadı veya yüklenemedi.</value></data>
 </root>

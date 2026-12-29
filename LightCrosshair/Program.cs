@@ -25,6 +25,7 @@ internal static class Program
         }
     }
     internal static string PipeName => ContractInfo.PipeName(Process.GetCurrentProcess().SessionId) + TestSuffix;
+    internal static string QuitEventName => @"Local\LightCrosshair.Core.Quit" + TestSuffix;
     private static string TestInstanceSuffix()
     {
         string? value = Environment.GetEnvironmentVariable("LIGHTCROSSHAIR_TEST_INSTANCE");

@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Une version plus récente est disponible : {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Cette version ({0}) est plus récente que la dernière publiée ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Impossible de rechercher les mises à jour. Réessayez plus tard.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>La dernière version publiée ({0}) n'a pas pu être comparée à celle-ci ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>À propos</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Version {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Site web</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Fermer la boîte de dialogue</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Appuyer pour masquer / afficher</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Désactivé tant qu'aucun bouton n'est assigné, généralement le bouton droit de la souris. Utilisez « Appuyer pour masquer / afficher » si votre jeu utilise la visée à bascule.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Mettre à jour</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Ouvrir la page de téléchargement</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Mettez à jour avec cette commande : {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Téléchargement de la mise à jour</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Programme d'installation lancé. LightCrosshair va redémarrer.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Impossible de télécharger, vérifier ou installer la mise à jour.</value></data>
 </root>

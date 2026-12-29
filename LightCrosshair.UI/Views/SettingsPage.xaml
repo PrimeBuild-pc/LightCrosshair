@@ -8,6 +8,10 @@
   <ScrollViewer VerticalScrollBarVisibility="Auto">
     <StackPanel MaxWidth="640" HorizontalAlignment="Left">
       <TextBlock Style="{StaticResource WarningText}" Text="{Binding Error}" Visibility="{Binding Error, Converter={StaticResource NullVis}}"/>
+      <StackPanel Margin="0,0,0,12" Visibility="{Binding HasUpdate, Converter={StaticResource Vis}}">
+        <TextBlock Style="{StaticResource BodyText}" Text="{Binding UpdateMessage}" TextWrapping="Wrap" Margin="0,0,0,8"/>
+        <Button Content="{Binding UpdateButtonText}" Command="{Binding UpdateNowCommand}" IsEnabled="{Binding CanUpdate}" HorizontalAlignment="Left" AutomationProperties.AutomationId="UpdateNow" AutomationProperties.Name="{Binding UpdateButtonText}" Visibility="{Binding ShowUpdateButton, Converter={StaticResource Vis}}"/>
+      </StackPanel>
       <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_Display}"/>
       <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_Monitor}"/>
       <ComboBox ItemsSource="{Binding MonitorChoices}" SelectedValuePath="DeviceName" SelectedValue="{Binding MonitorDeviceName}" Margin="0,4,0,8" AutomationProperties.Name="{loc:Tr Settings_Monitor}" ItemContainerStyle="{StaticResource TextComboItem}">
@@ -90,7 +94,7 @@
         <StackPanel Orientation="Horizontal" Margin="0,8,0,4">
           <Button Content="{loc:Tr Settings_CheckNow}" Command="{Binding CheckUpdatesCommand}" AutomationProperties.Name="{loc:Tr Settings_CheckNow}"/>
         </StackPanel>
-        <TextBlock Style="{StaticResource BodyText}" Text="{Binding UpdateMessage}" Margin="0,4,0,12"/>
+        <TextBlock Style="{StaticResource BodyText}" Text="{Binding UpdateMessage}" TextWrapping="Wrap" Margin="0,4,0,12" Visibility="{Binding HasUpdate, Converter={StaticResource VisInv}}"/>
       </StackPanel>
 
       <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_About}"/>

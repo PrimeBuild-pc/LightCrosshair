@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>يتوفر إصدار أحدث: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>هذه النسخة ({0}) أحدث من آخر إصدار منشور ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>تعذّر التحقق من التحديثات. حاول لاحقًا.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>تعذّرت مقارنة آخر إصدار منشور ({0}) بهذه النسخة ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>حول</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>الإصدار {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>الموقع الإلكتروني</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>إغلاق مربع الحوار</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>اضغط للإخفاء / الإظهار</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>متوقف حتى تعيّن زرًا، وعادةً يكون زر الفأرة الأيمن. استخدم "اضغط للإخفاء / الإظهار" إذا كانت لعبتك تعتمد التصويب بالتبديل.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>التحديث الآن</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>فتح صفحة التنزيل</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>حدّث باستخدام هذا الأمر: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>جارٍ تنزيل التحديث</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>بدأ برنامج التثبيت. ستتم إعادة تشغيل LightCrosshair.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>تعذر تنزيل التحديث أو التحقق منه أو تثبيته.</value></data>
 </root>

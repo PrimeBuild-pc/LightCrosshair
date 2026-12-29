@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Доступна новая версия: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Эта сборка ({0}) новее последнего выпуска ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Не удалось проверить обновления. Попробуйте позже.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Не удалось сравнить последний выпуск ({0}) с этой сборкой ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>О программе</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Версия {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Сайт</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Закрыть диалог</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Нажать, чтобы скрыть / показать</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Выключено, пока не назначена кнопка (обычно правая кнопка мыши). Если в игре прицел переключается нажатием, выберите «Нажать, чтобы скрыть / показать».</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Обновить сейчас</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Открыть страницу загрузки</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Обновите этой командой: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Загрузка обновления</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Установщик запущен. LightCrosshair перезапустится.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Не удалось скачать, проверить или установить обновление.</value></data>
 </root>

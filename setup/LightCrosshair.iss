@@ -32,9 +32,43 @@ Name: "runtimelink"; Description: "Open .NET 10 Desktop Runtime download page (r
 
 [Run]
 Filename: "{app}\LightCrosshair.exe"; Description: "Launch LightCrosshair"; Flags: nowait postinstall skipifsilent runasoriginaluser
+Filename: "{app}\LightCrosshair.exe"; Flags: nowait runasoriginaluser; Check: RelaunchRequested
 Filename: "https://dotnet.microsoft.com/en-us/download/dotnet/10.0/runtime"; Description: "Open .NET 10 Desktop Runtime download page"; Flags: postinstall shellexec skipifsilent runasoriginaluser; Tasks: runtimelink
 
 [Code]
+function OpenEvent(Access: LongWord; Inherit: BOOL; Name: String): THandle;
+  external 'OpenEventW@kernel32.dll stdcall';
+function SetEvent(Event: THandle): BOOL;
+  external 'SetEvent@kernel32.dll stdcall';
+function CloseHandle(Handle: THandle): BOOL;
+  external 'CloseHandle@kernel32.dll stdcall';
+
+// Asks a running Core to close cleanly (it restores display colors and closes the UI).
+function PrepareToInstall(var NeedsRestart: Boolean): String;
+var
+  Quit: THandle;
+  Waited: Integer;
+begin
+  Result := '';
+  Quit := OpenEvent($0002, False, 'Local\LightCrosshair.Core.Quit');
+  if Quit = 0 then Exit;
+  SetEvent(Quit);
+  CloseHandle(Quit);
+  Waited := 0;
+  while CheckForMutexes('Local\LightCrosshair.Core') and (Waited < 15000) do
+  begin
+    Sleep(250);
+    Waited := Waited + 250;
+  end;
+  Sleep(500);
+end;
+
+// The in-app update runs the installer silently and asks for the app back.
+function RelaunchRequested: Boolean;
+begin
+  Result := ExpandConstant('{param:RELAUNCH|0}') = '1';
+end;
+
 function InitializeUninstall(): Boolean;
 begin
   Result := True;

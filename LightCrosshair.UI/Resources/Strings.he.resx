@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>קיימת גרסה חדשה יותר: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>הבנייה הזו ({0}) חדשה יותר מהמהדורה האחרונה ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>לא ניתן היה לבדוק עדכונים. נסו שוב מאוחר יותר.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>לא ניתן היה להשוות את המהדורה האחרונה ({0}) לבנייה הזו ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>אודות</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>גרסה {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>אתר אינטרנט</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>סגירת תיבת הדו-שיח</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>לחיצה להסתרה / הצגה</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>כבוי עד שמשייכים לחצן, בדרך כלל הלחצן הימני בעכבר. אם במשחק הכיוון פועל בהחלפה, השתמשו ב״לחיצה להסתרה / הצגה״.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>עדכון עכשיו</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>פתיחת דף ההורדה</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>עדכנו באמצעות הפקודה: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>מוריד את העדכון</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>תוכנית ההתקנה הופעלה. LightCrosshair יופעל מחדש.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>לא ניתן היה להוריד, לאמת או להתקין את העדכון.</value></data>
 </root>

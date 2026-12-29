@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>新しいバージョンがあります: {0}。</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>このビルド（{0}）は最新リリース（{1}）より新しいです。</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>更新を確認できませんでした。後でもう一度試してください。</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>最新リリース（{0}）とこのビルド（{1}）を比較できませんでした。</value></data>
   <data name="Settings_About" xml:space="preserve"><value>情報</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>バージョン {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Web サイト</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>ダイアログを閉じる</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>押して隠す / 表示</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>ボタンを割り当てるまでオフです（通常はマウスの右ボタン）。ゲームのエイムが切り替え式なら「押して隠す / 表示」を使います。</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>今すぐ更新</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>ダウンロードページを開く</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>次のコマンドで更新してください: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>更新をダウンロードしています</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>インストーラーを起動しました。LightCrosshair は再起動します。</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>更新のダウンロード、検証、またはインストールができませんでした。</value></data>
 </root>

@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>تعذّرت حماية {0} أثناء الوصول إلى {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>رُفض اجتياز أو إزالة نقطة إعادة تحليل في {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>عنصر غير متوقع في نظام الملفات عند {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>يتوفر LightCrosshair {0}.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>التحديث إلى {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>تعذر تثبيت التحديث.</value></data>
 </root>

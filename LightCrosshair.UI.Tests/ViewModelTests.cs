@@ -202,21 +202,26 @@ public class ViewModelTests
         Assert.Equal(BindingMode.Toggle, row.Binding.Mode); // show/hide is toggle only; holds live in "Hide while aiming"
     }
 
+    private static RuntimeState Update(UpdateState state, UpdateAction action = UpdateAction.Install)
+        => new() { Update = new() { State = state, Action = action, Version = "9.0.0" } };
+
     [Fact]
     public async Task PackagedBuildHidesTheGitHubUpdateCheck()
     {
         var core = await ConnectedAsync();
-        var feed = new StubFeed { Tag = "9.0.0" };
         var ui = new FakeUi();
-        var store = new SettingsViewModel(core, ui, feed, TimeSpan.Zero, packaged: true);
+        var store = new SettingsViewModel(core, ui, TimeSpan.Zero, packaged: true);
         store.Apply(core.Snapshot!);
         Assert.True(store.IsPackaged);
         Assert.False(store.ShowUpdates);
         await store.CheckUpdatesCommand.ExecuteAsync(null);
         Assert.Equal("", store.UpdateMessage);
-        Assert.Empty(ui.OpenedUrls);
+        store.ApplyRuntime(Update(UpdateState.Available));
+        Assert.False(store.HasUpdate);
+        await store.UpdateNowCommand.ExecuteAsync(null);
+        Assert.Equal(0, core.InstallRequests);
 
-        var zip = new SettingsViewModel(core, ui, feed, TimeSpan.Zero, packaged: false);
+        var zip = new SettingsViewModel(core, ui, TimeSpan.Zero, packaged: false);
         Assert.True(zip.ShowUpdates);
         // The test host itself has no package identity.
         Assert.False(AppPackage.IsPackaged);
@@ -227,8 +232,7 @@ public class ViewModelTests
     {
         var core = await ConnectedAsync();
         var ui = new FakeUi();
-        var feed = new StubFeed();
-        var settings = new SettingsViewModel(core, ui, feed, TimeSpan.Zero);
+        var settings = new SettingsViewModel(core, ui, TimeSpan.Zero);
         try
         {
             settings.Apply(core.Snapshot!);
@@ -236,20 +240,30 @@ public class ViewModelTests
             await settings.FlushAsync();
             Assert.Equal("it", Loc.Instance.Language);
             Assert.Equal("it", core.Snapshot!.Store.Settings.Language);
+            Assert.False(settings.HasUpdate);
 
-            feed.Tag = "9.0.0";
-            await settings.CheckUpdatesCommand.ExecuteAsync(null);
+            settings.ApplyRuntime(Update(UpdateState.Available));
             Assert.Contains("9.0.0", settings.UpdateMessage);
-            Assert.Contains(GitHubReleaseFeed.ReleasesUrl, ui.OpenedUrls);
+            Assert.True(settings.ShowUpdateButton);
+            await settings.UpdateNowCommand.ExecuteAsync(null);
+            Assert.Equal(1, core.InstallRequests);
+            Assert.Empty(ui.OpenedUrls);
 
-            feed.Tag = AppVersion.Display;
+            settings.ApplyRuntime(Update(UpdateState.Downloading));
+            Assert.False(settings.CanUpdate);
+
+            settings.ApplyRuntime(Update(UpdateState.Available, UpdateAction.OpenPage));
+            await settings.UpdateNowCommand.ExecuteAsync(null);
+            Assert.Equal(ContractInfo.ReleasesUrl, Assert.Single(ui.OpenedUrls));
+            Assert.Equal(1, core.InstallRequests);
+
+            settings.ApplyRuntime(Update(UpdateState.Available, UpdateAction.Command));
+            Assert.False(settings.ShowUpdateButton);
+            Assert.Contains("choco upgrade lightcrosshair", settings.UpdateMessage);
+
             await settings.CheckUpdatesCommand.ExecuteAsync(null);
+            settings.ApplyRuntime(core.Snapshot!.Runtime);
             Assert.Contains(AppVersion.Display, settings.UpdateMessage);
-            Assert.Single(ui.OpenedUrls);
-
-            feed.Tag = "not-a-version";
-            await settings.CheckUpdatesCommand.ExecuteAsync(null);
-            Assert.Contains("not-a-version", settings.UpdateMessage);
         }
         finally
         {
@@ -280,7 +294,7 @@ public class ViewModelTests
     public async Task SettingsDebounceWaitsBeforeSaving()
     {
         var core = await ConnectedAsync();
-        var settings = new SettingsViewModel(core, new FakeUi(), new StubFeed(), TimeSpan.FromMilliseconds(80));
+        var settings = new SettingsViewModel(core, new FakeUi(), TimeSpan.FromMilliseconds(80));
         settings.Apply(core.Snapshot!);
         var original = settings.OffsetX;
         settings.OffsetX = original + 7;
@@ -404,11 +418,5 @@ public class ViewModelTests
         }
 
         private static TaskCompletionSource New() => new(TaskCreationOptions.RunContinuationsAsynchronously);
-    }
-
-    private sealed class StubFeed : IReleaseFeed
-    {
-        public string? Tag { get; set; }
-        public Task<string?> GetLatestTagAsync(CancellationToken cancellationToken) => Task.FromResult(Tag);
     }
 }

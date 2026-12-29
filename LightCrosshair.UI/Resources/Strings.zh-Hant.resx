@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>有較新的版本：{0}。</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>此組建 ({0}) 比最新發行版本 ({1}) 還新。</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>無法檢查更新。請稍後再試。</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>無法比較最新發行版本 ({0}) 與此組建 ({1})。</value></data>
   <data name="Settings_About" xml:space="preserve"><value>關於</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>版本 {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>網站</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>關閉對話方塊</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>按一下隱藏／顯示</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>指定按鍵之前為關閉狀態，通常使用滑鼠右鍵。如果遊戲使用切換式瞄準，請使用「按一下隱藏／顯示」。</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>立即更新</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>開啟下載頁面</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>使用此命令更新：{0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>正在下載更新</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>安裝程式已啟動。LightCrosshair 將重新啟動。</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>無法下載、驗證或安裝更新。</value></data>
 </root>

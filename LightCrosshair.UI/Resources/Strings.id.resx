@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Versi yang lebih baru tersedia: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Build ini ({0}) lebih baru daripada rilis terakhir ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Tidak dapat memeriksa pembaruan. Coba lagi nanti.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Rilis terakhir ({0}) tidak dapat dibandingkan dengan build ini ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Tentang</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Versi {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Situs web</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Tutup dialog</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Tekan untuk menyembunyikan / menampilkan</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Nonaktif sampai Anda menetapkan tombol, biasanya tombol kanan mouse. Gunakan "Tekan untuk menyembunyikan / menampilkan" jika game Anda memakai bidikan mode alih.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Perbarui sekarang</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Buka halaman unduhan</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Perbarui dengan perintah ini: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Mengunduh pembaruan</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Pemasang dijalankan. LightCrosshair akan dimulai ulang.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Pembaruan tidak dapat diunduh, diverifikasi, atau dipasang.</value></data>
 </root>

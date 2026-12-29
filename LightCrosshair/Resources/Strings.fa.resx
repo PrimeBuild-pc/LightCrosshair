@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>هنگام دسترسی به {1} محافظت از {0} ممکن نیست.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>پیمایش یا حذف یک reparse point در {0} رد شد.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>مورد غیرمنتظره‌ای در سامانهٔ پرونده در {0} وجود دارد.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} موجود است.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>به‌روزرسانی به {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>نصب به‌روزرسانی ممکن نشد.</value></data>
 </root>

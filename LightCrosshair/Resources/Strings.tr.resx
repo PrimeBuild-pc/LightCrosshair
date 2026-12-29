@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>{1} konumuna erişilirken {0} korunamıyor.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>{0} konumundaki bir yeniden ayrıştırma noktasında gezinme veya silme reddedildi.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>{0} konumunda beklenmeyen dosya sistemi girdisi.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} kullanılabilir.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>{0} sürümüne güncelle</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Güncelleştirme yüklenemedi.</value></data>
 </root>

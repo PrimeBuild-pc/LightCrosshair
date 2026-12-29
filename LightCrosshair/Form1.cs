@@ -37,6 +37,9 @@ internal sealed partial class Form1 : LayeredWindow
             Close();
         });
         menu.Items.Add(cleanup);
+        _updateItem = TrayMenu.Item("", (_, _) => ApplyUpdate());
+        _updateItem.Available = false;
+        menu.Items.Insert(2, _updateItem);
         _tray = new() { Icon = Icon.ExtractAssociatedIcon(Environment.ProcessPath!) ?? SystemIcons.Application, Text = "LightCrosshair", ContextMenuStrip = menu, Visible = true };
         _tray.DoubleClick += (_, _) => OpenSettings();
         _colors.StatusChanged += (revision, code) =>
@@ -47,11 +50,11 @@ internal sealed partial class Form1 : LayeredWindow
                 if (IsDisposed || revision != _colors.Revision) return;
                 bool notify = code is not null && Runtime.DisplayColorsError != code;
                 Runtime.DisplayColorsError = code; QueueRuntimeEvent();
-                if (notify) _tray.ShowBalloonTip(5000, "LightCrosshair", TextFor(code == "restore_failed" ? "ColorsRestoreFailed" : "ColorsApplyFailed"), ToolTipIcon.Warning);
+                if (notify) Balloon(5000, TextFor(code == "restore_failed" ? "ColorsRestoreFailed" : "ColorsApplyFailed"), ToolTipIcon.Warning);
             })); }
             catch (InvalidOperationException) { }
         };
-        _tray.BalloonTipClicked += (_, _) => OpenSettings(Runtime.PendingSuggestion is null ? null : new() { Page = UiPages.Games, SuggestProcess = Runtime.PendingSuggestion.ProcessName });
+        _tray.BalloonTipClicked += (_, _) => OpenSettings(_balloonTarget ?? (Runtime.PendingSuggestion is null ? null : new() { Page = UiPages.Games, SuggestProcess = Runtime.PendingSuggestion.ProcessName }));
         DisplayChanged += OnDisplayChanged;
         Microsoft.Win32.SystemEvents.DisplaySettingsChanged += SystemDisplayChanged;
     }
@@ -66,13 +69,14 @@ internal sealed partial class Form1 : LayeredWindow
             _ready = true; Runtime.ActiveCrosshairId = Document.Settings.DefaultCrosshairId;
             InitializeRuntime();
             InitializePipe();
+            InitializeUpdates();
             if (Store.LoadError is not null)
             {
                 string message = TextFor("LoadFailed");
-                _tray.ShowBalloonTip(5000, "LightCrosshair", message, ToolTipIcon.Warning);
+                Balloon(5000, message, ToolTipIcon.Warning);
                 Program.WriteLog("Load failure notification: " + message);
             }
-            else if (Store.Recovered) _tray.ShowBalloonTip(3000, "LightCrosshair", TextFor("Recovered"), ToolTipIcon.Info);
+            else if (Store.Recovered) Balloon(3000, TextFor("Recovered"), ToolTipIcon.Info);
         }
         catch (Exception ex) { Program.LogError(ex, "Load store"); Close(); }
     }
@@ -118,7 +122,7 @@ internal sealed partial class Form1 : LayeredWindow
                 }
                 UiLaunch.Start(start, UiLaunch.ReducePriority(_context?.Game is not null, UiLaunch.ForegroundIsFullscreen()));
             }
-            else _tray.ShowBalloonTip(3000, "LightCrosshair", TextFor("MissingUi"), ToolTipIcon.Info);
+            else Balloon(3000, TextFor("MissingUi"), ToolTipIcon.Info);
         }
         catch (Exception ex) { Program.LogError(ex, "Open settings"); }
     }
@@ -127,9 +131,10 @@ internal sealed partial class Form1 : LayeredWindow
     {
         var items = _tray.ContextMenuStrip!.Items;
         items[0].Text = TextFor(Document.Settings.CrosshairVisible ? "HideCrosshair" : "ShowCrosshair");
-        items[1].Text = TextFor("Open"); items[3].Text = TextFor("Exit");
+        items[1].Text = TextFor("Open"); items[4].Text = TextFor("Exit");
+        if (_updates?.Available is { } update) _updateItem.Text = TextFor("TrayUpdate", update);
         UserCleanup.Language = Document.Settings.Language;
-        items[4].Text = UserCleanup.Title;
+        items[5].Text = UserCleanup.Title;
         _tray.ContextMenuStrip.RightToLeft = CoreStrings.IsRightToLeft(Document.Settings.Language) ? RightToLeft.Yes : RightToLeft.No;
     }
     protected override void Dispose(bool disposing)
@@ -139,6 +144,7 @@ internal sealed partial class Form1 : LayeredWindow
             Microsoft.Win32.SystemEvents.DisplaySettingsChanged -= SystemDisplayChanged;
             _previewTimeout?.Cancel(); _previewTimeout?.Dispose(); _pipe?.Dispose();
             _renders.Dispose();
+            DisposeUpdates();
             _captureTimer?.Dispose();
             _recordingTimer?.Dispose(); _input?.Dispose(); HotkeyManager.Instance.UnregisterAll();
             _foreground?.Dispose(); _fps.Dispose();

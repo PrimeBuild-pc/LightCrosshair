@@ -273,7 +273,6 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Eine neuere Version ist verfügbar: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Dieser Build ({0}) ist neuer als die letzte Veröffentlichung ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Updates konnten nicht gesucht werden. Versuchen Sie es später erneut.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Die letzte Veröffentlichung ({0}) konnte nicht mit diesem Build ({1}) verglichen werden.</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Info</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Version {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Website</value></data>
@@ -333,4 +332,10 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Dialog schließen</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Drücken zum Aus-/Einblenden</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Aus, bis Sie eine Taste zuweisen, meist die rechte Maustaste. Verwenden Sie „Drücken zum Aus-/Einblenden“, wenn Ihr Spiel Zielen per Umschalten nutzt.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Jetzt aktualisieren</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Downloadseite öffnen</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Mit diesem Befehl aktualisieren: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Update wird heruntergeladen</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Installationsprogramm gestartet. LightCrosshair wird neu gestartet.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Das Update konnte nicht heruntergeladen, geprüft oder installiert werden.</value></data>
 </root>

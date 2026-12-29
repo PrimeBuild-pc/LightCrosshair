@@ -81,4 +81,7 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Tidak dapat melindungi {0} saat mengakses {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Menolak menelusuri atau menghapus reparse point di {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Entri sistem file tak terduga di {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} tersedia.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Perbarui ke {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Pembaruan tidak dapat dipasang.</value></data>
 </root>

@@ -215,6 +215,9 @@ internal sealed partial class Form1
                     Runtime.PendingSuggestion = null; return Task.FromResult<object?>(null);
                 });
             case IpcMethods.Quit: BeginInvoke(new Action(Close)); return null;
+            // Both return at once; progress and result arrive in RuntimeState.Update.
+            case IpcMethods.CheckForUpdates: _ = _updates?.CheckAsync(manual: true); return null;
+            case IpcMethods.InstallUpdate: _ = _updates?.InstallAsync(); return null;
             default: return await HandleLibraryRequestAsync(request);
         }
     }

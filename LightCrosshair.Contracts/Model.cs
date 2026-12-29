@@ -246,6 +246,8 @@ public sealed class StoreDocument
     public AppSettings Settings { get; set; } = new();
     public List<CrosshairDesign> Crosshairs { get; set; } = [];
     public List<GameProfile> GameProfiles { get; set; } = [];
+    /// <summary>Newest release already announced by a notification. Written by Core only.</summary>
+    public string? LastNotifiedVersion { get; set; }
 }
 
 public sealed class HotkeyError
@@ -297,8 +299,22 @@ public sealed class MonitorInfo
 }
 
 /// <summary>Live state owned by Core, never persisted.</summary>
+public enum UpdateState { Idle, Checking, UpToDate, LocalNewer, CheckFailed, Available, Downloading, Installing, InstallFailed }
+
+/// <summary>How this copy of the app can be updated.</summary>
+public enum UpdateAction { OpenPage, Install, Command }
+
+public sealed class UpdateInfo
+{
+    public UpdateState State { get; set; }
+    public UpdateAction Action { get; set; }
+    /// <summary>Latest release version, when known.</summary>
+    public string? Version { get; set; }
+}
+
 public sealed class RuntimeState
 {
+    public UpdateInfo Update { get; set; } = new();
     public string CoreVersion { get; set; } = "";
     public string? ForegroundProcess { get; set; }
     public string? ActiveGameProfileId { get; set; }
