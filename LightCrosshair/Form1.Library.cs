@@ -10,7 +10,8 @@ internal sealed partial class Form1
         var files = new LibraryFiles(Store.ImagesDirectory);
         switch (request.Method)
         {
-            case IpcMethods.GetPresets: return PresetCatalog.Entries;
+            case IpcMethods.GetPresets:
+                PresetCatalog.ExtractImages(Store.ImagesDirectory); return PresetCatalog.Entries;
             case IpcMethods.EncodeShareCode: return new TextPayload { Value = ShareCode.Encode(Payload<CrosshairDesign>(request), Store.ImagesDirectory) };
             case IpcMethods.DecodeShareCode: return ShareCode.Decode(Payload<TextPayload>(request).Value, Store.ImagesDirectory);
             case IpcMethods.ImportImage:

@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>円</value></data>
   <data name="Tag_box" xml:space="preserve"><value>ボックス</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>山形</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>画像</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>個性的</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>ミニマル</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>アウトライン</value></data>

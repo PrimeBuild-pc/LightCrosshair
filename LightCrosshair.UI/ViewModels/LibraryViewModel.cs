@@ -61,7 +61,7 @@ public sealed partial class LibraryViewModel : ObservableObject
     public ObservableCollection<LibraryCard> Mine { get; } = new();
     public ObservableCollection<LibraryCard> Presets { get; } = new();
     public IReadOnlyList<string> TagKeys { get; } =
-        ["Library_TagAll", "Tag_dot", "Tag_cross", "Tag_t", "Tag_x", "Tag_circle", "Tag_box", "Tag_chevron", "Tag_unusual", "Tag_minimal", "Tag_outlined", "Tag_highvisibility"];
+        ["Library_TagAll", "Tag_dot", "Tag_cross", "Tag_t", "Tag_x", "Tag_circle", "Tag_box", "Tag_chevron", "Tag_image", "Tag_unusual", "Tag_minimal", "Tag_outlined", "Tag_highvisibility"];
 
     [ObservableProperty] private string _search = "";
     [ObservableProperty] private string _tagKey = "Library_TagAll";
@@ -448,14 +448,16 @@ public sealed partial class LibraryViewModel : ObservableObject
         if (design.Layers.Exists(layer => layer.Kind == LayerKind.Chevron)) tags.Add("chevron");
         if (design.Layers.Exists(layer => layer.Kind == LayerKind.Arms && System.Numerics.BitOperations.PopCount((uint)layer.Arms) < 3)) tags.Add("unusual");
         if (design.Layers.Exists(layer => layer.Outline)) tags.Add("outlined");
-        if (design.Layers.Count <= 2) tags.Add("minimal");
+        bool image = design.Layers.Exists(layer => layer.Kind == LayerKind.Image);
+        if (image) tags.Add("image");
+        if (!image && design.Layers.Count <= 2) tags.Add("minimal");
         return tags;
     }
 }
 
 public sealed class ThumbnailCache
 {
-    private const int MaxEntries = 48;
+    private const int MaxEntries = 128;
     private readonly Dictionary<string, string> _png = new();
     private readonly List<string> _order = new();
 

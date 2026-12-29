@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>دایره</value></data>
   <data name="Tag_box" xml:space="preserve"><value>کادر</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>پیکان</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>تصاویر</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>نامتعارف</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>ساده</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>با خط دور</value></data>

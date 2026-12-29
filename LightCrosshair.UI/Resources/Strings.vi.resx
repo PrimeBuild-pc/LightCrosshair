@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Tròn</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Hộp</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Mũi nhọn</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Ảnh</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Khác lạ</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Tối giản</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Có viền</value></data>

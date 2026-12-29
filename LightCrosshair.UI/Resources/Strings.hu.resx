@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Kör</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Keret</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Nyílhegy</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Képek</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Szokatlan</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimális</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Körvonalas</value></data>

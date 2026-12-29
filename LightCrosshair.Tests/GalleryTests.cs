@@ -29,7 +29,8 @@ public class GalleryTests
         string images = Path.GetTempPath();
         if (write && !File.Exists(data))
         {
-            var presets = PresetCatalog.Entries.Select(p => new Entry(p.Design.Id["preset-".Length..], p.Design.Name, p.Tags, ShareCode.Encode(p.Design, images)));
+            // Share codes cannot carry images.
+            var presets = PresetCatalog.Entries.Where(p => !p.Tags.Contains("image")).Select(p => new Entry(p.Design.Id["preset-".Length..], p.Design.Name, p.Tags, ShareCode.Encode(p.Design, images)));
             File.WriteAllText(data, JsonSerializer.Serialize(presets, Options) + "\n");
         }
 

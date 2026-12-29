@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>دائرة</value></data>
   <data name="Tag_box" xml:space="preserve"><value>مربع</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>سهم</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>صور</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>غير مألوف</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>بسيطة</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>بحدود</value></data>

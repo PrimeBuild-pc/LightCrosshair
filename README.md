@@ -75,7 +75,7 @@ The overlay runs in a tiny resident process that is separate from the settings w
 
 ### Library and sharing
 
-- 44 original presets to start from. Pick one, name your copy and use it right away.
+- 84 presets to start from: 44 drawn shapes and 40 CC0 images by Kenney. Pick one, name your copy and use it right away.
 - Favorites, search and tag filters. Next/previous hotkeys cycle through your favorites, or through all saved crosshairs when you have fewer than two favorites.
 - `LC2:` share codes for vector designs and `.lcx.json` import/export with embedded images.
 - Import [CS2 and Valorant crosshair codes](docs/GAME_CODES.md), and browse the [code gallery](docs/gallery/README.md).

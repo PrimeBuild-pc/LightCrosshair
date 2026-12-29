@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Lingkaran</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Kotak</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Chevron</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Gambar</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Tidak biasa</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimalis</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Bergaris tepi</value></data>

@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>עיגול</value></data>
   <data name="Tag_box" xml:space="preserve"><value>ריבוע</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>חץ</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>תמונות</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>יוצאי דופן</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>מינימלי</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>עם מתאר</value></data>

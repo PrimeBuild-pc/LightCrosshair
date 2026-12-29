@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>圓形</value></data>
   <data name="Tag_box" xml:space="preserve"><value>方框</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>尖角</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>圖片</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>特殊形狀</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>極簡</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>有外框</value></data>

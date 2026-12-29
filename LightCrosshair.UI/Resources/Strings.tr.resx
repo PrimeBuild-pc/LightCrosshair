@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Daire</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Kutu</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Ok ucu</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Görüntüler</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Sıra dışı</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Sade</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Dış çizgili</value></data>

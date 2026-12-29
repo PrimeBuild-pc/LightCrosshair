@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>원</value></data>
   <data name="Tag_box" xml:space="preserve"><value>사각형</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>갈매기형</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>이미지</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>독특한 모양</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>미니멀</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>외곽선</value></data>

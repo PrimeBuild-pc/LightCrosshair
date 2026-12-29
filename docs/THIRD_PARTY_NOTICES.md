@@ -30,6 +30,14 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+## Kenney Crosshair Pack
+
+**License:** Creative Commons Zero (CC0 1.0), http://creativecommons.org/publicdomain/zero/1.0/
+**Author:** Kenney (https://www.kenney.nl)
+**Source:** https://kenney.nl/assets/crosshair-pack (version 1.1)
+
+40 images of the pack (outlined variant), unmodified, are bundled as image presets. Attribution is not required by the license.
+
 ## SharpVectors
 
 **License:** BSD 3-Clause

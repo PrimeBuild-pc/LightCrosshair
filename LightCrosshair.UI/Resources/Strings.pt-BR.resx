@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Círculo</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Caixa</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Seta</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Imagens</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Incomuns</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimalista</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Com contorno</value></data>

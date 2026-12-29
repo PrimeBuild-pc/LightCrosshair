@@ -154,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Круг</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Квадрат</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Шеврон</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Изображения</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Необычные</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Минимум</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>С обводкой</value></data>

@@ -54,6 +54,9 @@
     <EmbeddedResource Include="assets\icon.ico">
       <LogicalName>LightCrosshair.assets.icon.ico</LogicalName>
     </EmbeddedResource>
+    <EmbeddedResource Include="assets\presets\*.png">
+      <LogicalName>presets.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
   </ItemGroup>
 
   <ItemGroup>
