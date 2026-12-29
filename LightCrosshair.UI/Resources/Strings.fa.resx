@@ -115,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>ضخامت خط دور</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>رنگ خط دور</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>مقیاس تصویر</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>درون‌ریزی PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>وارد کردن تصویر</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>درخشش</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>شعاع</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>رنگ درخشش</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>نرم کردن لبه‌ها</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>هر نشانگر هدف حداکثر 8 لایه دارد.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>برای ویرایش، یک لایه اضافه کنید.</value></data>
@@ -283,7 +286,10 @@
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. حق نشر 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>خروج از LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>باز کردن صفحهٔ انتشارها</value></data>
-  <data name="File_Png" xml:space="preserve"><value>تصویر PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>تصویر|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>این نوع فایل پشتیبانی نمی‌شود. از PNG، JPG، BMP، WEBP یا SVG استفاده کنید.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>تصویر خوانده نشد.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>این تصویر WEBP خوانده نشد. «WebP Image Extensions» را از Microsoft Store نصب کنید.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>برنامه|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>نشانگرهای LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>درون‌ریزی نشانگرهای LightCrosshair|*.lcx.json</value></data>

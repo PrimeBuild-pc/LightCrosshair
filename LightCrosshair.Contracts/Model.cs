@@ -1,3 +1,5 @@
+using System.Text.Json.Serialization;
+
 namespace LightCrosshair.Contracts;
 
 // Colors are "#RRGGBB" strings. Transparency is expressed only through Opacity (0..1).
@@ -60,6 +62,12 @@ public sealed class CrosshairLayer
     /// <summary>Range 1..8.</summary>
     public int OutlineThickness { get; set; } = 1;
     public string OutlineColor { get; set; } = "#000000";
+
+    /// <summary>Soft halo around the layer, radius in pixels 0..16; 0 = off. Left out of JSON when off.</summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public int Glow { get; set; }
+    /// <summary>Glow color "#RRGGBB"; null = the layer Color.</summary>
+    public string? GlowColor { get; set; }
 
     /// <summary>Image only: file name inside %AppData%\LightCrosshair\v2\images\.</summary>
     public string? ImageFile { get; set; }

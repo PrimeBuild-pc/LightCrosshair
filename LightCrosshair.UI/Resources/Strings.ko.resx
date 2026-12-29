@@ -115,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>외곽선 두께</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>외곽선 색상</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>이미지 배율</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG 가져오기</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>이미지 가져오기</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>광선 효과</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>반경</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>광선 색</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>가장자리 부드럽게</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>조준점에는 레이어를 최대 8개까지 넣을 수 있습니다.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>편집하려면 레이어를 추가하세요.</value></data>
@@ -283,7 +286,10 @@
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>LightCrosshair 종료</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>릴리스 페이지 열기</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG 이미지|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>이미지|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>지원하지 않는 파일 형식입니다. PNG, JPG, BMP, WEBP 또는 SVG를 사용하세요.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>이미지를 읽을 수 없습니다.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>이 WEBP 이미지를 읽을 수 없습니다. Microsoft Store에서 “WebP 이미지 확장”을 설치하세요.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>프로그램|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair 조준점|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>LightCrosshair 조준점 가져오기|*.lcx.json</value></data>

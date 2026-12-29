@@ -115,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Spessore contorno</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Colore contorno</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Scala immagine</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>Importa PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Importa immagine</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Bagliore</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Raggio</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Colore del bagliore</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Bordi morbidi</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Un mirino può avere al massimo 8 livelli.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Aggiungi un livello per modificarlo.</value></data>
@@ -283,7 +286,10 @@
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Esci da LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Apri le release</value></data>
-  <data name="File_Png" xml:space="preserve"><value>Immagine PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Immagine|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Questo tipo di file non è supportato. Usa PNG, JPG, BMP, WEBP o SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Impossibile leggere l’immagine.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Impossibile leggere questa immagine WEBP. Installa “Estensioni per immagini WebP” dal Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Programma|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>Mirini LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>Importa mirini LightCrosshair|*.lcx.json</value></data>

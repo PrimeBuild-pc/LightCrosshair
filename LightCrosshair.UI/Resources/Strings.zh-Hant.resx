@@ -115,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>外框粗細</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>外框顏色</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>圖片縮放</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>匯入 PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>匯入圖片</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>光暈</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>半徑</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>光暈顏色</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>平滑邊緣</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>一個準星最多可有 8 個圖層。</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>新增圖層後即可編輯。</value></data>
@@ -283,7 +286,10 @@
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0。著作權所有 2024 LightCrosshair。</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>結束 LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>開啟發行頁面</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG 圖片|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>圖片|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>不支援此檔案類型。請使用 PNG、JPG、BMP、WEBP 或 SVG。</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>無法讀取該圖片。</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>無法讀取此 WEBP 圖片。請從 Microsoft Store 安裝「WebP 影像延伸模組」。</value></data>
   <data name="File_Exe" xml:space="preserve"><value>程式|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair 準星|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>匯入 LightCrosshair 準星|*.lcx.json</value></data>

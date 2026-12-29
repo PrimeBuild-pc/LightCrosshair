@@ -14,6 +14,8 @@
 - **Crosshairs** submenu in the tray menu, with your favorites.
 - **Alternate crosshair**: up to four keys or buttons, for all apps or per game, show another crosshair while held, on/off or until you switch again (aim, lean, weapons). The game still receives them.
 - **Hide until you aim**: up to four keys (inventory, map) hide the crosshair until the aim key or the show/hide shortcut.
+- Import JPG, BMP, WEBP and SVG images as well as PNG, or drop one or more files onto Studio. Larger raster images are reduced to 512 px.
+- **Glow** for each Studio layer, with its own color and a radius up to 16 px. It is drawn once, not animated, and travels in share codes.
 
 ### Fixed
 

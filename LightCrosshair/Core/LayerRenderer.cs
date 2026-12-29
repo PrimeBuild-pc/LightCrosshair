@@ -23,6 +23,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
         {
             Id = l.Id, Name = l.Name, Kind = l.Kind, Visible = l.Visible, Opacity = l.Opacity, Rotation = l.Rotation,
             Arms = l.Arms, Color = l.Color, FillColor = l.FillColor, Outline = l.Outline, OutlineColor = l.OutlineColor, ImageFile = l.ImageFile,
+            Glow = Px(l.Glow, Math.Min(l.Glow, 1)), GlowColor = l.GlowColor,
             Length = Px(l.Length, 1), Thickness = Px(l.Thickness, 1), Gap = Px(l.Gap, 0), OutlineThickness = Px(l.OutlineThickness, 1),
             OffsetX = Signed(l.OffsetX), OffsetY = Signed(l.OffsetY), ImageScale = l.ImageScale * k,
         }).ToList();
@@ -35,7 +36,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
             using var path = Geometry(layer, layer.FillColor is not null);
             if (path.PointCount == 0) continue;
             var bounds = path.GetBounds();
-            int padding = (layer.Outline ? (int)Math.Ceiling(layer.OutlineThickness * Math.Sqrt(2)) : 0) + (design.AntiAlias ? 1 : 0);
+            int padding = (layer.Outline ? (int)Math.Ceiling(layer.OutlineThickness * Math.Sqrt(2)) : 0) + (design.AntiAlias ? 1 : 0) + layer.Glow;
             bounds.Inflate(padding, padding);
             total = total.IsEmpty ? bounds : RectangleF.Union(total, bounds);
         }
@@ -89,11 +90,55 @@ internal sealed class LayerRenderer(string imagesDirectory)
                     if (path.PointCount > 0) g.FillPath(brush, path);
                 }
             }
+            if (layer.Glow > 0) AddGlow(raster, ColorTranslator.FromHtml(layer.GlowColor ?? layer.Color), layer.Glow);
             using var attributes = new ImageAttributes();
             attributes.SetColorMatrix(new ColorMatrix { Matrix33 = (float)(layer.Opacity * design.Opacity) });
             target.DrawImage(raster, new Rectangle(Point.Empty, canvas), 0, 0, canvas.Width, canvas.Height, GraphicsUnit.Pixel, attributes);
         }
     }
+    // Puts a halo under an already drawn layer: each pixel takes the strongest nearby alpha, fading linearly to
+    // nothing just past the radius (two chamfer passes). It is part of the same bitmap, so opacity applies once.
+    private static void AddGlow(Bitmap raster, Color color, int radius)
+    {
+        int width = raster.Width, height = raster.Height;
+        var data = raster.LockBits(new Rectangle(0, 0, width, height), ImageLockMode.ReadWrite, PixelFormat.Format32bppPArgb);
+        try
+        {
+            var pixels = new int[width * height];
+            System.Runtime.InteropServices.Marshal.Copy(data.Scan0, pixels, 0, pixels.Length);
+            var glow = new float[pixels.Length];
+            for (int i = 0; i < pixels.Length; i++) glow[i] = (uint)pixels[i] >> 24;
+            float side = 255f / (radius + 1), diagonal = side * 1.41421356f;
+            void Spread(int x, int y, int step)
+            {
+                int i = y * width + x, px = x - step, py = y - step;
+                float value = glow[i];
+                if (px >= 0 && px < width) value = Math.Max(value, glow[i - step] - side);
+                if (py >= 0 && py < height)
+                {
+                    int above = i - step * width;
+                    value = Math.Max(value, glow[above] - side);
+                    if (x > 0) value = Math.Max(value, glow[above - 1] - diagonal);
+                    if (x < width - 1) value = Math.Max(value, glow[above + 1] - diagonal);
+                }
+                glow[i] = value;
+            }
+            for (int y = 0; y < height; y++) for (int x = 0; x < width; x++) Spread(x, y, 1);
+            for (int y = height - 1; y >= 0; y--) for (int x = width - 1; x >= 0; x--) Spread(x, y, -1);
+            for (int i = 0; i < pixels.Length; i++)
+            {
+                int source = pixels[i], alpha = (int)((uint)source >> 24);
+                // The layer goes over its own halo (both premultiplied).
+                float under = glow[i] / 255f * (1 - alpha / 255f);
+                if (under <= 0) continue;
+                int Mix(int shift, int tint) => Math.Min(255, ((source >> shift) & 255) + (int)Math.Round(tint * under));
+                pixels[i] = Math.Min(255, alpha + (int)Math.Round(255 * under)) << 24 | Mix(16, color.R) << 16 | Mix(8, color.G) << 8 | Mix(0, color.B);
+            }
+            System.Runtime.InteropServices.Marshal.Copy(pixels, 0, data.Scan0, pixels.Length);
+        }
+        finally { raster.UnlockBits(data); }
+    }
+
     // Upright shapes are rasterized here instead of by GDI+, whose curve and antialias rasterization is
     // not mirror-symmetric at these sizes (a 5 px dot or a rounded arm end came out lopsided by a pixel).
     // Each pixel samples a signed distance on a symmetric grid: 1 sample (crisp) or 4x4 (smooth edges).

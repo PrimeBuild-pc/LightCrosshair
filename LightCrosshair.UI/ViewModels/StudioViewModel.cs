@@ -208,6 +208,25 @@ public sealed partial class StudioViewModel : ObservableObject
         set => EditColor(value, color => { if (Selected != null) Selected.Layer.OutlineColor = color; });
     }
 
+    public int Glow
+    {
+        get => Selected?.Layer.Glow ?? 0;
+        set
+        {
+            Edit(() => { if (Selected != null) Selected.Layer.Glow = Math.Clamp(value, 0, 16); });
+            OnPropertyChanged(nameof(ShowGlowColor));
+        }
+    }
+
+    public bool ShowGlowColor => Glow > 0;
+
+    // Follows the layer color until one is picked.
+    public string GlowColor
+    {
+        get => Selected?.Layer.GlowColor ?? Color;
+        set => EditColor(value, color => { if (Selected != null) Selected.Layer.GlowColor = color; });
+    }
+
     public double ImageScale
     {
         get => Selected?.Layer.ImageScale ?? 1;
@@ -455,15 +474,38 @@ public sealed partial class StudioViewModel : ObservableObject
             await ImportImageAsLayerAsync().ConfigureAwait(true);
             return;
         }
-        var path = _ui.PickOpenFile(Loc.Instance["File_Png"]);
+        var path = _ui.PickOpenFile(Loc.Instance["File_Image"]);
         if (path == null) return;
+        var layer = Selected.Layer;
+        if (await StoreImageAsync(path).ConfigureAwait(true) is { } file) Edit(() => layer.ImageFile = file);
+    }
+
+    /// <summary>Files dropped on the Studio: each image becomes a new layer, until the layers are full.</summary>
+    public async Task ImportFilesAsync(IEnumerable<string> paths)
+    {
+        Error = "";
+        var failure = "";
+        foreach (var path in paths)
+        {
+            await AddImageLayerAsync(path).ConfigureAwait(true);
+            if (failure.Length == 0) failure = Error;
+            if (_design.Layers.Count >= ContractInfo.MaxLayers) break;
+        }
+        if (failure.Length > 0) Error = failure;
+    }
+
+    /// <summary>Hands the file to the Core, converted to PNG when needed. Null after showing why it failed.</summary>
+    private async Task<string?> StoreImageAsync(string path)
+    {
         try
         {
-            var file = await _core.ImportImageAsync(path).ConfigureAwait(true);
-            Edit(() => Selected.Layer.ImageFile = file);
+            using var png = ImageToPng.Convert(path);
+            return await _core.ImportImageAsync(png.Path).ConfigureAwait(true);
         }
+        catch (ImageImportException ex) { Error = Loc.Instance[ex.MessageKey]; }
         catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
         catch (Exception) { Error = ErrorText.For(null); }
+        return null;
     }
 
     public void SetPreviewSize(double width, double height)
@@ -580,21 +622,25 @@ public sealed partial class StudioViewModel : ObservableObject
             Error = Loc.Instance["Studio_MaxLayers"];
             return;
         }
-        var path = _ui.PickOpenFile(Loc.Instance["File_Png"]);
-        if (path == null) return;
-        try
+        var path = _ui.PickOpenFile(Loc.Instance["File_Image"]);
+        if (path != null) await AddImageLayerAsync(path).ConfigureAwait(true);
+    }
+
+    private async Task AddImageLayerAsync(string path)
+    {
+        if (_design.Layers.Count >= ContractInfo.MaxLayers)
         {
-            var file = await _core.ImportImageAsync(path).ConfigureAwait(true);
-            Edit(() =>
-            {
-                var layer = NewLayer(LayerKind.Image);
-                layer.ImageFile = file;
-                _design.Layers.Add(layer);
-            });
-            RebuildRows(_design.Layers.Count - 1);
+            Error = Loc.Instance["Studio_MaxLayers"];
+            return;
         }
-        catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
-        catch (Exception) { Error = ErrorText.For(null); }
+        if (await StoreImageAsync(path).ConfigureAwait(true) is not { } file) return;
+        Edit(() =>
+        {
+            var layer = NewLayer(LayerKind.Image);
+            layer.ImageFile = file;
+            _design.Layers.Add(layer);
+        });
+        RebuildRows(_design.Layers.Count - 1);
     }
 
     private void Edit(Action change)
@@ -756,6 +802,9 @@ public sealed partial class StudioViewModel : ObservableObject
         OnPropertyChanged(nameof(OutlineThickness));
         OnPropertyChanged(nameof(OutlineColor));
         OnPropertyChanged(nameof(ImageScale));
+        OnPropertyChanged(nameof(Glow));
+        OnPropertyChanged(nameof(GlowColor));
+        OnPropertyChanged(nameof(ShowGlowColor));
         OnPropertyChanged(nameof(ArmTop));
         OnPropertyChanged(nameof(ArmRight));
         OnPropertyChanged(nameof(ArmBottom));

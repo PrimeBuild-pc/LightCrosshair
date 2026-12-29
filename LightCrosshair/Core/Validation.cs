@@ -48,6 +48,8 @@ internal static partial class Validation
             layer.Name = layer.Name[..Math.Min(48, layer.Name.Length)];
             if (layer.FillColor is not null) layer.FillColor = Color(layer.FillColor);
             layer.Color = Color(layer.Color); layer.OutlineColor = Color(layer.OutlineColor);
+            if (layer.GlowColor is not null) layer.GlowColor = Color(layer.GlowColor);
+            layer.Glow = Math.Clamp(layer.Glow, 0, 16);
             layer.Opacity = Range(layer.Opacity, 0, 1); layer.Rotation = Range(layer.Rotation, -36000, 36000) % 360;
             layer.ImageScale = Range(layer.ImageScale, .1, 4);
             layer.Length = Math.Clamp(layer.Length, 1, 256); layer.Thickness = Math.Clamp(layer.Thickness, 1, 64);

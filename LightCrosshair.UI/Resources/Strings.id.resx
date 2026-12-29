@@ -115,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Tebal garis tepi</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Warna garis tepi</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Skala gambar</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>Impor PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Impor gambar</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Pendar</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Radius</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Warna pendar</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Haluskan tepi</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Satu crosshair dapat memiliki hingga 8 lapisan.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Tambahkan lapisan untuk mengeditnya.</value></data>
@@ -283,7 +286,10 @@
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Hak cipta 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Keluar dari LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Buka halaman rilis</value></data>
-  <data name="File_Png" xml:space="preserve"><value>Gambar PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Gambar|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Jenis file ini tidak didukung. Gunakan PNG, JPG, BMP, WEBP, atau SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Gambar tidak dapat dibaca.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Gambar WEBP ini tidak dapat dibaca. Pasang “WebP Image Extensions” dari Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>Crosshair LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>Impor crosshair LightCrosshair|*.lcx.json</value></data>

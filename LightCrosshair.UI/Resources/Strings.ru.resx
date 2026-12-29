@@ -115,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Толщина обводки</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Цвет обводки</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Масштаб изображения</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>Импорт PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Импортировать изображение</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Свечение</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Радиус</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Цвет свечения</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Сглаживать края</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>У прицела не больше 8 слоёв.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Добавьте слой, чтобы его менять.</value></data>
@@ -283,7 +286,10 @@
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Выйти из LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Открыть выпуски</value></data>
-  <data name="File_Png" xml:space="preserve"><value>Изображение PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Изображение|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Этот тип файла не поддерживается. Используйте PNG, JPG, BMP, WEBP или SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Не удалось прочитать изображение.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Не удалось прочитать это изображение WEBP. Установите «Расширения для изображений WebP» из Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Программа|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>Прицелы LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>Импорт прицелов LightCrosshair|*.lcx.json</value></data>

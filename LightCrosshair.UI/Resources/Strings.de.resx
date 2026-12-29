@@ -115,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Konturdicke</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Konturfarbe</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Bildskalierung</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG importieren</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Bild importieren</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Leuchten</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Radius</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Leuchtfarbe</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Kanten glätten</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Ein Fadenkreuz kann bis zu 8 Ebenen haben.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Fügen Sie eine Ebene hinzu, um sie zu bearbeiten.</value></data>
@@ -283,7 +286,10 @@
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>LightCrosshair beenden</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Veröffentlichungen öffnen</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG-Bild|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Bild|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Dieser Dateityp wird nicht unterstützt. Verwende PNG, JPG, BMP, WEBP oder SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Das Bild konnte nicht gelesen werden.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Dieses WEBP-Bild konnte nicht gelesen werden. Installiere die „WebP-Bilderweiterungen“ aus dem Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Programm|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair-Fadenkreuze|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>LightCrosshair-Fadenkreuze importieren|*.lcx.json</value></data>

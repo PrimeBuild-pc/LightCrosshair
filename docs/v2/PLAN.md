@@ -56,6 +56,7 @@ Decisions:
 - **Foreground detection**: `SetWinEventHook(EVENT_SYSTEM_FOREGROUND)`, no process polling. Screen-recording detection may keep a slow poll (≥ 2 s) only while `HideDuringScreenRecording` is on.
 - **UI lifecycle**: Core starts `LightCrosshair.UI.exe` on the OpenSettings hotkey / tray click; closing the window ends the UI process. Starting the UI directly starts Core first if it isn't running.
 - **Allowed new dependencies**: `CommunityToolkit.Mvvm` in the UI. Nothing else without writing the reason in the handoff file.
+  - `SharpVectors.Wpf` (BSD-3-Clause, UI only) reads SVG on import: managed code that draws with WPF, no native binaries. `Svg.Skia` would add the SkiaSharp native library; `Svg` (SVG.NET) is MS-PL, which is not GPL-compatible. Excluded from ReadyToRun to keep the download about 1 MB smaller.
 
 ## 4. Performance budgets
 

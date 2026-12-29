@@ -115,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>轮廓粗细</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>轮廓颜色</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>图像缩放</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>导入 PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>导入图片</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>发光</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>半径</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>发光颜色</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>平滑边缘</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>一个准星最多 8 个图层。</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>添加图层后即可编辑。</value></data>
@@ -283,7 +286,10 @@
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0。Copyright 2024 LightCrosshair。</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>退出 LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>打开发布页</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG 图像|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>图片|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>不支持此文件类型。请使用 PNG、JPG、BMP、WEBP 或 SVG。</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>无法读取该图片。</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>无法读取此 WEBP 图片。请从 Microsoft Store 安装“WebP 图像扩展”。</value></data>
   <data name="File_Exe" xml:space="preserve"><value>程序|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair 准星|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>导入 LightCrosshair 准星|*.lcx.json</value></data>

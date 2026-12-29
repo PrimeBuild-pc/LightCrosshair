@@ -25,7 +25,7 @@
       </DrawingBrush.Drawing>
     </DrawingBrush>
   </UserControl.Resources>
-  <Grid>
+  <Grid Background="Transparent" AllowDrop="True" PreviewDragEnter="OnFileDragOver" PreviewDragOver="OnFileDragOver" PreviewDrop="OnFileDrop">
     <Grid.ColumnDefinitions>
       <ColumnDefinition Width="*"/>
       <ColumnDefinition Width="320"/>
@@ -242,6 +242,9 @@
                 <controls:NumberSlider Caption="{loc:Tr Studio_ImageScale}" Value="{Binding ImageScale}" Minimum="0.1" Maximum="4" Integer="False" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
                 <Button Content="{loc:Tr Studio_ImportImage}" Command="{Binding ImportImageCommand}" HorizontalAlignment="Left" AutomationProperties.Name="{loc:Tr Studio_ImportImage}"/>
               </StackPanel>
+              <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Studio_Glow}"/>
+              <controls:NumberSlider Caption="{loc:Tr Studio_GlowSize}" Value="{Binding Glow}" Minimum="0" Maximum="16" Unit="{loc:Tr Unit_Px}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
+              <controls:ColorField Caption="{loc:Tr Studio_GlowColor}" Value="{Binding GlowColor}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}" Visibility="{Binding ShowGlowColor, Converter={StaticResource Vis}}"/>
               <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Studio_AntiAlias}" IsChecked="{Binding AntiAlias}" Margin="0,12,0,0" AutomationProperties.Name="{loc:Tr Studio_AntiAlias}"/>
             </StackPanel>
           </StackPanel>

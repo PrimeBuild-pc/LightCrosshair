@@ -31,7 +31,8 @@ The layer list supports adding, selecting, hiding, duplicating, deleting and reo
 | Offset X / Y | Layer position relative to the crosshair center; editor range −128 to +128 px |
 | Rotation | Layer rotation; editor range −180° to +180°. 180° turns a Chevron upside down |
 | Outline | Enable an outline, choose its color and thickness, 1–8 px |
-| Image scale / Import image | Scale a PNG from 0.1× to 4×, or choose its source image |
+| Image scale / Import image | Scale an image from 0.1× to 4×, or choose its source file |
+| Glow | A soft halo around the layer: radius 0–16 px (0 = off) and its own color, the layer color until you pick one. Drawn once, not animated; it follows the layer opacity |
 | Smooth edges | Rounds and antialiases arm ends and outline corners, and antialiases rings, dots and rotated shapes. Off: crisp, square integer-pixel geometry |
 
 The controls shown depend on the selected kind. Every shape is drawn symmetric around its center: an odd width or size centers on the center pixel, an even one on the corner between the four center pixels, and arms keep the same gap on every side. Imported designs are validated by Core; the table describes the editor's controls.
@@ -44,7 +45,15 @@ Zoom at Fit, 1×, 2× or 4× (one crosshair pixel is exactly 1, 2 or 4 screen pi
 
 **Live in game** sends the current editable design to the overlay, temporarily overriding global visibility. It does not save the design. Turning it off, disconnecting settings or leaving it without an update for ten minutes ends the temporary preview. Use Save to retain edits.
 
-PNG import accepts a PNG file up to 2 MiB and 512 pixels on either side. It is copied into the app's image store; the original file is not edited.
+### Images
+
+**Import image** takes PNG, JPG, BMP, WEBP and SVG files; you can also drop one or more files onto Studio, and each becomes an image layer. The app stores a PNG copy and never edits the original.
+
+- A PNG within 2 MiB and 512 pixels on either side is copied as it is. Larger raster images are reduced to 512 pixels on the longest side.
+- SVG is turned into a PNG 128 pixels on its longest side; files it links to are not loaded.
+- JPG and BMP have no transparency, so their background is part of the crosshair. Use PNG or SVG for a transparent one.
+- WEBP needs the Windows WebP codec (Microsoft's *WebP Image Extensions*). The app says so when it is missing.
+- Animated images are not supported; GIF is not accepted.
 
 ## Library and sharing
 
