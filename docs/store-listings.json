@@ -1,0 +1,422 @@
+{
+  "en-us": {
+    "shortDescription": "Crosshair overlay for Windows games, with a layered editor, presets and per-game profiles.",
+    "description": "LightCrosshair draws a crosshair on top of your games. Build it in the editor, preview it in-game while you edit, and close the settings window: the small overlay process keeps running in the tray.\n\nCrosshairs are made of up to eight layers: arms, dots, rings, boxes, corner brackets, chevrons and PNG images, each with its own color, opacity, position, rotation and outline. The overlay and the editor use the same renderer, so what you see in the preview is what you get in game.\n\nGame profiles switch the crosshair, display colors and FPS overlay automatically when a game's executable is in the foreground. Optional Zoom and Dark Boost hotkeys magnify the screen center or lift dark scenes. Everything is stored locally on your PC. No account, no cloud, no ads.\n\nLightCrosshair does not inject into games, read game memory, capture the screen or install drivers. It works with borderless and windowed games; exclusive fullscreen games may draw over it.",
+    "releaseNotes": "Version 2.1.0\n- Zoom (1.5x to 4x) and Dark Boost hotkeys, both off and unbound by default.\n- New Chevron shape and 14 more presets, 44 in total.\n- Visual color picker, plus Center dot and Ring switches in the editor.\n- Display colors: starting points, reset and hold to compare.\n- 20 interface languages, including right-to-left Arabic, Hebrew and Persian.\n- New tray item to remove LightCrosshair data and exit.\n- Fixed: Vibrance now changes real color saturation.\n- Fixed: a crash when deleting the only layer.",
+    "features": [
+      "Layered crosshair editor with live in-game preview",
+      "Arms, dots, rings, boxes, corner brackets, chevrons and PNG images",
+      "44 original presets, favorites, search and tags",
+      "Share codes and file import/export",
+      "Per-game profiles by executable",
+      "Hold a mouse button or key to hide or show the crosshair",
+      "Global hotkeys for show/hide and next/previous crosshair",
+      "Gamma, contrast, brightness and vibrance, global or per game",
+      "Optional FPS overlay with frametime and 1% low",
+      "Multi-monitor support and position offsets",
+      "20 interface languages, including right-to-left ones",
+      "Lightweight: the overlay process stays idle while nothing changes",
+      "Optional Zoom (1.5x to 4x) and Dark Boost hotkeys"
+    ],
+    "keywords": ["crosshair", "overlay", "reticle", "aim", "fps", "gaming", "hud"]
+  },
+  "it-it": {
+    "shortDescription": "Mirino in sovrimpressione per i giochi su Windows, con editor a livelli, preset e profili per gioco.",
+    "description": "LightCrosshair disegna un mirino sopra i tuoi giochi. Crealo nell'editor, guardalo in gioco mentre lo modifichi e chiudi le impostazioni: il piccolo processo dell'overlay resta attivo nell'area di notifica.\n\nUn mirino è composto da un massimo di otto livelli: bracci, punti, cerchi, riquadri, angoli, frecce e immagini PNG, ciascuno con colore, opacità, posizione, rotazione e contorno. Overlay ed editor usano lo stesso motore di disegno, quindi l'anteprima corrisponde a ciò che vedi in gioco.\n\nI profili per gioco cambiano automaticamente mirino, colori dello schermo e overlay FPS quando l'eseguibile del gioco è in primo piano. I tasti rapidi opzionali Zoom e Dark Boost ingrandiscono il centro dello schermo o schiariscono le scene buie. Tutto resta salvato sul tuo PC. Nessun account, nessun cloud, nessuna pubblicità.\n\nLightCrosshair non si inietta nei giochi, non legge la memoria dei giochi, non cattura lo schermo e non installa driver. Funziona con i giochi in finestra e in finestra senza bordi; i giochi a schermo intero esclusivo possono coprirlo.",
+    "releaseNotes": "Versione 2.1.0\n- Tasti rapidi Zoom (da 1,5x a 4x) e Dark Boost, disattivati e senza tasto finché non li imposti.\n- Nuova forma a freccia e 14 nuovi preset, 44 in totale.\n- Selettore visuale dei colori e interruttori Punto centrale e Anello nell'editor.\n- Colori dello schermo: punti di partenza, ripristino e confronto tenendo premuto.\n- Interfaccia in 20 lingue, comprese arabo, ebraico e persiano da destra a sinistra.\n- Nuova voce nel menu dell'area di notifica per rimuovere i dati di LightCrosshair e uscire.\n- Corretto: la vividezza ora cambia davvero la saturazione dei colori.\n- Corretto: un arresto anomalo eliminando l'unico livello.",
+    "features": [
+      "Editor di mirini a livelli con anteprima dal vivo in gioco",
+      "Bracci, punti, cerchi, riquadri, angoli, frecce e immagini PNG",
+      "44 preset originali, preferiti, ricerca e tag",
+      "Codici di condivisione e importazione/esportazione su file",
+      "Profili per gioco in base all'eseguibile",
+      "Tieni premuto un tasto o un pulsante del mouse per nascondere o mostrare il mirino",
+      "Tasti rapidi globali per mostrare/nascondere e passare al mirino successivo/precedente",
+      "Gamma, contrasto, luminosità e vividezza, globali o per gioco",
+      "Overlay FPS opzionale con frametime e 1% low",
+      "Supporto multi-monitor e spostamento della posizione",
+      "Interfaccia in 20 lingue, anche da destra a sinistra",
+      "Leggero: il processo dell'overlay resta inattivo quando nulla cambia",
+      "Tasti rapidi opzionali Zoom (da 1,5x a 4x) e Dark Boost"
+    ],
+    "keywords": ["mirino", "crosshair", "overlay", "reticolo", "fps", "gaming", "hud"]
+  },
+  "es-es": {
+    "shortDescription": "Mira superpuesta para juegos de Windows, con editor por capas, preajustes y perfiles por juego.",
+    "description": "LightCrosshair dibuja una mira encima de tus juegos. Créala en el editor, pruébala en el juego mientras la editas y cierra la ventana de ajustes: el pequeño proceso de la superposición sigue activo en la bandeja del sistema.\n\nLas miras se componen de hasta ocho capas: brazos, puntos, anillos, recuadros, esquinas, flechas e imágenes PNG, cada una con su color, opacidad, posición, rotación y contorno. La superposición y el editor usan el mismo motor de dibujo, así que lo que ves en la vista previa es lo que verás en el juego.\n\nLos perfiles por juego cambian automáticamente la mira, los colores de pantalla y la superposición de FPS cuando el ejecutable del juego está en primer plano. Los atajos opcionales Zoom y Dark Boost amplían el centro de la pantalla o aclaran las escenas oscuras. Todo se guarda en tu PC. Sin cuenta, sin nube y sin anuncios.\n\nLightCrosshair no se inyecta en los juegos, no lee su memoria, no captura la pantalla ni instala controladores. Funciona con juegos en ventana y en ventana sin bordes; los juegos en pantalla completa exclusiva pueden taparla.",
+    "releaseNotes": "Versión 2.1.0\n- Atajos de Zoom (de 1,5x a 4x) y Dark Boost, desactivados y sin tecla de forma predeterminada.\n- Nueva forma de flecha y 14 preajustes más, 44 en total.\n- Selector visual de color e interruptores de punto central y anillo en el editor.\n- Colores de pantalla: puntos de partida, restablecer y mantener pulsado para comparar.\n- Interfaz en 20 idiomas, incluidos árabe, hebreo y persa, de derecha a izquierda.\n- Nueva opción en la bandeja para borrar los datos de LightCrosshair y salir.\n- Corregido: la intensidad ahora cambia la saturación real del color.\n- Corregido: un fallo al eliminar la única capa.",
+    "features": [
+      "Editor de miras por capas con vista previa en el juego",
+      "Brazos, puntos, anillos, recuadros, esquinas, flechas e imágenes PNG",
+      "44 preajustes originales, favoritos, búsqueda y etiquetas",
+      "Códigos para compartir e importación/exportación de archivos",
+      "Perfiles por juego según el ejecutable",
+      "Mantén un botón del ratón o una tecla para ocultar o mostrar la mira",
+      "Atajos globales para mostrar/ocultar y cambiar de mira",
+      "Gamma, contraste, brillo e intensidad, globales o por juego",
+      "Superposición de FPS opcional con tiempo de fotograma y 1% low",
+      "Compatibilidad con varios monitores y ajuste de posición",
+      "Interfaz en 20 idiomas, también de derecha a izquierda",
+      "Ligero: la superposición queda inactiva cuando nada cambia",
+      "Atajos opcionales de Zoom (de 1,5x a 4x) y Dark Boost"
+    ],
+    "keywords": ["mira", "crosshair", "superposición", "retícula", "fps", "juegos", "hud"]
+  },
+  "fr-fr": {
+    "shortDescription": "Viseur en surimpression pour les jeux Windows, avec éditeur à calques, préréglages et profils par jeu.",
+    "description": "LightCrosshair dessine un viseur par-dessus vos jeux. Créez-le dans l'éditeur, visualisez-le en jeu pendant la modification puis fermez la fenêtre des réglages : le petit processus de surimpression reste actif dans la zone de notification.\n\nUn viseur se compose de huit calques au maximum : branches, points, cercles, carrés, coins, chevrons et images PNG, chacun avec sa couleur, son opacité, sa position, sa rotation et son contour. La surimpression et l'éditeur utilisent le même moteur de rendu : l'aperçu correspond exactement à ce que vous voyez en jeu.\n\nLes profils par jeu changent automatiquement le viseur, les couleurs d'affichage et le compteur FPS lorsque l'exécutable du jeu est au premier plan. Les raccourcis facultatifs Zoom et Dark Boost agrandissent le centre de l'écran ou éclaircissent les scènes sombres. Tout est enregistré sur votre PC. Aucun compte, aucun cloud, aucune publicité.\n\nLightCrosshair ne s'injecte pas dans les jeux, ne lit pas leur mémoire, ne capture pas l'écran et n'installe aucun pilote. Il fonctionne avec les jeux fenêtrés et fenêtrés sans bordure ; les jeux en plein écran exclusif peuvent le masquer.",
+    "releaseNotes": "Version 2.1.0\n- Raccourcis Zoom (de 1,5x à 4x) et Dark Boost, désactivés et non attribués par défaut.\n- Nouvelle forme Chevron et 14 préréglages de plus, 44 au total.\n- Sélecteur de couleur visuel et interrupteurs Point central et Cercle dans l'éditeur.\n- Couleurs d'affichage : points de départ, réinitialisation et comparaison par appui maintenu.\n- Interface en 20 langues, dont l'arabe, l'hébreu et le persan de droite à gauche.\n- Nouvelle commande de la zone de notification pour supprimer les données et quitter.\n- Corrigé : la vibrance modifie désormais la saturation réelle.\n- Corrigé : un plantage lors de la suppression de l'unique calque.",
+    "features": [
+      "Éditeur de viseur à calques avec aperçu en jeu en direct",
+      "Branches, points, cercles, carrés, coins, chevrons et images PNG",
+      "44 préréglages originaux, favoris, recherche et étiquettes",
+      "Codes de partage et import/export de fichiers",
+      "Profils par jeu selon l'exécutable",
+      "Maintenez un bouton ou une touche pour masquer ou afficher le viseur",
+      "Raccourcis globaux pour afficher/masquer et changer de viseur",
+      "Gamma, contraste, luminosité et vibrance, globaux ou par jeu",
+      "Compteur FPS facultatif avec temps d'image et 1% low",
+      "Prise en charge multi-écran et décalage de position",
+      "Interface en 20 langues, y compris de droite à gauche",
+      "Léger : la surimpression reste au repos quand rien ne change",
+      "Raccourcis facultatifs Zoom (de 1,5x à 4x) et Dark Boost"
+    ],
+    "keywords": ["viseur", "crosshair", "surimpression", "réticule", "fps", "jeux", "hud"]
+  },
+  "de-de": {
+    "shortDescription": "Fadenkreuz-Overlay für Windows-Spiele mit Ebeneneditor, Voreinstellungen und Spielprofilen.",
+    "description": "LightCrosshair zeichnet ein Fadenkreuz über deine Spiele. Erstelle es im Editor, sieh es beim Bearbeiten direkt im Spiel und schließe das Einstellungsfenster: Der kleine Overlay-Prozess läuft im Infobereich weiter.\n\nEin Fadenkreuz besteht aus bis zu acht Ebenen: Arme, Punkte, Ringe, Rahmen, Eckklammern, Winkel und PNG-Bilder, jeweils mit eigener Farbe, Deckkraft, Position, Drehung und Kontur. Overlay und Editor verwenden denselben Renderer, die Vorschau entspricht also dem Bild im Spiel.\n\nSpielprofile wechseln Fadenkreuz, Bildschirmfarben und FPS-Overlay automatisch, sobald die ausführbare Datei eines Spiels im Vordergrund ist. Die optionalen Tastenkürzel Zoom und Dark Boost vergrößern die Bildschirmmitte oder hellen dunkle Szenen auf. Alles wird lokal auf deinem PC gespeichert. Kein Konto, keine Cloud, keine Werbung.\n\nLightCrosshair schleust nichts in Spiele ein, liest keinen Spielspeicher, nimmt den Bildschirm nicht auf und installiert keine Treiber. Es funktioniert mit Spielen im Fenster- und randlosen Modus; Spiele im exklusiven Vollbild können es überdecken.",
+    "releaseNotes": "Version 2.1.0\n- Tastenkürzel für Zoom (1,5x bis 4x) und Dark Boost, standardmäßig aus und nicht belegt.\n- Neue Form Winkel und 14 weitere Voreinstellungen, insgesamt 44.\n- Visuelle Farbauswahl sowie Schalter für Mittelpunkt und Ring im Editor.\n- Bildschirmfarben: Ausgangspunkte, Zurücksetzen und Vergleich durch Gedrückthalten.\n- 20 Oberflächensprachen, darunter Arabisch, Hebräisch und Persisch von rechts nach links.\n- Neuer Eintrag im Infobereich, um die Daten zu entfernen und zu beenden.\n- Behoben: Die Farbintensität ändert jetzt die echte Sättigung.\n- Behoben: Absturz beim Löschen der einzigen Ebene.",
+    "features": [
+      "Ebeneneditor für Fadenkreuze mit Live-Vorschau im Spiel",
+      "Arme, Punkte, Ringe, Rahmen, Eckklammern, Winkel und PNG-Bilder",
+      "44 eigene Voreinstellungen, Favoriten, Suche und Tags",
+      "Teilen per Code sowie Datei-Import und -Export",
+      "Spielprofile anhand der ausführbaren Datei",
+      "Maustaste oder Taste halten, um das Fadenkreuz aus- oder einzublenden",
+      "Globale Tastenkürzel zum Ein-/Ausblenden und Wechseln",
+      "Gamma, Kontrast, Helligkeit und Farbintensität, global oder pro Spiel",
+      "Optionales FPS-Overlay mit Frametime und 1% Low",
+      "Mehrere Monitore und Positionsversatz",
+      "20 Oberflächensprachen, auch von rechts nach links",
+      "Leichtgewichtig: Das Overlay ruht, solange sich nichts ändert",
+      "Optionale Tastenkürzel für Zoom (1,5x bis 4x) und Dark Boost"
+    ],
+    "keywords": ["fadenkreuz", "crosshair", "overlay", "zielhilfe", "fps", "gaming", "hud"]
+  },
+  "pt-br": {
+    "shortDescription": "Mira sobreposta para jogos no Windows, com editor em camadas, predefinições e perfis por jogo.",
+    "description": "O LightCrosshair desenha uma mira sobre os seus jogos. Crie-a no editor, veja no jogo enquanto edita e feche a janela de configurações: o pequeno processo da sobreposição continua ativo na bandeja do sistema.\n\nAs miras são formadas por até oito camadas: braços, pontos, anéis, caixas, cantos, setas e imagens PNG, cada uma com cor, opacidade, posição, rotação e contorno próprios. A sobreposição e o editor usam o mesmo mecanismo de desenho, então a prévia corresponde ao que você vê no jogo.\n\nOs perfis por jogo trocam automaticamente a mira, as cores da tela e o contador de FPS quando o executável do jogo está em primeiro plano. Os atalhos opcionais Zoom e Dark Boost ampliam o centro da tela ou clareiam cenas escuras. Tudo fica salvo no seu PC. Sem conta, sem nuvem e sem anúncios.\n\nO LightCrosshair não se injeta nos jogos, não lê a memória deles, não captura a tela nem instala drivers. Funciona com jogos em janela e em janela sem bordas; jogos em tela cheia exclusiva podem cobri-lo.",
+    "releaseNotes": "Versão 2.1.0\n- Atalhos de Zoom (de 1,5x a 4x) e Dark Boost, desativados e sem tecla por padrão.\n- Nova forma de seta e mais 14 predefinições, 44 no total.\n- Seletor visual de cores e chaves de ponto central e anel no editor.\n- Cores da tela: pontos de partida, redefinir e segurar para comparar.\n- Interface em 20 idiomas, incluindo árabe, hebraico e persa, da direita para a esquerda.\n- Novo item na bandeja para remover os dados do LightCrosshair e sair.\n- Corrigido: a vibração agora altera a saturação real das cores.\n- Corrigido: uma falha ao excluir a única camada.",
+    "features": [
+      "Editor de miras em camadas com prévia ao vivo no jogo",
+      "Braços, pontos, anéis, caixas, cantos, setas e imagens PNG",
+      "44 predefinições originais, favoritos, busca e etiquetas",
+      "Códigos de compartilhamento e importação/exportação de arquivos",
+      "Perfis por jogo de acordo com o executável",
+      "Segure um botão do mouse ou tecla para ocultar ou mostrar a mira",
+      "Atalhos globais para mostrar/ocultar e trocar de mira",
+      "Gama, contraste, brilho e vibração, globais ou por jogo",
+      "Contador de FPS opcional com tempo de quadro e 1% low",
+      "Suporte a vários monitores e ajuste de posição",
+      "Interface em 20 idiomas, inclusive da direita para a esquerda",
+      "Leve: a sobreposição fica ociosa quando nada muda",
+      "Atalhos opcionais de Zoom (de 1,5x a 4x) e Dark Boost"
+    ],
+    "keywords": ["mira", "crosshair", "sobreposição", "retículo", "fps", "jogos", "hud"]
+  },
+  "pl-pl": {
+    "shortDescription": "Nakładka celownika do gier w Windows z edytorem warstw, presetami i profilami gier.",
+    "description": "LightCrosshair rysuje celownik na wierzchu gier. Utwórz go w edytorze, oglądaj w grze podczas edycji i zamknij okno ustawień: mały proces nakładki nadal działa w zasobniku.\n\nCelownik składa się z maksymalnie ośmiu warstw: ramion, kropek, pierścieni, ramek, narożników, strzałek i obrazów PNG, z osobnym kolorem, kryciem, położeniem, obrotem i obrysem. Nakładka i edytor korzystają z tego samego mechanizmu rysowania, więc podgląd odpowiada temu, co widać w grze.\n\nProfile gier automatycznie zmieniają celownik, kolory ekranu i licznik FPS, gdy plik wykonywalny gry jest na pierwszym planie. Opcjonalne skróty Zoom i Dark Boost powiększają środek ekranu lub rozjaśniają ciemne sceny. Wszystko jest zapisywane na Twoim komputerze. Bez konta, chmury i reklam.\n\nLightCrosshair nie wstrzykuje kodu do gier, nie czyta ich pamięci, nie przechwytuje ekranu i nie instaluje sterowników. Działa z grami w oknie i w oknie bez ramek; gry w wyłącznym trybie pełnoekranowym mogą go zasłaniać.",
+    "releaseNotes": "Wersja 2.1.0\n- Skróty Zoom (od 1,5x do 4x) i Dark Boost, domyślnie wyłączone i nieprzypisane.\n- Nowy kształt strzałki i 14 nowych presetów, łącznie 44.\n- Wizualny wybór koloru oraz przełączniki kropki środkowej i pierścienia w edytorze.\n- Kolory ekranu: punkty wyjścia, reset i przytrzymanie w celu porównania.\n- Interfejs w 20 językach, w tym arabski, hebrajski i perski od prawej do lewej.\n- Nowa pozycja w zasobniku: usuń dane LightCrosshair i zakończ.\n- Poprawka: żywość kolorów zmienia teraz rzeczywiste nasycenie.\n- Poprawka: awaria przy usuwaniu jedynej warstwy.",
+    "features": [
+      "Warstwowy edytor celownika z podglądem w grze na żywo",
+      "Ramiona, kropki, pierścienie, ramki, narożniki, strzałki i obrazy PNG",
+      "44 autorskie presety, ulubione, wyszukiwanie i tagi",
+      "Kody udostępniania oraz import i eksport plików",
+      "Profile gier rozpoznawane po pliku wykonywalnym",
+      "Przytrzymaj przycisk myszy lub klawisz, aby ukryć lub pokazać celownik",
+      "Globalne skróty do pokazywania, ukrywania i zmiany celownika",
+      "Gamma, kontrast, jasność i żywość kolorów, globalnie lub dla gry",
+      "Opcjonalny licznik FPS z czasem klatki i 1% low",
+      "Obsługa wielu monitorów i przesunięcie pozycji",
+      "Interfejs w 20 językach, także od prawej do lewej",
+      "Lekki: nakładka pozostaje bezczynna, gdy nic się nie zmienia",
+      "Opcjonalne skróty Zoom (od 1,5x do 4x) i Dark Boost"
+    ],
+    "keywords": ["celownik", "crosshair", "nakładka", "gry", "fps", "gaming", "hud"]
+  },
+  "ru-ru": {
+    "shortDescription": "Оверлей прицела для игр в Windows: редактор со слоями, пресеты и профили для игр.",
+    "description": "LightCrosshair рисует прицел поверх ваших игр. Соберите его в редакторе, смотрите на него в игре во время настройки и закройте окно параметров: небольшой процесс оверлея продолжит работать в области уведомлений.\n\nПрицел состоит максимум из восьми слоёв: линии, точки, кольца, рамки, уголки, шевроны и изображения PNG, каждый со своим цветом, прозрачностью, положением, поворотом и обводкой. Оверлей и редактор используют один и тот же отрисовщик, поэтому предпросмотр совпадает с тем, что вы видите в игре.\n\nИгровые профили автоматически меняют прицел, цвета экрана и счётчик FPS, когда исполняемый файл игры находится на переднем плане. Необязательные горячие клавиши Zoom и Dark Boost увеличивают центр экрана или высветляют тёмные сцены. Всё хранится локально на вашем ПК. Без учётной записи, облака и рекламы.\n\nLightCrosshair не внедряется в игры, не читает их память, не захватывает экран и не устанавливает драйверы. Он работает с играми в окне и в окне без рамки; игры в эксклюзивном полноэкранном режиме могут перекрывать его.",
+    "releaseNotes": "Версия 2.1.0\n- Горячие клавиши Zoom (от 1,5x до 4x) и Dark Boost, по умолчанию выключены и не назначены.\n- Новая фигура «шеврон» и ещё 14 пресетов, всего 44.\n- Визуальный выбор цвета и переключатели центральной точки и кольца в редакторе.\n- Цвета экрана: отправные точки, сброс и сравнение при удержании.\n- Интерфейс на 20 языках, включая арабский, иврит и персидский с письмом справа налево.\n- Новый пункт в трее: удалить данные LightCrosshair и выйти.\n- Исправлено: красочность теперь меняет настоящую насыщенность цвета.\n- Исправлено: сбой при удалении единственного слоя.",
+    "features": [
+      "Редактор прицела со слоями и живым предпросмотром в игре",
+      "Линии, точки, кольца, рамки, уголки, шевроны и изображения PNG",
+      "44 оригинальных пресета, избранное, поиск и метки",
+      "Коды для обмена, импорт и экспорт файлов",
+      "Профили для игр по исполняемому файлу",
+      "Удерживайте кнопку мыши или клавишу, чтобы скрыть или показать прицел",
+      "Глобальные горячие клавиши для показа и смены прицела",
+      "Гамма, контраст, яркость и красочность, общие или для игры",
+      "Необязательный оверлей FPS со временем кадра и 1% low",
+      "Поддержка нескольких мониторов и смещение позиции",
+      "Интерфейс на 20 языках, включая письмо справа налево",
+      "Лёгкий: оверлей простаивает, пока ничего не меняется",
+      "Горячие клавиши Zoom (от 1,5x до 4x) и Dark Boost по желанию"
+    ],
+    "keywords": ["прицел", "crosshair", "оверлей", "игры", "fps", "gaming", "hud"]
+  },
+  "uk-ua": {
+    "shortDescription": "Оверлей прицілу для ігор у Windows: редактор із шарами, пресети та профілі для ігор.",
+    "description": "LightCrosshair малює приціл поверх ваших ігор. Складіть його в редакторі, дивіться на нього в грі під час налаштування та закрийте вікно параметрів: невеликий процес оверлея й далі працюватиме в області сповіщень.\n\nПриціл складається щонайбільше з восьми шарів: лінії, крапки, кільця, рамки, кутики, шеврони та зображення PNG, кожен зі своїм кольором, прозорістю, положенням, поворотом і обведенням. Оверлей і редактор використовують той самий механізм малювання, тож перегляд відповідає тому, що ви бачите в грі.\n\nІгрові профілі автоматично змінюють приціл, кольори екрана та лічильник FPS, коли виконуваний файл гри на передньому плані. Необов’язкові гарячі клавіші Zoom і Dark Boost збільшують центр екрана або висвітлюють темні сцени. Усе зберігається локально на вашому ПК. Без облікового запису, хмари та реклами.\n\nLightCrosshair не вбудовується в ігри, не читає їхню пам’ять, не захоплює екран і не встановлює драйвери. Він працює з іграми у вікні та у вікні без рамки; ігри в ексклюзивному повноекранному режимі можуть його перекривати.",
+    "releaseNotes": "Версія 2.1.0\n- Гарячі клавіші Zoom (від 1,5x до 4x) і Dark Boost, типово вимкнені та не призначені.\n- Нова фігура «шеврон» і ще 14 пресетів, загалом 44.\n- Візуальний вибір кольору та перемикачі центральної крапки й кільця в редакторі.\n- Кольори екрана: відправні точки, скидання та порівняння під час утримання.\n- Інтерфейс 20 мовами, зокрема арабською, івритом і перською з письмом справа наліво.\n- Новий пункт у треї: видалити дані LightCrosshair і вийти.\n- Виправлено: насиченість тепер змінює справжню насиченість кольору.\n- Виправлено: збій під час видалення єдиного шару.",
+    "features": [
+      "Редактор прицілу з шарами та живим переглядом у грі",
+      "Лінії, крапки, кільця, рамки, кутики, шеврони та зображення PNG",
+      "44 оригінальні пресети, обране, пошук і теги",
+      "Коди для обміну, імпорт та експорт файлів",
+      "Профілі для ігор за виконуваним файлом",
+      "Утримуйте кнопку миші або клавішу, щоб сховати чи показати приціл",
+      "Глобальні гарячі клавіші для показу та зміни прицілу",
+      "Гама, контраст, яскравість і насиченість, загальні або для гри",
+      "Необов’язковий оверлей FPS із часом кадру та 1% low",
+      "Підтримка кількох моніторів і зміщення позиції",
+      "Інтерфейс 20 мовами, зокрема з письмом справа наліво",
+      "Легкий: оверлей бездіяльний, поки нічого не змінюється",
+      "Гарячі клавіші Zoom (від 1,5x до 4x) і Dark Boost за бажанням"
+    ],
+    "keywords": ["приціл", "crosshair", "оверлей", "ігри", "fps", "gaming", "hud"]
+  },
+  "tr-tr": {
+    "shortDescription": "Windows oyunları için katmanlı düzenleyici, ön ayarlar ve oyun profilleri sunan nişangah.",
+    "description": "LightCrosshair oyunlarınızın üzerine bir nişangah çizer. Onu düzenleyicide oluşturun, düzenlerken oyunda görün ve ayarlar penceresini kapatın: küçük katman işlemi sistem tepsisinde çalışmaya devam eder.\n\nNişangahlar en fazla sekiz katmandan oluşur: kollar, noktalar, halkalar, kutular, köşeler, ok uçları ve PNG görüntüleri; her birinin kendi rengi, opaklığı, konumu, dönüşü ve dış çizgisi vardır. Katman ve düzenleyici aynı çizim motorunu kullanır, bu yüzden önizlemede gördüğünüz oyunda göreceğinizle aynıdır.\n\nOyun profilleri, oyunun çalıştırılabilir dosyası ön plandayken nişangahı, ekran renklerini ve FPS göstergesini otomatik olarak değiştirir. İsteğe bağlı Zoom ve Dark Boost kısayolları ekranın ortasını büyütür veya karanlık sahneleri aydınlatır. Her şey bilgisayarınızda saklanır. Hesap, bulut ve reklam yoktur.\n\nLightCrosshair oyunlara kod eklemez, oyun belleğini okumaz, ekranı kaydetmez ve sürücü yüklemez. Pencereli ve kenarlıksız pencereli oyunlarla çalışır; özel tam ekran oyunlar nişangahın üstünü kapatabilir.",
+    "releaseNotes": "Sürüm 2.1.0\n- Zoom (1,5x - 4x) ve Dark Boost kısayolları; varsayılan olarak kapalı ve atanmamış.\n- Yeni ok ucu şekli ve 14 ön ayar daha, toplam 44.\n- Görsel renk seçici ve düzenleyicide merkez nokta ile halka anahtarları.\n- Ekran renkleri: başlangıç noktaları, sıfırlama ve karşılaştırmak için basılı tutma.\n- Sağdan sola Arapça, İbranice ve Farsça dahil 20 arayüz dili.\n- Verileri kaldırıp çıkmak için yeni tepsi menüsü öğesi.\n- Düzeltildi: Canlılık artık gerçek renk doygunluğunu değiştiriyor.\n- Düzeltildi: tek katman silinirken oluşan çökme.",
+    "features": [
+      "Oyunda canlı önizlemeli katmanlı nişangah düzenleyicisi",
+      "Kollar, noktalar, halkalar, kutular, köşeler, ok uçları ve PNG görüntüleri",
+      "44 özgün ön ayar, favoriler, arama ve etiketler",
+      "Paylaşım kodları ve dosya içe/dışa aktarma",
+      "Çalıştırılabilir dosyaya göre oyun profilleri",
+      "Nişangahı gizlemek veya göstermek için fare düğmesini ya da tuşu basılı tutun",
+      "Göster/gizle ve nişangah değiştirme için genel kısayollar",
+      "Gama, kontrast, parlaklık ve canlılık; genel veya oyuna özel",
+      "Kare süresi ve %1 low içeren isteğe bağlı FPS göstergesi",
+      "Çoklu monitör desteği ve konum kaydırma",
+      "Sağdan sola olanlar dahil 20 arayüz dili",
+      "Hafif: hiçbir şey değişmezken katman boşta bekler",
+      "İsteğe bağlı Zoom (1,5x - 4x) ve Dark Boost kısayolları"
+    ],
+    "keywords": ["nişangah", "crosshair", "overlay", "oyun", "fps", "gaming", "hud"]
+  },
+  "hu-hu": {
+    "shortDescription": "Célkereszt-átfedés Windows-játékokhoz rétegszerkesztővel, sablonokkal és játékprofilokkal.",
+    "description": "A LightCrosshair célkeresztet rajzol a játékaid fölé. Készítsd el a szerkesztőben, szerkesztés közben nézd meg a játékban, majd zárd be a beállítások ablakát: a kis átfedési folyamat az értesítési területen tovább fut.\n\nA célkereszt legfeljebb nyolc rétegből állhat: karok, pontok, gyűrűk, keretek, sarokjelek, nyílhegyek és PNG-képek, mindegyik saját színnel, átlátszatlansággal, pozícióval, elforgatással és körvonallal. Az átfedés és a szerkesztő ugyanazt a megjelenítőt használja, így az előnézet megegyezik a játékban látottakkal.\n\nA játékprofilok automatikusan váltják a célkeresztet, a kijelző színeit és az FPS-kijelzőt, amikor a játék programfájlja van előtérben. Az opcionális Zoom és Dark Boost gyorsbillentyűk felnagyítják a képernyő közepét vagy kivilágosítják a sötét jeleneteket. Minden a saját gépeden tárolódik. Nincs fiók, felhő és reklám.\n\nA LightCrosshair nem injektál a játékokba, nem olvassa a memóriájukat, nem rögzíti a képernyőt és nem telepít illesztőprogramot. Ablakos és keret nélküli ablakos játékokkal működik; a kizárólagos teljes képernyős játékok eltakarhatják.",
+    "releaseNotes": "2.1.0-s verzió\n- Zoom (1,5x–4x) és Dark Boost gyorsbillentyűk, alapból kikapcsolva és kiosztás nélkül.\n- Új nyílhegy alakzat és 14 további sablon, összesen 44.\n- Vizuális színválasztó, valamint középpont- és gyűrűkapcsoló a szerkesztőben.\n- Kijelzőszínek: kiindulópontok, visszaállítás és összehasonlítás nyomva tartással.\n- 20 felületnyelv, köztük a jobbról balra írt arab, héber és perzsa.\n- Új menüpont az értesítési területen az adatok törléséhez és kilépéshez.\n- Javítva: az élénkség most a valódi színtelítettséget módosítja.\n- Javítva: összeomlás az egyetlen réteg törlésekor.",
+    "features": [
+      "Réteges célkereszt-szerkesztő élő előnézettel a játékban",
+      "Karok, pontok, gyűrűk, keretek, sarokjelek, nyílhegyek és PNG-képek",
+      "44 saját sablon, kedvencek, keresés és címkék",
+      "Megosztási kódok, valamint fájlimport és -export",
+      "Játékprofilok a programfájl alapján",
+      "Tarts nyomva egy egérgombot vagy billentyűt az elrejtéshez vagy megjelenítéshez",
+      "Globális gyorsbillentyűk a megjelenítéshez és váltáshoz",
+      "Gamma, kontraszt, fényerő és élénkség, globálisan vagy játékonként",
+      "Opcionális FPS-kijelző képkockaidővel és 1% low értékkel",
+      "Többmonitoros támogatás és pozícióeltolás",
+      "20 felületnyelv, jobbról balra írtak is",
+      "Könnyű: az átfedés tétlen, amíg semmi sem változik",
+      "Opcionális Zoom (1,5x–4x) és Dark Boost gyorsbillentyűk"
+    ],
+    "keywords": ["célkereszt", "crosshair", "átfedés", "játék", "fps", "gaming", "hud"]
+  },
+  "id-id": {
+    "shortDescription": "Overlay crosshair untuk game Windows, dengan editor berlapis, preset, dan profil per game.",
+    "description": "LightCrosshair menggambar crosshair di atas game Anda. Buat di editor, lihat langsung di dalam game saat mengedit, lalu tutup jendela pengaturan: proses overlay yang kecil tetap berjalan di baki sistem.\n\nCrosshair tersusun dari maksimal delapan lapisan: lengan, titik, cincin, kotak, sudut, chevron, dan gambar PNG, masing-masing dengan warna, opasitas, posisi, rotasi, dan garis tepi sendiri. Overlay dan editor memakai perender yang sama, jadi pratinjau sama dengan yang terlihat di game.\n\nProfil game mengganti crosshair, warna layar, dan penghitung FPS secara otomatis saat berkas eksekusi game berada di depan. Tombol pintas opsional Zoom dan Dark Boost memperbesar bagian tengah layar atau mencerahkan adegan gelap. Semuanya disimpan di PC Anda. Tanpa akun, tanpa cloud, tanpa iklan.\n\nLightCrosshair tidak menyuntik game, tidak membaca memori game, tidak merekam layar, dan tidak memasang driver. Berfungsi dengan game berjendela dan berjendela tanpa bingkai; game layar penuh eksklusif dapat menutupinya.",
+    "releaseNotes": "Versi 2.1.0\n- Tombol pintas Zoom (1,5x hingga 4x) dan Dark Boost, nonaktif dan belum ditetapkan secara bawaan.\n- Bentuk Chevron baru dan 14 preset tambahan, total 44.\n- Pemilih warna visual serta sakelar titik tengah dan cincin di editor.\n- Warna layar: titik awal, atur ulang, dan tahan untuk membandingkan.\n- 20 bahasa antarmuka, termasuk Arab, Ibrani, dan Persia dari kanan ke kiri.\n- Item baki baru untuk menghapus data LightCrosshair lalu keluar.\n- Diperbaiki: kejenuhan warna kini mengubah saturasi yang sebenarnya.\n- Diperbaiki: crash saat menghapus satu-satunya lapisan.",
+    "features": [
+      "Editor crosshair berlapis dengan pratinjau langsung di game",
+      "Lengan, titik, cincin, kotak, sudut, chevron, dan gambar PNG",
+      "44 preset orisinal, favorit, pencarian, dan tag",
+      "Kode berbagi serta impor/ekspor berkas",
+      "Profil per game berdasarkan berkas eksekusi",
+      "Tahan tombol mouse atau keyboard untuk menyembunyikan atau menampilkan crosshair",
+      "Tombol pintas global untuk tampil/sembunyi dan ganti crosshair",
+      "Gamma, kontras, kecerahan, dan kejenuhan warna, global atau per game",
+      "Penghitung FPS opsional dengan frametime dan 1% low",
+      "Dukungan multi-monitor dan pergeseran posisi",
+      "20 bahasa antarmuka, termasuk dari kanan ke kiri",
+      "Ringan: overlay diam saat tidak ada perubahan",
+      "Tombol pintas opsional Zoom (1,5x hingga 4x) dan Dark Boost"
+    ],
+    "keywords": ["crosshair", "overlay", "bidikan", "game", "fps", "gaming", "hud"]
+  },
+  "vi-vn": {
+    "shortDescription": "Tâm ngắm phủ lên game Windows, có trình chỉnh sửa theo lớp, mẫu sẵn và hồ sơ từng game.",
+    "description": "LightCrosshair vẽ tâm ngắm lên trên game của bạn. Tạo tâm ngắm trong trình chỉnh sửa, xem ngay trong game khi đang chỉnh, rồi đóng cửa sổ cài đặt: tiến trình phủ nhỏ gọn vẫn chạy ở khay hệ thống.\n\nTâm ngắm gồm tối đa tám lớp: thanh, chấm, vòng, khung, góc, mũi nhọn và ảnh PNG, mỗi lớp có màu, độ mờ, vị trí, góc xoay và viền riêng. Lớp phủ và trình chỉnh sửa dùng chung bộ dựng hình, nên bản xem trước đúng như những gì bạn thấy trong game.\n\nHồ sơ game tự động đổi tâm ngắm, màu màn hình và bộ đếm FPS khi tệp thực thi của game ở phía trước. Phím tắt tùy chọn Zoom và Dark Boost phóng to giữa màn hình hoặc làm sáng cảnh tối. Mọi thứ được lưu trên máy của bạn. Không tài khoản, không đám mây, không quảng cáo.\n\nLightCrosshair không chèn mã vào game, không đọc bộ nhớ game, không ghi hình màn hình và không cài trình điều khiển. Ứng dụng hoạt động với game ở chế độ cửa sổ và cửa sổ không viền; game toàn màn hình độc quyền có thể che mất tâm ngắm.",
+    "releaseNotes": "Phiên bản 2.1.0\n- Phím tắt Zoom (1,5x đến 4x) và Dark Boost, mặc định tắt và chưa gán phím.\n- Hình dạng mũi nhọn mới và thêm 14 mẫu, tổng cộng 44.\n- Bộ chọn màu trực quan cùng công tắc chấm giữa và vòng trong trình chỉnh sửa.\n- Màu màn hình: điểm khởi đầu, đặt lại và giữ để so sánh.\n- 20 ngôn ngữ giao diện, gồm tiếng Ả Rập, Do Thái và Ba Tư viết từ phải sang trái.\n- Mục mới ở khay hệ thống để xóa dữ liệu LightCrosshair và thoát.\n- Đã sửa: độ rực màu nay thay đổi đúng độ bão hòa.\n- Đã sửa: lỗi treo khi xóa lớp duy nhất.",
+    "features": [
+      "Trình chỉnh sửa tâm ngắm theo lớp, xem trước trực tiếp trong game",
+      "Thanh, chấm, vòng, khung, góc, mũi nhọn và ảnh PNG",
+      "44 mẫu nguyên bản, mục yêu thích, tìm kiếm và thẻ",
+      "Mã chia sẻ và nhập/xuất tệp",
+      "Hồ sơ từng game theo tệp thực thi",
+      "Giữ nút chuột hoặc phím để ẩn hoặc hiện tâm ngắm",
+      "Phím tắt toàn cục để hiện/ẩn và đổi tâm ngắm",
+      "Gamma, tương phản, độ sáng và độ rực màu, chung hoặc theo game",
+      "Bộ đếm FPS tùy chọn kèm thời gian khung hình và 1% low",
+      "Hỗ trợ nhiều màn hình và dịch chuyển vị trí",
+      "20 ngôn ngữ giao diện, gồm cả viết từ phải sang trái",
+      "Nhẹ: lớp phủ không hoạt động khi không có gì thay đổi",
+      "Phím tắt tùy chọn Zoom (1,5x đến 4x) và Dark Boost"
+    ],
+    "keywords": ["tâm ngắm", "crosshair", "overlay", "game", "fps", "gaming", "hud"]
+  },
+  "ja-jp": {
+    "shortDescription": "Windows ゲーム向けのクロスヘアオーバーレイ。レイヤー編集、プリセット、ゲーム別プロファイルに対応。",
+    "description": "LightCrosshair はゲームの画面上にクロスヘアを表示します。エディターで作成し、編集しながらゲーム内で確認して、設定ウィンドウを閉じれば、小さなオーバーレイのプロセスだけが通知領域で動き続けます。\n\nクロスヘアは最大 8 つのレイヤーで構成できます。線、点、円、枠、コーナー、山形、PNG 画像のそれぞれに、色、不透明度、位置、回転、縁取りを設定できます。オーバーレイとエディターは同じ描画処理を使うため、プレビューどおりにゲーム内で表示されます。\n\nゲーム別プロファイルは、ゲームの実行ファイルが前面にあるとき、クロスヘア、画面の色、FPS 表示を自動的に切り替えます。任意の Zoom と Dark Boost のホットキーで、画面中央の拡大や暗い場面の明るさ調整ができます。データはすべてお使いの PC に保存されます。アカウント、クラウド、広告はありません。\n\nLightCrosshair はゲームに介入せず、ゲームのメモリを読み取らず、画面をキャプチャせず、ドライバーもインストールしません。ウィンドウ表示とボーダーレスウィンドウのゲームで動作します。排他的フルスクリーンのゲームでは隠れることがあります。",
+    "releaseNotes": "バージョン 2.1.0\n- Zoom（1.5～4 倍）と Dark Boost のホットキーを追加。初期状態はオフで未割り当てです。\n- 新しい山形の図形と 14 個のプリセットを追加し、合計 44 個になりました。\n- 視覚的なカラーピッカーと、中央の点と円の切り替えをエディターに追加。\n- 画面の色: 出発点、リセット、長押しで比較。\n- 右から左に書くアラビア語、ヘブライ語、ペルシア語を含む 20 言語に対応。\n- データを削除して終了する通知領域メニューを追加。\n- 修正: 自然な彩度が実際の彩度を変更するようになりました。\n- 修正: 唯一のレイヤーを削除するとクラッシュする問題。",
+    "features": [
+      "ゲーム内でリアルタイムに確認できるレイヤー式クロスヘアエディター",
+      "線、点、円、枠、コーナー、山形、PNG 画像",
+      "44 個のオリジナルプリセット、お気に入り、検索、タグ",
+      "共有コードとファイルの読み込み・書き出し",
+      "実行ファイルごとのゲーム別プロファイル",
+      "マウスボタンやキーを押している間、クロスヘアを非表示または表示",
+      "表示の切り替えとクロスヘア変更のグローバルホットキー",
+      "ガンマ、コントラスト、明るさ、自然な彩度を全体またはゲーム別に設定",
+      "フレームタイムと 1% low を表示する任意の FPS オーバーレイ",
+      "マルチモニター対応と位置の微調整",
+      "右から左の言語を含む 20 の表示言語",
+      "軽量: 変化がない間、オーバーレイは待機状態です",
+      "任意の Zoom（1.5～4 倍）と Dark Boost のホットキー"
+    ],
+    "keywords": ["クロスヘア", "照準", "オーバーレイ", "FPS", "ゲーム", "crosshair", "HUD"]
+  },
+  "ko-kr": {
+    "shortDescription": "레이어 편집기, 프리셋, 게임별 프로필을 갖춘 Windows 게임용 조준선 오버레이.",
+    "description": "LightCrosshair는 게임 화면 위에 조준선을 그립니다. 편집기에서 만들고, 편집하면서 게임 안에서 확인한 뒤 설정 창을 닫으면 작은 오버레이 프로세스만 트레이에서 계속 실행됩니다.\n\n조준선은 최대 8개의 레이어로 구성됩니다. 선, 점, 원, 사각형, 모서리, 갈매기형, PNG 이미지마다 색상, 불투명도, 위치, 회전, 외곽선을 따로 지정할 수 있습니다. 오버레이와 편집기는 같은 렌더러를 사용하므로 미리보기 그대로 게임에 표시됩니다.\n\n게임 프로필은 게임 실행 파일이 맨 앞에 있을 때 조준선, 화면 색상, FPS 오버레이를 자동으로 바꿉니다. 선택 사항인 Zoom 및 Dark Boost 단축키로 화면 중앙을 확대하거나 어두운 장면을 밝힐 수 있습니다. 모든 데이터는 PC에만 저장됩니다. 계정, 클라우드, 광고가 없습니다.\n\nLightCrosshair는 게임에 코드를 주입하지 않고, 게임 메모리를 읽지 않으며, 화면을 캡처하거나 드라이버를 설치하지 않습니다. 창 모드와 테두리 없는 창 모드 게임에서 작동하며, 전용 전체 화면 게임에서는 가려질 수 있습니다.",
+    "releaseNotes": "버전 2.1.0\n- Zoom(1.5~4배) 및 Dark Boost 단축키 추가. 기본값은 꺼짐이며 키가 지정되어 있지 않습니다.\n- 새 갈매기형 도형과 프리셋 14개 추가, 총 44개.\n- 시각적 색상 선택기와 편집기의 중앙 점 및 원 스위치.\n- 화면 색상: 시작점, 초기화, 길게 눌러 비교.\n- 오른쪽에서 왼쪽으로 쓰는 아랍어, 히브리어, 페르시아어를 포함한 20개 언어.\n- 데이터를 삭제하고 종료하는 트레이 메뉴 추가.\n- 수정: 색 선명도가 이제 실제 채도를 변경합니다.\n- 수정: 하나뿐인 레이어를 삭제할 때 발생하던 충돌.",
+    "features": [
+      "게임 내 실시간 미리보기가 되는 레이어 방식 조준선 편집기",
+      "선, 점, 원, 사각형, 모서리, 갈매기형, PNG 이미지",
+      "자체 제작 프리셋 44개, 즐겨찾기, 검색, 태그",
+      "공유 코드와 파일 가져오기/내보내기",
+      "실행 파일 기준의 게임별 프로필",
+      "마우스 버튼이나 키를 누르고 있는 동안 조준선 숨기기 또는 표시",
+      "표시/숨김 및 조준선 전환용 전역 단축키",
+      "감마, 대비, 밝기, 색 선명도를 전체 또는 게임별로 설정",
+      "프레임 타임과 1% low를 보여 주는 선택적 FPS 오버레이",
+      "다중 모니터 지원 및 위치 조정",
+      "오른쪽에서 왼쪽 언어를 포함한 20개 인터페이스 언어",
+      "가벼움: 변화가 없으면 오버레이는 대기 상태",
+      "선택형 Zoom(1.5~4배) 및 Dark Boost 단축키"
+    ],
+    "keywords": ["조준선", "크로스헤어", "오버레이", "게임", "FPS", "crosshair", "HUD"]
+  },
+  "zh-cn": {
+    "shortDescription": "适用于 Windows 游戏的准星叠加层，支持图层编辑器、预设和游戏配置文件。",
+    "description": "LightCrosshair 在游戏画面上绘制准星。在编辑器中制作准星，边编辑边在游戏中预览，然后关闭设置窗口：小巧的叠加层进程会继续在系统托盘中运行。\n\n准星最多由八个图层组成：线条、点、圆环、方框、边角、尖角和 PNG 图像，每个图层都有独立的颜色、不透明度、位置、旋转和描边。叠加层与编辑器使用同一套渲染器，预览效果就是游戏中的实际效果。\n\n当游戏的可执行文件位于前台时，游戏配置文件会自动切换准星、屏幕色彩和 FPS 叠加层。可选的 Zoom 和 Dark Boost 快捷键可放大屏幕中央或提亮暗部场景。所有数据都保存在本机。无需账户，无云端，无广告。\n\nLightCrosshair 不向游戏注入代码，不读取游戏内存，不截取屏幕，也不安装驱动程序。它适用于窗口和无边框窗口游戏；独占全屏游戏可能会遮挡准星。",
+    "releaseNotes": "版本 2.1.0\n- 新增 Zoom（1.5 至 4 倍）和 Dark Boost 快捷键，默认关闭且未绑定按键。\n- 新增尖角形状和 14 个预设，共 44 个。\n- 可视化取色器，编辑器中新增中心点和圆环开关。\n- 屏幕色彩：起始方案、重置以及按住对比。\n- 支持 20 种界面语言，包括从右到左的阿拉伯语、希伯来语和波斯语。\n- 托盘菜单新增“删除数据并退出”。\n- 修复：自然饱和度现在会真正改变色彩饱和度。\n- 修复：删除唯一图层时崩溃。",
+    "features": [
+      "图层式准星编辑器，支持游戏内实时预览",
+      "线条、点、圆环、方框、边角、尖角和 PNG 图像",
+      "44 个原创预设、收藏、搜索和标签",
+      "分享代码及文件导入导出",
+      "按可执行文件区分的游戏配置文件",
+      "按住鼠标键或键盘按键即可隐藏或显示准星",
+      "显示/隐藏与切换准星的全局快捷键",
+      "伽马、对比度、亮度和自然饱和度，可全局或按游戏设置",
+      "可选的 FPS 叠加层，显示帧时间和 1% low",
+      "支持多显示器与位置偏移",
+      "20 种界面语言，包括从右到左的语言",
+      "轻量：画面无变化时叠加层保持空闲",
+      "可选的 Zoom（1.5 至 4 倍）和 Dark Boost 快捷键"
+    ],
+    "keywords": ["准星", "瞄准镜", "叠加层", "游戏", "FPS", "crosshair", "HUD"]
+  },
+  "zh-tw": {
+    "shortDescription": "適用於 Windows 遊戲的準星覆疊，支援圖層編輯器、預設集和遊戲設定檔。",
+    "description": "LightCrosshair 會在遊戲畫面上繪製準星。在編輯器中製作準星，一邊編輯一邊在遊戲中預覽，然後關閉設定視窗：小巧的覆疊程序會繼續在系統匣中執行。\n\n準星最多由八個圖層組成：線條、點、圓環、方框、邊角、尖角和 PNG 圖片，每個圖層都有各自的顏色、不透明度、位置、旋轉和外框。覆疊與編輯器使用同一套繪製引擎，預覽結果就是遊戲中的實際效果。\n\n當遊戲的執行檔位於前景時，遊戲設定檔會自動切換準星、螢幕色彩和 FPS 覆疊。選用的 Zoom 與 Dark Boost 快速鍵可放大螢幕中央或提亮暗部場景。所有資料都儲存在您的電腦上。不需帳戶、沒有雲端、沒有廣告。\n\nLightCrosshair 不會注入遊戲、不讀取遊戲記憶體、不擷取畫面，也不安裝驅動程式。適用於視窗與無框視窗遊戲；獨佔全螢幕遊戲可能會遮住準星。",
+    "releaseNotes": "版本 2.1.0\n- 新增 Zoom（1.5 至 4 倍）與 Dark Boost 快速鍵，預設關閉且未指定按鍵。\n- 新增尖角形狀與 14 個預設集，共 44 個。\n- 視覺化色彩選擇器，編輯器新增中心點與圓環開關。\n- 螢幕色彩：起始方案、重設以及按住比較。\n- 支援 20 種介面語言，包括由右至左的阿拉伯文、希伯來文和波斯文。\n- 系統匣選單新增「移除資料並結束」。\n- 修正：鮮豔度現在會實際改變色彩飽和度。\n- 修正：刪除唯一圖層時當機。",
+    "features": [
+      "圖層式準星編輯器，支援遊戲內即時預覽",
+      "線條、點、圓環、方框、邊角、尖角和 PNG 圖片",
+      "44 個原創預設集、我的最愛、搜尋與標籤",
+      "分享代碼與檔案匯入匯出",
+      "依執行檔區分的遊戲設定檔",
+      "按住滑鼠按鍵或鍵盤按鍵即可隱藏或顯示準星",
+      "顯示/隱藏與切換準星的全域快速鍵",
+      "Gamma、對比、亮度和鮮豔度，可全域或依遊戲設定",
+      "選用的 FPS 覆疊，顯示影格時間與 1% low",
+      "支援多螢幕與位置偏移",
+      "20 種介面語言，包括由右至左的語言",
+      "輕量：畫面沒有變化時覆疊保持閒置",
+      "選用的 Zoom（1.5 至 4 倍）與 Dark Boost 快速鍵"
+    ],
+    "keywords": ["準星", "瞄準鏡", "覆疊", "遊戲", "FPS", "crosshair", "HUD"]
+  },
+  "ar-sa": {
+    "shortDescription": "مؤشر تصويب يظهر فوق ألعاب Windows، مع محرر طبقات وإعدادات جاهزة وملفات تعريف لكل لعبة.",
+    "description": "يرسم LightCrosshair مؤشر تصويب فوق ألعابك. صمّمه في المحرر، وعاينه داخل اللعبة أثناء التعديل، ثم أغلق نافذة الإعدادات: تبقى عملية العرض الصغيرة تعمل في منطقة الإشعارات.\n\nيتكون مؤشر التصويب من ثماني طبقات كحد أقصى: أذرع ونقاط وحلقات ومربعات وزوايا وأسهم وصور PNG، ولكل منها لونها وشفافيتها وموضعها ودورانها وحدودها. يستخدم العرض والمحرر محرك الرسم نفسه، فما تراه في المعاينة هو ما تراه في اللعبة.\n\nتبدّل ملفات تعريف الألعاب مؤشر التصويب وألوان الشاشة وعداد FPS تلقائيًا عندما يكون ملف تشغيل اللعبة في المقدمة. ويمكنك اختياريًا تعيين مفتاحي Zoom وDark Boost لتكبير وسط الشاشة أو إضاءة المشاهد المظلمة. يُحفظ كل شيء على حاسوبك. بلا حساب ولا سحابة ولا إعلانات.\n\nلا يحقن LightCrosshair الألعاب، ولا يقرأ ذاكرتها، ولا يلتقط الشاشة، ولا يثبّت برامج تشغيل. يعمل مع الألعاب في وضع النافذة والنافذة بلا حدود؛ وقد تغطيه الألعاب التي تعمل بملء الشاشة الحصري.",
+    "releaseNotes": "الإصدار 2.1.0\n- مفتاحا Zoom (من 1.5x إلى 4x) وDark Boost، معطلان وغير معيّنين افتراضيًا.\n- شكل السهم الجديد و14 إعدادًا جاهزًا إضافيًا، بإجمالي 44.\n- منتقي ألوان مرئي ومفتاحا نقطة المركز والحلقة في المحرر.\n- ألوان الشاشة: نقاط انطلاق وإعادة تعيين والضغط المستمر للمقارنة.\n- 20 لغة للواجهة، منها العربية والعبرية والفارسية من اليمين إلى اليسار.\n- عنصر جديد في منطقة الإشعارات لإزالة بيانات LightCrosshair والخروج.\n- إصلاح: حيوية الألوان تغيّر الآن تشبّع الألوان فعليًا.\n- إصلاح: تعطل عند حذف الطبقة الوحيدة.",
+    "features": [
+      "محرر مؤشر تصويب بالطبقات مع معاينة مباشرة داخل اللعبة",
+      "أذرع ونقاط وحلقات ومربعات وزوايا وأسهم وصور PNG",
+      "44 إعدادًا جاهزًا أصليًا، مع المفضلة والبحث والوسوم",
+      "رموز مشاركة واستيراد الملفات وتصديرها",
+      "ملفات تعريف لكل لعبة حسب ملف التشغيل",
+      "اضغط باستمرار على زر فأرة أو مفتاح لإخفاء المؤشر أو إظهاره",
+      "مفاتيح اختصار عامة للإظهار والإخفاء وتبديل المؤشر",
+      "غاما وتباين وسطوع وحيوية ألوان، عامة أو لكل لعبة",
+      "عداد FPS اختياري مع زمن الإطار و1% low",
+      "دعم الشاشات المتعددة وإزاحة الموضع",
+      "20 لغة للواجهة، منها لغات من اليمين إلى اليسار",
+      "خفيف: يبقى العرض خاملًا عندما لا يتغير شيء",
+      "مفتاحا Zoom (من 1.5x إلى 4x) وDark Boost الاختياريان"
+    ],
+    "keywords": ["مؤشر التصويب", "crosshair", "تصويب", "ألعاب", "fps", "gaming", "hud"]
+  },
+  "he-il": {
+    "shortDescription": "כוונת שמוצגת מעל משחקי Windows, עם עורך שכבות, ערכות מוכנות ופרופילים לכל משחק.",
+    "description": "LightCrosshair מצייר כוונת מעל המשחקים שלך. בנו אותה בעורך, צפו בה בתוך המשחק בזמן העריכה וסגרו את חלון ההגדרות: תהליך השכבה הקטן ממשיך לפעול באזור ההודעות.\n\nכוונת מורכבת מעד שמונה שכבות: זרועות, נקודות, טבעות, מסגרות, פינות, חצים ותמונות PNG, ולכל אחת צבע, אטימות, מיקום, סיבוב ומתאר משלה. השכבה והעורך משתמשים באותו מנוע ציור, כך שהתצוגה המקדימה זהה למה שרואים במשחק.\n\nפרופילי משחק מחליפים אוטומטית את הכוונת, צבעי המסך ומד ה-FPS כשקובץ ההפעלה של המשחק בחזית. קיצורי המקשים האופציונליים Zoom ו-Dark Boost מגדילים את מרכז המסך או מבהירים סצנות חשוכות. הכול נשמר במחשב שלך. בלי חשבון, בלי ענן ובלי פרסומות.\n\nLightCrosshair לא מזריק קוד למשחקים, לא קורא את הזיכרון שלהם, לא לוכד את המסך ולא מתקין מנהלי התקן. הוא פועל עם משחקים בחלון ובחלון ללא מסגרת; משחקים במסך מלא בלעדי עלולים להסתיר אותו.",
+    "releaseNotes": "גרסה 2.1.0\n- קיצורי Zoom (מ-1.5x עד 4x) ו-Dark Boost, כבויים ולא מוקצים כברירת מחדל.\n- צורת חץ חדשה ועוד 14 ערכות מוכנות, 44 בסך הכול.\n- בורר צבעים חזותי ומתגי נקודה מרכזית וטבעת בעורך.\n- צבעי מסך: נקודות התחלה, איפוס ולחיצה ארוכה להשוואה.\n- 20 שפות ממשק, כולל ערבית, עברית ופרסית מימין לשמאל.\n- פריט חדש באזור ההודעות להסרת נתוני LightCrosshair ויציאה.\n- תוקן: חיוּת הצבע משנה כעת את רוויית הצבע בפועל.\n- תוקן: קריסה בעת מחיקת השכבה היחידה.",
+    "features": [
+      "עורך כוונת בשכבות עם תצוגה מקדימה חיה בתוך המשחק",
+      "זרועות, נקודות, טבעות, מסגרות, פינות, חצים ותמונות PNG",
+      "44 ערכות מקוריות, מועדפים, חיפוש ותגיות",
+      "קודי שיתוף וייבוא/ייצוא קבצים",
+      "פרופיל לכל משחק לפי קובץ ההפעלה",
+      "החזיקו לחצן עכבר או מקש כדי להסתיר או להציג את הכוונת",
+      "קיצורים גלובליים להצגה, הסתרה והחלפת כוונת",
+      "גמא, ניגודיות, בהירות וחיוּת צבע, כללית או לכל משחק",
+      "מד FPS אופציונלי עם זמן פריים ו-1% low",
+      "תמיכה בכמה מסכים והזזת מיקום",
+      "20 שפות ממשק, כולל שפות מימין לשמאל",
+      "קל משקל: השכבה במנוחה כשאין שינוי",
+      "קיצורים אופציונליים ל-Zoom (מ-1.5x עד 4x) ול-Dark Boost"
+    ],
+    "keywords": ["כוונת", "crosshair", "שכבת-על", "משחקים", "fps", "gaming", "hud"]
+  },
+  "fa-ir": {
+    "shortDescription": "نشانگر هدف‌گیری روی بازی‌های Windows با ویرایشگر لایه‌ای، پیش‌تنظیم‌ها و نمایه برای هر بازی.",
+    "description": "LightCrosshair یک نشانگر هدف‌گیری روی بازی‌های شما رسم می‌کند. آن را در ویرایشگر بسازید، هنگام ویرایش در خود بازی ببینید و پنجرهٔ تنظیمات را ببندید: فرایند کوچک روکش همچنان در ناحیهٔ اعلان اجرا می‌شود.\n\nنشانگر از حداکثر هشت لایه ساخته می‌شود: بازو، نقطه، حلقه، کادر، گوشه، پیکان و تصویر PNG، هر کدام با رنگ، شفافیت، جایگاه، چرخش و دورخط خود. روکش و ویرایشگر از یک موتور ترسیم استفاده می‌کنند، پس پیش‌نمایش همان چیزی است که در بازی می‌بینید.\n\nنمایه‌های بازی وقتی فایل اجرایی بازی در جلو باشد، نشانگر، رنگ‌های صفحه و شمارندهٔ FPS را خودکار عوض می‌کنند. میان‌برهای اختیاری Zoom و Dark Boost مرکز صفحه را بزرگ یا صحنه‌های تاریک را روشن‌تر می‌کنند. همه چیز روی رایانهٔ شما ذخیره می‌شود. بدون حساب کاربری، ابر یا تبلیغ.\n\nLightCrosshair چیزی به بازی تزریق نمی‌کند، حافظهٔ بازی را نمی‌خواند، از صفحه تصویر نمی‌گیرد و راه‌اندازی نصب نمی‌کند. با بازی‌های پنجره‌ای و پنجرهٔ بدون حاشیه کار می‌کند؛ بازی‌های تمام‌صفحهٔ انحصاری ممکن است آن را بپوشانند.",
+    "releaseNotes": "نسخهٔ 2.1.0\n- میان‌برهای Zoom (از 1.5x تا 4x) و Dark Boost که به‌طور پیش‌فرض خاموش و بدون کلید هستند.\n- شکل تازهٔ پیکان و 14 پیش‌تنظیم دیگر، در مجموع 44.\n- انتخابگر رنگ دیداری و کلیدهای نقطهٔ مرکزی و حلقه در ویرایشگر.\n- رنگ‌های صفحه: نقطه‌های شروع، بازنشانی و نگه‌داشتن برای مقایسه.\n- 20 زبان رابط، از جمله عربی، عبری و فارسی از راست به چپ.\n- گزینهٔ تازه در ناحیهٔ اعلان برای حذف داده‌ها و خروج.\n- رفع شد: سرزندگی رنگ اکنون اشباع واقعی رنگ را تغییر می‌دهد.\n- رفع شد: خرابی هنگام حذف تنها لایه.",
+    "features": [
+      "ویرایشگر لایه‌ای نشانگر با پیش‌نمایش زنده در بازی",
+      "بازو، نقطه، حلقه، کادر، گوشه، پیکان و تصویر PNG",
+      "44 پیش‌تنظیم اختصاصی، علاقه‌مندی‌ها، جستجو و برچسب",
+      "کد اشتراک‌گذاری و درون‌برد/برون‌برد فایل",
+      "نمایه برای هر بازی بر اساس فایل اجرایی",
+      "دکمهٔ موس یا کلیدی را نگه دارید تا نشانگر پنهان یا نمایان شود",
+      "میان‌برهای سراسری برای نمایش، پنهان‌سازی و تعویض نشانگر",
+      "گاما، کنتراست، روشنایی و سرزندگی رنگ، سراسری یا برای هر بازی",
+      "شمارندهٔ اختیاری FPS با زمان فریم و 1% low",
+      "پشتیبانی از چند نمایشگر و جابه‌جایی موقعیت",
+      "20 زبان رابط، از جمله زبان‌های راست به چپ",
+      "سبک: تا چیزی تغییر نکند روکش بیکار می‌ماند",
+      "میان‌برهای اختیاری Zoom (از 1.5x تا 4x) و Dark Boost"
+    ],
+    "keywords": ["نشانگر", "crosshair", "هدف‌گیری", "بازی", "fps", "gaming", "hud"]
+  }
+}
