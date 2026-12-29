@@ -3,7 +3,36 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:loc="clr-namespace:LightCrosshair.UI.Localization"
              xmlns:controls="clr-namespace:LightCrosshair.UI.Controls"
+             xmlns:vm="clr-namespace:LightCrosshair.UI.ViewModels"
              xmlns:contracts="clr-namespace:LightCrosshair.Contracts;assembly=LightCrosshair.Contracts">
+  <UserControl.Resources>
+    <DataTemplate x:Key="ShortcutTemplate">
+      <Border BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1" Padding="0,12">
+        <StackPanel>
+          <WrapPanel>
+            <controls:BindingCaptureBox x:Name="Capture" Width="160" Margin="0,4,12,4" Binding="{Binding Binding}" Prompt="{loc:Tr Hotkeys_Press}" AllowWheel="True"
+                                        CapturedCommand="{Binding DataContext.CommitShortcutCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                        CaptureChangedCommand="{Binding DataContext.SetCaptureCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                        CommandParameter="{Binding}"/>
+            <ComboBox Width="160" Margin="0,4,12,4" Visibility="{Binding HasCrosshair, Converter={StaticResource Vis}}" ItemsSource="{Binding DataContext.CrosshairChoices, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                      SelectedValuePath="Id" SelectedValue="{Binding CrosshairId, Mode=OneWay}" SelectionChanged="OnCrosshairChanged" ItemContainerStyle="{StaticResource NamedComboItem}" AutomationProperties.Name="{loc:Tr Games_Crosshair}"/>
+            <ComboBox Width="150" Margin="0,4,12,4" Visibility="{Binding IsRule, Converter={StaticResource Vis}}" SelectedValuePath="Tag" SelectedValue="{Binding Mode, Mode=OneWay}"
+                      SelectionChanged="OnRuleModeChanged" AutomationProperties.Name="{loc:Tr Hotkeys_Mode}">
+              <ComboBoxItem Tag="{x:Static contracts:AlternateMode.Hold}" Content="{loc:Tr Hotkeys_RuleHold}"/>
+              <ComboBoxItem Tag="{x:Static contracts:AlternateMode.Toggle}" Content="{loc:Tr Hotkeys_RuleToggle}"/>
+              <ComboBoxItem Tag="{x:Static contracts:AlternateMode.Set}" Content="{loc:Tr Hotkeys_RuleSet}"/>
+            </ComboBox>
+            <ComboBox Width="140" Margin="0,4,12,4" Visibility="{Binding IsRule, Converter={StaticResource Vis}}" ItemsSource="{Binding DataContext.ScopeChoices, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                      SelectedValuePath="Id" SelectedValue="{Binding GameId, Mode=OneWay}" SelectionChanged="OnScopeChanged" ItemContainerStyle="{StaticResource NamedComboItem}" AutomationProperties.Name="{loc:Tr Hotkeys_Scope}"/>
+            <Button Style="{StaticResource GhostButton}" Margin="0,4" Content="{loc:Tr Hotkeys_Remove}"
+                    Command="{Binding DataContext.RemoveRowCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}"/>
+          </WrapPanel>
+          <TextBlock Style="{StaticResource WarningText}" Margin="0,8,0,0" Text="{Binding Warning}" Visibility="{Binding Warning, Converter={StaticResource NullVis}}"/>
+          <TextBlock Style="{StaticResource DangerText}" Margin="0,8,0,0" Text="{Binding Failure}" Visibility="{Binding Failure, Converter={StaticResource NullVis}}"/>
+        </StackPanel>
+      </Border>
+    </DataTemplate>
+  </UserControl.Resources>
   <ScrollViewer VerticalScrollBarVisibility="Auto">
     <StackPanel MaxWidth="760" HorizontalAlignment="Left">
       <TextBlock Style="{StaticResource BodyText}" Text="{loc:Tr Hotkeys_Help}" Margin="0,0,0,16"/>
@@ -60,6 +89,21 @@
           </DataTemplate>
         </ItemsControl.ItemTemplate>
       </ItemsControl>
+      <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Hotkeys_CrosshairKeys}" Margin="0,28,0,4"/>
+      <TextBlock Style="{StaticResource LabelText}" TextWrapping="Wrap" Text="{loc:Tr Hotkeys_CrosshairKeysHelp}" Margin="0,0,0,4"/>
+      <ItemsControl ItemsSource="{Binding CrosshairKeys}" ItemTemplate="{StaticResource ShortcutTemplate}"/>
+      <Button Style="{StaticResource GhostButton}" HorizontalAlignment="Left" Margin="0,8,0,0" Content="{loc:Tr Hotkeys_Add}"
+              Command="{Binding AddRowCommand}" CommandParameter="{x:Static vm:ListKind.CrosshairKey}"/>
+      <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Hotkeys_Alternate}" Margin="0,28,0,4"/>
+      <TextBlock Style="{StaticResource LabelText}" TextWrapping="Wrap" Text="{loc:Tr Hotkeys_AlternateHelp}" Margin="0,0,0,4"/>
+      <ItemsControl ItemsSource="{Binding AlternateRules}" ItemTemplate="{StaticResource ShortcutTemplate}"/>
+      <Button Style="{StaticResource GhostButton}" HorizontalAlignment="Left" Margin="0,8,0,0" Content="{loc:Tr Hotkeys_Add}"
+              Command="{Binding AddRowCommand}" CommandParameter="{x:Static vm:ListKind.AlternateRule}"/>
+      <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Hotkeys_Hide}" Margin="0,28,0,4"/>
+      <TextBlock Style="{StaticResource LabelText}" TextWrapping="Wrap" Text="{loc:Tr Hotkeys_HideHelp}" Margin="0,0,0,4"/>
+      <ItemsControl ItemsSource="{Binding HideKeys}" ItemTemplate="{StaticResource ShortcutTemplate}"/>
+      <Button Style="{StaticResource GhostButton}" HorizontalAlignment="Left" Margin="0,8,0,0" Content="{loc:Tr Hotkeys_Add}"
+              Command="{Binding AddRowCommand}" CommandParameter="{x:Static vm:ListKind.HideKey}" Visibility="{Binding CanAddHideKey, Converter={StaticResource Vis}}"/>
     </StackPanel>
   </ScrollViewer>
 </UserControl>

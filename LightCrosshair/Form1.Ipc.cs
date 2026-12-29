@@ -79,6 +79,9 @@ internal sealed partial class Form1
     }
     internal async Task<object?> ToggleVisibilityAsync()
     {
+        // After a hide key, "show" only has to bring the crosshair back.
+        if (_switching.Restore() && (_manualVisibility ?? Document.Settings.CrosshairVisible))
+        { RefreshOverlay(); QueueRuntimeEvent(); return null; }
         bool desired = !(_manualVisibility ?? Document.Settings.CrosshairVisible);
         _manualVisibility = desired; RefreshOverlay(); QueueRuntimeEvent();
         try
@@ -116,8 +119,11 @@ internal sealed partial class Form1
                 string id = Payload<IdRequest>(request).Id;
                 return await MutateAsync(next =>
                 {
-                    if (id == next.Settings.DefaultCrosshairId || next.GameProfiles.Any(g => g.CrosshairId == id)) throw Validation.Invalid("Crosshair is in use.");
+                    if (id == next.Settings.DefaultCrosshairId || next.GameProfiles.Any(g => g.CrosshairId == id) ||
+                        next.Settings.AlternateRules.Any(r => r.CrosshairId == id)) throw Validation.Invalid("Crosshair is in use.");
                     if (next.Crosshairs.RemoveAll(d => d.Id == id) == 0) throw new CoreException(IpcErrorCodes.NotFound, "Crosshair not found.");
+                    // Its own shortcut means nothing without it.
+                    next.Settings.CrosshairKeys.RemoveAll(k => k.CrosshairId == id);
                     return Task.FromResult<object?>(null);
                 });
             case IpcMethods.SaveGameProfile:
@@ -137,7 +143,8 @@ internal sealed partial class Form1
                 {
                     string gameId = Payload<IdRequest>(request).Id;
                     var old = next.GameProfiles.FirstOrDefault(g => g.Id == gameId) ?? throw new CoreException(IpcErrorCodes.NotFound, "Game profile not found.");
-                    await ApplyDriverCapAsync(old, null); deletedGame = old; next.GameProfiles.Remove(old); return null;
+                    await ApplyDriverCapAsync(old, null); deletedGame = old; next.GameProfiles.Remove(old);
+                    next.Settings.AlternateRules.RemoveAll(r => r.GameProfileId == gameId); return null;
                 }, resetInput: true, rollback: () => ApplyDriverCapAsync(null, deletedGame));
             case IpcMethods.SaveSettings:
                 var previousSettings = Validation.Copy(Document.Settings);

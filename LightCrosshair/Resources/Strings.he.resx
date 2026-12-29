@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>חצים להזזה (Shift: ‏10 פיקסלים)  ·  PgUp/PgDn גודל  ·  Ins/Del אטימות  ·  Home מרכוז  ·  Esc סיום</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>כוונות</value></data>
 </root>

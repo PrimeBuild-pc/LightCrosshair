@@ -133,6 +133,8 @@ public sealed partial class LibraryViewModel : ObservableObject
             var labels = new List<string>();
             if (game is not null && game.CrosshairId == card.Design.Id) labels.Add(Loc.Instance.Format("Library_InUseGame", game.Name));
             if (_store.Settings.DefaultCrosshairId == card.Design.Id) labels.Add(Loc.Instance["Library_Default"]);
+            if (_store.Settings.CrosshairKeys.FirstOrDefault(key => key.CrosshairId == card.Design.Id) is { } shortcut)
+                labels.Add(Loc.Instance.Format("Library_Shortcut", HotkeyRules.Format(shortcut.Binding)));
             card.UsageText = string.Join(" · ", labels);
         }
     }
@@ -259,6 +261,14 @@ public sealed partial class LibraryViewModel : ObservableObject
     /// <summary>Set by the shell: resolve unsaved Studio edits (false = cancel), then show Studio.</summary>
     public Func<Task<bool>>? BeforeEdit { get; set; }
     public Func<Task>? EditOpened { get; set; }
+    /// <summary>Opens the shortcuts page on this crosshair's row.</summary>
+    public Func<string, Task>? ShortcutRequested { get; set; }
+
+    [RelayCommand]
+    private async Task AssignShortcutAsync(LibraryCard? card)
+    {
+        if (card is { IsPreset: false } && ShortcutRequested != null) await ShortcutRequested(card.Design.Id).ConfigureAwait(true);
+    }
 
     [RelayCommand]
     private async Task EditAsync(LibraryCard? card)

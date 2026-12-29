@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Ablakos játékokhoz: a célkereszt a monitor helyett a játék ablakát követi.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Célkereszt-gyorsbillentyűk</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Célkeresztenként egy gyorsbillentyű a közvetlen váltáshoz. A következőhöz és előzőhöz hasonlóan a játék nem kapja meg a billentyűt.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Alternatív célkereszt</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Másik célkereszt célzás vagy kihajolás közben, illetve fegyverváltáskor. A játék továbbra is megkapja a billentyűt. A saját szabályokkal rendelkező játék figyelmen kívül hagyja a minden alkalmazásra szólókat.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Elrejtés célzásig</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Ezek a billentyűk elrejtik a célkeresztet (leltár, térkép), amíg meg nem nyomja a célzás billentyűjét vagy a megjelenítés/elrejtés gyorsbillentyűjét. A játék továbbra is megkapja őket.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Hozzáadás</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Eltávolítás</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Amíg nyomva tartja</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Nyomásra be/ki</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Váltás erre</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Minden alkalmazás</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Érvényes</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Ennek a célkeresztnek már van gyorsbillentyűje.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Itt legfeljebb {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Gyorsbillentyű hozzárendelése</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Gyorsbillentyű: {0}</value></data>
 </root>

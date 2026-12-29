@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Cho trò chơi dạng cửa sổ: tâm ngắm đi theo cửa sổ trò chơi thay vì màn hình.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Phím tắt tâm ngắm</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Mỗi tâm ngắm một phím tắt để chuyển thẳng sang nó. Giống như tiếp theo và trước đó, trò chơi không nhận phím này.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Tâm ngắm thay thế</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Một tâm ngắm khác khi bạn ngắm hoặc nghiêng người, hoặc khi đổi vũ khí. Trò chơi vẫn nhận phím. Trò chơi có quy tắc riêng sẽ bỏ qua quy tắc cho mọi ứng dụng.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ẩn cho đến khi ngắm</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Các phím này ẩn tâm ngắm (túi đồ, bản đồ) cho đến khi bạn nhấn phím ngắm hoặc phím tắt hiện/ẩn. Trò chơi vẫn nhận các phím đó.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Thêm</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Xóa</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Khi giữ</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Nhấn để bật/tắt</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Chuyển sang tâm này</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Mọi ứng dụng</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Áp dụng cho</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Tâm ngắm này đã có phím tắt.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Tối đa {0} ở đây.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Gán phím tắt</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Phím tắt: {0}</value></data>
 </root>

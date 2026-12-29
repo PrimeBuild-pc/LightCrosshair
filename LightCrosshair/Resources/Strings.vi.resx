@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>Mũi tên: di chuyển (Shift: 10 px)  ·  PgUp/PgDn: kích thước  ·  Ins/Del: độ đục  ·  Home: căn giữa  ·  Esc: xong</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Tâm ngắm</value></data>
 </root>

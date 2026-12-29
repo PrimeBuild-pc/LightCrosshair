@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>Oklar: taşı (Shift: 10 px)  ·  PgUp/PgDn: boyut  ·  Ins/Del: opaklık  ·  Home: ortala  ·  Esc: bitti</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Nişangahlar</value></data>
 </root>

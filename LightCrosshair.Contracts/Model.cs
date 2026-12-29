@@ -220,6 +220,28 @@ public sealed class GameProfile
     public bool CenterOnWindow { get; set; }
 }
 
+/// <summary>A shortcut that selects one crosshair, like the next/previous ones (the game does not receive it).</summary>
+public sealed class CrosshairKey
+{
+    public string CrosshairId { get; set; } = "";
+    /// <summary>Always Toggle.</summary>
+    public InputBinding Binding { get; set; } = new();
+}
+
+/// <summary>Hold: shown while the key is down. Toggle: one press shows it, the next goes back. Set: stays until another key or game.</summary>
+public enum AlternateMode { Hold, Toggle, Set }
+
+/// <summary>A watched key or button that swaps the crosshair without saving anything. The game still receives it.</summary>
+public sealed class AlternateRule
+{
+    /// <summary>Key and modifiers only; how it behaves is <see cref="Mode"/>.</summary>
+    public InputBinding Binding { get; set; } = new();
+    public string CrosshairId { get; set; } = "";
+    public AlternateMode Mode { get; set; }
+    /// <summary>Null = all apps. A game with rules of its own ignores the global ones.</summary>
+    public string? GameProfileId { get; set; }
+}
+
 public sealed class AppSettings
 {
     /// <summary>"auto" or one of ContractInfo.SupportedLanguages.</summary>
@@ -250,6 +272,11 @@ public sealed class AppSettings
     public bool CheckForUpdates { get; set; } = true;
     /// <summary>Window close button: false = keep running in the tray (the UI parks, overlays stay); true = exit the UI and Core.</summary>
     public bool CloseButtonExits { get; set; }
+    public List<CrosshairKey> CrosshairKeys { get; set; } = [];
+    /// <summary>At most 4 for all apps and 4 per game.</summary>
+    public List<AlternateRule> AlternateRules { get; set; } = [];
+    /// <summary>At most 4 watched keys that hide the crosshair until the aim key or the show/hide shortcut.</summary>
+    public List<InputBinding> HideKeys { get; set; } = [];
 }
 
 /// <summary>Root of %AppData%\LightCrosshair\v2\store.json. Core is the only writer.</summary>
@@ -267,7 +294,7 @@ public sealed class StoreDocument
 
 public sealed class HotkeyError
 {
-    /// <summary>"ToggleVisibility", "NextCrosshair", "PreviousCrosshair", "OpenSettings", "HoldVisibility", "ToggleFpsOverlay", "Zoom", "DarkBoost", "AdjustCrosshair", "GameProfile:{id}" or "GameHold:{id}".</summary>
+    /// <summary>"ToggleVisibility", "NextCrosshair", "PreviousCrosshair", "OpenSettings", "HoldVisibility", "ToggleFpsOverlay", "Zoom", "DarkBoost", "AdjustCrosshair", "GameProfile:{id}", "GameHold:{id}", "CrosshairKey:{crosshairId}", "AlternateRule:{index in AlternateRules}" or "HideKey:{index in HideKeys}".</summary>
     public string Action { get; set; } = "";
     public InputBinding Binding { get; set; } = new();
     public string Message { get; set; } = "";

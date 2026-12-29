@@ -109,6 +109,28 @@ Every binding is one field. Click it and press a key, a key with Alt/Ctrl/Shift/
 
 Conflicts and Core registration failures appear under the affected action. Choose another binding if Windows or another application already owns it.
 
+### Crosshair shortcuts
+
+Under **Crosshair shortcuts** (or **Assign shortcut** in a Library card's menu) give a saved crosshair its own key or button. One press switches to it and, like next and previous, saves the choice in the active game profile, or in the default when no configured game is active. One shortcut per crosshair. A keyboard shortcut set this way belongs to LightCrosshair: the game does not receive it.
+
+The tray menu has a **Crosshairs** submenu with your favorites (all saved crosshairs when you have none), with a tick on the one in use.
+
+### Alternate crosshair
+
+A rule shows another crosshair when you press a key or button: to aim, to lean (a rotated copy) or for each weapon. The game still receives the key. Up to four rules for all apps and four per game; a game with rules of its own ignores the ones for all apps.
+
+| Mode | Effect |
+|---|---|
+| While held | The other crosshair is shown only while the key is down |
+| Press on/off | One press shows it, the next goes back |
+| Switch to it | One press shows it and it stays, until another switch key, a crosshair change or a game change (for weapons 1, 2, 3) |
+
+A held key wins over a pressed one, which wins over a switched one. Nothing is saved: the crosshair of the game or the default comes back when you change window or game. A rule may use the same button as Hide while aiming, Zoom or Dark Boost. A crosshair used by a rule cannot be deleted.
+
+### Hide until you aim
+
+Up to four keys (for example Tab, M, I) that hide the crosshair while you read the map or the inventory. It comes back when you press the Hide while aiming key, the Show or hide shortcut, or when you change game. The game still receives the keys.
+
 ### Adjust crosshair
 
 Bind **Adjust crosshair** to place the crosshair without leaving the game. While it is on, a small label under the crosshair shows the values, and these keys belong to LightCrosshair:

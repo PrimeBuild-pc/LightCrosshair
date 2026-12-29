@@ -64,6 +64,7 @@ internal sealed partial class Form1
     {
         if (!_ready || _closing) return;
         _context = GameRules.Evaluate(Document, _contextProcess);
+        if (Runtime.ActiveGameProfileId != _context.Game?.Id) _switching.Clear();
         Runtime.ActiveGameProfileId = _context.Game?.Id;
         Runtime.ActiveCrosshairId = _context.CrosshairId;
         // Another game or crosshair took over: keep what was adjusted and leave the mode.

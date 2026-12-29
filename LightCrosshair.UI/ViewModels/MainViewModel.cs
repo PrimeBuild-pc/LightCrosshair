@@ -36,6 +36,7 @@ public sealed partial class MainViewModel : ObservableObject
             return true;
         };
         Library.EditOpened = () => NavigateAsync(UiPages.Studio);
+        Library.ShortcutRequested = id => { Hotkeys.AddCrosshairKey(id); return NavigateAsync(UiPages.Hotkeys); };
         Games.NoteLaunchSuggest(options.Suggest);
         Page = options.Page;
         _core.StateChanged += (_, state) =>

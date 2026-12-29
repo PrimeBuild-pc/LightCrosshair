@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Для игр в окне: прицел следует за окном игры, а не за монитором.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Сочетания для прицелов</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>По одному сочетанию на прицел, чтобы сразу переключиться на него. Как и «следующий» и «предыдущий», игра не получает эту клавишу.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Альтернативный прицел</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Другой прицел во время прицеливания или наклона либо при смене оружия. Игра по-прежнему получает клавишу. Игра со своими правилами не использует правила для всех приложений.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Скрывать до прицеливания</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Эти клавиши скрывают прицел (инвентарь, карта), пока вы не нажмёте клавишу прицеливания или сочетание показа/скрытия. Игра по-прежнему их получает.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Добавить</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Убрать</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Пока удерживается</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Нажатие вкл./выкл.</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Переключиться на него</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Все приложения</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Действует для</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>У этого прицела уже есть сочетание.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Здесь не больше {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Назначить сочетание</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Сочетание: {0}</value></data>
 </root>

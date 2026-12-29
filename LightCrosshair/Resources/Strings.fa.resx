@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>کلیدهای جهت: جابه‌جایی (Shift: ‏۱۰ پیکسل)  ·  PgUp/PgDn: اندازه  ·  Ins/Del: شفافیت  ·  Home: مرکز  ·  Esc: پایان</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>نشانه‌ها</value></data>
 </root>

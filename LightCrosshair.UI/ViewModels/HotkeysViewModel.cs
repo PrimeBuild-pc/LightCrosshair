@@ -62,6 +62,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
         Loc.Instance.Changed += (_, _) =>
         {
             foreach (var row in Rows) row.RefreshText();
+            if (_core.Snapshot is { } snapshot) RefreshChoices(snapshot.Store);
         };
     }
 
@@ -81,6 +82,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
         Set("Zoom", _hotkeys.Zoom);
         Set("DarkBoost", _hotkeys.DarkBoost);
         Set("AdjustCrosshair", _hotkeys.AdjustCrosshair);
+        ApplyLists(snapshot);
         ApplyErrors(snapshot);
     }
 
@@ -99,7 +101,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
             row.Warning = Loc.Instance["Hotkeys_WheelOnly"];
             return;
         }
-        var others = GameBindings();
+        var others = GameBindings().Concat(ListBindings(null));
         var conflict = HotkeyRules.ConflictWith(row.Action, binding, With(row.Action, binding), others);
         if (conflict != null)
         {
@@ -163,6 +165,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
         if (snapshot == null) return;
         var settings = JsonClone.Clone(snapshot.Store.Settings);
         settings.Hotkeys = JsonClone.Clone(_hotkeys);
+        WriteLists(settings);
         try { await _core.SaveSettingsAsync(settings).ConfigureAwait(true); }
         catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
         catch (Exception) { Error = ErrorText.For(null); }
@@ -175,6 +178,8 @@ public sealed partial class HotkeysViewModel : ObservableObject
             var failure = snapshot.Runtime.HotkeyErrors.FirstOrDefault(item => item.Action == row.Action);
             row.Failure = failure == null ? "" : Loc.Instance["Hotkeys_RegisterFailed"];
         }
+        foreach (var row in ListRows)
+            row.Failure = snapshot.Runtime.HotkeyErrors.Any(item => item.Action == row.CoreAction) ? Loc.Instance["Hotkeys_RegisterFailed"] : "";
     }
 
     private void Set(string action, InputBinding binding)
@@ -241,6 +246,9 @@ public sealed partial class HotkeysViewModel : ObservableObject
         "DarkBoost" => Loc.Instance["Hotkeys_DarkBoost"],
         "AdjustCrosshair" => Loc.Instance["Hotkeys_Adjust"],
         _ when action.StartsWith("GameProfile:", StringComparison.Ordinal) => Loc.Instance["Games_VisibilityOverride"],
+        _ when action.StartsWith("CrosshairKey:", StringComparison.Ordinal) => Loc.Instance["Hotkeys_CrosshairKeys"],
+        _ when action.StartsWith("AlternateRule:", StringComparison.Ordinal) => Loc.Instance["Hotkeys_Alternate"],
+        _ when action.StartsWith("HideKey:", StringComparison.Ordinal) => Loc.Instance["Hotkeys_Hide"],
         _ => action,
     };
 }
@@ -249,6 +257,8 @@ public sealed class HotkeyCommit
 {
     public required string Action { get; init; }
     public required InputBinding Binding { get; init; }
+    /// <summary>Set instead of Action by the rows of the shortcut lists.</summary>
+    public ShortcutRow? Row { get; init; }
 }
 
 public sealed class ModeChange

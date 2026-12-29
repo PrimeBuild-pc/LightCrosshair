@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>برای بازی‌های پنجره‌ای: نشانه‌گیر به‌جای نمایشگر، پنجره بازی را دنبال می‌کند.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>میان‌برهای نشانه</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>برای هر نشانه یک میان‌بر تا مستقیم به آن بروید. مانند بعدی و قبلی، بازی کلید را دریافت نمی‌کند.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>نشانهٔ جایگزین</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>نشانه‌ای دیگر هنگام نشانه‌گیری یا خم شدن، یا هنگام تعویض سلاح. بازی همچنان کلید را دریافت می‌کند. بازی‌ای که قواعد خودش را دارد قواعد همهٔ برنامه‌ها را نادیده می‌گیرد.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>پنهان تا زمان نشانه‌گیری</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>این کلیدها نشانه را پنهان می‌کنند (کوله‌پشتی، نقشه) تا وقتی کلید نشانه‌گیری یا میان‌بر نمایش/پنهان کردن را بزنید. بازی همچنان آن‌ها را دریافت می‌کند.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>افزودن</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>حذف</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>تا وقتی نگه داشته شود</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>فشار برای روشن/خاموش</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>رفتن به این</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>همهٔ برنامه‌ها</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>اعمال برای</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>این نشانه از قبل میان‌بر دارد.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>اینجا حداکثر {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>تعیین میان‌بر</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>میان‌بر: {0}</value></data>
 </root>

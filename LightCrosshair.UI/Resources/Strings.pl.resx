@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Dla gier w oknie: celownik podąża za oknem gry zamiast za monitorem.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Skróty celowników</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Jeden skrót na celownik, aby przełączyć się prosto na niego. Tak jak następny i poprzedni, gra nie otrzymuje klawisza.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Celownik alternatywny</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Inny celownik podczas celowania lub wychylania albo przy zmianie broni. Gra nadal otrzymuje klawisz. Gra z własnymi regułami pomija te dla wszystkich aplikacji.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ukryj do czasu celowania</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Te klawisze ukrywają celownik (ekwipunek, mapa), dopóki nie naciśniesz klawisza celowania lub skrótu pokaż/ukryj. Gra nadal je otrzymuje.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Dodaj</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Usuń</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Podczas przytrzymania</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Naciśnij, aby włączyć/wyłączyć</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Przełącz na ten</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Wszystkie aplikacje</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Dotyczy</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Ten celownik ma już skrót.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Tutaj najwyżej {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Przypisz skrót</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Skrót: {0}</value></data>
 </root>

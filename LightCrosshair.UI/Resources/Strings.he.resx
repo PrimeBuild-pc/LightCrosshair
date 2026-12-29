@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>למשחקים בחלון: הכוונת עוקבת אחר חלון המשחק במקום אחר המסך.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>קיצורי דרך לכוונות</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>קיצור דרך לכל כוונת כדי לעבור אליה ישירות. כמו בהבאה ובקודמת, המשחק לא מקבל את המקש.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>כוונת חלופית</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>כוונת אחרת בזמן כיוון או הטיה, או בעת החלפת נשק. המשחק עדיין מקבל את המקש. משחק עם כללים משלו מתעלם מהכללים לכל היישומים.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>הסתרה עד לכיוון</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>המקשים האלה מסתירים את הכוונת (ציוד, מפה) עד שתלחץ על מקש הכיוון או על קיצור ההצגה/ההסתרה. המשחק עדיין מקבל אותם.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>הוספה</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>הסרה</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>כל עוד לוחצים</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>לחיצה להפעלה/כיבוי</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>מעבר אליה</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>כל היישומים</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>חל על</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>לכוונת הזו כבר יש קיצור דרך.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>לכל היותר {0} כאן.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>הקצאת קיצור דרך</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>קיצור דרך: {0}</value></data>
 </root>

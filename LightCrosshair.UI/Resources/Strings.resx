@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>For windowed games: the crosshair follows the game window instead of the monitor.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Crosshair shortcuts</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>One shortcut per crosshair, to switch straight to it. Like next and previous, the game does not receive the key.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Alternate crosshair</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Another crosshair while you aim or lean, or when you switch weapons. The game still receives the key. A game with rules of its own ignores those for all apps.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Hide until you aim</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>These keys hide the crosshair (inventory, map) until you press the aim key or the show/hide shortcut. The game still receives them.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Remove</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>While held</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Press on/off</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Switch to it</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>All apps</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Applies to</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>This crosshair already has a shortcut.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>At most {0} here.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Assign shortcut</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Shortcut: {0}</value></data>
 </root>

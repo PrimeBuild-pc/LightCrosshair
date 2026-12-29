@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>ウィンドウ表示のゲーム向け: クロスヘアはモニターではなくゲームウィンドウに追従します。</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>クロスヘアのショートカット</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>クロスヘアごとに1つのショートカットで直接切り替えます。「次へ」「前へ」と同じく、ゲームにはキーが届きません。</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>代替クロスヘア</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>照準中やリーン中、武器の切り替え時に別のクロスヘアを表示します。ゲームには引き続きキーが届きます。独自のルールを持つゲームでは、全アプリ向けのルールは無視されます。</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>照準するまで非表示</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>これらのキーはクロスヘアを隠します(インベントリ、マップ)。照準キーか表示/非表示のショートカットを押すと戻ります。ゲームには引き続きキーが届きます。</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>追加</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>削除</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>押している間</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>押すたびにオン/オフ</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>これに切り替え</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>すべてのアプリ</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>適用先</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>このクロスヘアにはすでにショートカットがあります。</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>ここでは最大{0}件です。</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>ショートカットを割り当て</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>ショートカット: {0}</value></data>
 </root>

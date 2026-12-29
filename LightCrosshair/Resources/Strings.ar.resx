@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>الأسهم للتحريك (Shift: ‏10 بكسل)  ·  PgUp/PgDn للحجم  ·  Ins/Del للعتامة  ·  Home للتوسيط  ·  Esc للإنهاء</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>علامات التصويب</value></data>
 </root>

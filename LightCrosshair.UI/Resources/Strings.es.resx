@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Para juegos en ventana: la mira sigue la ventana del juego en lugar del monitor.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Atajos de miras</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Un atajo por mira para cambiar directamente a ella. Como en siguiente y anterior, el juego no recibe la tecla.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Mira alternativa</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Otra mira mientras apuntas o te inclinas, o al cambiar de arma. El juego sigue recibiendo la tecla. Un juego con reglas propias ignora las de todas las apps.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ocultar hasta que apuntes</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Estas teclas ocultan la mira (inventario, mapa) hasta que pulses la tecla de apuntar o el atajo de mostrar/ocultar. El juego sigue recibiéndolas.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Añadir</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Quitar</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Mientras se mantiene</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Pulsar para activar/desactivar</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Cambiar a ella</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Todas las apps</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Se aplica a</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Esta mira ya tiene un atajo.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Como máximo {0} aquí.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Asignar atajo</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Atajo: {0}</value></data>
 </root>

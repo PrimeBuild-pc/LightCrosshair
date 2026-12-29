@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Para jogos em janela: a mira acompanha a janela do jogo em vez do monitor.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Atalhos das miras</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Um atalho por mira para mudar direto para ela. Como em próxima e anterior, o jogo não recebe a tecla.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Mira alternativa</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Outra mira enquanto você mira ou se inclina, ou ao trocar de arma. O jogo continua recebendo a tecla. Um jogo com regras próprias ignora as de todos os apps.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ocultar até mirar</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Estas teclas ocultam a mira (inventário, mapa) até você pressionar a tecla de mirar ou o atalho de mostrar/ocultar. O jogo continua recebendo-as.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Adicionar</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Remover</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Enquanto segurar</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Pressionar liga/desliga</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Mudar para ela</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Todos os apps</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Vale para</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Esta mira já tem um atalho.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>No máximo {0} aqui.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Atribuir atalho</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Atalho: {0}</value></data>
 </root>

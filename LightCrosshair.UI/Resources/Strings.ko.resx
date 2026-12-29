@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>창 모드 게임용: 조준선이 모니터 대신 게임 창을 따라갑니다.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>조준선 단축키</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>조준선마다 단축키 하나로 바로 전환합니다. 다음/이전과 마찬가지로 게임은 이 키를 받지 않습니다.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>대체 조준선</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>조준하거나 몸을 기울일 때, 또는 무기를 바꿀 때 다른 조준선을 표시합니다. 게임은 계속 키를 받습니다. 자체 규칙이 있는 게임은 모든 앱용 규칙을 무시합니다.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>조준할 때까지 숨기기</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>이 키는 조준 키나 표시/숨기기 단축키를 누를 때까지 조준선을 숨깁니다(인벤토리, 지도). 게임은 계속 키를 받습니다.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>추가</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>제거</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>누르는 동안</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>누를 때마다 켜기/끄기</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>이것으로 전환</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>모든 앱</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>적용 대상</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>이 조준선에는 이미 단축키가 있습니다.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>여기에는 최대 {0}개입니다.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>단축키 지정</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>단축키: {0}</value></data>
 </root>

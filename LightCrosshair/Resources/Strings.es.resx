@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>Flechas: mover (Mayús: 10 px)  ·  Re/Av Pág: tamaño  ·  Insert/Supr: opacidad  ·  Inicio: centrar  ·  Esc: terminar</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Miras</value></data>
 </root>

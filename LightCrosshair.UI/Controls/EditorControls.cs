@@ -489,7 +489,7 @@ public class BindingCaptureBox : Border
     {
         var binding = new LightCrosshair.Contracts.InputBinding { Key = key, Modifiers = modifiers, Mode = Binding?.Mode ?? LightCrosshair.Contracts.BindingMode.Toggle };
         EndCapture();
-        var commit = new HotkeyCommit { Action = CommandParameter as string ?? "", Binding = binding };
+        var commit = new HotkeyCommit { Action = CommandParameter as string ?? "", Row = CommandParameter as ShortcutRow, Binding = binding };
         if (CapturedCommand?.CanExecute(commit) == true)
             CapturedCommand.Execute(commit);
     }

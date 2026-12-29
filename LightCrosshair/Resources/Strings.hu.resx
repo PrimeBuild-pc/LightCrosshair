@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>Nyilak: mozgatás (Shift: 10 px)  ·  PgUp/PgDn: méret  ·  Ins/Del: átlátszatlanság  ·  Home: középre  ·  Esc: kész</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Célkeresztek</value></data>
 </root>

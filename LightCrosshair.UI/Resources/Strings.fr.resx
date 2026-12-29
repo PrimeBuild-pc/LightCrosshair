@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Pour les jeux en fenêtre : le réticule suit la fenêtre du jeu plutôt que l’écran.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Raccourcis des réticules</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Un raccourci par réticule pour y passer directement. Comme pour suivant et précédent, le jeu ne reçoit pas la touche.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Réticule alternatif</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Un autre réticule pendant que vous visez ou vous penchez, ou quand vous changez d’arme. Le jeu reçoit toujours la touche. Un jeu avec ses propres règles ignore celles de toutes les applications.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Masquer jusqu’à la visée</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Ces touches masquent le réticule (inventaire, carte) jusqu’à ce que vous appuyiez sur la touche de visée ou le raccourci afficher/masquer. Le jeu les reçoit toujours.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Ajouter</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Retirer</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Tant que maintenu</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Appuyer pour activer/désactiver</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Passer à celui-ci</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Toutes les applications</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>S’applique à</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Ce réticule a déjà un raccourci.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>{0} au maximum ici.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Attribuer un raccourci</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Raccourci : {0}</value></data>
 </root>

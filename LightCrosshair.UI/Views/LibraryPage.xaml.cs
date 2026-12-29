@@ -147,6 +147,7 @@ public partial class LibraryPage : UserControl
             Add(menu, "Edit", library.EditCommand, card);
             Add(menu, "Duplicate", library.DuplicateCommand, card);
             Add(menu, card.Design.Favorite ? "Library_Unfavorite" : "Library_Favorite", library.ToggleFavoriteCommand, card);
+            Add(menu, "Library_AssignShortcut", library.AssignShortcutCommand, card);
             Add(menu, "Export", library.ExportCommand, card);
             Add(menu, "Delete", library.DeleteCommand, card);
         }

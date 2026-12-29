@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>Flèches : déplacer (Maj : 10 px)  ·  Pg préc/suiv : taille  ·  Inser/Suppr : opacité  ·  Origine : centrer  ·  Échap : terminer</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Réticules</value></data>
 </root>

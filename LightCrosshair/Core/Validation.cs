@@ -99,7 +99,38 @@ internal static partial class Validation
         settings.DismissedSuggestions = settings.DismissedSuggestions.Select(ProcessName).Distinct().Take(1000).ToList();
         if (settings.MonitorDeviceName?.Length > 128 || fps.MonitorDeviceName?.Length > 128) throw Invalid("Invalid monitor.");
         settings.DisplayColors = Colors(settings.DisplayColors);
+        SwitchingKeys(settings, designs);
         return settings;
+    }
+    internal const int MaxCrosshairKeys = 100, MaxAlternateRules = 4, MaxHideKeys = 4;
+    // Entries without a key or without their crosshair (deleted, or from an import) are dropped, not refused.
+    private static void SwitchingKeys(AppSettings settings, IReadOnlyList<CrosshairDesign> designs)
+    {
+        bool Known(string? id) => designs.Any(d => d.Id == id);
+        var keys = new List<CrosshairKey>();
+        foreach (var key in settings.CrosshairKeys ?? [])
+        {
+            if (key is null || !Known(key.CrosshairId)) continue;
+            key.Binding = Binding(key.Binding, false);
+            if (key.Binding.Key.Length > 0 && keys.All(k => k.CrosshairId != key.CrosshairId)) keys.Add(key);
+        }
+        var rules = new List<AlternateRule>();
+        foreach (var rule in settings.AlternateRules ?? [])
+        {
+            if (rule is null || !Known(rule.CrosshairId)) continue;
+            if (!Enum.IsDefined(rule.Mode)) throw Invalid("Invalid mode.");
+            if (rule.GameProfileId is not null) rule.GameProfileId = Id(rule.GameProfileId);
+            rule.Binding = Binding(rule.Binding);
+            rule.Binding.Mode = Contracts.BindingMode.Toggle;
+            if (rule.Binding.Key.Length == 0) continue;
+            if (rule.Mode == AlternateMode.Hold && rule.Binding.Key is "WheelUp" or "WheelDown") throw Invalid("This action requires a key or button, not the wheel.");
+            rules.Add(rule);
+        }
+        if (rules.GroupBy(r => r.GameProfileId).Any(g => g.Count() > MaxAlternateRules)) throw Invalid("Too many alternate crosshair rules.");
+        var hide = (settings.HideKeys ?? []).Where(k => k is not null).Select(k => Binding(k)).Where(k => k.Key.Length > 0).ToList();
+        foreach (var key in hide) key.Mode = Contracts.BindingMode.Toggle;
+        if (keys.Count > MaxCrosshairKeys || hide.Count > MaxHideKeys) throw Invalid("Too many shortcuts.");
+        settings.CrosshairKeys = keys; settings.AlternateRules = rules; settings.HideKeys = hide;
     }
     internal static InputBinding HoldBinding(InputBinding? binding)
     {

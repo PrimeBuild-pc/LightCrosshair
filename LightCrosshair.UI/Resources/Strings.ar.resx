@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>للألعاب ذات النوافذ: يتبع مؤشر التصويب نافذة اللعبة بدلًا من الشاشة.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>اختصارات علامات التصويب</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>اختصار لكل علامة تصويب للانتقال إليها مباشرة. كما في التالي والسابق، لا تتلقى اللعبة المفتاح.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>علامة تصويب بديلة</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>علامة تصويب أخرى أثناء التصويب أو الميل، أو عند تبديل السلاح. تظل اللعبة تتلقى المفتاح. اللعبة التي لها قواعد خاصة تتجاهل قواعد جميع التطبيقات.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>إخفاء حتى تصوّب</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>تخفي هذه المفاتيح علامة التصويب (المخزون، الخريطة) حتى تضغط مفتاح التصويب أو اختصار الإظهار/الإخفاء. تظل اللعبة تتلقاها.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>إضافة</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>إزالة</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>أثناء الضغط</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>اضغط للتشغيل/الإيقاف</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>التبديل إليها</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>جميع التطبيقات</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>ينطبق على</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>لعلامة التصويب هذه اختصار بالفعل.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>بحد أقصى {0} هنا.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>تعيين اختصار</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>الاختصار: {0}</value></data>
 </root>

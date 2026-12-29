@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>Frecce: sposta (Maiusc: 10 px)  ·  Pag↑/↓: dimensione  ·  Ins/Canc: opacità  ·  Home: centra  ·  Esc: fine</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Mirini</value></data>
 </root>

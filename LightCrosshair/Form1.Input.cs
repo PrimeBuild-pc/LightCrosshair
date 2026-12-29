@@ -30,6 +30,7 @@ internal sealed partial class Form1
     private readonly Dictionary<int, VisibilityBindingState> _bindingStates = new();
     private string? _bindingsKey;
     private bool? _manualVisibility;
+    private readonly CrosshairSwitching _switching = new();
     private System.Windows.Forms.Timer? _recordingTimer;
     private bool _recording;
     private void ConfigureInput()
@@ -39,13 +40,13 @@ internal sealed partial class Form1
         {
             HotkeyManager.Instance.UnregisterAll();
             _input?.Configure([], false);
-            _bindings.Clear(); _bindingStates.Clear(); _holdOverride = null;
+            _bindings.Clear(); _bindingStates.Clear(); _holdOverride = null; _switching.Clear();
             return;
         }
         var bindings = InputBindings.Resolve(Document.Settings, _context);
-        string key = Document.Settings.Language + JsonSerializer.Serialize(bindings.Select(b => new { b.Action, b.Input }), ContractJson.Options);
+        string key = Document.Settings.Language + JsonSerializer.Serialize(bindings.Select(b => new { b.Action, b.Input, b.CrosshairId, b.Alternate }), ContractJson.Options);
         if (_bindingsKey == key) return;
-        _bindingsKey = key; _holdOverride = null; _bindingStates.Clear();
+        _bindingsKey = key; _holdOverride = null; _bindingStates.Clear(); _switching.Clear();
         _input ??= new(Handle);
         var manager = HotkeyManager.Instance;
         manager.SetWindowHandle(Handle); manager.UnregisterAll();
@@ -56,8 +57,7 @@ internal sealed partial class Form1
         {
             if (conflicts.Contains(action.HotkeyId))
             { Runtime.HotkeyErrors.Add(new() { Action = action.Action, Binding = action.Input, Message = TextFor("HotkeyConflict") }); continue; }
-            bool systemHotkey = action.Binding.Input == BindingInput.Keyboard && action.Binding.Mode == BindingMode.Toggle;
-            if (systemHotkey && !manager.RegisterHotkeyWithId(action.HotkeyId, action.Binding.Modifiers, action.Binding.Key))
+            if (action.Consumed && !manager.RegisterHotkeyWithId(action.HotkeyId, action.Binding.Modifiers, action.Binding.Key))
             { Runtime.HotkeyErrors.Add(new() { Action = action.Action, Binding = action.Input, Message = TextFor("HotkeyRegistrationFailed") }); continue; }
             _bindings.Add(action);
             var state = new VisibilityBindingState();
@@ -65,7 +65,7 @@ internal sealed partial class Form1
             _bindingStates[action.HotkeyId] = state;
         }
         if (_adjusting) RegisterAdjustKeys(); // after the user's bindings, which win any clash
-        _input.Configure(_bindings.Where(a => a.Binding.Input != BindingInput.Keyboard || a.Binding.Mode != BindingMode.Toggle).Select(a => a.Binding).ToArray(), false);
+        _input.Configure(_bindings.Where(a => !a.Consumed).Select(a => a.Binding).ToArray(), false);
     }
     private void ConfigureRecording()
     {
@@ -108,18 +108,24 @@ internal sealed partial class Form1
             bool down = (data & (1 << 20)) != 0;
             foreach (var action in _bindings)
             {
-                if (action.Binding.Input == BindingInput.Keyboard && action.Binding.Mode == BindingMode.Toggle) continue;
+                if (action.Consumed) continue;
                 var state = _bindingStates[action.HotkeyId];
-                if (state.Process(action.Binding, input, key, modifiers, down, action.HotkeyId is 9004 or 9006 or 9007)) _ = RunInputActionAsync(action.HotkeyId);
+                // Game keys and aim are pressed while sprinting or crouching, so extra modifiers don't stop them.
+                bool anyModifiers = action.Watched || action.HotkeyId is InputBindings.AimId or InputBindings.ZoomId or InputBindings.DarkBoostId;
+                bool pressed = state.Process(action.Binding, input, key, modifiers, down, anyModifiers);
+                // A held aim key brings a hidden crosshair back; a pressed one does it in RunInputActionAsync.
+                if (action.HotkeyId == InputBindings.AimId && action.Binding.Mode != BindingMode.Toggle && state.Override is not null) _switching.Restore();
+                if (action.Watched && action.CrosshairId is { } id && action.Alternate == AlternateMode.Hold) _switching.Hold(action.HotkeyId, id, state.Override is not null);
+                if (pressed) _ = RunInputActionAsync(action.HotkeyId);
             }
             _holdOverride = HoldOverride();
             RefreshOverlay(); QueueRuntimeEvent(); return;
         }
         if (m.Msg == VisibilityInputHook.ResetMessage)
         {
-            foreach (var state in _bindingStates.Values) state.Reset(); _holdOverride = null;
+            foreach (var state in _bindingStates.Values) state.Reset(); _holdOverride = null; _switching.ReleaseHolds();
             if (_input?.Error is { } error)
-                foreach (var action in _bindings.Where(a => a.Binding.Input != BindingInput.Keyboard || a.Binding.Mode != BindingMode.Toggle))
+                foreach (var action in _bindings.Where(a => !a.Consumed))
                     if (!Runtime.HotkeyErrors.Any(e => e.Action == action.Action && e.Message == TextFor("HookRegistrationFailed")))
                         Runtime.HotkeyErrors.Add(new() { Action = action.Action, Binding = action.Input, Message = TextFor("HookRegistrationFailed") });
             RefreshOverlay(); QueueRuntimeEvent(); return;
@@ -131,7 +137,7 @@ internal sealed partial class Form1
     private void ReleaseHolds()
     {
         foreach (var state in _bindingStates.Values) state.CancelUntilRelease();
-        _holdOverride = null;
+        _holdOverride = null; _switching.ReleaseHolds();
     }
     private async Task RunInputActionAsync(int id)
     {
@@ -142,10 +148,12 @@ internal sealed partial class Form1
             {
                 case 9000: await ToggleVisibilityAsync(); break;
                 case 9001: case 9002:
+                    _switching.Clear();
                     await MutateAsync(next => Task.FromResult<object?>(CrosshairCycling.Apply(next, Runtime.ActiveCrosshairId, Runtime.ActiveGameProfileId, id == 9001)));
                     break;
                 case 9004: // aim binding in toggle mode
-                    if (_bindingStates.TryGetValue(9004, out var aim)) aim.Flip();
+                    // Aiming again after a hide key only brings the crosshair back.
+                    if (!_switching.Restore() && _bindingStates.TryGetValue(9004, out var aim)) aim.Flip();
                     _holdOverride = HoldOverride(); RefreshOverlay(); QueueRuntimeEvent();
                     break;
                 case 9006: case 9007: // zoom and Dark Boost in toggle mode; holds change state without coming here
@@ -154,6 +162,9 @@ internal sealed partial class Form1
                     break;
                 case 9005:
                     await MutateAsync(next => { next.Settings.FpsOverlay.Enabled = !next.Settings.FpsOverlay.Enabled; return Task.FromResult<object?>(null); });
+                    break;
+                case >= InputBindings.CrosshairKeyFirstId:
+                    await RunListActionAsync(id);
                     break;
                 case AdjustHotkeyId:
                     ToggleAdjust();
@@ -164,5 +175,20 @@ internal sealed partial class Form1
             }
         }
         catch (Exception ex) { Program.LogError(ex, "Input action"); }
+    }
+    private async Task RunListActionAsync(int id)
+    {
+        if (_bindings.FirstOrDefault(a => a.HotkeyId == id) is not { } action) return;
+        if (action.CrosshairId is not { } crosshair) _switching.Hide();
+        else if (action.Watched) _switching.Press(action.Alternate, crosshair);
+        else { await SelectCrosshairAsync(crosshair); return; }
+        RefreshOverlay(); QueueRuntimeEvent();
+    }
+    /// <summary>A crosshair picked by name (its shortcut or the tray) also ends what watched keys had swapped in.</summary>
+    private async Task SelectCrosshairAsync(string id)
+    {
+        _switching.Clear();
+        await MutateAsync(next => Task.FromResult<object?>(CrosshairCycling.Select(next, Runtime.ActiveGameProfileId, id)));
+        RefreshOverlay();
     }
 }

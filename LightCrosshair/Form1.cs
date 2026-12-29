@@ -8,6 +8,7 @@ namespace LightCrosshair;
 internal sealed partial class Form1 : LayeredWindow
 {
     private readonly NotifyIcon _tray;
+    private readonly ToolStripMenuItem _visibilityItem, _crosshairsItem, _openItem, _exitItem, _cleanupItem;
     internal readonly CoreStore Store = new(Program.DataRoot);
     internal StoreDocument Document = LegacyMigration.Defaults();
     internal RuntimeState Runtime = new() { CoreVersion = Program.Version };
@@ -22,24 +23,27 @@ internal sealed partial class Form1 : LayeredWindow
         var menu = TrayMenu.Create();
         menu.RightToLeft = CoreStrings.IsRightToLeft("auto") ? RightToLeft.Yes : RightToLeft.No;
         UserCleanup.Language = "auto";
-        menu.Items.Add(TrayMenu.Item(CoreStrings.Get("auto", "HideCrosshair"), async (_, _) =>
+        menu.Items.Add(_visibilityItem = TrayMenu.Item(CoreStrings.Get("auto", "HideCrosshair"), async (_, _) =>
         {
             try { await ToggleVisibilityAsync(); }
             catch (Exception ex) { Program.LogError(ex, "Toggle visibility"); }
         }));
-        menu.Items.Add(TrayMenu.Item(CoreStrings.Get("auto", "Open"), (_, _) => OpenSettings()));
+        menu.Items.Add(_crosshairsItem = TrayMenu.Submenu(menu, CoreStrings.Get("auto", "TrayCrosshairs")));
+        menu.Items.Add(_openItem = TrayMenu.Item(CoreStrings.Get("auto", "Open"), (_, _) => OpenSettings()));
         menu.Items.Add(new ToolStripSeparator());
-        menu.Items.Add(TrayMenu.Item(CoreStrings.Get("auto", "Exit"), (_, _) => Close()));
+        menu.Items.Add(_exitItem = TrayMenu.Item(CoreStrings.Get("auto", "Exit"), (_, _) => Close()));
         var cleanup = TrayMenu.Item(CoreStrings.Get("auto", "TrayCleanup"), (_, _) =>
         {
             if (!_ready || _closing || !UserCleanup.Confirm()) return;
             CleanupRequested = true;
             Close();
         });
-        menu.Items.Add(cleanup);
+        menu.Items.Add(_cleanupItem = cleanup);
+        // Filled only when the menu opens, so it costs nothing while the app sits in the tray.
+        menu.Opening += (_, _) => FillCrosshairMenu();
         _updateItem = TrayMenu.Item("", (_, _) => ApplyUpdate());
         _updateItem.Available = false;
-        menu.Items.Insert(2, _updateItem);
+        menu.Items.Insert(3, _updateItem);
         _tray = new() { Icon = Icon.ExtractAssociatedIcon(Environment.ProcessPath!) ?? SystemIcons.Application, Text = "LightCrosshair", ContextMenuStrip = menu, Visible = true };
         _tray.DoubleClick += (_, _) => OpenSettings();
         _colors.StatusChanged += (revision, code) =>
@@ -88,7 +92,9 @@ internal sealed partial class Form1 : LayeredWindow
         if (!_ready || IsDisposed) return;
         ApplyDisplayEffects();
         var settings = Document.Settings;
-        var design = PreviewDesign ?? ActiveDesign();
+        // Preview and adjust mode always work on the profile's own crosshair.
+        string? swapped = _adjusting ? null : _switching.Crosshair;
+        var design = PreviewDesign ?? (swapped is null ? null : Document.Crosshairs.FirstOrDefault(d => d.Id == swapped)) ?? ActiveDesign();
         var game = _context?.Game;
         var adjust = _adjust is not null && _adjust.GameId == game?.Id ? _adjust : null;
         if (adjust is not null && PreviewDesign is null && adjust.CrosshairId == design.Id)
@@ -97,7 +103,7 @@ internal sealed partial class Form1 : LayeredWindow
             design.Scale = adjust.Scale; design.Opacity = adjust.Opacity;
         }
         bool visible = PreviewDesign is not null || _adjusting || ((_holdOverride ?? _manualVisibility ?? settings.CrosshairVisible) &&
-            (_context?.Game is not null || !settings.ShowOnlyInConfiguredGames) && !_recording);
+            (_context?.Game is not null || !settings.ShowOnlyInConfiguredGames) && !_recording && !_switching.Hidden);
         Runtime.CrosshairShown = visible; Runtime.PreviewActive = PreviewDesign is not null;
         if (!visible) { Hide(); return; }
         // Centered on the game's window when its profile asks for it, on the chosen monitor otherwise.
@@ -139,15 +145,35 @@ internal sealed partial class Form1 : LayeredWindow
         catch (Exception ex) { Program.LogError(ex, "Open settings"); }
     }
     private string TextFor(string key, params object[] args) => CoreStrings.Get(Document.Settings.Language, key, args);
+    private void FillCrosshairMenu()
+    {
+        var items = _crosshairsItem.DropDownItems;
+        var old = items.Cast<ToolStripItem>().ToArray();
+        items.Clear();
+        foreach (var item in old) item.Dispose();
+        _crosshairsItem.Enabled = _ready;
+        if (!_ready) return;
+        foreach (var design in CrosshairCycling.MenuChoices(Document, Runtime.ActiveCrosshairId))
+        {
+            string id = design.Id;
+            var item = TrayMenu.Item(design.Name.Replace("&", "&&"), async (_, _) =>
+            {
+                try { await SelectCrosshairAsync(id); }
+                catch (Exception ex) { Program.LogError(ex, "Select crosshair"); }
+            });
+            item.Checked = id == Runtime.ActiveCrosshairId;
+            items.Add(item);
+        }
+    }
     private void UpdateTrayText()
     {
-        var items = _tray.ContextMenuStrip!.Items;
-        items[0].Text = TextFor(Document.Settings.CrosshairVisible ? "HideCrosshair" : "ShowCrosshair");
-        items[1].Text = TextFor("Open"); items[4].Text = TextFor("Exit");
+        _visibilityItem.Text = TextFor(Document.Settings.CrosshairVisible ? "HideCrosshair" : "ShowCrosshair");
+        _crosshairsItem.Text = TextFor("TrayCrosshairs");
+        _openItem.Text = TextFor("Open"); _exitItem.Text = TextFor("Exit");
         if (_updates?.Available is { } update) _updateItem.Text = TextFor("TrayUpdate", update);
         UserCleanup.Language = Document.Settings.Language;
-        items[5].Text = UserCleanup.Title;
-        _tray.ContextMenuStrip.RightToLeft = CoreStrings.IsRightToLeft(Document.Settings.Language) ? RightToLeft.Yes : RightToLeft.No;
+        _cleanupItem.Text = UserCleanup.Title;
+        _crosshairsItem.DropDown.RightToLeft = _tray.ContextMenuStrip!.RightToLeft = CoreStrings.IsRightToLeft(Document.Settings.Language) ? RightToLeft.Yes : RightToLeft.No;
     }
     protected override void Dispose(bool disposing)
     {

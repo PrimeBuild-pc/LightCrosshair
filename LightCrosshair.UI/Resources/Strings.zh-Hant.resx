@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>適用於視窗化遊戲：準星會跟隨遊戲視窗而不是螢幕。</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>準星快速鍵</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>每個準星一個快速鍵，可直接切換到它。與「下一個/上一個」相同，遊戲不會收到該按鍵。</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>替代準星</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>瞄準或側身時，或切換武器時使用另一個準星。遊戲仍會收到按鍵。有自己規則的遊戲會忽略適用於所有應用程式的規則。</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>隱藏直到瞄準</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>這些按鍵會隱藏準星（物品欄、地圖），直到你按下瞄準鍵或顯示/隱藏快速鍵。遊戲仍會收到這些按鍵。</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>新增</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>移除</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>按住時</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>按一下開/關</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>切換到它</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>所有應用程式</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>適用於</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>此準星已有快速鍵。</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>此處最多 {0} 個。</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>指派快速鍵</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>快速鍵：{0}</value></data>
 </root>

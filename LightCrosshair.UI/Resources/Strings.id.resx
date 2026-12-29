@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Untuk game berjendela: crosshair mengikuti jendela game, bukan monitor.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Pintasan crosshair</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Satu pintasan per crosshair untuk langsung beralih ke sana. Seperti berikutnya dan sebelumnya, game tidak menerima tombolnya.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Crosshair alternatif</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Crosshair lain saat membidik atau miring, atau saat mengganti senjata. Game tetap menerima tombolnya. Game dengan aturan sendiri mengabaikan aturan untuk semua aplikasi.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Sembunyikan sampai membidik</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Tombol ini menyembunyikan crosshair (inventaris, peta) sampai Anda menekan tombol bidik atau pintasan tampilkan/sembunyikan. Game tetap menerimanya.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Tambah</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Hapus</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Selama ditahan</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Tekan untuk aktif/nonaktif</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Beralih ke ini</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Semua aplikasi</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Berlaku untuk</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Crosshair ini sudah punya pintasan.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Paling banyak {0} di sini.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Tetapkan pintasan</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Pintasan: {0}</value></data>
 </root>

@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Для ігор у вікні: приціл слідує за вікном гри, а не за монітором.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Сполучення для прицілів</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>По одному сполученню на приціл, щоб одразу перемкнутися на нього. Як і «наступний» та «попередній», гра не отримує цю клавішу.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Альтернативний приціл</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Інший приціл під час прицілювання чи нахилу або зміни зброї. Гра й далі отримує клавішу. Гра з власними правилами не використовує правила для всіх програм.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ховати до прицілювання</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Ці клавіші ховають приціл (інвентар, карта), доки ви не натиснете клавішу прицілювання або сполучення показу/приховування. Гра й далі їх отримує.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Додати</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Прибрати</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Поки утримується</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Натискання увімк./вимк.</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Перемкнутися на нього</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Усі програми</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Діє для</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Цей приціл уже має сполучення.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Тут не більше {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Призначити сполучення</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Сполучення: {0}</value></data>
 </root>

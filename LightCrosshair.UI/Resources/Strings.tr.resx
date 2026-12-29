@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Pencereli oyunlar için: nişangah monitör yerine oyun penceresini izler.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Nişangah kısayolları</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Doğrudan geçmek için nişangah başına bir kısayol. Sonraki ve önceki gibi, oyun tuşu almaz.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Alternatif nişangah</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Nişan alırken veya eğilirken ya da silah değiştirirken başka bir nişangah. Oyun tuşu almaya devam eder. Kendi kuralları olan oyun, tüm uygulamalar için olanları yok sayar.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Nişan alana kadar gizle</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Bu tuşlar, nişan tuşuna veya göster/gizle kısayoluna basana kadar nişangahı gizler (envanter, harita). Oyun tuşları almaya devam eder.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Ekle</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Basılı tutulurken</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Basınca aç/kapat</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Buna geç</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Tüm uygulamalar</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Geçerli olduğu yer</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Bu nişangahın zaten bir kısayolu var.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Burada en fazla {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Kısayol ata</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Kısayol: {0}</value></data>
 </root>

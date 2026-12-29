@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>方向键移动（Shift：10 像素）  ·  PgUp/PgDn 大小  ·  Ins/Del 不透明度  ·  Home 居中  ·  Esc 完成</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>准星</value></data>
 </root>

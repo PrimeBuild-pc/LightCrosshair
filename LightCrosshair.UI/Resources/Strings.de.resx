@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Für Spiele im Fenstermodus: Das Fadenkreuz folgt dem Spielfenster statt dem Monitor.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Fadenkreuz-Kurzbefehle</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Ein Kurzbefehl pro Fadenkreuz, um direkt dorthin zu wechseln. Wie bei Weiter und Zurück erhält das Spiel die Taste nicht.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Alternatives Fadenkreuz</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Ein anderes Fadenkreuz beim Zielen oder Lehnen oder beim Waffenwechsel. Das Spiel erhält die Taste weiterhin. Ein Spiel mit eigenen Regeln ignoriert die für alle Apps.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ausblenden bis zum Zielen</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Diese Tasten blenden das Fadenkreuz aus (Inventar, Karte), bis du die Zieltaste oder den Kurzbefehl zum Ein-/Ausblenden drückst. Das Spiel erhält sie weiterhin.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Entfernen</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Solange gedrückt</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Drücken für an/aus</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Dazu wechseln</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Alle Apps</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Gilt für</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Dieses Fadenkreuz hat bereits einen Kurzbefehl.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Hier höchstens {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Kurzbefehl zuweisen</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Kurzbefehl: {0}</value></data>
 </root>

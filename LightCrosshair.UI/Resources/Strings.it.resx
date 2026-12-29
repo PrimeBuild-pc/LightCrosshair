@@ -358,4 +358,21 @@
   <data name="Games_CenterOnWindowHint" xml:space="preserve">
     <value>Per i giochi in finestra: il mirino segue la finestra del gioco invece del monitor.</value>
   </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Scorciatoie dei mirini</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Una scorciatoia per mirino, per passarci direttamente. Come successivo e precedente, il gioco non riceve il tasto.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Mirino alternativo</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Un altro mirino mentre miri o ti inclini, o quando cambi arma. Il gioco riceve comunque il tasto. Un gioco con regole proprie ignora quelle per tutte le app.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Nascondi finché non miri</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Questi tasti nascondono il mirino (inventario, mappa) finché non premi il tasto di mira o la scorciatoia mostra/nascondi. Il gioco li riceve comunque.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Aggiungi</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Rimuovi</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Mentre tieni premuto</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Premi per attivare/disattivare</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Passa a questo</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Tutte le app</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Vale per</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Questo mirino ha già una scorciatoia.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Al massimo {0} qui.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Assegna scorciatoia</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Scorciatoia: {0}</value></data>
 </root>

@@ -91,4 +91,5 @@
   <data name="AdjustHelp" xml:space="preserve">
     <value>矢印キー: 移動（Shift: 10 px）  ·  PgUp/PgDn: サイズ  ·  Ins/Del: 不透明度  ·  Home: 中央  ·  Esc: 終了</value>
   </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>クロスヘア</value></data>
 </root>

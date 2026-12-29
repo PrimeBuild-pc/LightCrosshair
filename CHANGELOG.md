@@ -10,6 +10,10 @@
 - **Adjust crosshair** hotkey (unbound by default): move the crosshair with the arrows, resize it with PgUp/PgDn and change its opacity with Ins/Del while you are in the game. Size and opacity are saved with the design and travel in share codes.
 - Per-game crosshair position, set on the Games page or with the Adjust crosshair hotkey.
 - **Center on the game window** for windowed games: the crosshair follows the game window.
+- A shortcut for each crosshair (Hotkeys page, or **Assign shortcut** in the Library).
+- **Crosshairs** submenu in the tray menu, with your favorites.
+- **Alternate crosshair**: up to four keys or buttons, for all apps or per game, show another crosshair while held, on/off or until you switch again (aim, lean, weapons). The game still receives them.
+- **Hide until you aim**: up to four keys (inventory, map) hide the crosshair until the aim key or the show/hide shortcut.
 
 ### Fixed
 
