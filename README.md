@@ -52,7 +52,7 @@ Layered crosshair editor · per-game profiles · about 15 MB of memory and no me
 
 LightCrosshair draws a custom crosshair on top of your games. You design it in a layered editor, keep your designs in a local library and assign a different crosshair to each game; the right one appears automatically when that game is in the foreground.
 
-The overlay runs in a tiny resident process that is separate from the settings window. With settings closed it uses about 15 MB of memory, no measurable CPU and redraws nothing while the crosshair is static. Everything stays on your PC: no account, no telemetry, no game injection.
+The overlay runs in a tiny resident process that is separate from the settings window. With settings closed it uses about 15 MB of memory, no measurable CPU and redraws nothing while the crosshair is static. Your data stays on your PC: no account, no telemetry, no game injection. Outside the Microsoft Store version, the only automatic connection is an update check on GitHub, which you can turn off.
 
 ## Screenshots
 
@@ -68,7 +68,7 @@ The overlay runs in a tiny resident process that is separate from the settings w
 
 ### Crosshair Studio
 
-- Up to eight layers: arms, dots, rings, boxes, corner brackets, chevrons and PNG images, each with position, rotation, opacity and outline. Rings and boxes can have a separate fill.
+- Up to eight layers: arms, dots, rings, boxes, corner brackets, chevrons and images (PNG, JPG, BMP, WEBP or SVG, also dropped onto Studio), each with position, rotation, opacity, outline and optional glow. Rings and boxes can have a separate fill.
 - One renderer for the overlay, the editor and the Library thumbnails, so what you see while editing is exactly what appears in game, pixel for pixel, at any window size and screen scale. Every shape is drawn symmetric around its center.
 - One-click center dot and ring, and a visual color picker next to the hex field.
 - Live in-game preview, undo/redo and layer reordering.
@@ -83,7 +83,14 @@ The overlay runs in a tiny resident process that is separate from the settings w
 ### Game profiles
 
 - A crosshair, display colors, FPS overlay and shortcut overrides for each game, switched automatically when the game is in the foreground.
+- Its own crosshair position, centering on the game window for windowed games, or following the mouse cursor in games with a free cursor.
 - Optional suggestions when a recognized game starts.
+
+### In game
+
+- **Adjust crosshair**: move, resize and fade the crosshair from the keyboard without leaving the game.
+- **Alternate crosshair** on up to four keys or buttons, and a shortcut for any saved crosshair.
+- **Hide until you aim** for inventory or map keys, and favorites in the tray menu.
 
 ### Hide while aiming
 
@@ -104,6 +111,8 @@ The overlay runs in a tiny resident process that is separate from the settings w
 ### And also
 
 - Monitor selection by model name, position offsets, startup with Windows and automatic backups.
+- Optional motion sickness dots near the screen edges, off by default.
+- Update notifications for the GitHub downloads, with one-click update for the x64 installer.
 - [Command line](docs/SETTINGS.md#command-line) for Stream Deck and AutoHotkey.
 - English, Tiếng Việt, 繁體中文, 简体中文, Русский, Français, Deutsch, עברית, 한국어, Español, 日本語, Polski, Português (Brasil), Türkçe, العربية, Bahasa Indonesia, Italiano, فارسی, Magyar and Українська (right-to-left layout for Arabic, Hebrew and Persian).
 
@@ -115,6 +124,8 @@ Get it from the [Microsoft Store](https://apps.microsoft.com/detail/9MZ2872MWBJL
 winget install --id PrimeBuild.LightCrosshair --exact
 choco install lightcrosshair
 ```
+
+The installer puts LightCrosshair in your Windows account and does not ask for administrator rights (`/ALLUSERS` installs for the whole PC). Updating from 2.1.0 or older asks once, to remove the old copy.
 
 LightCrosshair requires the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) for your architecture (x64 or ARM64) and runs on Windows 11 or any [Windows version supported by .NET 10](https://learn.microsoft.com/en-us/dotnet/core/install/windows#supported-versions). Package-manager versions can lag behind the GitHub release while they are reviewed.
 
@@ -152,7 +163,7 @@ LightCrosshair runs as two processes: a small resident Core that draws the overl
 | Settings window cold start | about **0.5 s** |
 | Rendering a heavy four-layer crosshair | **3.5 ms** median |
 | FPS overlay | runs only while enabled; the frametime graph redraws at most 20 times per second |
-| Download | **6.1 MB** ZIP or installer |
+| Download (2.2.0, x64) | **7.6 MB** ZIP, **7.2 MB** installer |
 
 ![Idle private memory and CPU comparison between 1.9 and 2.0](docs/perf/idle-v19-vs-v20.svg)
 

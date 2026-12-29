@@ -114,7 +114,9 @@ Updates later: increase `-Version`, rebuild, create a new submission and replace
 
 ### Restricted capability justification (`runFullTrust`)
 
-> LightCrosshair is a classic Win32 desktop application (WinForms and WPF on .NET 10) packaged with MSIX. It needs runFullTrust because it runs as a standard desktop process: it shows a click-through, always-on-top layered window that draws a crosshair at the screen center, a notification-area icon, global hotkeys (RegisterHotKey and a low-level keyboard hook, used only to detect the user's configured hotkeys; keystrokes are passed on and never stored or sent), raw mouse input for "hold to hide" bindings, foreground-window detection to switch per-game profiles, optional display gamma/vibrance through the Windows GDI gamma ramp and the AMD/NVIDIA display driver APIs, optional full-screen zoom and color effects through the Windows Magnification API, and an optional FPS counter based on Windows ETW present events. The settings window is a second executable in the same package that talks to the main process through a named pipe restricted to the current user. The app does not inject code into other processes, does not read or write game memory, does not capture the screen, installs no drivers or services, and makes no network requests.
+Partner Center limits this field to 500 characters.
+
+> Win32 desktop app (WinForms/WPF, .NET 10) in MSIX. It needs runFullTrust for: a click-through, topmost crosshair window, tray icon, global hotkeys (RegisterHotKey and a keyboard hook used only for the user's bindings; keys are never stored or sent), raw mouse input, foreground-game detection, optional display color and zoom APIs, optional ETW FPS counter, and a named pipe to its settings window. No injection, game memory access, screen capture, drivers or network requests.
 
 ### Notes for certification (testing)
 

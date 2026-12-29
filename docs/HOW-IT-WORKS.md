@@ -78,7 +78,7 @@ The source code contains nothing that:
 
 The app makes no other connection. Turn off **Check for updates** in Settings and it goes online only when you click one of these.
 
-A newer version is announced once, with a notification, and stays listed in the tray menu and in Settings. Nothing is downloaded until you click the update button. **Update now** is offered for the x64 installer version: the download is compared with the SHA-256 published with the release and runs only if it matches. Windows asks for permission, LightCrosshair closes, updates and starts again. Portable and ARM64 copies open the download page instead, and a Chocolatey installation shows the `choco upgrade lightcrosshair` command.
+A newer version is announced once, with a notification, and stays listed in the tray menu and in Settings. Nothing is downloaded until you click the update button. **Update now** is offered for the x64 installer version: the download is compared with the SHA-256 published with the release and runs only if it matches. LightCrosshair closes, updates and starts again; Windows asks for permission only for an installation made for the whole PC. Portable and ARM64 copies open the download page instead, and a Chocolatey installation shows the `choco upgrade lightcrosshair` command.
 
 The Store version makes none of these requests; Microsoft Store updates it.
 
