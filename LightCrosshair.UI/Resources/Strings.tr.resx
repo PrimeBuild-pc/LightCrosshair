@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Çap</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Kenar</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Kalınlık</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Ekranın tam ortasına hizalamak için çift değer kullanın.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Boşluk</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Kollar</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Üst</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Dış çizgi kalınlığı</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Dış çizgi rengi</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Görüntü ölçeği</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG içe aktar</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Görüntü içe aktar</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Parıltı</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Yarıçap</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Parıltı rengi</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Kenarları yumuşat</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Bir nişangâhta en fazla 8 katman olabilir.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Düzenlemek için bir katman ekleyin.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Daire</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Kutu</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Ok ucu</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Görüntüler</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Sıra dışı</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Sade</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Dış çizgili</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Daha yeni bir sürüm var: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Bu derleme ({0}) en son sürümden ({1}) daha yeni.</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Güncellemeler denetlenemedi. Daha sonra yeniden deneyin.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>En son sürüm ({0}) bu derlemeyle ({1}) karşılaştırılamadı.</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Hakkında</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Sürüm {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Web sitesi</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Kaynak kodu</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Oyun uyumluluğu</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Lisans</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Telif hakkı 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>LightCrosshair'den çık</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Sürümler sayfasını aç</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG görüntüsü|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Görüntü|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Bu dosya türü desteklenmiyor. PNG, JPG, BMP, WEBP veya SVG kullanın.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Görüntü okunamadı.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Bu WEBP görüntüsü okunamadı. Microsoft Store’dan “WebP Görüntü Uzantıları”nı yükleyin.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair nişangâhları|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>LightCrosshair nişangâhlarını içe aktar|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>İletişim kutusunu kapat</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Gizlemek / göstermek için bas</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Bir düğme (genellikle sağ fare düğmesi) atayana kadar kapalıdır. Oyununuz nişan almayı aç/kapat olarak kullanıyorsa "Gizlemek / göstermek için bas" seçeneğini kullanın.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Şimdi güncelle</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>İndirme sayfasını aç</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Bu komutla güncelleyin: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Güncelleştirme indiriliyor</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Yükleyici başlatıldı. LightCrosshair yeniden başlayacak.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Güncelleştirme indirilemedi, doğrulanamadı veya yüklenemedi.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Nişangahı ayarla</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Açıkken: oklar taşır (Shift: 10 px), PgUp/PgDn boyutu, Ins/Del opaklığı değiştirir, Home ortalar. Bitirmek için tuşa yeniden veya Esc’ye basın; 30 saniye sonra kendiliğinden kapanır.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Nişangah konumu</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Genel konumu kullan</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Oyun penceresine ortala</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Pencereli oyunlar için: nişangah monitör yerine oyun penceresini izler.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Nişangah kısayolları</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Doğrudan geçmek için nişangah başına bir kısayol. Sonraki ve önceki gibi, oyun tuşu almaz.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Alternatif nişangah</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Nişan alırken veya eğilirken ya da silah değiştirirken başka bir nişangah. Oyun tuşu almaya devam eder. Kendi kuralları olan oyun, tüm uygulamalar için olanları yok sayar.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Nişan alana kadar gizle</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Bu tuşlar, nişan tuşuna veya göster/gizle kısayoluna basana kadar nişangahı gizler (envanter, harita). Oyun tuşları almaya devam eder.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Ekle</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Basılı tutulurken</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Basınca aç/kapat</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Buna geç</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Tüm uygulamalar</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Geçerli olduğu yer</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Bu nişangahın zaten bir kısayolu var.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Burada en fazla {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Kısayol ata</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Kısayol: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>{0} oyunundan içe aktarıldı: kaydetmeden önce kontrol edin</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Bu oyun kodu okunamadı.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Oyunla karşılaştırın: dönüştürme yaklaşıktır.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Boyutlar {0} piksel yüksekliğindeki bir ekrandan sizinkine ölçeklendi.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Eski CS:GO biçimi: boyutlar ve boşluk tahminidir.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Hareket veya ateş sırasındaki yayılma yansıtılmaz.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Geri tepmeyi takip etme yansıtılmaz.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Negatif boşluk sıfır olarak çizilir.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Bazı boyutlar Stüdyo'nun izin verdiği sınırlara çekildi.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Kısmi dış çizgi tüm kenarlara çizilir.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Dış çizgi saydamlığı korunmaz.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Bu nişangâh stili yaklaşık olarak gösterilir.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Nişan alma (ADS) nişangâhı dönüştürülmez.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Keskin nişancı nişangâhı dönüştürülmez.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Dönüştürülmeyen ayarlar: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Kod galerisi</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Hareket tutmasına karşı noktalar</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Ekran kenarlarının yakınında sabit noktalar göster</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Oyunlarda hareket tutmasını azaltabilen sabit referans noktaları. Tıklamaları yakalamaz ve oyun sırasında yeniden çizilmez.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Sol ve sağ kenarlar</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Köşeler</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Nokta boyutu</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Nokta opaklığı</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Fare imlecini takip et</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>Nişangâh imleçle birlikte hareket eder. İmleci ortada kilitleyen nişancı oyunlarında gerekmez.</value></data>
 </root>

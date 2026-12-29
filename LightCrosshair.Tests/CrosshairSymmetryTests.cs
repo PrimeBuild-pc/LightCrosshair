@@ -25,7 +25,7 @@ public class CrosshairSymmetryTests
                 {
                     var layer = new CrosshairLayer { Kind = kind, Thickness = thickness, Gap = gap, Length = length, Outline = gap % 2 == 1 };
                     using var bitmap = _renderer.Render(new CrosshairDesign { AntiAlias = smooth, Layers = [layer] }, 96);
-                    // Center in pixel units: 48 + .5 (odd) or 48 + 1 (even); a mirrored pixel index is 2c - 1 - x.
+                    // Center in pixel units: 48 + .5 (odd) or 48 (even); a mirrored pixel index is 2c - 1 - x.
                     int twice = 2 * 48 + (int)(LayerRenderer.Center(layer) * 2) - 1;
                     for (int y = 0; y < 96; y++)
                         for (int x = 0; x < 96; x++)
@@ -78,6 +78,55 @@ public class CrosshairSymmetryTests
                 }
     }
 
+    // The overlay origin is width / 2: on an even-sized monitor the true center is that pixel corner, on an odd one
+    // it is half a pixel further. A shape is exact when its parity matches, and half a pixel off otherwise; never more.
+    [Theory]
+    [InlineData(96)] [InlineData(97)]
+    public void ShapesSitOnTheScreenCenterOrHalfAPixelFromIt(int screen)
+    {
+        foreach (LayerKind kind in new[] { LayerKind.Arms, LayerKind.Dot, LayerKind.Ring, LayerKind.Box, LayerKind.Chevron })
+            foreach (bool smooth in new[] { false, true })
+                for (int size = 1; size <= 8; size++)
+                {
+                    var layer = kind is LayerKind.Arms or LayerKind.Chevron
+                        ? new CrosshairLayer { Kind = kind, Thickness = size, Length = 8, Gap = 2 }
+                        : new CrosshairLayer { Kind = kind, Length = size, Thickness = 2, Gap = 0 };
+                    using var bitmap = _renderer.Render(new CrosshairDesign { AntiAlias = smooth, Layers = [layer] }, screen);
+                    int left = screen, right = -1, top = screen, bottom = -1;
+                    for (int y = 0; y < screen; y++)
+                        for (int x = 0; x < screen; x++)
+                            if (bitmap.GetPixel(x, y).A > 0) { left = Math.Min(left, x); right = Math.Max(right, x); top = Math.Min(top, y); bottom = Math.Max(bottom, y); }
+                    double off = (size & 1) == (screen & 1) ? 0 : .5;
+                    Assert.True(Math.Abs((left + right + 1) / 2.0 - screen / 2.0) == off, $"{kind} size={size} smooth={smooth} screen={screen}: x {left}..{right}");
+                    if (kind != LayerKind.Chevron) Assert.True(Math.Abs((top + bottom + 1) / 2.0 - screen / 2.0) == off, $"{kind} size={size} smooth={smooth} screen={screen}: y {top}..{bottom}");
+                }
+    }
+
+    [Theory]
+    [InlineData(6, 6)] [InlineData(5, 5)] [InlineData(6, 3)]
+    public void ImagesKeepTheirCenterThroughQuarterTurns(int width, int height)
+    {
+        string directory = Directory.CreateTempSubdirectory().FullName;
+        try
+        {
+            using (var image = new Bitmap(width, height))
+            {
+                using (var g = Graphics.FromImage(image)) g.Clear(Color.White);
+                image.Save(Path.Combine(directory, "block.png"));
+            }
+            var renderer = new LayerRenderer(directory);
+            foreach (int rotation in new[] { 0, 90, 180, 270 })
+            {
+                using var bitmap = renderer.Render(new CrosshairDesign { AntiAlias = false, Layers = [new() { Kind = LayerKind.Image, ImageFile = "block.png", Rotation = rotation }] }, 32);
+                int w = rotation % 180 == 0 ? width : height, h = rotation % 180 == 0 ? height : width;
+                for (int y = 0; y < 32; y++)
+                    for (int x = 0; x < 32; x++)
+                        Assert.True((bitmap.GetPixel(x, y).A > 0) == (x >= 16 - w / 2 && x < 16 - w / 2 + w && y >= 16 - h / 2 && y < 16 - h / 2 + h), $"{width}x{height} at {rotation}: ({x},{y})");
+            }
+        }
+        finally { Directory.Delete(directory, true); }
+    }
+
     [Fact]
     public void ChevronTipSitsGapPixelsBelowTheCenter()
     {
@@ -98,7 +147,7 @@ public class CrosshairSymmetryTests
             using var bitmap = _renderer.Render(new CrosshairDesign { AntiAlias = smooth, Layers = [new() { Kind = LayerKind.Chevron, Length = length, Thickness = thickness, Gap = 4 }] }, 256);
             int top = 0;
             while (bitmap.GetPixel(128, top).A == 0) top++;
-            Assert.Equal(129 + 4, top);
+            Assert.Equal(128 + 4, top);
         }
     }
 
@@ -107,11 +156,11 @@ public class CrosshairSymmetryTests
     {
         var layer = new CrosshairLayer { Thickness = 2, Gap = 4, Length = 6, Arms = ArmMask.Left | ArmMask.Right };
         using var bitmap = _renderer.Render(new CrosshairDesign { AntiAlias = false, Layers = [layer] }, 64);
-        // The 2 px stroke covers rows 32-33, so the center is the corner at x = 33: four empty columns each side.
+        // The 2 px stroke covers rows 31-32, so the center is the corner at x = 32: four empty columns each side.
         int lastLeft = -1, firstRight = -1;
-        for (int x = 0; x < 64; x++) if (bitmap.GetPixel(x, 32).A > 0) { if (x < 33) lastLeft = x; else if (firstRight < 0) firstRight = x; }
-        Assert.Equal(33 - 4 - 1, lastLeft);
-        Assert.Equal(33 + 4, firstRight);
+        for (int x = 0; x < 64; x++) if (bitmap.GetPixel(x, 32).A > 0) { if (x < 32) lastLeft = x; else if (firstRight < 0) firstRight = x; }
+        Assert.Equal(32 - 4 - 1, lastLeft);
+        Assert.Equal(32 + 4, firstRight);
     }
 
     [Fact]
@@ -124,8 +173,8 @@ public class CrosshairSymmetryTests
         for (int y = 0; y < 64; y++) for (int x = 0; x < 64; x++) if (crisp.GetPixel(x, y).A != smooth.GetPixel(x, y).A) differences++;
         Assert.True(differences >= 16, $"Smooth edges changed only {differences} pixels");
         // The outer corner of the right arm is rounded off; the middle of the arm stays solid.
-        Assert.Equal(255, crisp.GetPixel(32 + 1 + 3 + 9, 31).A);
-        Assert.True(smooth.GetPixel(32 + 1 + 3 + 9, 31).A < 255);
-        Assert.Equal(255, smooth.GetPixel(32 + 1 + 3 + 5, 32).A);
+        Assert.Equal(255, crisp.GetPixel(32 + 3 + 9, 30).A);
+        Assert.True(smooth.GetPixel(32 + 3 + 9, 30).A < 255);
+        Assert.Equal(255, smooth.GetPixel(32 + 3 + 5, 32).A);
     }
 }

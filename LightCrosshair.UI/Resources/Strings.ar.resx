@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>القطر</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>الضلع</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>السُّمك</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>استخدم قيمة زوجية للتوسيط بدقة على الشاشة.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>الفجوة</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>الأذرع</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>العلوي</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>سُمك الحد</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>لون الحد</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>مقياس الصورة</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>استيراد PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>استيراد صورة</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>التوهج</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>نصف القطر</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>لون التوهج</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>تنعيم الحواف</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>يمكن أن تحتوي علامة التصويب على ما يصل إلى 8 طبقات.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>أضف طبقة لتعديلها.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>دائرة</value></data>
   <data name="Tag_box" xml:space="preserve"><value>مربع</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>سهم</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>صور</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>غير مألوف</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>بسيطة</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>بحدود</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>يتوفر إصدار أحدث: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>هذه النسخة ({0}) أحدث من آخر إصدار منشور ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>تعذّر التحقق من التحديثات. حاول لاحقًا.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>تعذّرت مقارنة آخر إصدار منشور ({0}) بهذه النسخة ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>حول</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>الإصدار {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>الموقع الإلكتروني</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>الشيفرة المصدرية</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>التوافق مع الألعاب</value></data>
   <data name="Settings_License" xml:space="preserve"><value>الترخيص</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. حقوق النشر 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>الخروج من LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>فتح صفحة الإصدارات</value></data>
-  <data name="File_Png" xml:space="preserve"><value>صورة PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>صورة|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>نوع الملف هذا غير مدعوم. استخدم PNG أو JPG أو BMP أو WEBP أو SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>تعذرت قراءة الصورة.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>تعذرت قراءة صورة WEBP هذه. ثبّت «WebP Image Extensions» من Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>برنامج|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>علامات تصويب LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>استيراد علامات تصويب LightCrosshair|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>إغلاق مربع الحوار</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>اضغط للإخفاء / الإظهار</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>متوقف حتى تعيّن زرًا، وعادةً يكون زر الفأرة الأيمن. استخدم "اضغط للإخفاء / الإظهار" إذا كانت لعبتك تعتمد التصويب بالتبديل.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>التحديث الآن</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>فتح صفحة التنزيل</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>حدّث باستخدام هذا الأمر: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>جارٍ تنزيل التحديث</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>بدأ برنامج التثبيت. ستتم إعادة تشغيل LightCrosshair.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>تعذر تنزيل التحديث أو التحقق منه أو تثبيته.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>ضبط مؤشر التصويب</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>أثناء التشغيل: الأسهم للتحريك (Shift: ‏10 بكسل)، وPgUp/PgDn للحجم، وIns/Del للعتامة، وHome للتوسيط. اضغط المفتاح مرة أخرى أو Esc للإنهاء، وينتهي تلقائيًا بعد 30 ثانية.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>موضع مؤشر التصويب</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>استخدام الموضع العام</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>التوسيط على نافذة اللعبة</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>للألعاب ذات النوافذ: يتبع مؤشر التصويب نافذة اللعبة بدلًا من الشاشة.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>اختصارات علامات التصويب</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>اختصار لكل علامة تصويب للانتقال إليها مباشرة. كما في التالي والسابق، لا تتلقى اللعبة المفتاح.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>علامة تصويب بديلة</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>علامة تصويب أخرى أثناء التصويب أو الميل، أو عند تبديل السلاح. تظل اللعبة تتلقى المفتاح. اللعبة التي لها قواعد خاصة تتجاهل قواعد جميع التطبيقات.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>إخفاء حتى تصوّب</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>تخفي هذه المفاتيح علامة التصويب (المخزون، الخريطة) حتى تضغط مفتاح التصويب أو اختصار الإظهار/الإخفاء. تظل اللعبة تتلقاها.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>إضافة</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>إزالة</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>أثناء الضغط</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>اضغط للتشغيل/الإيقاف</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>التبديل إليها</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>جميع التطبيقات</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>ينطبق على</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>لعلامة التصويب هذه اختصار بالفعل.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>بحد أقصى {0} هنا.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>تعيين اختصار</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>الاختصار: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>تم الاستيراد من {0}: تحقق قبل الحفظ</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>تعذرت قراءة رمز اللعبة هذا.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>قارنه باللعبة: التحويل تقريبي.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>تم تعديل المقاسات من شاشة ارتفاعها {0} بكسل إلى شاشتك.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>تنسيق CS:GO القديم: المقاسات والفجوة تقديرية.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>لا تتم محاكاة الانتشار أثناء الحركة أو إطلاق النار.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>لا تتم محاكاة تتبع الارتداد.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>تُرسم الفجوة السالبة على أنها صفر.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>حُصرت بعض المقاسات ضمن ما يسمح به الاستوديو.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>يُرسم الإطار الجزئي على جميع الجوانب.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>لا يتم الاحتفاظ بشفافية الإطار.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>نمط مؤشر التصويب هذا تقريبي.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>لا يتم تحويل مؤشر التصويب عند التسديد (ADS).</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>لا يتم تحويل مؤشر منظار القنص.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>إعدادات لم يتم تحويلها: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>معرض الرموز</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>نقاط دوار الحركة</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>إظهار نقاط ثابتة قرب حواف الشاشة</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>نقاط مرجعية ثابتة قد تخفف دوار الحركة في الألعاب. لا تلتقط النقرات ولا يُعاد رسمها أثناء اللعب.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>الجانبان الأيسر والأيمن</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>الزوايا</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>حجم النقطة</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>عتامة النقطة</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>تتبع مؤشر الفأرة</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>تتحرك علامة التصويب مع المؤشر. لا حاجة إليها في ألعاب التصويب التي تثبّت المؤشر في المنتصف.</value></data>
 </root>

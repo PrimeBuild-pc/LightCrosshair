@@ -13,7 +13,7 @@ public class LayerRendererTests
 {
     private readonly LayerRenderer _renderer = new(Path.GetTempPath());
     [Theory]
-    [InlineData(1, 0)] [InlineData(2, 0)] [InlineData(3, -1)] [InlineData(4, -1)]
+    [InlineData(1, 0)] [InlineData(2, -1)] [InlineData(3, -1)] [InlineData(4, -2)]
     public void OddAndEvenStrokesUseTheSpecifiedCenterPixel(int thickness, int start)
     {
         var d = new CrosshairDesign { Name = "Stroke", AntiAlias = false, Layers = [new() { Arms = ArmMask.Right, Gap = 3, Length = 5, Thickness = thickness }] };
@@ -23,13 +23,13 @@ public class LayerRendererTests
     }
     [Theory]
     [InlineData(0)] [InlineData(90)] [InlineData(180)] [InlineData(270)]
-    public void QuarterTurnsKeepIntegerEdgesAndEvenBias(double rotation)
+    public void QuarterTurnsKeepIntegerEdgesAndCentering(double rotation)
     {
         var l = new CrosshairLayer { Arms = ArmMask.All, Thickness = 2, Length = 5, Gap = 3, Rotation = rotation };
         using var p = _renderer.Geometry(l);
         Assert.All(p.PathPoints, point => { Assert.Equal(MathF.Round(point.X), point.X); Assert.Equal(MathF.Round(point.Y), point.Y); });
         using var b = _renderer.Render(new() { AntiAlias = false, Layers = [l] }, 32);
-        Assert.Equal(255, b.GetPixel(20, 16).A); Assert.Equal(255, b.GetPixel(20, 17).A); Assert.Equal(0, b.GetPixel(20, 15).A);
+        Assert.Equal(255, b.GetPixel(20, 15).A); Assert.Equal(255, b.GetPixel(20, 16).A); Assert.Equal(0, b.GetPixel(20, 17).A);
     }
     [Theory]
     [InlineData(LayerKind.Arms)] [InlineData(LayerKind.Dot)] [InlineData(LayerKind.Ring)] [InlineData(LayerKind.Box)] [InlineData(LayerKind.Chevron)]

@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Létrehoz profilt ehhez: {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>A(z) {0} valószínűleg kizárólagos teljes képernyőn fut. Ha a célkereszt nem látszik, válts keret nélküli ablakra a játékban.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Az eredeti kijelzőszínek nem állíthatók vissza. Indítsa újra a LightCrosshairt az újrapróbáláshoz.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>A(z) {0} nem védhető meg a következő elérésekor: {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Az újraelemzési pont bejárása vagy eltávolítása elutasítva itt: {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Váratlan fájlrendszer-bejegyzés itt: {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>Elérhető a LightCrosshair {0}.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Frissítés erre: {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>A frissítést nem sikerült telepíteni.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Méret {2}%  ·  Átlátszatlanság {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Nyilak: mozgatás (Shift: 10 px)  ·  PgUp/PgDn: méret  ·  Ins/Del: átlátszatlanság  ·  Home: középre  ·  Esc: kész</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Célkeresztek</value></data>
 </root>

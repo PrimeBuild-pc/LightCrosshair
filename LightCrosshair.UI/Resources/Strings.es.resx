@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Diámetro</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Lado</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Grosor</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Usa un valor par para centrar exactamente en pantalla.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Separación</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Brazos</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Arriba</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Grosor del contorno</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Color del contorno</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Escala de imagen</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>Importar PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Importar imagen</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Resplandor</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Radio</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Color del resplandor</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Bordes suaves</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Una mira puede tener hasta 8 capas.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Añade una capa para editarla.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Círculo</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Caja</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Flecha</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Imágenes</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Poco comunes</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Mínimo</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Contorno</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Hay una versión más reciente: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Esta compilación ({0}) es más nueva que la última publicación ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>No se pudo buscar actualizaciones. Inténtalo más tarde.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>No se pudo comparar la última publicación ({0}) con esta compilación ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Acerca de</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Versión {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Sitio web</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Código fuente</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Compatibilidad con juegos</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Licencia</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Salir de LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Abrir publicaciones</value></data>
-  <data name="File_Png" xml:space="preserve"><value>Imagen PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Imagen|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Este tipo de archivo no es compatible. Usa PNG, JPG, BMP, WEBP o SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>No se pudo leer la imagen.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>No se pudo leer esta imagen WEBP. Instala «Extensiones de imagen WebP» desde Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Programa|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>Miras de LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>Importar miras de LightCrosshair|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Cerrar el cuadro de diálogo</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Pulsar para ocultar / mostrar</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Desactivado hasta que asignes un botón, normalmente el botón derecho del ratón. Usa "Pulsar para ocultar / mostrar" si el juego apunta en modo alternar.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Actualizar ahora</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Abrir la página de descarga</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Actualiza con este comando: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Descargando la actualización</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Instalador iniciado. LightCrosshair se reiniciará.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>No se pudo descargar, verificar o instalar la actualización.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Ajustar mira</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Mientras está activo: las flechas mueven (Mayús: 10 px), Re/Av Pág cambia el tamaño, Insert/Supr la opacidad e Inicio centra. Pulsa de nuevo la tecla o Esc para terminar; se cierra solo a los 30 segundos.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Posición de la mira</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Usar la posición global</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Centrar en la ventana del juego</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Para juegos en ventana: la mira sigue la ventana del juego en lugar del monitor.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Atajos de miras</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Un atajo por mira para cambiar directamente a ella. Como en siguiente y anterior, el juego no recibe la tecla.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Mira alternativa</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Otra mira mientras apuntas o te inclinas, o al cambiar de arma. El juego sigue recibiendo la tecla. Un juego con reglas propias ignora las de todas las apps.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ocultar hasta que apuntes</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Estas teclas ocultan la mira (inventario, mapa) hasta que pulses la tecla de apuntar o el atajo de mostrar/ocultar. El juego sigue recibiéndolas.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Añadir</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Quitar</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Mientras se mantiene</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Pulsar para activar/desactivar</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Cambiar a ella</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Todas las apps</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Se aplica a</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Esta mira ya tiene un atajo.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Como máximo {0} aquí.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Asignar atajo</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Atajo: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Importado de {0}: revísalo antes de guardar</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>No se pudo leer este código del juego.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Compáralo con el juego: la conversión es aproximada.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Los tamaños se han ajustado de una pantalla de {0} píxeles de alto a la tuya.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Formato antiguo de CS:GO: los tamaños y la separación son estimados.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>La dispersión al moverse o disparar no se reproduce.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>El seguimiento del retroceso no se reproduce.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Una separación negativa se dibuja como cero.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Algunos tamaños se han limitado a lo que permite el Studio.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>El contorno parcial se dibuja en todos los lados.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>La transparencia del contorno no se conserva.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Este estilo de mira es aproximado.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>La mira al apuntar (ADS) no se convierte.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>La mira de francotirador no se convierte.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Ajustes no convertidos: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Galería de códigos</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Puntos contra el mareo</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Mostrar puntos fijos cerca de los bordes de la pantalla</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Puntos de referencia inmóviles que pueden aliviar el mareo al jugar. No capturan clics ni se redibujan mientras juegas.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Lados izquierdo y derecho</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Esquinas</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Tamaño del punto</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Opacidad del punto</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Seguir el cursor del ratón</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>La mira se mueve con el cursor. No hace falta en los shooters que bloquean el cursor en el centro.</value></data>
 </root>

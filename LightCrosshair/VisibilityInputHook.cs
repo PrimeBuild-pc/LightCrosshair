@@ -67,7 +67,8 @@ internal sealed class VisibilityInputHook : IDisposable
     {
         var cfg = Volatile.Read(ref _configuration);
         bool mouse = cfg.Capture || cfg.Bindings.Any(b => b.Input != BindingInput.Keyboard);
-        bool keyboard = cfg.Capture || cfg.Bindings.Any(b => b.Mode != BindingMode.Toggle && (b.Input == BindingInput.Keyboard || b.Modifiers != 0));
+        // Only observed bindings arrive here, so any keyboard one needs the hook, also a pressed one.
+        bool keyboard = cfg.Capture || cfg.Bindings.Any(b => b.Input == BindingInput.Keyboard || b.Mode != BindingMode.Toggle && b.Modifiers != 0);
         if (mouse == _wantMouse && keyboard == _wantKeyboard) { InstallMissingHooks(); return; }
         RemoveHooks();
         _wantMouse = mouse; _wantKeyboard = keyboard;

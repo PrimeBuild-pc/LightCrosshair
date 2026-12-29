@@ -29,7 +29,7 @@ public sealed partial class SettingsViewModel : ObservableObject
     private readonly ICoreClient _core;
     private readonly DisplayColorsPreview _colorPreview;
     private readonly IUiServices _ui;
-    private readonly IReleaseFeed _feed;
+    private UpdateInfo _update = new();
     private readonly TimeSpan _debounce;
     private AppSettings _settings = new();
     private bool _suspend;
@@ -37,7 +37,7 @@ public sealed partial class SettingsViewModel : ObservableObject
     private int _savedGeneration;
     private Task _pending = Task.CompletedTask;
 
-    public SettingsViewModel(ICoreClient core, IUiServices ui, IReleaseFeed? feed = null, TimeSpan? debounce = null, bool? packaged = null)
+    public SettingsViewModel(ICoreClient core, IUiServices ui, TimeSpan? debounce = null, bool? packaged = null)
     {
         IsPackaged = packaged ?? AppPackage.IsPackaged;
         _core = core;
@@ -45,13 +45,14 @@ public sealed partial class SettingsViewModel : ObservableObject
         _colorPreview.Failed += () => Error = ErrorText.For(null);
         _ui = ui;
         Loc.Instance.Changed += (_, _) => OnPropertyChanged(nameof(NvidiaColorReason));
-        _feed = feed ?? new GitHubReleaseFeed();
         _debounce = debounce ?? TimeSpan.FromMilliseconds(200);
         VersionLabel = AppVersion.Display;
         Loc.Instance.Changed += (_, _) =>
         {
             RebuildMonitorChoices();
             OnPropertyChanged(nameof(VersionText));
+            OnPropertyChanged(nameof(UpdateMessage));
+            OnPropertyChanged(nameof(UpdateButtonText));
         };
     }
 
@@ -93,8 +94,27 @@ public sealed partial class SettingsViewModel : ObservableObject
     public bool ShowUpdates => !IsPackaged;
 
     [ObservableProperty] private string _error = "";
-    [ObservableProperty] private string _updateMessage = "";
-    [ObservableProperty] private bool _checking;
+
+    public bool Checking => _update.State == UpdateState.Checking;
+    /// <summary>A newer release is known: shown at the top of the page.</summary>
+    public bool HasUpdate => !IsPackaged && _update.State is UpdateState.Available or UpdateState.Downloading or UpdateState.Installing or UpdateState.InstallFailed;
+    /// <summary>A Chocolatey install is updated with the command shown in the message, not with a button.</summary>
+    public bool ShowUpdateButton => HasUpdate && _update.Action != UpdateAction.Command;
+    public bool CanUpdate => _update.State is UpdateState.Available or UpdateState.InstallFailed;
+    public string UpdateButtonText => Loc.Instance[_update.Action == UpdateAction.Install ? "Settings_UpdateNow" : "Settings_OpenDownload"];
+    public string UpdateMessage => _update.State switch
+    {
+        UpdateState.Checking => Loc.Instance["Settings_Checking"],
+        UpdateState.UpToDate => Loc.Instance.Format("Settings_UpToDate", AppVersion.Display),
+        UpdateState.LocalNewer => Loc.Instance.Format("Settings_LocalNewer", AppVersion.Display, _update.Version ?? ""),
+        UpdateState.CheckFailed => Loc.Instance["Settings_CheckFailed"],
+        UpdateState.Available => Loc.Instance.Format("Settings_UpdateAvailable", _update.Version ?? "")
+            + (_update.Action == UpdateAction.Command ? " " + Loc.Instance.Format("Settings_UpdateCommand", "choco upgrade lightcrosshair") : ""),
+        UpdateState.Downloading => Loc.Instance["Settings_Downloading"],
+        UpdateState.Installing => Loc.Instance["Settings_Installing"],
+        UpdateState.InstallFailed => Loc.Instance["Settings_InstallFailed"],
+        _ => "",
+    };
     [ObservableProperty] private IReadOnlyList<MonitorInfo> _monitors = [];
 
     [ObservableProperty] private string _displayColorsMessage = "";
@@ -108,6 +128,8 @@ public sealed partial class SettingsViewModel : ObservableObject
         DisplayColorsMessage = DisplayColorText.For(runtime.DisplayColorsError);
         NvidiaColorSupported = runtime.Gpu.NvidiaDigitalVibrance; OnPropertyChanged(nameof(NvidiaColorSupported));
         _gpu = runtime.Gpu; OnPropertyChanged(nameof(NvidiaColorReason));
+        _update = runtime.Update;
+        foreach (var name in new[] { nameof(Checking), nameof(HasUpdate), nameof(ShowUpdateButton), nameof(CanUpdate), nameof(UpdateButtonText), nameof(UpdateMessage) }) OnPropertyChanged(name);
     }
     public bool UseColors { get => _settings.DisplayColorsEnabled; set { _settings.DisplayColorsEnabled = value; _settings.DisplayColors ??= new(); OnPropertyChanged(); Touch(); } }
     private DisplayColorSettings Colors() => _settings.DisplayColors ??= new();
@@ -149,6 +171,10 @@ public sealed partial class SettingsViewModel : ObservableObject
     public bool SuggestKnownGames { get => _settings.SuggestKnownGames; set { if (_settings.SuggestKnownGames == value) return; _settings.SuggestKnownGames = value; OnPropertyChanged(); Touch(); } }
     public bool FpsEnabled { get => _settings.FpsOverlay.Enabled; set { if (_settings.FpsOverlay.Enabled == value) return; _settings.FpsOverlay.Enabled = value; OnPropertyChanged(); Touch(); } }
     public string FpsMonitor { get => _settings.FpsOverlay.MonitorDeviceName ?? ""; set { var next = string.IsNullOrEmpty(value) ? null : value; if (_settings.FpsOverlay.MonitorDeviceName == next) return; _settings.FpsOverlay.MonitorDeviceName = next; OnPropertyChanged(); Touch(); } }
+    public bool MotionDotsEnabled { get => _settings.MotionDots.Enabled; set { if (_settings.MotionDots.Enabled == value) return; _settings.MotionDots.Enabled = value; OnPropertyChanged(); Touch(); } }
+    public MotionDotsLayout MotionDotsLayout { get => _settings.MotionDots.Layout; set { if (_settings.MotionDots.Layout == value) return; _settings.MotionDots.Layout = value; OnPropertyChanged(); Touch(); } }
+    public int MotionDotsSize { get => _settings.MotionDots.Size; set { if (_settings.MotionDots.Size == value) return; _settings.MotionDots.Size = value; OnPropertyChanged(); Touch(); } }
+    public int MotionDotsOpacity { get => _settings.MotionDots.Opacity; set { if (_settings.MotionDots.Opacity == value) return; _settings.MotionDots.Opacity = value; OnPropertyChanged(); Touch(); } }
     public int FpsOffsetX { get => _settings.FpsOverlay.OffsetX; set { if (_settings.FpsOverlay.OffsetX == value) return; _settings.FpsOverlay.OffsetX = value; OnPropertyChanged(); Touch(); } }
     public int FpsOffsetY { get => _settings.FpsOverlay.OffsetY; set { if (_settings.FpsOverlay.OffsetY == value) return; _settings.FpsOverlay.OffsetY = value; OnPropertyChanged(); Touch(); } }
     public double FpsScale { get => _settings.FpsOverlay.Scale; set { if (_settings.FpsOverlay.Scale == value) return; _settings.FpsOverlay.Scale = value; OnPropertyChanged(); Touch(); } }
@@ -188,38 +214,25 @@ public sealed partial class SettingsViewModel : ObservableObject
 
     public Task FlushAsync() => _pending;
 
+    // The Core checks and installs; the UI only asks and shows RuntimeState.Update.
     [RelayCommand]
     private async Task CheckUpdatesAsync()
     {
         if (Checking || IsPackaged) return;
-        Checking = true;
-        UpdateMessage = Loc.Instance["Settings_Checking"];
-        try
-        {
-            using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(8));
-            var latest = await _feed.GetLatestTagAsync(timeout.Token).ConfigureAwait(true);
-            var current = AppVersion.Display;
-            if (latest == null)
-            {
-                UpdateMessage = Loc.Instance["Settings_CheckFailed"];
-                return;
-            }
-            var comparison = UpdateVersionComparer.CompareVersions(latest, current);
-            if (comparison == null)
-                UpdateMessage = Loc.Instance.Format("Settings_CompareFailed", latest, current);
-            else if (comparison > 0)
-            {
-                UpdateMessage = Loc.Instance.Format("Settings_UpdateAvailable", latest);
-                _ui.OpenUrl(GitHubReleaseFeed.ReleasesUrl);
-            }
-            else if (comparison == 0)
-                UpdateMessage = Loc.Instance.Format("Settings_UpToDate", current);
-            else
-                UpdateMessage = Loc.Instance.Format("Settings_LocalNewer", current, latest);
-        }
-        catch (OperationCanceledException) { UpdateMessage = Loc.Instance["Settings_CheckFailed"]; }
-        catch (Exception) { UpdateMessage = Loc.Instance["Settings_CheckFailed"]; }
-        finally { Checking = false; }
+        try { await _core.CheckForUpdatesAsync().ConfigureAwait(true); }
+        catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
+        catch (Exception) { Error = ErrorText.For(null); }
+    }
+
+    [RelayCommand]
+    private async Task UpdateNowAsync()
+    {
+        if (!CanUpdate || IsPackaged) return;
+        // The page is opened here: this window is in the foreground, the Core is not.
+        if (_update.Action != UpdateAction.Install) { _ui.OpenUrl(ContractInfo.ReleasesUrl); return; }
+        try { await _core.InstallUpdateAsync().ConfigureAwait(true); }
+        catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
+        catch (Exception) { Error = ErrorText.For(null); }
     }
 
     [RelayCommand]
@@ -254,6 +267,9 @@ public sealed partial class SettingsViewModel : ObservableObject
 
     [RelayCommand]
     private void OpenSource() => _ui.OpenUrl("https://github.com/PrimeBuild-pc/LightCrosshair");
+
+    [RelayCommand]
+    private void OpenCompatibility() => _ui.OpenUrl(ContractInfo.CompatibilityUrl);
 
     private void SetColor(string value, Action<string> apply, string propertyName, Func<string> current)
     {
@@ -328,6 +344,7 @@ public sealed partial class SettingsViewModel : ObservableObject
             nameof(Show1PercentLow), nameof(ShowFrametimeGraph), nameof(TextColor), nameof(BackgroundColor), nameof(BackgroundOpacityPercent),
             nameof(CheckForUpdates), nameof(MonitorWidth), nameof(MonitorHeight), nameof(UseGraphColor), nameof(GraphColor),
             nameof(CloseButtonExits), nameof(CloseKeepsRunning), nameof(ZoomLevel), nameof(ZoomSmooth), nameof(BoostStrength), nameof(BoostTint),
+            nameof(MotionDotsEnabled), nameof(MotionDotsLayout), nameof(MotionDotsSize), nameof(MotionDotsOpacity),
         })
             OnPropertyChanged(name);
     }

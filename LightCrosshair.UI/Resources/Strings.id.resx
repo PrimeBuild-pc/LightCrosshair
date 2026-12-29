@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Diameter</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Sisi</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Ketebalan</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Gunakan nilai genap agar tepat di tengah layar.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Celah</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Lengan</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Atas</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Tebal garis tepi</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Warna garis tepi</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Skala gambar</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>Impor PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Impor gambar</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Pendar</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Radius</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Warna pendar</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Haluskan tepi</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Satu crosshair dapat memiliki hingga 8 lapisan.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Tambahkan lapisan untuk mengeditnya.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Lingkaran</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Kotak</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Chevron</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Gambar</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Tidak biasa</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimalis</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Bergaris tepi</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Versi yang lebih baru tersedia: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Build ini ({0}) lebih baru daripada rilis terakhir ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Tidak dapat memeriksa pembaruan. Coba lagi nanti.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Rilis terakhir ({0}) tidak dapat dibandingkan dengan build ini ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Tentang</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Versi {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Situs web</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Kode sumber</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Kompatibilitas game</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Lisensi</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Hak cipta 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Keluar dari LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Buka halaman rilis</value></data>
-  <data name="File_Png" xml:space="preserve"><value>Gambar PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Gambar|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Jenis file ini tidak didukung. Gunakan PNG, JPG, BMP, WEBP, atau SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Gambar tidak dapat dibaca.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Gambar WEBP ini tidak dapat dibaca. Pasang “WebP Image Extensions” dari Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>Crosshair LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>Impor crosshair LightCrosshair|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Tutup dialog</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Tekan untuk menyembunyikan / menampilkan</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Nonaktif sampai Anda menetapkan tombol, biasanya tombol kanan mouse. Gunakan "Tekan untuk menyembunyikan / menampilkan" jika game Anda memakai bidikan mode alih.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Perbarui sekarang</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Buka halaman unduhan</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Perbarui dengan perintah ini: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Mengunduh pembaruan</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Pemasang dijalankan. LightCrosshair akan dimulai ulang.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Pembaruan tidak dapat diunduh, diverifikasi, atau dipasang.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Sesuaikan crosshair</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Saat aktif: panah menggeser (Shift: 10 px), PgUp/PgDn mengubah ukuran, Ins/Del opasitas, Home ke tengah. Tekan tombol lagi atau Esc untuk selesai; berakhir sendiri setelah 30 detik.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Posisi crosshair</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Gunakan posisi global</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Pusatkan pada jendela game</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Untuk game berjendela: crosshair mengikuti jendela game, bukan monitor.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Pintasan crosshair</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Satu pintasan per crosshair untuk langsung beralih ke sana. Seperti berikutnya dan sebelumnya, game tidak menerima tombolnya.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Crosshair alternatif</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Crosshair lain saat membidik atau miring, atau saat mengganti senjata. Game tetap menerima tombolnya. Game dengan aturan sendiri mengabaikan aturan untuk semua aplikasi.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Sembunyikan sampai membidik</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Tombol ini menyembunyikan crosshair (inventaris, peta) sampai Anda menekan tombol bidik atau pintasan tampilkan/sembunyikan. Game tetap menerimanya.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Tambah</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Hapus</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Selama ditahan</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Tekan untuk aktif/nonaktif</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Beralih ke ini</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Semua aplikasi</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Berlaku untuk</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Crosshair ini sudah punya pintasan.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Paling banyak {0} di sini.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Tetapkan pintasan</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Pintasan: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Diimpor dari {0}: periksa sebelum menyimpan</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Kode game ini tidak dapat dibaca.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Bandingkan dengan game: konversinya hanya perkiraan.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Ukuran diskalakan dari layar setinggi {0} piksel ke layar Anda.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Format CS:GO lama: ukuran dan jarak merupakan perkiraan.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Penyebaran saat bergerak atau menembak tidak ditiru.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Mengikuti recoil tidak ditiru.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Jarak negatif digambar sebagai nol.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Beberapa ukuran dibatasi sesuai yang diizinkan Studio.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Garis tepi sebagian digambar di semua sisi.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Transparansi garis tepi tidak dipertahankan.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Gaya crosshair ini hanya didekati.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Crosshair saat membidik (ADS) tidak dikonversi.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Crosshair sniper tidak dikonversi.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Pengaturan yang tidak dikonversi: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Galeri kode</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Titik anti mabuk gerak</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Tampilkan titik tetap di dekat tepi layar</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Titik acuan diam yang dapat meredakan mabuk gerak saat bermain. Titik tidak menangkap klik dan tidak digambar ulang selama bermain.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Sisi kiri dan kanan</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Sudut</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Ukuran titik</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Opasitas titik</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Ikuti kursor mouse</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>Crosshair bergerak bersama kursor. Tidak diperlukan di game tembak-menembak yang mengunci kursor di tengah.</value></data>
 </root>

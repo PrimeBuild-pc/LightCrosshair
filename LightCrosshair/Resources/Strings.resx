@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Create a profile for {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} seems to run in exclusive fullscreen. If the crosshair does not show, switch the game to borderless window.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Original display colors could not be restored. Restart LightCrosshair to try again.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Unable to protect {0} while accessing {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Refused to traverse or remove a reparse point at {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Unexpected filesystem entry at {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} is available.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Update to {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>The update could not be installed.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Size {2}%  ·  Opacity {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Arrows move (Shift: 10 px)  ·  PgUp/PgDn size  ·  Ins/Del opacity  ·  Home center  ·  Esc done</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Crosshairs</value></data>
 </root>

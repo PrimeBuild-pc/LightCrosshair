@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>קוטר</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>צלע</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>עובי</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>השתמשו בערך זוגי כדי למרכז בדיוק על המסך.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>מרווח</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>זרועות</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>עליון</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>עובי המתאר</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>צבע המתאר</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>קנה מידה של התמונה</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>ייבוא PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>ייבוא תמונה</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>זוהר</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>רדיוס</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>צבע הזוהר</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>החלקת קצוות</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>כוונת יכולה לכלול עד 8 שכבות.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>הוסיפו שכבה כדי לערוך אותה.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>עיגול</value></data>
   <data name="Tag_box" xml:space="preserve"><value>ריבוע</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>חץ</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>תמונות</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>יוצאי דופן</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>מינימלי</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>עם מתאר</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>קיימת גרסה חדשה יותר: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>הבנייה הזו ({0}) חדשה יותר מהמהדורה האחרונה ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>לא ניתן היה לבדוק עדכונים. נסו שוב מאוחר יותר.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>לא ניתן היה להשוות את המהדורה האחרונה ({0}) לבנייה הזו ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>אודות</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>גרסה {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>אתר אינטרנט</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>קוד מקור</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>תאימות למשחקים</value></data>
   <data name="Settings_License" xml:space="preserve"><value>רישיון</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. כל הזכויות שמורות 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>יציאה מ-LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>פתיחת דף המהדורות</value></data>
-  <data name="File_Png" xml:space="preserve"><value>תמונת PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>תמונה|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>סוג קובץ זה אינו נתמך. יש להשתמש ב-PNG,‏ JPG,‏ BMP,‏ WEBP או SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>לא ניתן לקרוא את התמונה.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>לא ניתן לקרוא תמונת WEBP זו. יש להתקין את “WebP Image Extensions” מ-Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>תוכנית|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>כוונות LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>ייבוא כוונות LightCrosshair|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>סגירת תיבת הדו-שיח</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>לחיצה להסתרה / הצגה</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>כבוי עד שמשייכים לחצן, בדרך כלל הלחצן הימני בעכבר. אם במשחק הכיוון פועל בהחלפה, השתמשו ב״לחיצה להסתרה / הצגה״.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>עדכון עכשיו</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>פתיחת דף ההורדה</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>עדכנו באמצעות הפקודה: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>מוריד את העדכון</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>תוכנית ההתקנה הופעלה. LightCrosshair יופעל מחדש.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>לא ניתן היה להוריד, לאמת או להתקין את העדכון.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>כוונון הכוונת</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>כשהמצב פעיל: החצים מזיזים (Shift: ‏10 פיקסלים), PgUp/PgDn משנים גודל, Ins/Del אטימות ו-Home ממרכז. לסיום לחצו שוב על המקש או על Esc; המצב נסגר לבד אחרי 30 שניות.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>מיקום הכוונת</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>שימוש במיקום הגלובלי</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>מרכוז על חלון המשחק</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>למשחקים בחלון: הכוונת עוקבת אחר חלון המשחק במקום אחר המסך.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>קיצורי דרך לכוונות</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>קיצור דרך לכל כוונת כדי לעבור אליה ישירות. כמו בהבאה ובקודמת, המשחק לא מקבל את המקש.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>כוונת חלופית</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>כוונת אחרת בזמן כיוון או הטיה, או בעת החלפת נשק. המשחק עדיין מקבל את המקש. משחק עם כללים משלו מתעלם מהכללים לכל היישומים.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>הסתרה עד לכיוון</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>המקשים האלה מסתירים את הכוונת (ציוד, מפה) עד שתלחץ על מקש הכיוון או על קיצור ההצגה/ההסתרה. המשחק עדיין מקבל אותם.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>הוספה</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>הסרה</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>כל עוד לוחצים</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>לחיצה להפעלה/כיבוי</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>מעבר אליה</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>כל היישומים</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>חל על</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>לכוונת הזו כבר יש קיצור דרך.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>לכל היותר {0} כאן.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>הקצאת קיצור דרך</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>קיצור דרך: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>יובא מ-{0}: כדאי לבדוק לפני השמירה</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>לא ניתן לקרוא את קוד המשחק הזה.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>השוו למשחק: ההמרה מקורבת.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>הגדלים הותאמו ממסך בגובה {0} פיקסלים למסך שלכם.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>פורמט CS:GO ישן: הגדלים והרווח הם הערכה.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>הפיזור בזמן תנועה או ירי אינו משוחזר.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>מעקב אחר הרתע אינו משוחזר.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>רווח שלילי מצויר כאפס.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>חלק מהגדלים הוגבלו למה שהסטודיו מאפשר.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>קו המתאר החלקי מצויר מכל הצדדים.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>שקיפות קו המתאר אינה נשמרת.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>סגנון הכוונת הזה מקורב.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>כוונת הכיוון (ADS) אינה מומרת.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>כוונת הצלפים אינה מומרת.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>הגדרות שלא הומרו: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>גלריית קודים</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>נקודות נגד בחילת תנועה</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>הצגת נקודות קבועות ליד שולי המסך</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>נקודות ייחוס נייחות שיכולות להקל על בחילת תנועה במשחקים. הן לא קולטות לחיצות ולא מצוירות מחדש בזמן המשחק.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>צד שמאל וצד ימין</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>פינות</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>גודל הנקודה</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>אטימות הנקודה</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>מעקב אחר סמן העכבר</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>הכוונת זזה עם הסמן. אין בכך צורך במשחקי יריות שנועלים את הסמן במרכז.</value></data>
 </root>

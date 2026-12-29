@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>直徑</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>邊長</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>粗細</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>使用偶數值可精確置中於螢幕。</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>間隙</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>臂</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>上</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>外框粗細</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>外框顏色</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>圖片縮放</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>匯入 PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>匯入圖片</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>光暈</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>半徑</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>光暈顏色</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>平滑邊緣</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>一個準星最多可有 8 個圖層。</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>新增圖層後即可編輯。</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>圓形</value></data>
   <data name="Tag_box" xml:space="preserve"><value>方框</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>尖角</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>圖片</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>特殊形狀</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>極簡</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>有外框</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>有較新的版本：{0}。</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>此組建 ({0}) 比最新發行版本 ({1}) 還新。</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>無法檢查更新。請稍後再試。</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>無法比較最新發行版本 ({0}) 與此組建 ({1})。</value></data>
   <data name="Settings_About" xml:space="preserve"><value>關於</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>版本 {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>網站</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>原始碼</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>遊戲相容性</value></data>
   <data name="Settings_License" xml:space="preserve"><value>授權</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0。著作權所有 2024 LightCrosshair。</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>結束 LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>開啟發行頁面</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG 圖片|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>圖片|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>不支援此檔案類型。請使用 PNG、JPG、BMP、WEBP 或 SVG。</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>無法讀取該圖片。</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>無法讀取此 WEBP 圖片。請從 Microsoft Store 安裝「WebP 影像延伸模組」。</value></data>
   <data name="File_Exe" xml:space="preserve"><value>程式|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair 準星|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>匯入 LightCrosshair 準星|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>關閉對話方塊</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>按一下隱藏／顯示</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>指定按鍵之前為關閉狀態，通常使用滑鼠右鍵。如果遊戲使用切換式瞄準，請使用「按一下隱藏／顯示」。</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>立即更新</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>開啟下載頁面</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>使用此命令更新：{0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>正在下載更新</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>安裝程式已啟動。LightCrosshair 將重新啟動。</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>無法下載、驗證或安裝更新。</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>調整準星</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>開啟時：方向鍵移動（Shift：10 像素），PgUp/PgDn 調整大小，Ins/Del 調整不透明度，Home 置中。再按一次該鍵或 Esc 結束；30 秒無操作後自動結束。</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>準星位置</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>使用全域位置</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>以遊戲視窗為中心</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>適用於視窗化遊戲：準星會跟隨遊戲視窗而不是螢幕。</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>準星快速鍵</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>每個準星一個快速鍵，可直接切換到它。與「下一個/上一個」相同，遊戲不會收到該按鍵。</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>替代準星</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>瞄準或側身時，或切換武器時使用另一個準星。遊戲仍會收到按鍵。有自己規則的遊戲會忽略適用於所有應用程式的規則。</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>隱藏直到瞄準</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>這些按鍵會隱藏準星（物品欄、地圖），直到你按下瞄準鍵或顯示/隱藏快速鍵。遊戲仍會收到這些按鍵。</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>新增</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>移除</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>按住時</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>按一下開/關</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>切換到它</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>所有應用程式</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>適用於</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>此準星已有快速鍵。</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>此處最多 {0} 個。</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>指派快速鍵</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>快速鍵：{0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>已從 {0} 匯入：儲存前請檢查</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>無法讀取此遊戲代碼。</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>請與遊戲比較：轉換結果僅為近似值。</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>尺寸已從高 {0} 像素的螢幕縮放至你的螢幕。</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>舊版 CS:GO 格式：尺寸和間距為估算值。</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>無法重現移動或射擊時的擴散。</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>無法重現跟隨後座力的效果。</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>負間距會以零繪製。</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>部分尺寸已限制在工作室允許的範圍內。</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>局部外框會繪製在所有邊上。</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>不保留外框透明度。</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>此準星樣式為近似效果。</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>不轉換開鏡（ADS）準星。</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>不轉換狙擊鏡準星。</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>未轉換的設定：{0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>代碼庫</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>防暈眩圓點</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>在螢幕邊緣附近顯示固定圓點</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>靜止的參照點，可減輕遊戲時的暈眩感。它們不會攔截點擊，遊戲過程中也不會重新繪製。</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>左右兩側</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>四角</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>圓點大小</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>圓點不透明度</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>跟隨滑鼠游標</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>準星隨游標移動。在將游標鎖定於中央的射擊遊戲中不需要開啟。</value></data>
 </root>

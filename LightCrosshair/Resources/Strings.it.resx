@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Creare un profilo per {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} sembra in schermo intero esclusivo. Se il mirino non si vede, imposta il gioco in finestra senza bordi.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Impossibile ripristinare i colori originali. Riavvia LightCrosshair per riprovare.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Impossibile proteggere {0} durante l'accesso a {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Rifiutato di attraversare o rimuovere un reparse point in {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Elemento imprevisto nel file system in {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} è disponibile.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Aggiorna a {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Impossibile installare l'aggiornamento.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Dimensione {2}%  ·  Opacità {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Frecce: sposta (Maiusc: 10 px)  ·  Pag↑/↓: dimensione  ·  Ins/Canc: opacità  ·  Home: centra  ·  Esc: fine</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Mirini</value></data>
 </root>

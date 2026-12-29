@@ -1,5 +1,39 @@
 # Changelog
 
+## 2.2.0
+
+### Changed
+
+- **No more administrator prompt** to install or update: LightCrosshair now installs for your Windows account, in `%LOCALAPPDATA%\Programs\LightCrosshair`. Updating from 2.1.0 or older asks for it one last time, to remove the copy installed for the whole PC; settings are kept, and you are asked to exit the app first. `/ALLUSERS` still installs for the whole PC.
+
+### Added
+
+- [Game compatibility](docs/COMPATIBILITY.md) page, linked from Settings → About.
+- A one-time notification per game when Windows reports exclusive fullscreen, suggesting a borderless window.
+- Studio hint when an odd diameter, side or stroke cannot sit exactly on the screen center.
+- **Adjust crosshair** hotkey (unbound by default): move the crosshair with the arrows, resize it with PgUp/PgDn and change its opacity with Ins/Del while you are in the game. Size and opacity are saved with the design and travel in share codes.
+- Per-game crosshair position, set on the Games page or with the Adjust crosshair hotkey.
+- **Center on the game window** for windowed games: the crosshair follows the game window.
+- A shortcut for each crosshair (Hotkeys page, or **Assign shortcut** in the Library).
+- **Crosshairs** submenu in the tray menu, with your favorites.
+- **Alternate crosshair**: up to four keys or buttons, for all apps or per game, show another crosshair while held, on/off or until you switch again (aim, lean, weapons). The game still receives them.
+- **Hide until you aim**: up to four keys (inventory, map) hide the crosshair until the aim key or the show/hide shortcut.
+- Import JPG, BMP, WEBP and SVG images as well as PNG, or drop one or more files onto Studio. Larger raster images are reduced to 512 px.
+- 40 image presets from Kenney's CC0 Crosshair Pack, with their own **Images** tag in the Library: 84 presets in total.
+- **Glow** for each Studio layer, with its own color and a radius up to 16 px. It is drawn once, not animated, and travels in share codes.
+- Command line for Stream Deck and AutoHotkey: `--toggle`, `--show`, `--hide`, `--next`, `--previous`, `--crosshair "Name"`.
+- **Paste share code** imports [CS2 and Valorant crosshair codes](docs/GAME_CODES.md) as a draft and lists what differs from the game.
+- A [code gallery](docs/gallery/README.md) with the 44 presets, linked from the Library.
+- **Motion sickness dots** (Settings, off by default): still points near the screen edges, three per side or one per corner.
+- **Follow the mouse cursor** per game (off by default), for games with a free cursor.
+
+### Fixed
+
+- The crosshair is put back on top again shortly after a window switch, for games that raise themselves late.
+- Exact centering: even strokes, diameters and sides were one pixel off the middle of screens with an even width and height. **Existing crosshairs can move by one pixel**; if you had compensated with an offset, set it back.
+- The version the app reports to its settings window now comes from the program itself.
+- The downloads and installer now include the license and third-party notices.
+
 ## v2.1.0 — 2026-12-28
 
 ### Added

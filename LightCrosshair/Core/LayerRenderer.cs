@@ -6,21 +6,37 @@ namespace LightCrosshair.Core;
 
 internal sealed class LayerRenderer(string imagesDirectory)
 {
-    // Physical pixel convention: the monitor center pixel is left+width/2, top+height/2.
-    // A stroke occupies [-floor((thickness-1)/2), ..., ceil((thickness-1)/2)].
-    // Thus odd widths center on that pixel; even widths have one extra pixel down/right.
+    // Physical pixel convention: the origin is left+width/2, top+height/2, which on an even-sized monitor is the
+    // exact screen center (the corner between four pixels). A stroke occupies [-floor(thickness/2), ceil(thickness/2)).
+    // Thus even widths sit exactly on the center; odd widths cannot, and cover the pixel below/right of it.
     // Paths use integer pixel boundaries; quarter-turn arms are permuted before rasterization
-    // so rotating an even width never reverses its down/right bias.
-    internal static int StrokeStart(int thickness) => -((thickness - 1) / 2);
+    // so rotating an odd width never reverses its down/right bias.
+    internal static int StrokeStart(int thickness) => -(thickness / 2);
+    // The design's size multiplier is applied to copies, so repeated adjusting never rounds the stored layers away.
+    private static List<CrosshairLayer> Scaled(CrosshairDesign design)
+    {
+        double k = design.Scale;
+        if (k == 1) return design.Layers;
+        int Px(int value, int min) => Math.Max(min, (int)Math.Round(value * k, MidpointRounding.AwayFromZero));
+        int Signed(int value) => (int)Math.Round(value * k, MidpointRounding.AwayFromZero);
+        return design.Layers.Select(l => new CrosshairLayer
+        {
+            Id = l.Id, Name = l.Name, Kind = l.Kind, Visible = l.Visible, Opacity = l.Opacity, Rotation = l.Rotation,
+            Arms = l.Arms, Color = l.Color, FillColor = l.FillColor, Outline = l.Outline, OutlineColor = l.OutlineColor, ImageFile = l.ImageFile,
+            Glow = Px(l.Glow, Math.Min(l.Glow, 1)), GlowColor = l.GlowColor,
+            Length = Px(l.Length, 1), Thickness = Px(l.Thickness, 1), Gap = Px(l.Gap, 0), OutlineThickness = Px(l.OutlineThickness, 1),
+            OffsetX = Signed(l.OffsetX), OffsetY = Signed(l.OffsetY), ImageScale = l.ImageScale * k,
+        }).ToList();
+    }
     public Rectangle Bounds(CrosshairDesign design)
     {
         RectangleF total = RectangleF.Empty;
-        foreach (var layer in design.Layers.Where(l => l.Visible && l.Opacity > 0))
+        foreach (var layer in Scaled(design).Where(l => l.Visible && l.Opacity > 0))
         {
             using var path = Geometry(layer, layer.FillColor is not null);
             if (path.PointCount == 0) continue;
             var bounds = path.GetBounds();
-            int padding = (layer.Outline ? (int)Math.Ceiling(layer.OutlineThickness * Math.Sqrt(2)) : 0) + (design.AntiAlias ? 1 : 0);
+            int padding = (layer.Outline ? (int)Math.Ceiling(layer.OutlineThickness * Math.Sqrt(2)) : 0) + (design.AntiAlias ? 1 : 0) + layer.Glow;
             bounds.Inflate(padding, padding);
             total = total.IsEmpty ? bounds : RectangleF.Union(total, bounds);
         }
@@ -38,7 +54,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
     }
     public void Draw(Graphics target, CrosshairDesign design, Size canvas, Point origin)
     {
-        foreach (var layer in design.Layers.Where(l => l.Visible && l.Opacity > 0))
+        foreach (var layer in Scaled(design).Where(l => l.Visible && l.Opacity > 0))
         {
             // Draw a layer fully opaque before compositing once: translucent outlines cannot
             // darken the fill or double the alpha at the overlap between arms.
@@ -74,11 +90,55 @@ internal sealed class LayerRenderer(string imagesDirectory)
                     if (path.PointCount > 0) g.FillPath(brush, path);
                 }
             }
+            if (layer.Glow > 0) AddGlow(raster, ColorTranslator.FromHtml(layer.GlowColor ?? layer.Color), layer.Glow);
             using var attributes = new ImageAttributes();
-            attributes.SetColorMatrix(new ColorMatrix { Matrix33 = (float)layer.Opacity });
+            attributes.SetColorMatrix(new ColorMatrix { Matrix33 = (float)(layer.Opacity * design.Opacity) });
             target.DrawImage(raster, new Rectangle(Point.Empty, canvas), 0, 0, canvas.Width, canvas.Height, GraphicsUnit.Pixel, attributes);
         }
     }
+    // Puts a halo under an already drawn layer: each pixel takes the strongest nearby alpha, fading linearly to
+    // nothing just past the radius (two chamfer passes). It is part of the same bitmap, so opacity applies once.
+    private static void AddGlow(Bitmap raster, Color color, int radius)
+    {
+        int width = raster.Width, height = raster.Height;
+        var data = raster.LockBits(new Rectangle(0, 0, width, height), ImageLockMode.ReadWrite, PixelFormat.Format32bppPArgb);
+        try
+        {
+            var pixels = new int[width * height];
+            System.Runtime.InteropServices.Marshal.Copy(data.Scan0, pixels, 0, pixels.Length);
+            var glow = new float[pixels.Length];
+            for (int i = 0; i < pixels.Length; i++) glow[i] = (uint)pixels[i] >> 24;
+            float side = 255f / (radius + 1), diagonal = side * 1.41421356f;
+            void Spread(int x, int y, int step)
+            {
+                int i = y * width + x, px = x - step, py = y - step;
+                float value = glow[i];
+                if (px >= 0 && px < width) value = Math.Max(value, glow[i - step] - side);
+                if (py >= 0 && py < height)
+                {
+                    int above = i - step * width;
+                    value = Math.Max(value, glow[above] - side);
+                    if (x > 0) value = Math.Max(value, glow[above - 1] - diagonal);
+                    if (x < width - 1) value = Math.Max(value, glow[above + 1] - diagonal);
+                }
+                glow[i] = value;
+            }
+            for (int y = 0; y < height; y++) for (int x = 0; x < width; x++) Spread(x, y, 1);
+            for (int y = height - 1; y >= 0; y--) for (int x = width - 1; x >= 0; x--) Spread(x, y, -1);
+            for (int i = 0; i < pixels.Length; i++)
+            {
+                int source = pixels[i], alpha = (int)((uint)source >> 24);
+                // The layer goes over its own halo (both premultiplied).
+                float under = glow[i] / 255f * (1 - alpha / 255f);
+                if (under <= 0) continue;
+                int Mix(int shift, int tint) => Math.Min(255, ((source >> shift) & 255) + (int)Math.Round(tint * under));
+                pixels[i] = Math.Min(255, alpha + (int)Math.Round(255 * under)) << 24 | Mix(16, color.R) << 16 | Mix(8, color.G) << 8 | Mix(0, color.B);
+            }
+            System.Runtime.InteropServices.Marshal.Copy(pixels, 0, data.Scan0, pixels.Length);
+        }
+        finally { raster.UnlockBits(data); }
+    }
+
     // Upright shapes are rasterized here instead of by GDI+, whose curve and antialias rasterization is
     // not mirror-symmetric at these sizes (a 5 px dot or a rounded arm end came out lopsided by a pixel).
     // Each pixel samples a signed distance on a symmetric grid: 1 sample (crisp) or 4x4 (smooth edges).
@@ -158,11 +218,11 @@ internal sealed class LayerRenderer(string imagesDirectory)
                 case LayerKind.Arms:
                     int mask = (int)layer.Arms, turns = ((int)Math.Round(layer.Rotation / 90) % 4 + 4) % 4;
                     mask = ((mask << turns) | (mask >> (4 - turns))) & 15;
-                    int near = gap + 1 - (t & 1);
-                    if ((mask & 1) != 0) s._rects.Add(new(start, 1 - gap - length, t, length));
-                    if ((mask & 2) != 0) s._rects.Add(new(near, start, length, t));
-                    if ((mask & 4) != 0) s._rects.Add(new(start, near, t, length));
-                    if ((mask & 8) != 0) s._rects.Add(new(1 - gap - length, start, length, t));
+                    int far = (t & 1) - gap - length;
+                    if ((mask & 1) != 0) s._rects.Add(new(start, far, t, length));
+                    if ((mask & 2) != 0) s._rects.Add(new(gap, start, length, t));
+                    if ((mask & 4) != 0) s._rects.Add(new(start, gap, t, length));
+                    if ((mask & 8) != 0) s._rects.Add(new(far, start, length, t));
                     if (smooth && t > 1) s._round = Math.Min(t, length) / 2f;
                     if (smooth && t > 1 && gap == 0 && s._rects.Count > 1) s._rects.Add(new(start, start, t, t));
                     break;
@@ -202,8 +262,8 @@ internal sealed class LayerRenderer(string imagesDirectory)
                     s._turns = ((int)Math.Round(layer.Rotation / 90) % 4 + 4) % 4;
                     (s._tip, s._reach, s._half) = ChevronSpan(layer, smooth);
                     // Every quarter turn fits this square; half the outline covers its mitered corners.
-                    float far = s._tip + 2 * s._reach + (layer.Outline ? layer.OutlineThickness / 2f : 0);
-                    s.Bounds = new(s._cx - far, s._cy - far, 2 * far, 2 * far);
+                    float extent = s._tip + 2 * s._reach + (layer.Outline ? layer.OutlineThickness / 2f : 0);
+                    s.Bounds = new(s._cx - extent, s._cy - extent, 2 * extent, 2 * extent);
                     break;
             }
             if (s._chevron) return s;
@@ -262,8 +322,8 @@ internal sealed class LayerRenderer(string imagesDirectory)
         int width = Math.Max(1, (int)Math.Round(image.Width * layer.ImageScale));
         int height = Math.Max(1, (int)Math.Round(image.Height * layer.ImageScale));
         var state = g.Save();
-        g.TranslateTransform(layer.OffsetX + .5f, layer.OffsetY + .5f);
-        g.RotateTransform((float)layer.Rotation); g.TranslateTransform(-.5f, -.5f);
+        using var placement = ImagePlacement(layer, width, height);
+        g.MultiplyTransform(placement);
         g.InterpolationMode = InterpolationMode.NearestNeighbor;
         var rect = new Rectangle(StrokeStart(width), StrokeStart(height), width, height);
         if (layer.Outline)
@@ -279,8 +339,19 @@ internal sealed class LayerRenderer(string imagesDirectory)
         g.DrawImage(image, rect);
         g.Restore(state);
     }
-    /// <summary>The shape's true center: a pixel center (.5) for odd strokes/sizes, the pixel corner (1) for even ones.</summary>
-    internal static float Center(CrosshairLayer layer) => ((layer.Kind is LayerKind.Arms or LayerKind.Chevron ? layer.Thickness : layer.Length) & 1) == 1 ? .5f : 1f;
+    // Turns an image about its own center onto the stroke center of the turned size, so quarter turns stay on whole pixels.
+    private static Matrix ImagePlacement(CrosshairLayer layer, int width, int height)
+    {
+        static float Middle(int size) => (size & 1) * .5f;
+        bool sideways = Math.Abs(Math.Abs(layer.Rotation % 180) - 90) < .00001;
+        var matrix = new Matrix();
+        matrix.Translate(layer.OffsetX + Middle(sideways ? height : width), layer.OffsetY + Middle(sideways ? width : height));
+        matrix.Rotate((float)layer.Rotation);
+        matrix.Translate(-Middle(width), -Middle(height));
+        return matrix;
+    }
+    /// <summary>The shape's true center: a pixel center (.5) for odd strokes/sizes, the origin itself (0) for even ones.</summary>
+    internal static float Center(CrosshairLayer layer) => ((layer.Kind is LayerKind.Arms or LayerKind.Chevron ? layer.Thickness : layer.Length) & 1) == 1 ? .5f : 0f;
     private const float Sqrt1_2 = .70710678f;
     /// <summary>Chevron: distance from the shape's center to its tip, width of each leg from the center line, and half the stroke (a stroke too thick for its legs makes a diamond).</summary>
     private static (float Tip, float Reach, float HalfStroke) ChevronSpan(CrosshairLayer layer, bool smooth)
@@ -295,6 +366,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
         var path = new GraphicsPath(FillMode.Winding);
         int length = layer.Length, t = layer.Thickness, start = StrokeStart(t), gap = layer.Gap;
         bool quarter = Math.Abs(layer.Rotation % 90) < .00001;
+        Matrix? imagePlacement = null;
         switch (layer.Kind)
         {
             case LayerKind.Arms:
@@ -304,14 +376,14 @@ internal sealed class LayerRenderer(string imagesDirectory)
                     int turns = ((int)Math.Round(layer.Rotation / 90) % 4 + 4) % 4;
                     mask = ((mask << turns) | (mask >> (4 - turns))) & 15;
                 }
-                // An even stroke is centered on the pixel corner (start + t/2 = 1), so the right/bottom
-                // arms start one pixel later to keep every arm the same distance from that center.
-                int near = gap + 1 - (t & 1);
+                // An odd stroke is centered half a pixel past the origin, so the top/left arms start
+                // one pixel later to keep every arm the same distance from that center.
+                int far = (t & 1) - gap - length;
                 var arms = new List<Rectangle>(4);
-                if ((mask & 1) != 0) arms.Add(new Rectangle(start, 1 - gap - length, t, length));
-                if ((mask & 2) != 0) arms.Add(new Rectangle(near, start, length, t));
-                if ((mask & 4) != 0) arms.Add(new Rectangle(start, near, t, length));
-                if ((mask & 8) != 0) arms.Add(new Rectangle(1 - gap - length, start, length, t));
+                if ((mask & 1) != 0) arms.Add(new Rectangle(start, far, t, length));
+                if ((mask & 2) != 0) arms.Add(new Rectangle(gap, start, length, t));
+                if ((mask & 4) != 0) arms.Add(new Rectangle(start, gap, t, length));
+                if ((mask & 8) != 0) arms.Add(new Rectangle(far, start, length, t));
                 foreach (var arm in arms)
                 {
                     // Smooth edges: rounded arm ends (radius half the stroke), antialiased when drawn.
@@ -375,13 +447,13 @@ internal sealed class LayerRenderer(string imagesDirectory)
                 {
                     int w = Math.Max(1, (int)Math.Round(image.Width * layer.ImageScale)), h = Math.Max(1, (int)Math.Round(image.Height * layer.ImageScale));
                     path.AddRectangle(new Rectangle(StrokeStart(w), StrokeStart(h), w, h));
+                    imagePlacement = ImagePlacement(layer, w, h);
                 }
                 break;
         }
-        using var transform = new Matrix();
-        transform.Translate(layer.OffsetX, layer.OffsetY);
-        if (layer.Kind == LayerKind.Image) transform.RotateAt((float)layer.Rotation, new(.5f, .5f));
-        else if (!quarter || layer.Kind == LayerKind.Chevron) transform.RotateAt((float)layer.Rotation, new(Center(layer), Center(layer)));
+        using var transform = imagePlacement ?? new Matrix();
+        if (layer.Kind != LayerKind.Image) transform.Translate(layer.OffsetX, layer.OffsetY);
+        if (layer.Kind != LayerKind.Image && ( !quarter || layer.Kind == LayerKind.Chevron)) transform.RotateAt((float)layer.Rotation, new(Center(layer), Center(layer)));
         path.Transform(transform);
         if (quarter && layer.Kind == LayerKind.Image && path.PointCount > 0)
         {

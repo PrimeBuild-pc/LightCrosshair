@@ -31,10 +31,13 @@ The layer list supports adding, selecting, hiding, duplicating, deleting and reo
 | Offset X / Y | Layer position relative to the crosshair center; editor range −128 to +128 px |
 | Rotation | Layer rotation; editor range −180° to +180°. 180° turns a Chevron upside down |
 | Outline | Enable an outline, choose its color and thickness, 1–8 px |
-| Image scale / Import image | Scale a PNG from 0.1× to 4×, or choose its source image |
+| Image scale / Import image | Scale an image from 0.1× to 4×, or choose its source file |
+| Glow | A soft halo around the layer: radius 0–16 px (0 = off) and its own color, the layer color until you pick one. Drawn once, not animated; it follows the layer opacity |
 | Smooth edges | Rounds and antialiases arm ends and outline corners, and antialiases rings, dots and rotated shapes. Off: crisp, square integer-pixel geometry |
 
 The controls shown depend on the selected kind. Every shape is drawn symmetric around its center: an odd width or size centers on the center pixel, an even one on the corner between the four center pixels, and arms keep the same gap on every side. Imported designs are validated by Core; the table describes the editor's controls.
+
+On a screen with an even width and height, "center" is the middle of the screen itself, so an odd stroke, diameter or side ends up half a pixel to the right and down. Studio shows **Use an even value to center exactly on screen** under the value concerned.
 
 ### Preview
 
@@ -42,17 +45,27 @@ Zoom at Fit, 1×, 2× or 4× (one crosshair pixel is exactly 1, 2 or 4 screen pi
 
 **Live in game** sends the current editable design to the overlay, temporarily overriding global visibility. It does not save the design. Turning it off, disconnecting settings or leaving it without an update for ten minutes ends the temporary preview. Use Save to retain edits.
 
-PNG import accepts a PNG file up to 2 MiB and 512 pixels on either side. It is copied into the app's image store; the original file is not edited.
+### Images
+
+**Import image** takes PNG, JPG, BMP, WEBP and SVG files; you can also drop one or more files onto Studio, and each becomes an image layer. The app stores a PNG copy and never edits the original.
+
+- A PNG within 2 MiB and 512 pixels on either side is copied as it is. Larger raster images are reduced to 512 pixels on the longest side.
+- SVG is turned into a PNG 128 pixels on its longest side; files it links to are not loaded.
+- JPG and BMP have no transparency, so their background is part of the crosshair. Use PNG or SVG for a transparent one.
+- WEBP needs the Windows WebP codec (Microsoft's *WebP Image Extensions*). The app says so when it is missing.
+- Animated images are not supported; GIF is not accepted.
 
 ## Library and sharing
 
-Card thumbnails show each crosshair at its real in-game size, pixel for pixel (very large designs are reduced to fit). **My crosshairs** contains saved designs; **Presets** is a gallery of 44 bundled designs. Search by name and use tag filters to narrow the lists. Click a preset to **Use** it: accept or change the suggested name and press Enter to save and activate your copy; Esc cancels. The bundled original stays unchanged. If a copy of that preset already exists, you can reuse it.
+Card thumbnails show each crosshair at its real in-game size, pixel for pixel (very large designs are reduced to fit). **My crosshairs** contains saved designs; **Presets** is a gallery of 84 bundled designs: 44 drawn shapes, which you can edit layer by layer, and 40 images from Kenney's CC0 Crosshair Pack (tag **Images**), which you can scale, rotate and fade but not recolor, and which have no share code. Search by name and use tag filters to narrow the lists. Click a preset to **Use** it: accept or change the suggested name and press Enter to save and activate your copy; Esc cancels. The bundled original stays unchanged. If a copy of that preset already exists, you can reuse it.
 
 Click a saved crosshair to use it in the current context; cards show **In use · game name** and **Default** assignments. **Set as default for all apps** deliberately changes the default even while a game is active. The pencil, Edit in the menu, or a double-click opens that crosshair in Studio (asking first if Studio has unsaved changes). The saved-card menu offers Use, Set as default for all apps, Edit, Duplicate, Favorite, Export and Delete. A crosshair used as the default or assigned to a game cannot be deleted until its assignments are changed.
 
 Next/previous hotkeys cycle favorites only when at least two exist. With zero or one favorite, they cycle all saved crosshairs. The order matches Library (most recently updated first); gallery presets are included only after a copy is saved. Cycling persists into the active enabled game profile or, outside a configured game, the default. Leaving a game restores the default selection without losing that game's saved choice.
 
 - Copy/paste an `LC2:` share code for a vector design. Image layers cannot be included in share codes.
+- **Paste share code** also imports [CS2 and Valorant crosshair codes](GAME_CODES.md) as an unsaved draft.
+- **Code gallery** opens the [gallery of share codes](gallery/README.md) in your browser.
 - Export `.lcx.json` files to include PNG images with the selected designs; import them from Library.
 - Imported or duplicated designs get new identifiers. Import does not replace the original designs.
 
@@ -73,6 +86,9 @@ Select a profile to edit its name, colors and other options, then **Save profile
 | Vibrance | Color saturation, 0–100; 0 is grayscale on the Windows path, 50 is neutral. See [Display colors](#display-colors) |
 | NVIDIA Digital Vibrance | Optional driver adjustment, 0–100, when supported |
 | NVIDIA FPS cap | Optional per-app driver cap; slider range 30–480 FPS |
+| Use the global position | On by default. Off: this game gets its own Offset X / Y |
+| Center on the game window | For windowed and borderless games: the offset is measured from the center of the game window's client area, not from the monitor, and the crosshair follows the window when it moves or is resized, also onto another monitor. Hidden or minimized windows fall back to the monitor |
+| Follow the mouse cursor | The crosshair moves with the cursor while this game is in front; the offset is measured from the cursor, and Center on the game window does not move it. It moves at most once per monitor refresh. Shooters lock the cursor to the center, so they don't need it. Adjust mode works around the screen center |
 
 Display colors affect the display, not just the crosshair. Leaving a game restores default crosshair rules and global display colors when enabled, otherwise the original display colors; working in LightCrosshair settings preserves the current game context. Driver-specific controls depend on the available hardware and display mode. NVIDIA features are **not yet verified on NVIDIA hardware**.
 
@@ -81,6 +97,8 @@ AMD uses driver brightness and contrast, driver saturation when every display su
 Moving a color slider previews the value live, without flashing the old colors in between. Preview requests are limited to 20 per second and always send the final value. In Games the released value stays on screen until you **Save profile**, pick another profile, leave the page, close the window or disconnect; Save then applies the saved colors at once in the current context (the game, if it is the last foreground app), no game restart needed. Settings saves automatically on release. Colors are re-applied whenever the foreground app changes, so a game that resets the display on focus gets them back.
 
 A driver cap is written when the profile is saved and persists in the driver's application profile. Turning off the profile's foreground enable switch does not clear that cap: switch off the cap and Save, or delete the managed profile, to remove it. Old driver caps that were never managed by 2.0 are left untouched.
+
+If Windows reports that a known or configured game runs in Direct3D exclusive fullscreen, a notification suggests a borderless window. It appears once per game, after you leave it. See [Game compatibility](COMPATIBILITY.md).
 
 Known-game suggestions offer **Create**, **Not now** and **Never for this game**. Not now suppresses the current suggestion; Never persists the dismissal. No game list or process information is uploaded.
 
@@ -95,12 +113,49 @@ Known-game suggestions offer **Create**, **Not now** and **Never for this game**
 | Alt+F | Show or hide the FPS overlay (same setting as the sidebar switch; a game's FPS override still wins) |
 | Not set | [Zoom](#zoom) |
 | Not set | [Dark Boost](#dark-boost) |
+| Not set | [Adjust crosshair](#adjust-crosshair) |
 
 Every binding is one field. Click it and press a key, a key with Alt/Ctrl/Shift/Win, or a mouse button (Middle, Right, Mouse4, Mouse5, wheel); Esc cancels. Or open the field's ▾ menu (Alt+Down) and pick a mouse button; the current modifiers stay. **Clear** removes a binding.
 
 **Hide while aiming** is a separate action, off (unbound) initially, with Hold to hide / Press to hide / show / Hold to show modes. For example, select Right click and Hold to hide to hide while aiming; if your game uses toggle aim, choose Press to hide / show: one press hides the crosshair, the next brings it back. Aiming also works while other modifiers are held (sprinting with Shift, crouching with Ctrl); other toggles need their exact chord. **Show or hide crosshair** is always a toggle. Mouse buttons are read from raw input, the same stream games read, so a game's own raw-input mode does not hide them. The visibility toggle keeps Alt+X. A game can inherit, disable or replace the global hold binding. **Zoom** and **Dark Boost** can be on while held (default) or switched on and off with a press; they accept the same keys and mouse buttons, not the wheel, and also work while other modifiers are held. Losing focus or switching windows turns both off. Other actions and all wheel bindings use Toggle. Releasing a hold, losing focus, switching windows or starting binding capture restores the underlying visibility state; the temporary hold is never saved. Core actions are paused during binding capture and resume when it ends. Input still reaches other applications; a bound mouse button keeps its normal game behavior.
 
 Conflicts and Core registration failures appear under the affected action. Choose another binding if Windows or another application already owns it.
+
+### Crosshair shortcuts
+
+Under **Crosshair shortcuts** (or **Assign shortcut** in a Library card's menu) give a saved crosshair its own key or button. One press switches to it and, like next and previous, saves the choice in the active game profile, or in the default when no configured game is active. One shortcut per crosshair. A keyboard shortcut set this way belongs to LightCrosshair: the game does not receive it.
+
+The tray menu has a **Crosshairs** submenu with your favorites (all saved crosshairs when you have none), with a tick on the one in use.
+
+### Alternate crosshair
+
+A rule shows another crosshair when you press a key or button: to aim, to lean (a rotated copy) or for each weapon. The game still receives the key. Up to four rules for all apps and four per game; a game with rules of its own ignores the ones for all apps.
+
+| Mode | Effect |
+|---|---|
+| While held | The other crosshair is shown only while the key is down |
+| Press on/off | One press shows it, the next goes back |
+| Switch to it | One press shows it and it stays, until another switch key, a crosshair change or a game change (for weapons 1, 2, 3) |
+
+A held key wins over a pressed one, which wins over a switched one. Nothing is saved: the crosshair of the game or the default comes back when you change window or game. A rule may use the same button as Hide while aiming, Zoom or Dark Boost. A crosshair used by a rule cannot be deleted.
+
+### Hide until you aim
+
+Up to four keys (for example Tab, M, I) that hide the crosshair while you read the map or the inventory. It comes back when you press the Hide while aiming key, the Show or hide shortcut, or when you change game. The game still receives the keys.
+
+### Adjust crosshair
+
+Bind **Adjust crosshair** to place the crosshair without leaving the game. While it is on, a small label under the crosshair shows the values, and these keys belong to LightCrosshair:
+
+| Key | Effect |
+|---|---|
+| Arrows | Move 1 px (Shift: 10 px) |
+| Home | Back to the center |
+| Page Up / Page Down | Size, 25–400% |
+| Insert / Delete | Opacity, 10–100% |
+| Esc, or the Adjust hotkey again | Finish |
+
+It also finishes after 30 seconds without a key, and when you switch game. Values are saved when it finishes: the position in the active game profile, or globally when no configured game is active; size and opacity in the design itself. A key already used by another binding or application is not taken over.
 
 ## Settings
 
@@ -152,13 +207,36 @@ Some games' rules forbid zoom or brightening dark scenes. Check your game's rule
 | Suggest known games | Offer local profile suggestions for recognized foreground executables |
 | When I close the window | **Keep running in the tray** (default: the window hides, crosshair and FPS overlay stay) or **Exit LightCrosshair** (× quits settings and Core, restoring display colors). Tray → Exit always quits both |
 
+The crosshair window is put back on top whenever another window comes to the foreground, and again 250 ms and 1 s later. **Game compatibility** under About opens the [compatibility page](COMPATIBILITY.md).
+
+### Motion sickness dots
+
+Off by default. Still reference points near the edges of the crosshair's monitor (or of the game window, when that game centers on it) can ease motion sickness. Choose three dots on each side or one in each corner, their size (4–32 px) and opacity (10–100%). Each dot is its own click-through window, drawn once. The show/hide shortcut does not affect them; **Show only in configured games** and **Hide during screen recording** do. Like the crosshair, they cannot appear over exclusive fullscreen.
+
 ### Language, updates and exit
 
 Choose Automatic or one of 20 languages: English, Vietnamese, Traditional Chinese, Simplified Chinese, Russian, French, German, Hebrew, Korean, Spanish, Japanese, Polish, Portuguese (Brazil), Turkish, Arabic, Indonesian, Italian, Persian, Hungarian or Ukrainian. Automatic follows the Windows language and falls back to English. The UI and Core tray text update without a restart.
 
-**Check now** queries the public GitHub release feed and opens the releases page when a newer version is found; it does not download or install an update. The automatic-check preference is saved, but the current UI performs checks through the explicit Check now action.
+With **Check for updates** on (the default), Core asks GitHub for the latest release 60 seconds after it starts and then every 24 hours; failures are silent. A newer version raises one notification, adds **Update to X.Y.Z** to the tray menu and shows a notice at the top of Settings. **Check now** runs the same check immediately. **Update now** downloads the installer, verifies its SHA-256 and runs it; portable and ARM64 copies get **Open download page**, and Chocolatey installations the upgrade command. The Store version has none of this. See [Network connections](HOW-IT-WORKS.md#network-connections).
 
 About shows the version, website/source links and license information. **Exit LightCrosshair** asks for confirmation, closes settings and stops Core, restoring display colors.
+
+## Command line
+
+With LightCrosshair running, a second call of `LightCrosshair.exe` sends it one command and exits:
+
+| Argument | Effect |
+|---|---|
+| `--toggle`, `--show`, `--hide` | Show or hide the crosshair |
+| `--next`, `--previous` | Cycle crosshairs, like the hotkeys |
+| `--crosshair "Name"` | Use the saved crosshair with that name (letter case is ignored) |
+
+The exit code is 0 when done, 1 when the command was refused (unknown crosshair name, incomplete command) and 2 when LightCrosshair is not running. A command never starts the app, and only your own Windows user can send one. Nothing is printed.
+
+- **Stream Deck:** add a **System → Open** action with `"C:\Users\<you>\AppData\Local\Programs\LightCrosshair\LightCrosshair.exe" --toggle` (use your folder for a portable copy).
+- **AutoHotkey v2:** `F8::RunWait '"C:\Users\<you>\AppData\Local\Programs\LightCrosshair\LightCrosshair.exe" --crosshair "Sniper"'`
+
+The Microsoft Store version installs in a protected folder that these tools usually cannot call by path; use its hotkeys instead.
 
 ## FPS overlay
 

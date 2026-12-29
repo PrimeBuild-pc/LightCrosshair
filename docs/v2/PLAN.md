@@ -24,15 +24,16 @@ Related: [TODO.md](TODO.md) (checklist), [CONTRACT.md](CONTRACT.md) (Core ⇄ UI
 | Default behavior | A default crosshair shows everywhere else; option "Show only in configured games". |
 | Game suggestions | Built-in local list of ~50 known game executables; discreet tray notification "Create a profile for X?". |
 | Multi-monitor | Monitor choice, robust to hot-plug, DPI changes and resolution changes; fallback to primary. |
-| Hotkeys | Keep all v1.9 behavior (keyboard + mouse bindings, modifiers, Toggle / Hold to hide / Hold to show). Registration errors are shown, never silent. |
+| Hotkeys | Keep all v1.9 behavior (keyboard + mouse bindings, modifiers, Toggle / Hold to hide / Hold to show). Registration errors are shown, never silent. Since 2.2: a shortcut per crosshair, a "Crosshairs" tray submenu, up to 4 alternate-crosshair rules (global or per game) and up to 4 "hide until you aim" keys. Watched keys (rules, hide) are never taken from the game. |
+| Comfort | Since 2.2, both off by default: fixed motion sickness dots near the screen edges; per game, a crosshair that follows the mouse cursor. |
 | Languages | English, Italian, Spanish, Simplified Chinese, Russian, Japanese. |
 | Kept, frozen | Display colors (gamma/contrast/brightness/vibrance, NVIDIA Digital Vibrance, AMD color) — now per game profile. NVIDIA per-app FPS cap — now per game profile. FPS overlay reduced to FPS + frametime + 1% low. |
 
 ### Out (do not build)
-Dynamic "smart" contrast / screen analysis · cloud sync, community library, rankings · Performance Monitor 2.0, temperatures, CPU/GPU/RAM/VRAM, graphs, session recording · RGB / pulse / animations / transitions · different crosshairs per monitor · a "Gaming mode" toggle (minimal footprint is the default) · light theme.
+Dynamic "smart" contrast / screen analysis · cloud sync, in-app community library (2.2 adds only a static code gallery in the repository), rankings · Performance Monitor 2.0, temperatures, CPU/GPU/RAM/VRAM, graphs, session recording · RGB / pulse / animations / transitions · different crosshairs per monitor · a "Gaming mode" toggle (minimal footprint is the default) · light theme.
 
 ### Removed from v1.9
-Frame Cap Assistant · FPS overlay "Detailed" mode, frametime graphs, frame-pacing diagnostics, frame-generation heuristics, RTSS fallback · G-Sync / FreeSync and GPU color-management read-only status labels · per-profile direct-select hotkey · in-process WPF settings window.
+Frame Cap Assistant · FPS overlay "Detailed" mode, frametime graphs, frame-pacing diagnostics, frame-generation heuristics, RTSS fallback · G-Sync / FreeSync and GPU color-management read-only status labels · (the per-profile direct-select hotkey returned in 2.2 as one shortcut per crosshair) · in-process WPF settings window.
 
 ## 3. Architecture
 
@@ -56,6 +57,7 @@ Decisions:
 - **Foreground detection**: `SetWinEventHook(EVENT_SYSTEM_FOREGROUND)`, no process polling. Screen-recording detection may keep a slow poll (≥ 2 s) only while `HideDuringScreenRecording` is on.
 - **UI lifecycle**: Core starts `LightCrosshair.UI.exe` on the OpenSettings hotkey / tray click; closing the window ends the UI process. Starting the UI directly starts Core first if it isn't running.
 - **Allowed new dependencies**: `CommunityToolkit.Mvvm` in the UI. Nothing else without writing the reason in the handoff file.
+  - `SharpVectors.Wpf` (BSD-3-Clause, UI only) reads SVG on import: managed code that draws with WPF, no native binaries. `Svg.Skia` would add the SkiaSharp native library; `Svg` (SVG.NET) is MS-PL, which is not GPL-compatible. Excluded from ReadyToRun to keep the download about 1 MB smaller.
 
 ## 4. Performance budgets
 

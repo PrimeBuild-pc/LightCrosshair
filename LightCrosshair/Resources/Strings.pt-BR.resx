@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Criar um perfil para {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} parece estar em tela cheia exclusiva. Se a mira não aparecer, mude o jogo para janela sem bordas.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Não foi possível restaurar as cores originais da tela. Reinicie o LightCrosshair para tentar novamente.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Não é possível proteger {0} ao acessar {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Recusada a travessia ou remoção de um ponto de nova análise em {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Entrada inesperada do sistema de arquivos em {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>O LightCrosshair {0} está disponível.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Atualizar para {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Não foi possível instalar a atualização.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Tamanho {2}%  ·  Opacidade {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Setas: mover (Shift: 10 px)  ·  PgUp/PgDn: tamanho  ·  Ins/Del: opacidade  ·  Home: centralizar  ·  Esc: concluir</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Miras</value></data>
 </root>

@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Diameter</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Side</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Thickness</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Use an even value to center exactly on screen.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Gap</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Arms</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Top</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Outline thickness</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Outline color</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Image scale</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>Import PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Import image</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Glow</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Radius</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Glow color</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Smooth edges</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>A crosshair can have up to 8 layers.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Add a layer to edit it.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Circle</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Box</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Chevron</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Images</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Unusual</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimal</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Outlined</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>A newer version is available: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>This build ({0}) is newer than the latest release ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Could not check for updates. Try again later.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>The latest release ({0}) could not be compared with this build ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>About</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Version {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Website</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Source code</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Game compatibility</value></data>
   <data name="Settings_License" xml:space="preserve"><value>License</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Exit LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Open releases</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG image|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Image|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>This file type is not supported. Use PNG, JPG, BMP, WEBP or SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>The image could not be read.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>This WEBP image could not be read. Install “WebP Image Extensions” from the Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair crosshairs|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>Import LightCrosshair crosshairs|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Close dialog</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Press to hide / show</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Off until you assign a button, usually the right mouse button. Use "Press to hide / show" if your game uses toggle aim.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Update now</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Open download page</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Update with this command: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Downloading the update</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Installer started. LightCrosshair will restart.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>The update could not be downloaded, verified or installed.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Adjust crosshair</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>While on: arrows move (Shift: 10 px), PgUp/PgDn size, Ins/Del opacity, Home centers. Press the key again or Esc to finish; it ends by itself after 30 seconds.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Crosshair position</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Use the global position</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Center on the game window</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>For windowed games: the crosshair follows the game window instead of the monitor.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Crosshair shortcuts</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>One shortcut per crosshair, to switch straight to it. Like next and previous, the game does not receive the key.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Alternate crosshair</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Another crosshair while you aim or lean, or when you switch weapons. The game still receives the key. A game with rules of its own ignores those for all apps.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Hide until you aim</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>These keys hide the crosshair (inventory, map) until you press the aim key or the show/hide shortcut. The game still receives them.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Remove</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>While held</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Press on/off</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Switch to it</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>All apps</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Applies to</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>This crosshair already has a shortcut.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>At most {0} here.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Assign shortcut</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Shortcut: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Imported from {0}: check it before saving</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>This game code could not be read.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Compare it with the game: the conversion is approximate.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Sizes were scaled from a screen {0} pixels high to yours.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Old CS:GO format: sizes and gap are estimates.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Spread while moving or firing is not reproduced.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Recoil following is not reproduced.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>A negative gap is drawn as zero.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Some sizes were limited to what the Studio allows.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>The partial outline is drawn on all sides.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Outline transparency is not kept.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>This crosshair style is approximated.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>The aim-down-sights crosshair is not converted.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>The sniper scope crosshair is not converted.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Settings not converted: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Code gallery</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Motion sickness dots</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Show fixed dots near the screen edges</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Still reference points that can ease motion sickness in games. They never take clicks and are not redrawn while you play.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Left and right sides</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Corners</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Dot size</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Dot opacity</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Follow the mouse cursor</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>The crosshair moves with the cursor. Not needed in shooters that lock the cursor to the center.</value></data>
 </root>

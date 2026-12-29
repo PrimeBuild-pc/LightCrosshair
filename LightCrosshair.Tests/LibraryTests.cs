@@ -21,8 +21,9 @@ public sealed class LibraryTests : IDisposable
     [Fact]
     public void PresetsAreOriginalEditableTaggedAndHaveUniqueIds()
     {
-        Assert.Equal(44, PresetCatalog.Entries.Count);
-        Assert.Equal(44, PresetCatalog.Entries.Select(p => p.Design.Id).Distinct().Count());
+        Assert.Equal(84, PresetCatalog.Entries.Count);
+        Assert.Equal(84, PresetCatalog.Entries.Select(p => p.Design.Id).Distinct().Count());
+        PresetCatalog.ExtractImages(Images);
         foreach (var preset in PresetCatalog.Entries)
         {
             var design = Validation.Design(preset.Design, Images);
@@ -33,6 +34,20 @@ public sealed class LibraryTests : IDisposable
         Assert.Equal("vertical-guide", PresetCatalog.Entries[29].Design.Id[^14..]);
         Assert.All(PresetCatalog.Entries.Where(p => p.Tags.Contains("chevron")), p => Assert.Contains(p.Design.Layers, l => l.Kind == LayerKind.Chevron));
         Assert.Equal(3, PresetCatalog.Entries.Count(p => p.Tags.Contains("chevron")));
+    }
+    [Fact]
+    public void ImagePresetsAreAppendedExtractedAndRepaired()
+    {
+        var images = PresetCatalog.Entries.Skip(44).ToList();
+        Assert.All(images, p => Assert.Equal(["image"], p.Tags));
+        PresetCatalog.ExtractImages(Images);
+        Assert.Equal(40, Directory.GetFiles(Images).Length);
+        string first = Path.Combine(Images, images[0].Design.Layers[0].ImageFile!);
+        byte[] bytes = File.ReadAllBytes(first);
+        Assert.NotEmpty(LibraryFiles.NormalizePng(bytes));
+        File.WriteAllBytes(first, []);
+        PresetCatalog.ExtractImages(Images);
+        Assert.Equal(bytes, File.ReadAllBytes(first));
     }
     [Fact]
     public void ChevronSurvivesAShareCodeAndOlderDesignsStillLoad()

@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-DOCS = [ROOT / name for name in ("README.md", "CHANGELOG.md", "docs/SETTINGS.md", "docs/perf/README.md")]
+DOCS = [ROOT / name for name in ("README.md", "CHANGELOG.md", "docs/SETTINGS.md", "docs/COMPATIBILITY.md", "docs/perf/README.md")]
 
 
 class Links(HTMLParser):

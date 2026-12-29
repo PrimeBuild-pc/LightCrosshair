@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Durchmesser</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Seite</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Dicke</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Gerade Werte zentrieren exakt auf dem Bildschirm.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Abstand</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Arme</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Oben</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Konturdicke</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Konturfarbe</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Bildskalierung</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG importieren</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Bild importieren</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Leuchten</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Radius</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Leuchtfarbe</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Kanten glätten</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Ein Fadenkreuz kann bis zu 8 Ebenen haben.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Fügen Sie eine Ebene hinzu, um sie zu bearbeiten.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Kreis</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Rahmen</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Winkel</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Bilder</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Ungewöhnlich</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimal</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Mit Kontur</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Eine neuere Version ist verfügbar: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Dieser Build ({0}) ist neuer als die letzte Veröffentlichung ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Updates konnten nicht gesucht werden. Versuchen Sie es später erneut.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Die letzte Veröffentlichung ({0}) konnte nicht mit diesem Build ({1}) verglichen werden.</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Info</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Version {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Website</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Quellcode</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Spielekompatibilität</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Lizenz</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>LightCrosshair beenden</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Veröffentlichungen öffnen</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG-Bild|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Bild|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Dieser Dateityp wird nicht unterstützt. Verwende PNG, JPG, BMP, WEBP oder SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Das Bild konnte nicht gelesen werden.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Dieses WEBP-Bild konnte nicht gelesen werden. Installiere die „WebP-Bilderweiterungen“ aus dem Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Programm|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair-Fadenkreuze|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>LightCrosshair-Fadenkreuze importieren|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Dialog schließen</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Drücken zum Aus-/Einblenden</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Aus, bis Sie eine Taste zuweisen, meist die rechte Maustaste. Verwenden Sie „Drücken zum Aus-/Einblenden“, wenn Ihr Spiel Zielen per Umschalten nutzt.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Jetzt aktualisieren</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Downloadseite öffnen</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Mit diesem Befehl aktualisieren: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Update wird heruntergeladen</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Installationsprogramm gestartet. LightCrosshair wird neu gestartet.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Das Update konnte nicht heruntergeladen, geprüft oder installiert werden.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Fadenkreuz anpassen</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Solange aktiv: Pfeile verschieben (Umschalt: 10 px), Bild↑/↓ ändert die Größe, Einfg/Entf die Deckkraft, Pos1 zentriert. Zum Beenden die Taste erneut oder Esc drücken; nach 30 Sekunden endet der Modus selbst.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Fadenkreuzposition</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Globale Position verwenden</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Im Spielfenster zentrieren</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Für Spiele im Fenstermodus: Das Fadenkreuz folgt dem Spielfenster statt dem Monitor.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Fadenkreuz-Kurzbefehle</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Ein Kurzbefehl pro Fadenkreuz, um direkt dorthin zu wechseln. Wie bei Weiter und Zurück erhält das Spiel die Taste nicht.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Alternatives Fadenkreuz</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Ein anderes Fadenkreuz beim Zielen oder Lehnen oder beim Waffenwechsel. Das Spiel erhält die Taste weiterhin. Ein Spiel mit eigenen Regeln ignoriert die für alle Apps.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ausblenden bis zum Zielen</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Diese Tasten blenden das Fadenkreuz aus (Inventar, Karte), bis du die Zieltaste oder den Kurzbefehl zum Ein-/Ausblenden drückst. Das Spiel erhält sie weiterhin.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Entfernen</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Solange gedrückt</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Drücken für an/aus</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Dazu wechseln</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Alle Apps</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Gilt für</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Dieses Fadenkreuz hat bereits einen Kurzbefehl.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Hier höchstens {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Kurzbefehl zuweisen</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Kurzbefehl: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Aus {0} importiert: vor dem Speichern prüfen</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Dieser Spielcode konnte nicht gelesen werden.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Vergleiche es mit dem Spiel: Die Umwandlung ist nur eine Annäherung.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Die Größen wurden von einem {0} Pixel hohen Bildschirm auf deinen umgerechnet.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Altes CS:GO-Format: Größen und Abstand sind geschätzt.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Die Streuung beim Bewegen oder Schießen wird nicht nachgebildet.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Das Folgen des Rückstoßes wird nicht nachgebildet.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Ein negativer Abstand wird als null gezeichnet.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Einige Größen wurden auf die im Studio erlaubten Werte begrenzt.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Die teilweise Kontur wird an allen Seiten gezeichnet.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Die Transparenz der Kontur wird nicht übernommen.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Dieser Fadenkreuzstil ist nur angenähert.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Das Fadenkreuz beim Zielen (ADS) wird nicht umgewandelt.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Das Scharfschützen-Fadenkreuz wird nicht umgewandelt.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Nicht umgewandelte Einstellungen: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Code-Galerie</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Punkte gegen Reisekrankheit</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Feste Punkte nahe den Bildschirmrändern anzeigen</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Ruhende Bezugspunkte, die Übelkeit beim Spielen lindern können. Sie fangen keine Klicks ab und werden während des Spiels nicht neu gezeichnet.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Linke und rechte Seite</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Ecken</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Punktgröße</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Deckkraft der Punkte</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Dem Mauszeiger folgen</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>Das Fadenkreuz bewegt sich mit dem Zeiger. In Shootern, die den Zeiger in der Mitte festhalten, nicht nötig.</value></data>
 </root>

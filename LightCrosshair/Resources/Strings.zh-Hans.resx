@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>为 {0} 创建配置？</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} 似乎正在以独占全屏模式运行。如果看不到准星，请将游戏改为无边框窗口。</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>无法恢复原始显示颜色。请重启 LightCrosshair 重试。</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>访问 {1} 时无法保护 {0}。</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>已拒绝遍历或删除 {0} 处的重分析点。</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>{0} 处存在意外的文件系统条目。</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} 已发布。</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>更新到 {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>无法安装更新。</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  大小 {2}%  ·  不透明度 {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>方向键移动（Shift：10 像素）  ·  PgUp/PgDn 大小  ·  Ins/Del 不透明度  ·  Home 居中  ·  Esc 完成</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>准星</value></data>
 </root>

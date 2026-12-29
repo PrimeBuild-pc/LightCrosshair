@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Créer un profil pour {0} ?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} semble en plein écran exclusif. Si le viseur ne s’affiche pas, passez le jeu en fenêtré sans bordure.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Impossible de restaurer les couleurs d'origine de l'écran. Redémarrez LightCrosshair pour réessayer.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Impossible de protéger {0} lors de l'accès à {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Refus de parcourir ou de supprimer un point d'analyse à {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Élément inattendu du système de fichiers à {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} est disponible.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Mettre à jour vers {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Impossible d'installer la mise à jour.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Taille {2}%  ·  Opacité {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Flèches : déplacer (Maj : 10 px)  ·  Pg préc/suiv : taille  ·  Inser/Suppr : opacité  ·  Origine : centrer  ·  Échap : terminer</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Réticules</value></data>
 </root>

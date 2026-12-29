@@ -78,6 +78,21 @@ public partial class StudioPage : UserControl
         if (Math.Abs(Snap(e.VerticalOffset) - e.VerticalOffset) > 1e-6) PreviewScroll.ScrollToVerticalOffset(Snap(e.VerticalOffset));
     }
 
+    // Preview events, so image files can be dropped anywhere, text boxes and the layer list included.
+    private void OnFileDragOver(object sender, DragEventArgs e)
+    {
+        if (!e.Data.GetDataPresent(DataFormats.FileDrop)) return;
+        e.Effects = e.Data.GetData(DataFormats.FileDrop) is string[] files && files.Any(Services.ImageToPng.IsSupported) ? DragDropEffects.Copy : DragDropEffects.None;
+        e.Handled = true;
+    }
+
+    private async void OnFileDrop(object sender, DragEventArgs e)
+    {
+        if (e.Data.GetData(DataFormats.FileDrop) is not string[] files) return;
+        e.Handled = true;
+        if (DataContext is StudioViewModel studio) await studio.ImportFilesAsync(files.Where(Services.ImageToPng.IsSupported).ToArray());
+    }
+
     private void OnLayerPress(object sender, MouseButtonEventArgs e)
     {
         if (e.OriginalSource is DependencyObject source && FindAncestor<Button>(source) != null) return;

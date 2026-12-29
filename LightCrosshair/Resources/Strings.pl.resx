@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Utworzyć profil dla {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} prawdopodobnie działa w trybie wyłącznego pełnego ekranu. Jeśli celownika nie widać, przełącz grę na okno bez ramek.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Nie udało się przywrócić oryginalnych kolorów ekranu. Uruchom ponownie LightCrosshair, aby spróbować jeszcze raz.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Nie można ochronić {0} podczas uzyskiwania dostępu do {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Odmówiono przechodzenia przez punkt ponownej analizy w {0} i jego usuwania.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Nieoczekiwany element systemu plików w {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>Dostępny jest LightCrosshair {0}.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Zaktualizuj do {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Nie można zainstalować aktualizacji.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Rozmiar {2}%  ·  Krycie {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Strzałki: przesuwanie (Shift: 10 px)  ·  PgUp/PgDn: rozmiar  ·  Ins/Del: krycie  ·  Home: środek  ·  Esc: koniec</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Celowniki</value></data>
 </root>

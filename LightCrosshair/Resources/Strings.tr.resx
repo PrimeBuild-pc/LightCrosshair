@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>{0} için profil oluşturulsun mu?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} özel tam ekranda çalışıyor gibi görünüyor. Nişangah görünmüyorsa oyunu çerçevesiz pencereye alın.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Özgün ekran renkleri geri yüklenemedi. Yeniden denemek için LightCrosshair'i yeniden başlatın.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>{1} konumuna erişilirken {0} korunamıyor.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>{0} konumundaki bir yeniden ayrıştırma noktasında gezinme veya silme reddedildi.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>{0} konumunda beklenmeyen dosya sistemi girdisi.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} kullanılabilir.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>{0} sürümüne güncelle</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Güncelleştirme yüklenemedi.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Boyut %{2}  ·  Opaklık %{3}</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Oklar: taşı (Shift: 10 px)  ·  PgUp/PgDn: boyut  ·  Ins/Del: opaklık  ·  Home: ortala  ·  Esc: bitti</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Nişangahlar</value></data>
 </root>

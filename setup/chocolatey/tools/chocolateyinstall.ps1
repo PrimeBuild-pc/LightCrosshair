@@ -11,7 +11,7 @@ $packageArgs = @{
     Url            = $installerUrl
     Checksum       = $checksum
     ChecksumType   = 'sha256'
-    SilentArgs     = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
+    SilentArgs     = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /ALLUSERS'
     ValidExitCodes = @(0, 3010)
 }
 

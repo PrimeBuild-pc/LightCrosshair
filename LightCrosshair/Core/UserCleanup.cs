@@ -126,10 +126,11 @@ internal static class UserCleanup
     private static void EnsureNoOtherInstaller()
     {
         const string uninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\LightCrosshair_is1";
+        foreach (var hive in new[] { RegistryHive.LocalMachine, RegistryHive.CurrentUser })
         foreach (var view in new[] { RegistryView.Registry64, RegistryView.Registry32 })
         {
-            using var machine = RegistryKey.OpenBaseKey(RegistryHive.LocalMachine, view);
-            using var registration = machine.OpenSubKey(uninstallKey);
+            using var root = RegistryKey.OpenBaseKey(hive, view);
+            using var registration = root.OpenSubKey(uninstallKey);
             if (registration is null) continue;
             if (registration.GetValue("InstallLocation") is string location &&
                 Path.IsPathFullyQualified(location) &&

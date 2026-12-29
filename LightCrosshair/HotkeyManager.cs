@@ -69,7 +69,7 @@ namespace LightCrosshair
             }
         }
 
-        public bool RegisterHotkeyWithId(int id, int modifierKeys, int virtualKey)
+        public bool RegisterHotkeyWithId(int id, int modifierKeys, int virtualKey, bool repeat = false)
         {
             lock (_lockObject)
             {
@@ -85,7 +85,7 @@ namespace LightCrosshair
                     }
                 }
 
-                if (!RegisterHotKey(_windowHandle, id, modifierKeys | MOD_NOREPEAT, virtualKey))
+                if (!RegisterHotKey(_windowHandle, id, modifierKeys | (repeat ? 0 : MOD_NOREPEAT), virtualKey))
                 {
                     return false;
                 }

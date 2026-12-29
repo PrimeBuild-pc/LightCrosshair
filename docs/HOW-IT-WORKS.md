@@ -16,7 +16,7 @@ The crosshair is a separate, transparent, always-on-top window. Mouse clicks pas
 | Zoom and Dark Boost, for the whole desktop | Only while you turn them on with a key or mouse button. Both are off and have no key until you set one | See [Zoom and Dark Boost](#zoom-and-dark-boost) |
 | NVIDIA driver profile of a game (FPS cap) | Only if you save a game with a driver FPS cap | Stays after exit. See [NVIDIA FPS cap](#nvidia-fps-cap) |
 
-The app runs without administrator rights. The installer needs them because it installs for the whole PC. LightCrosshair does not install a driver or a Windows service.
+The app runs without administrator rights. Neither does the installer: it installs for your Windows account, in `%LOCALAPPDATA%\Programs\LightCrosshair` (installing for the whole PC with `/ALLUSERS` needs them). LightCrosshair does not install a driver or a Windows service.
 
 ### Display colors
 
@@ -71,11 +71,16 @@ The source code contains nothing that:
 
 | When | Where |
 | --- | --- |
-| You click **Check now** in Settings | `api.github.com`, to read the latest release number. As with any web request, GitHub sees your IP address. The request also contains the app version |
-| That check finds a newer version | Your browser opens the releases page on `github.com` |
-| You click the website or source code link | Your browser opens `primebuild.website` or `github.com` |
+| 60 seconds after start, then every 24 hours, while **Check for updates** is on (the default) | `api.github.com`, to read the latest release. As with any web request, GitHub sees your IP address. The request also contains the app version |
+| You click **Check now** in Settings | The same request |
+| You click **Update now** | `github.com` and its download servers, to get the installer of the new release |
+| You click **Open download page**, the website or the source code link | Your browser opens `github.com` or `primebuild.website` |
 
-The app makes no other connection and never downloads or installs updates. There is nothing to turn off: if you do not click these, it does not go online. The automatic update check setting is saved but does not start a check today. The Store version has no **Check now**; Microsoft Store updates it.
+The app makes no other connection. Turn off **Check for updates** in Settings and it goes online only when you click one of these.
+
+A newer version is announced once, with a notification, and stays listed in the tray menu and in Settings. Nothing is downloaded until you click the update button. **Update now** is offered for the x64 installer version: the download is compared with the SHA-256 published with the release and runs only if it matches. Windows asks for permission, LightCrosshair closes, updates and starts again. Portable and ARM64 copies open the download page instead, and a Chocolatey installation shows the `choco upgrade lightcrosshair` command.
+
+The Store version makes none of these requests; Microsoft Store updates it.
 
 ## Undo everything
 

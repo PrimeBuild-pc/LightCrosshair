@@ -8,6 +8,10 @@
   <ScrollViewer VerticalScrollBarVisibility="Auto">
     <StackPanel MaxWidth="640" HorizontalAlignment="Left">
       <TextBlock Style="{StaticResource WarningText}" Text="{Binding Error}" Visibility="{Binding Error, Converter={StaticResource NullVis}}"/>
+      <StackPanel Margin="0,0,0,12" Visibility="{Binding HasUpdate, Converter={StaticResource Vis}}">
+        <TextBlock Style="{StaticResource BodyText}" Text="{Binding UpdateMessage}" TextWrapping="Wrap" Margin="0,0,0,8"/>
+        <Button Content="{Binding UpdateButtonText}" Command="{Binding UpdateNowCommand}" IsEnabled="{Binding CanUpdate}" HorizontalAlignment="Left" AutomationProperties.AutomationId="UpdateNow" AutomationProperties.Name="{Binding UpdateButtonText}" Visibility="{Binding ShowUpdateButton, Converter={StaticResource Vis}}"/>
+      </StackPanel>
       <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_Display}"/>
       <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_Monitor}"/>
       <ComboBox ItemsSource="{Binding MonitorChoices}" SelectedValuePath="DeviceName" SelectedValue="{Binding MonitorDeviceName}" Margin="0,4,0,8" AutomationProperties.Name="{loc:Tr Settings_Monitor}" ItemContainerStyle="{StaticResource TextComboItem}">
@@ -55,6 +59,18 @@
       <controls:NumberSlider Caption="{loc:Tr Settings_OffsetX}" Value="{Binding OffsetX}" Minimum="-200" Maximum="200" Unit="{loc:Tr Unit_Px}"/>
       <controls:NumberSlider Caption="{loc:Tr Settings_OffsetY}" Value="{Binding OffsetY}" Minimum="-200" Maximum="200" Unit="{loc:Tr Unit_Px}"/>
 
+      <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_MotionDots}"/>
+      <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Settings_MotionDotsShow}" IsChecked="{Binding MotionDotsEnabled}" Margin="0,4" AutomationProperties.Name="{loc:Tr Settings_MotionDotsShow}"/>
+      <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_MotionDotsHelp}" TextWrapping="Wrap" Margin="0,0,0,8"/>
+      <StackPanel Visibility="{Binding MotionDotsEnabled, Converter={StaticResource Vis}}">
+        <ComboBox SelectedValuePath="Tag" SelectedValue="{Binding MotionDotsLayout}" Margin="0,4,0,8" AutomationProperties.Name="{loc:Tr Settings_MotionDots}">
+          <ComboBoxItem Tag="{x:Static contracts:MotionDotsLayout.Sides}" Content="{loc:Tr Settings_MotionDotsSides}"/>
+          <ComboBoxItem Tag="{x:Static contracts:MotionDotsLayout.Corners}" Content="{loc:Tr Settings_MotionDotsCorners}"/>
+        </ComboBox>
+        <controls:NumberSlider Caption="{loc:Tr Settings_MotionDotsSize}" Value="{Binding MotionDotsSize}" Minimum="4" Maximum="32" Unit="{loc:Tr Unit_Px}"/>
+        <controls:NumberSlider Caption="{loc:Tr Settings_MotionDotsOpacity}" Value="{Binding MotionDotsOpacity}" Minimum="10" Maximum="100" Unit="%"/>
+      </StackPanel>
+
       <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_Behavior}"/>
       <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Settings_OnlyGames}" IsChecked="{Binding ShowOnlyInConfiguredGames}" Margin="0,4" AutomationProperties.Name="{loc:Tr Settings_OnlyGames}"/>
       <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Settings_HideRecording}" IsChecked="{Binding HideDuringScreenRecording}" Margin="0,4" AutomationProperties.Name="{loc:Tr Settings_HideRecording}"/>
@@ -90,14 +106,15 @@
         <StackPanel Orientation="Horizontal" Margin="0,8,0,4">
           <Button Content="{loc:Tr Settings_CheckNow}" Command="{Binding CheckUpdatesCommand}" AutomationProperties.Name="{loc:Tr Settings_CheckNow}"/>
         </StackPanel>
-        <TextBlock Style="{StaticResource BodyText}" Text="{Binding UpdateMessage}" Margin="0,4,0,12"/>
+        <TextBlock Style="{StaticResource BodyText}" Text="{Binding UpdateMessage}" TextWrapping="Wrap" Margin="0,4,0,12" Visibility="{Binding HasUpdate, Converter={StaticResource VisInv}}"/>
       </StackPanel>
 
       <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_About}"/>
       <TextBlock Style="{StaticResource BodyText}" Text="{Binding VersionText}" Margin="0,0,0,8"/>
       <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
         <Button Content="{loc:Tr Settings_Website}" Command="{Binding OpenWebsiteCommand}" Margin="0,0,8,0" AutomationProperties.Name="{loc:Tr Settings_Website}"/>
-        <Button Content="{loc:Tr Settings_Source}" Command="{Binding OpenSourceCommand}" AutomationProperties.Name="{loc:Tr Settings_Source}"/>
+        <Button Content="{loc:Tr Settings_Source}" Command="{Binding OpenSourceCommand}" Margin="0,0,8,0" AutomationProperties.Name="{loc:Tr Settings_Source}"/>
+        <Button Content="{loc:Tr Settings_Compatibility}" Command="{Binding OpenCompatibilityCommand}" AutomationProperties.Name="{loc:Tr Settings_Compatibility}"/>
       </StackPanel>
       <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_License}"/>
       <TextBlock Style="{StaticResource BodyText}" Text="{loc:Tr Settings_LicenseText}" Margin="0,4,0,16"/>

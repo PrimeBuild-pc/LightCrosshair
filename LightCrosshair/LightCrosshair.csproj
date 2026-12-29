@@ -15,9 +15,9 @@
     <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
 
     <!-- Version information -->
-    <AssemblyVersion>2.1.0.0</AssemblyVersion>
-    <FileVersion>2.1.0.0</FileVersion>
-    <Version>2.1.0</Version>
+    <AssemblyVersion>2.2.0.0</AssemblyVersion>
+    <FileVersion>2.2.0.0</FileVersion>
+    <Version>2.2.0</Version>
     <Product>LightCrosshair</Product>
     <Company>LightCrosshair</Company>
     <Copyright>Copyright © 2024</Copyright>
@@ -53,6 +53,9 @@
   <ItemGroup>
     <EmbeddedResource Include="assets\icon.ico">
       <LogicalName>LightCrosshair.assets.icon.ico</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="assets\presets\*.png">
+      <LogicalName>presets.%(Filename)%(Extension)</LogicalName>
     </EmbeddedResource>
   </ItemGroup>
 

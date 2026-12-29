@@ -43,6 +43,8 @@ internal sealed partial class Form1
     {
         if (IsDisposed || _closing) return;
         ReleaseHolds();
+        _ = FollowUpFocusAsync();
+        _ = ShowExclusiveNoticeAsync(process ?? "");
         Runtime.ForegroundProcess = process;
         if (process == "lightcrosshair.ui.exe") { RefreshOverlay(); RuntimeUpdated?.Invoke(); return; }
         if (process != _contextProcess) _holdOverride = null;
@@ -54,7 +56,7 @@ internal sealed partial class Form1
             !Document.GameProfiles.Any(g => g.ProcessName == process) && !Document.Settings.DismissedSuggestions.Contains(process) && _suggested.Add(process))
         {
             Runtime.PendingSuggestion = new() { ProcessName = process, DisplayName = name };
-            _tray.ShowBalloonTip(4000, "LightCrosshair", TextFor("SuggestGame", name), ToolTipIcon.Info);
+            Balloon(4000, TextFor("SuggestGame", name), ToolTipIcon.Info);
             RuntimeUpdated?.Invoke();
         }
     }
@@ -62,8 +64,13 @@ internal sealed partial class Form1
     {
         if (!_ready || _closing) return;
         _context = GameRules.Evaluate(Document, _contextProcess);
+        if (Runtime.ActiveGameProfileId != _context.Game?.Id) _switching.Clear();
         Runtime.ActiveGameProfileId = _context.Game?.Id;
         Runtime.ActiveCrosshairId = _context.CrosshairId;
+        // Another game or crosshair took over: keep what was adjusted and leave the mode.
+        if (_adjusting && (_adjust!.GameId != _context.Game?.Id || _adjust.CrosshairId != _context.CrosshairId)) _ = FinishAdjustAsync();
+        if (_context.Game?.CenterOnWindow == true) (_gameWindow ??= new(RefreshOverlay)).Watch(_foregroundPid);
+        else _gameWindow?.Watch(0);
         if (Runtime.Monitors.Count == 0)
             Runtime.Monitors = MonitorNames.Populate(Screen.AllScreens.Select(s => new MonitorInfo { DeviceName = s.DeviceName, IsPrimary = s.Primary, Width = s.Bounds.Width, Height = s.Bounds.Height }));
         _fps.Configure(_context.FpsEnabled, _foregroundPid, Document.Settings.FpsOverlay, Document.Settings.MonitorDeviceName, Document.Settings.Language);
@@ -99,7 +106,7 @@ internal sealed partial class Form1
         if (error is not null) Program.WriteLog("Zoom: " + error);
         if (IsDisposed || _closing || _zoom != zoom || (zoom is null && error is null) || Runtime.ZoomFailed == error is not null) return;
         Runtime.ZoomFailed = error is not null; QueueRuntimeEvent();
-        if (error is not null) _tray.ShowBalloonTip(5000, "LightCrosshair", TextFor("ZoomFailed"), ToolTipIcon.Warning);
+        if (error is not null) Balloon(5000, TextFor("ZoomFailed"), ToolTipIcon.Warning);
     }
     internal async Task ApplyDriverCapAsync(GameProfile? old, GameProfile? next)
     {
@@ -125,12 +132,17 @@ internal sealed partial class Form1
         e.Cancel = true; base.OnFormClosing(e);
         if (_closing) return;
         _closing = true; _foreground?.Dispose(); _foreground = null;
+        _gameWindow?.Dispose(); _gameWindow = null;
         _pipe?.Publish(IpcEvents.CloseRequested, null);
         Task restoreColors = Task.WhenAll(_colors.ZoomAsync(null), _colors.SetAsync(null));
         await _fps.StopAsync();
         // Never turn a failed migration/load into a successful default-store marker.
         await _mutations.WaitAsync();
-        try { if (_ready) await Store.SaveAsync(Document); }
+        try
+        {
+            if (_adjusting && _adjust!.Changed) _adjust.Commit(Document);
+            if (_ready) await Store.SaveAsync(Document);
+        }
         catch (Exception ex) { Program.LogError(ex, "Shutdown store"); }
         finally { _mutations.Release(); }
         await restoreColors;

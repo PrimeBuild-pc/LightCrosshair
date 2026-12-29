@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Diametro</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Lato</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Spessore</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Usa un valore pari per centrare esattamente a schermo.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Distanza</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Bracci</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Alto</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Spessore contorno</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Colore contorno</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Scala immagine</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>Importa PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Importa immagine</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Bagliore</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Raggio</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Colore del bagliore</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Bordi morbidi</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Un mirino può avere al massimo 8 livelli.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Aggiungi un livello per modificarlo.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Cerchio</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Riquadro</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Freccia</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Immagini</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Insoliti</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimo</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Contorno</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>È disponibile una versione più recente: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Questa build ({0}) è più recente dell'ultima release ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Impossibile controllare gli aggiornamenti. Riprova più tardi.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>L'ultima release ({0}) non è confrontabile con questa build ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Informazioni</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Versione {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Sito</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Codice sorgente</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Compatibilità con i giochi</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Licenza</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Esci da LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Apri le release</value></data>
-  <data name="File_Png" xml:space="preserve"><value>Immagine PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Immagine|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Questo tipo di file non è supportato. Usa PNG, JPG, BMP, WEBP o SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Impossibile leggere l’immagine.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Impossibile leggere questa immagine WEBP. Installa “Estensioni per immagini WebP” dal Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Programma|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>Mirini LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>Importa mirini LightCrosshair|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Chiudi finestra di dialogo</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Premi per nascondere / mostrare</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Disattivata finché non assegni un pulsante, di solito il tasto destro del mouse. Usa "Premi per nascondere / mostrare" se nel gioco la mira è a interruttore.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Aggiorna ora</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Apri la pagina di download</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Aggiorna con questo comando: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Download dell'aggiornamento</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Programma di installazione avviato. LightCrosshair si riavvierà.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Impossibile scaricare, verificare o installare l'aggiornamento.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Regola mirino</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Mentre è attiva: le frecce spostano (Maiusc: 10 px), Pag↑/↓ cambia la dimensione, Ins/Canc l’opacità, Home ricentra. Premi di nuovo il tasto o Esc per finire; si chiude da sola dopo 30 secondi.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Posizione del mirino</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Usa la posizione globale</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Centra sulla finestra del gioco</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Per i giochi in finestra: il mirino segue la finestra del gioco invece del monitor.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Scorciatoie dei mirini</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Una scorciatoia per mirino, per passarci direttamente. Come successivo e precedente, il gioco non riceve il tasto.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Mirino alternativo</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Un altro mirino mentre miri o ti inclini, o quando cambi arma. Il gioco riceve comunque il tasto. Un gioco con regole proprie ignora quelle per tutte le app.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Nascondi finché non miri</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Questi tasti nascondono il mirino (inventario, mappa) finché non premi il tasto di mira o la scorciatoia mostra/nascondi. Il gioco li riceve comunque.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Aggiungi</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Rimuovi</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Mentre tieni premuto</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Premi per attivare/disattivare</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Passa a questo</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Tutte le app</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Vale per</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Questo mirino ha già una scorciatoia.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Al massimo {0} qui.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Assegna scorciatoia</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Scorciatoia: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Importato da {0}: controllalo prima di salvare</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Impossibile leggere questo codice di gioco.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Confrontalo con il gioco: la conversione è approssimativa.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Le misure sono state adattate da uno schermo alto {0} pixel al tuo.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Vecchio formato CS:GO: misure e distanza sono stimate.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>L'allargamento durante movimento o fuoco non è riprodotto.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Il mirino che segue il rinculo non è riprodotto.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Una distanza negativa viene disegnata come zero.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Alcune misure sono state limitate ai valori consentiti dallo Studio.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Il contorno parziale è disegnato su tutti i lati.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>La trasparenza del contorno non viene mantenuta.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Questo stile di mirino è approssimato.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Il mirino per la mira (ADS) non viene convertito.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Il mirino del cecchino non viene convertito.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Impostazioni non convertite: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Galleria di codici</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Punti contro la cinetosi</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Mostra punti fissi vicino ai bordi dello schermo</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Punti di riferimento fermi che possono ridurre il mal di movimento nei giochi. Non intercettano i clic e non vengono ridisegnati mentre giochi.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Lati sinistro e destro</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Angoli</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Dimensione dei punti</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Opacità dei punti</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Segui il cursore del mouse</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>Il mirino si muove con il cursore. Non serve negli sparatutto che bloccano il cursore al centro.</value></data>
 </root>

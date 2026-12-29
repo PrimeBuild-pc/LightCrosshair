@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Átmérő</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Oldal</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Vastagság</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Használj páros értéket a pontos képernyőközépre igazításhoz.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Rés</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Szárak</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Felső</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Körvonal vastagsága</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Körvonal színe</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Kép méretaránya</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG importálása</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Kép importálása</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Ragyogás</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Sugár</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Ragyogás színe</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Élsimítás</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Egy célkeresztnek legfeljebb 8 rétege lehet.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Szerkesztéshez adjon hozzá egy réteget.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Kör</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Keret</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Nyílhegy</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Képek</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Szokatlan</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Minimális</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Körvonalas</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Újabb verzió érhető el: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Ez a build ({0}) újabb a legutóbbi kiadásnál ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Nem sikerült frissítéseket keresni. Próbálja meg később.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>A legutóbbi kiadás ({0}) nem hasonlítható össze ezzel a builddel ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Névjegy</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>{0} verzió</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Webhely</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Forráskód</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Játékkompatibilitás</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Licenc</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Kilépés a LightCrosshairből</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Kiadások megnyitása</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG-kép|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Kép|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Ez a fájltípus nem támogatott. Használj PNG, JPG, BMP, WEBP vagy SVG fájlt.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>A kép nem olvasható.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Ez a WEBP kép nem olvasható. Telepítsd a „WebP Image Extensions” bővítményt a Microsoft Store-ból.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Program|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair célkeresztek|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>LightCrosshair célkeresztek importálása|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Párbeszédablak bezárása</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Lenyomás: elrejtés / megjelenítés</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Kikapcsolva, amíg nem rendel hozzá gombot, általában a jobb egérgombot. Ha a játék váltásos célzást használ, válassza a „Lenyomás: elrejtés / megjelenítés” lehetőséget.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Frissítés most</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Letöltési oldal megnyitása</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Frissítsen ezzel a paranccsal: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>A frissítés letöltése</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>A telepítő elindult. A LightCrosshair újraindul.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>A frissítést nem sikerült letölteni, ellenőrizni vagy telepíteni.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Célkereszt igazítása</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Bekapcsolva: a nyilak mozgatnak (Shift: 10 px), a PgUp/PgDn a méretet, az Ins/Del az átlátszatlanságot állítja, a Home középre tesz. A befejezéshez nyomd meg újra a billentyűt vagy az Esc-et; 30 másodperc után magától kilép.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Célkereszt helye</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>A globális hely használata</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Középre a játékablakban</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Ablakos játékokhoz: a célkereszt a monitor helyett a játék ablakát követi.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Célkereszt-gyorsbillentyűk</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Célkeresztenként egy gyorsbillentyű a közvetlen váltáshoz. A következőhöz és előzőhöz hasonlóan a játék nem kapja meg a billentyűt.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Alternatív célkereszt</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Másik célkereszt célzás vagy kihajolás közben, illetve fegyverváltáskor. A játék továbbra is megkapja a billentyűt. A saját szabályokkal rendelkező játék figyelmen kívül hagyja a minden alkalmazásra szólókat.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Elrejtés célzásig</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Ezek a billentyűk elrejtik a célkeresztet (leltár, térkép), amíg meg nem nyomja a célzás billentyűjét vagy a megjelenítés/elrejtés gyorsbillentyűjét. A játék továbbra is megkapja őket.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Hozzáadás</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Eltávolítás</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Amíg nyomva tartja</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Nyomásra be/ki</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Váltás erre</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Minden alkalmazás</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Érvényes</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Ennek a célkeresztnek már van gyorsbillentyűje.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Itt legfeljebb {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Gyorsbillentyű hozzárendelése</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Gyorsbillentyű: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Importálva innen: {0}. Mentés előtt ellenőrizd</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Ez a játékkód nem olvasható.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Vesd össze a játékkal: az átalakítás csak közelítő.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>A méretek egy {0} képpont magas képernyőről a tiédre lettek átszámítva.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Régi CS:GO formátum: a méretek és a rés becsült értékek.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>A mozgás vagy lövés közbeni szórás nem jelenik meg.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>A visszarúgás követése nem jelenik meg.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>A negatív rés nullaként rajzolódik ki.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Néhány méret a Stúdióban megengedett határra lett korlátozva.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>A részleges körvonal minden oldalon megjelenik.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>A körvonal átlátszósága nem marad meg.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Ez a célkeresztstílus csak közelítő.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>A célzás közbeni (ADS) célkereszt nincs átalakítva.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>A mesterlövész-célkereszt nincs átalakítva.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Át nem alakított beállítások: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Kódgaléria</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Mozgásbetegség elleni pontok</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Rögzített pontok megjelenítése a képernyő szélei mellett</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Mozdulatlan viszonyítási pontok, amelyek enyhíthetik a játék közbeni rosszullétet. Nem fogják el a kattintásokat, és játék közben nem rajzolódnak újra.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Bal és jobb oldal</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Sarkok</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Pont mérete</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Pont átlátszatlansága</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Az egérmutató követése</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>A célkereszt az egérmutatóval együtt mozog. Nincs rá szükség azokban a lövöldözős játékokban, amelyek középre zárják a mutatót.</value></data>
 </root>

@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Buat profil untuk {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} tampaknya berjalan dalam layar penuh eksklusif. Jika crosshair tidak muncul, ubah game ke jendela tanpa bingkai.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Warna layar asli tidak dapat dipulihkan. Mulai ulang LightCrosshair untuk mencoba lagi.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Tidak dapat melindungi {0} saat mengakses {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Menolak menelusuri atau menghapus reparse point di {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Entri sistem file tak terduga di {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} tersedia.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Perbarui ke {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Pembaruan tidak dapat dipasang.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Ukuran {2}%  ·  Opasitas {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Panah: geser (Shift: 10 px)  ·  PgUp/PgDn: ukuran  ·  Ins/Del: opasitas  ·  Home: tengah  ·  Esc: selesai</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Crosshair</value></data>
 </root>

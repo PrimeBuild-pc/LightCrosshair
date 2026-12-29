@@ -42,6 +42,8 @@ public interface ICoreClient
     Task DismissSuggestionAsync(string processName, CancellationToken cancellationToken = default);
     Task SetInputCaptureAsync(bool active, CancellationToken cancellationToken = default);
     Task QuitAsync(CancellationToken cancellationToken = default);
+    Task CheckForUpdatesAsync(CancellationToken cancellationToken = default);
+    Task InstallUpdateAsync(CancellationToken cancellationToken = default);
 }
 
 public interface IUiMarshaler

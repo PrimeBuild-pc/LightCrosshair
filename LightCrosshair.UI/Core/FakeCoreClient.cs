@@ -126,8 +126,9 @@ public sealed class FakeCoreClient : ICoreClient
     {
         lock (_gate)
         {
-            if (_store.Settings.DefaultCrosshairId == id || _store.GameProfiles.Exists(profile => profile.CrosshairId == id))
+            if (_store.Settings.DefaultCrosshairId == id || _store.GameProfiles.Exists(profile => profile.CrosshairId == id) || _store.Settings.AlternateRules.Exists(rule => rule.CrosshairId == id))
                 throw new CoreException(IpcErrorCodes.Validation);
+            _store.Settings.CrosshairKeys.RemoveAll(key => key.CrosshairId == id);
             if (_store.Crosshairs.RemoveAll(item => item.Id == id) == 0)
                 throw new CoreException(IpcErrorCodes.NotFound);
             Publish();
@@ -341,6 +342,26 @@ public sealed class FakeCoreClient : ICoreClient
     {
         SetState(CoreLinkState.Idle);
         return Task.CompletedTask;
+    }
+
+    public Task CheckForUpdatesAsync(CancellationToken cancellationToken = default)
+    {
+        SetUpdate(new() { State = UpdateState.UpToDate });
+        return Task.CompletedTask;
+    }
+
+    public Task InstallUpdateAsync(CancellationToken cancellationToken = default)
+    {
+        InstallRequests++;
+        return Task.CompletedTask;
+    }
+
+    public int InstallRequests { get; private set; }
+
+    public void SetUpdate(UpdateInfo update)
+    {
+        lock (_gate) _runtime.Update = update;
+        PublishRuntime();
     }
 
     public void SetSuggestion(GameSuggestion? suggestion)

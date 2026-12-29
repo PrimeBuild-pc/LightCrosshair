@@ -9,6 +9,7 @@ namespace LightCrosshair;
 internal sealed partial class Form1
 {
     private PipeServer? _pipe;
+    private CommandPipe? _commands;
     private readonly RenderWorker _renders = new();
     private readonly SemaphoreSlim _mutations = new(1, 1);
     private CancellationTokenSource? _previewTimeout;
@@ -19,6 +20,8 @@ internal sealed partial class Form1
         _pipe = new(Program.PipeName,
             request => OnUiAsync(() => HandleRequestAsync(request)),
             () => OnUiAsync(() => { _renders.DropPending(); _colorPreview = null; _compareOriginal = false; RefreshContext(); EndPreview(); SetInputCapture(false); return Task.FromResult<object?>(null); }));
+        _commands = new(Program.CommandPipeName,
+            async (verb, name) => await OnUiAsync(async () => await RunCommandAsync(verb, name)) as string ?? CommandPipe.Failed);
         RuntimeUpdated += QueueRuntimeEvent;
     }
     private Task<object?> OnUiAsync(Func<Task<object?>> action)
@@ -79,7 +82,14 @@ internal sealed partial class Form1
     }
     internal async Task<object?> ToggleVisibilityAsync()
     {
-        bool desired = !(_manualVisibility ?? Document.Settings.CrosshairVisible);
+        // After a hide key, "show" only has to bring the crosshair back.
+        if (_switching.Restore() && RequestedVisibility)
+        { RefreshOverlay(); QueueRuntimeEvent(); return null; }
+        return await SetVisibilityAsync(!RequestedVisibility);
+    }
+    private bool RequestedVisibility => _manualVisibility ?? Document.Settings.CrosshairVisible;
+    private async Task<object?> SetVisibilityAsync(bool desired)
+    {
         _manualVisibility = desired; RefreshOverlay(); QueueRuntimeEvent();
         try
         {
@@ -90,6 +100,28 @@ internal sealed partial class Form1
             if (_manualVisibility == desired) _manualVisibility = null;
             RefreshOverlay(); QueueRuntimeEvent();
         }
+    }
+    /// <summary>One command from the command line; the answer is a <see cref="CommandPipe"/> reply word.</summary>
+    internal async Task<string> RunCommandAsync(string verb, string? name)
+    {
+        if (_closing || !_ready) return CommandPipe.Failed;
+        switch (verb)
+        {
+            case "toggle": await ToggleVisibilityAsync(); break;
+            case "show": case "hide":
+                bool show = verb == "show", restored = show && _switching.Restore();
+                if (RequestedVisibility != show) await SetVisibilityAsync(show);
+                else if (restored) { RefreshOverlay(); QueueRuntimeEvent(); }
+                break;
+            case "next": case "previous": await CycleCrosshairAsync(verb == "next"); break;
+            case "crosshair":
+                var design = Document.Crosshairs.FirstOrDefault(d => string.Equals(d.Name, name, StringComparison.OrdinalIgnoreCase));
+                if (design is null) return CommandPipe.NotFound;
+                await SelectCrosshairAsync(design.Id);
+                break;
+            default: return CommandPipe.Failed;
+        }
+        return CommandPipe.Ok;
     }
     private async Task<object?> HandleRequestAsync(IpcEnvelope request)
     {
@@ -116,8 +148,11 @@ internal sealed partial class Form1
                 string id = Payload<IdRequest>(request).Id;
                 return await MutateAsync(next =>
                 {
-                    if (id == next.Settings.DefaultCrosshairId || next.GameProfiles.Any(g => g.CrosshairId == id)) throw Validation.Invalid("Crosshair is in use.");
+                    if (id == next.Settings.DefaultCrosshairId || next.GameProfiles.Any(g => g.CrosshairId == id) ||
+                        next.Settings.AlternateRules.Any(r => r.CrosshairId == id)) throw Validation.Invalid("Crosshair is in use.");
                     if (next.Crosshairs.RemoveAll(d => d.Id == id) == 0) throw new CoreException(IpcErrorCodes.NotFound, "Crosshair not found.");
+                    // Its own shortcut means nothing without it.
+                    next.Settings.CrosshairKeys.RemoveAll(k => k.CrosshairId == id);
                     return Task.FromResult<object?>(null);
                 });
             case IpcMethods.SaveGameProfile:
@@ -137,7 +172,8 @@ internal sealed partial class Form1
                 {
                     string gameId = Payload<IdRequest>(request).Id;
                     var old = next.GameProfiles.FirstOrDefault(g => g.Id == gameId) ?? throw new CoreException(IpcErrorCodes.NotFound, "Game profile not found.");
-                    await ApplyDriverCapAsync(old, null); deletedGame = old; next.GameProfiles.Remove(old); return null;
+                    await ApplyDriverCapAsync(old, null); deletedGame = old; next.GameProfiles.Remove(old);
+                    next.Settings.AlternateRules.RemoveAll(r => r.GameProfileId == gameId); return null;
                 }, resetInput: true, rollback: () => ApplyDriverCapAsync(null, deletedGame));
             case IpcMethods.SaveSettings:
                 var previousSettings = Validation.Copy(Document.Settings);
@@ -215,6 +251,9 @@ internal sealed partial class Form1
                     Runtime.PendingSuggestion = null; return Task.FromResult<object?>(null);
                 });
             case IpcMethods.Quit: BeginInvoke(new Action(Close)); return null;
+            // Both return at once; progress and result arrive in RuntimeState.Update.
+            case IpcMethods.CheckForUpdates: _ = _updates?.CheckAsync(manual: true); return null;
+            case IpcMethods.InstallUpdate: _ = _updates?.InstallAsync(); return null;
             default: return await HandleLibraryRequestAsync(request);
         }
     }

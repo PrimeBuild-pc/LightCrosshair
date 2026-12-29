@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Đường kính</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Cạnh</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Độ dày</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Dùng giá trị chẵn để căn đúng giữa màn hình.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Khoảng hở</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Nhánh</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Trên</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>Độ dày viền</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>Màu viền</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>Tỷ lệ ảnh</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>Nhập PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>Nhập ảnh</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>Phát sáng</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>Bán kính</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>Màu phát sáng</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>Làm mịn cạnh</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>Một tâm ngắm có tối đa 8 lớp.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>Thêm một lớp để chỉnh sửa.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>Tròn</value></data>
   <data name="Tag_box" xml:space="preserve"><value>Hộp</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>Mũi nhọn</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>Ảnh</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>Khác lạ</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>Tối giản</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>Có viền</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>Đã có phiên bản mới hơn: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>Bản dựng này ({0}) mới hơn bản phát hành mới nhất ({1}).</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>Không kiểm tra được bản cập nhật. Hãy thử lại sau.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>Không so sánh được bản phát hành mới nhất ({0}) với bản dựng này ({1}).</value></data>
   <data name="Settings_About" xml:space="preserve"><value>Giới thiệu</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>Phiên bản {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Trang web</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Mã nguồn</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Khả năng tương thích với trò chơi</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Giấy phép</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Bản quyền 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Thoát LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>Mở trang phát hành</value></data>
-  <data name="File_Png" xml:space="preserve"><value>Ảnh PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>Ảnh|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>Loại tệp này không được hỗ trợ. Hãy dùng PNG, JPG, BMP, WEBP hoặc SVG.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>Không thể đọc ảnh.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>Không thể đọc ảnh WEBP này. Hãy cài “WebP Image Extensions” từ Microsoft Store.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>Chương trình|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>Tâm ngắm LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>Nhập tâm ngắm LightCrosshair|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>Đóng hộp thoại</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>Nhấn để ẩn / hiện</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>Tắt cho đến khi bạn gán một nút, thường là chuột phải. Dùng "Nhấn để ẩn / hiện" nếu trò chơi của bạn ngắm theo kiểu bật/tắt.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>Cập nhật ngay</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>Mở trang tải xuống</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>Cập nhật bằng lệnh này: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>Đang tải bản cập nhật</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>Trình cài đặt đã chạy. LightCrosshair sẽ khởi động lại.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>Không thể tải xuống, xác minh hoặc cài đặt bản cập nhật.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Chỉnh tâm ngắm</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Khi đang bật: mũi tên di chuyển (Shift: 10 px), PgUp/PgDn đổi kích thước, Ins/Del đổi độ đục, Home căn giữa. Nhấn lại phím hoặc Esc để kết thúc; tự tắt sau 30 giây.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Vị trí tâm ngắm</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Dùng vị trí chung</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Căn giữa theo cửa sổ trò chơi</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Cho trò chơi dạng cửa sổ: tâm ngắm đi theo cửa sổ trò chơi thay vì màn hình.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>Phím tắt tâm ngắm</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>Mỗi tâm ngắm một phím tắt để chuyển thẳng sang nó. Giống như tiếp theo và trước đó, trò chơi không nhận phím này.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>Tâm ngắm thay thế</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>Một tâm ngắm khác khi bạn ngắm hoặc nghiêng người, hoặc khi đổi vũ khí. Trò chơi vẫn nhận phím. Trò chơi có quy tắc riêng sẽ bỏ qua quy tắc cho mọi ứng dụng.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>Ẩn cho đến khi ngắm</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>Các phím này ẩn tâm ngắm (túi đồ, bản đồ) cho đến khi bạn nhấn phím ngắm hoặc phím tắt hiện/ẩn. Trò chơi vẫn nhận các phím đó.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>Thêm</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>Xóa</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>Khi giữ</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>Nhấn để bật/tắt</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>Chuyển sang tâm này</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>Mọi ứng dụng</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>Áp dụng cho</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>Tâm ngắm này đã có phím tắt.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>Tối đa {0} ở đây.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>Gán phím tắt</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>Phím tắt: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Đã nhập từ {0}: hãy kiểm tra trước khi lưu</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Không thể đọc mã game này.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Hãy so sánh với game: việc chuyển đổi chỉ gần đúng.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Kích thước đã được điều chỉnh từ màn hình cao {0} pixel sang màn hình của bạn.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Định dạng CS:GO cũ: kích thước và khoảng cách là ước tính.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Độ tản khi di chuyển hoặc bắn không được tái hiện.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Tâm ngắm chạy theo độ giật không được tái hiện.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Khoảng cách âm được vẽ thành 0.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Một số kích thước bị giới hạn theo mức Studio cho phép.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Viền một phần được vẽ ở tất cả các cạnh.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Độ trong suốt của viền không được giữ.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Kiểu tâm ngắm này được mô phỏng gần đúng.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Tâm ngắm khi ngắm (ADS) không được chuyển đổi.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Tâm ngắm súng bắn tỉa không được chuyển đổi.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Thiết lập không được chuyển đổi: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Thư viện mã</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Chấm chống say chuyển động</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Hiện các chấm cố định gần mép màn hình</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Các điểm tham chiếu đứng yên có thể làm dịu cảm giác say khi chơi game. Chúng không nhận cú nhấp chuột và không được vẽ lại khi bạn đang chơi.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Cạnh trái và phải</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Bốn góc</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Kích thước chấm</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Độ mờ của chấm</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Đi theo con trỏ chuột</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>Tâm ngắm di chuyển cùng con trỏ. Không cần thiết trong game bắn súng khóa con trỏ ở giữa.</value></data>
 </root>

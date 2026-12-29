@@ -1,3 +1,5 @@
+using System.Text.Json.Serialization;
+
 namespace LightCrosshair.Contracts;
 
 // Colors are "#RRGGBB" strings. Transparency is expressed only through Opacity (0..1).
@@ -61,6 +63,12 @@ public sealed class CrosshairLayer
     public int OutlineThickness { get; set; } = 1;
     public string OutlineColor { get; set; } = "#000000";
 
+    /// <summary>Soft halo around the layer, radius in pixels 0..16; 0 = off. Left out of JSON when off.</summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public int Glow { get; set; }
+    /// <summary>Glow color "#RRGGBB"; null = the layer Color.</summary>
+    public string? GlowColor { get; set; }
+
     /// <summary>Image only: file name inside %AppData%\LightCrosshair\v2\images\.</summary>
     public string? ImageFile { get; set; }
     /// <summary>Image only. Range 0.1..4.</summary>
@@ -73,6 +81,10 @@ public sealed class CrosshairDesign
     public string Name { get; set; } = "";
     public bool Favorite { get; set; }
     public bool AntiAlias { get; set; } = true;
+    /// <summary>Size multiplier (0.25..4) applied to every layer when drawn; the layers themselves stay as designed.</summary>
+    public double Scale { get; set; } = 1.0;
+    /// <summary>Opacity multiplier (0.1..1) applied on top of each layer's Opacity when drawn.</summary>
+    public double Opacity { get; set; } = 1.0;
     /// <summary>Set when the design was created from a built-in preset.</summary>
     public string? SourcePresetId { get; set; }
     public DateTimeOffset UpdatedAt { get; set; } = DateTimeOffset.UtcNow;
@@ -125,6 +137,9 @@ public sealed class HotkeySettings
     public InputBinding Zoom { get; set; } = new() { Key = "", Mode = BindingMode.HoldToHide };
     /// <summary>AppSettings.DarkBoost, same modes and rules as Zoom. Empty Key = off (default).</summary>
     public InputBinding DarkBoost { get; set; } = new() { Key = "", Mode = BindingMode.HoldToHide };
+    /// <summary>Starts and ends the on-screen adjust mode (arrows move, PageUp/PageDown size, Insert/Delete opacity,
+    /// Home re-centers; Escape or 30 s without a key ends it). Toggle only. Empty Key = off (default).</summary>
+    public InputBinding AdjustCrosshair { get; set; } = new() { Key = "" };
 }
 
 public sealed class ZoomSettings
@@ -133,6 +148,20 @@ public sealed class ZoomSettings
     public double Level { get; set; } = 2;
     /// <summary>Smooth instead of blocky pixels, where Windows supports it.</summary>
     public bool Smooth { get; set; }
+}
+
+/// <summary>Sides = three dots on the left and right edges; Corners = one dot in each corner.</summary>
+public enum MotionDotsLayout { Sides, Corners }
+
+/// <summary>Fixed points near the screen edges against motion sickness. Off by default.</summary>
+public sealed class MotionDotsSettings
+{
+    public bool Enabled { get; set; }
+    public MotionDotsLayout Layout { get; set; }
+    /// <summary>Diameter in physical pixels, 4..32.</summary>
+    public int Size { get; set; } = 12;
+    /// <summary>Percent, 10..100.</summary>
+    public int Opacity { get; set; } = 60;
 }
 
 public enum DarkBoostTint
@@ -205,6 +234,36 @@ public sealed class GameProfile
     public InputBinding? VisibilityBinding { get; set; }
     /// <summary>Null = use the global HoldVisibility binding; a binding with empty Key = no hold binding in this game.</summary>
     public InputBinding? HoldVisibility { get; set; }
+    /// <summary>Crosshair offset in this game, physical pixels. Null = use AppSettings.OffsetX.</summary>
+    public int? OffsetX { get; set; }
+    /// <summary>Null = use AppSettings.OffsetY.</summary>
+    public int? OffsetY { get; set; }
+    /// <summary>Center on the client area of the game's window instead of the monitor (offsets still apply).</summary>
+    public bool CenterOnWindow { get; set; }
+    /// <summary>The crosshair follows the mouse cursor instead of staying centered (offsets still apply).</summary>
+    public bool FollowCursor { get; set; }
+}
+
+/// <summary>A shortcut that selects one crosshair, like the next/previous ones (the game does not receive it).</summary>
+public sealed class CrosshairKey
+{
+    public string CrosshairId { get; set; } = "";
+    /// <summary>Always Toggle.</summary>
+    public InputBinding Binding { get; set; } = new();
+}
+
+/// <summary>Hold: shown while the key is down. Toggle: one press shows it, the next goes back. Set: stays until another key or game.</summary>
+public enum AlternateMode { Hold, Toggle, Set }
+
+/// <summary>A watched key or button that swaps the crosshair without saving anything. The game still receives it.</summary>
+public sealed class AlternateRule
+{
+    /// <summary>Key and modifiers only; how it behaves is <see cref="Mode"/>.</summary>
+    public InputBinding Binding { get; set; } = new();
+    public string CrosshairId { get; set; } = "";
+    public AlternateMode Mode { get; set; }
+    /// <summary>Null = all apps. A game with rules of its own ignores the global ones.</summary>
+    public string? GameProfileId { get; set; }
 }
 
 public sealed class AppSettings
@@ -237,6 +296,12 @@ public sealed class AppSettings
     public bool CheckForUpdates { get; set; } = true;
     /// <summary>Window close button: false = keep running in the tray (the UI parks, overlays stay); true = exit the UI and Core.</summary>
     public bool CloseButtonExits { get; set; }
+    public List<CrosshairKey> CrosshairKeys { get; set; } = [];
+    /// <summary>At most 4 for all apps and 4 per game.</summary>
+    public List<AlternateRule> AlternateRules { get; set; } = [];
+    /// <summary>At most 4 watched keys that hide the crosshair until the aim key or the show/hide shortcut.</summary>
+    public List<InputBinding> HideKeys { get; set; } = [];
+    public MotionDotsSettings MotionDots { get; set; } = new();
 }
 
 /// <summary>Root of %AppData%\LightCrosshair\v2\store.json. Core is the only writer.</summary>
@@ -246,11 +311,15 @@ public sealed class StoreDocument
     public AppSettings Settings { get; set; } = new();
     public List<CrosshairDesign> Crosshairs { get; set; } = [];
     public List<GameProfile> GameProfiles { get; set; } = [];
+    /// <summary>Newest release already announced by a notification. Written by Core only.</summary>
+    public string? LastNotifiedVersion { get; set; }
+    /// <summary>Games already warned about exclusive fullscreen. Written by Core only.</summary>
+    public List<string> ExclusiveFullscreenNotified { get; set; } = [];
 }
 
 public sealed class HotkeyError
 {
-    /// <summary>"ToggleVisibility", "NextCrosshair", "PreviousCrosshair", "OpenSettings", "HoldVisibility", "ToggleFpsOverlay", "Zoom", "DarkBoost", "GameProfile:{id}" or "GameHold:{id}".</summary>
+    /// <summary>"ToggleVisibility", "NextCrosshair", "PreviousCrosshair", "OpenSettings", "HoldVisibility", "ToggleFpsOverlay", "Zoom", "DarkBoost", "AdjustCrosshair", "GameProfile:{id}", "GameHold:{id}", "CrosshairKey:{crosshairId}", "AlternateRule:{index in AlternateRules}" or "HideKey:{index in HideKeys}".</summary>
     public string Action { get; set; } = "";
     public InputBinding Binding { get; set; } = new();
     public string Message { get; set; } = "";
@@ -297,8 +366,22 @@ public sealed class MonitorInfo
 }
 
 /// <summary>Live state owned by Core, never persisted.</summary>
+public enum UpdateState { Idle, Checking, UpToDate, LocalNewer, CheckFailed, Available, Downloading, Installing, InstallFailed }
+
+/// <summary>How this copy of the app can be updated.</summary>
+public enum UpdateAction { OpenPage, Install, Command }
+
+public sealed class UpdateInfo
+{
+    public UpdateState State { get; set; }
+    public UpdateAction Action { get; set; }
+    /// <summary>Latest release version, when known.</summary>
+    public string? Version { get; set; }
+}
+
 public sealed class RuntimeState
 {
+    public UpdateInfo Update { get; set; } = new();
     public string CoreVersion { get; set; } = "";
     public string? ForegroundProcess { get; set; }
     public string? ActiveGameProfileId { get; set; }

@@ -51,10 +51,15 @@ public static class HotkeyRules
             if (other == action) continue;
             // A game's own show/hide shortcut replaces the global one in that game; they are never active together.
             if (action == "ToggleVisibility" && other.StartsWith("GameProfile:", StringComparison.Ordinal)) continue;
+            // One key can aim (or zoom) and swap the crosshair at once, as Core allows.
+            if (Shares(action, other) || Shares(other, action)) continue;
             if (Same(candidate, binding)) return other;
         }
         return null;
     }
+
+    private static bool Shares(string rule, string held) =>
+        rule.StartsWith("AlternateRule:", StringComparison.Ordinal) && held is "HoldVisibility" or "Zoom" or "DarkBoost";
 
     public static IEnumerable<(string Action, InputBinding Binding)> All(HotkeySettings hotkeys, IEnumerable<(string Action, InputBinding Binding)> gameOverrides)
     {
@@ -66,6 +71,7 @@ public static class HotkeyRules
         yield return ("ToggleFpsOverlay", hotkeys.ToggleFpsOverlay);
         yield return ("Zoom", hotkeys.Zoom);
         yield return ("DarkBoost", hotkeys.DarkBoost);
+        yield return ("AdjustCrosshair", hotkeys.AdjustCrosshair);
         foreach (var item in gameOverrides)
             yield return item;
     }

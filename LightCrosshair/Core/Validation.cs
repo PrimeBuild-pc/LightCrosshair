@@ -37,6 +37,7 @@ internal static partial class Validation
         design = Copy(design);
         design.Id = Id(design.Id); design.Name = Name(design.Name);
         if (design.SourcePresetId is not null) design.SourcePresetId = Id(design.SourcePresetId);
+        design.Scale = Range(design.Scale, .25, 4); design.Opacity = Range(design.Opacity, .1, 1);
         var ids = new HashSet<string>();
         foreach (var layer in design.Layers)
         {
@@ -47,6 +48,8 @@ internal static partial class Validation
             layer.Name = layer.Name[..Math.Min(48, layer.Name.Length)];
             if (layer.FillColor is not null) layer.FillColor = Color(layer.FillColor);
             layer.Color = Color(layer.Color); layer.OutlineColor = Color(layer.OutlineColor);
+            if (layer.GlowColor is not null) layer.GlowColor = Color(layer.GlowColor);
+            layer.Glow = Math.Clamp(layer.Glow, 0, 16);
             layer.Opacity = Range(layer.Opacity, 0, 1); layer.Rotation = Range(layer.Rotation, -36000, 36000) % 360;
             layer.ImageScale = Range(layer.ImageScale, .1, 4);
             layer.Length = Math.Clamp(layer.Length, 1, 256); layer.Thickness = Math.Clamp(layer.Thickness, 1, 64);
@@ -85,10 +88,14 @@ internal static partial class Validation
         settings.Hotkeys.ToggleFpsOverlay = Binding(settings.Hotkeys.ToggleFpsOverlay ?? new(), false);
         settings.Hotkeys.Zoom = EffectBinding(settings.Hotkeys.Zoom);
         settings.Hotkeys.DarkBoost = EffectBinding(settings.Hotkeys.DarkBoost);
+        settings.Hotkeys.AdjustCrosshair = Binding(settings.Hotkeys.AdjustCrosshair ?? new() { Key = "" }, false);
         settings.Zoom ??= new(); settings.DarkBoost ??= new();
         settings.Zoom.Level = Range(settings.Zoom.Level, 1.5, 4);
         settings.DarkBoost.Strength = Math.Clamp(settings.DarkBoost.Strength, 10, 100);
         if (!Enum.IsDefined(settings.DarkBoost.Tint)) throw Invalid("Invalid tint.");
+        var dots = settings.MotionDots ??= new();
+        if (!Enum.IsDefined(dots.Layout)) throw Invalid("Invalid layout.");
+        dots.Size = Math.Clamp(dots.Size, 4, 32); dots.Opacity = Math.Clamp(dots.Opacity, 10, 100);
         var fps = settings.FpsOverlay;
         fps.Scale = Range(fps.Scale, .5, 3); fps.BackgroundOpacity = Range(fps.BackgroundOpacity, 0, 1);
         fps.TextColor = Color(fps.TextColor); fps.BackgroundColor = Color(fps.BackgroundColor);
@@ -97,7 +104,38 @@ internal static partial class Validation
         settings.DismissedSuggestions = settings.DismissedSuggestions.Select(ProcessName).Distinct().Take(1000).ToList();
         if (settings.MonitorDeviceName?.Length > 128 || fps.MonitorDeviceName?.Length > 128) throw Invalid("Invalid monitor.");
         settings.DisplayColors = Colors(settings.DisplayColors);
+        SwitchingKeys(settings, designs);
         return settings;
+    }
+    internal const int MaxCrosshairKeys = 100, MaxAlternateRules = 4, MaxHideKeys = 4;
+    // Entries without a key or without their crosshair (deleted, or from an import) are dropped, not refused.
+    private static void SwitchingKeys(AppSettings settings, IReadOnlyList<CrosshairDesign> designs)
+    {
+        bool Known(string? id) => designs.Any(d => d.Id == id);
+        var keys = new List<CrosshairKey>();
+        foreach (var key in settings.CrosshairKeys ?? [])
+        {
+            if (key is null || !Known(key.CrosshairId)) continue;
+            key.Binding = Binding(key.Binding, false);
+            if (key.Binding.Key.Length > 0 && keys.All(k => k.CrosshairId != key.CrosshairId)) keys.Add(key);
+        }
+        var rules = new List<AlternateRule>();
+        foreach (var rule in settings.AlternateRules ?? [])
+        {
+            if (rule is null || !Known(rule.CrosshairId)) continue;
+            if (!Enum.IsDefined(rule.Mode)) throw Invalid("Invalid mode.");
+            if (rule.GameProfileId is not null) rule.GameProfileId = Id(rule.GameProfileId);
+            rule.Binding = Binding(rule.Binding);
+            rule.Binding.Mode = Contracts.BindingMode.Toggle;
+            if (rule.Binding.Key.Length == 0) continue;
+            if (rule.Mode == AlternateMode.Hold && rule.Binding.Key is "WheelUp" or "WheelDown") throw Invalid("This action requires a key or button, not the wheel.");
+            rules.Add(rule);
+        }
+        if (rules.GroupBy(r => r.GameProfileId).Any(g => g.Count() > MaxAlternateRules)) throw Invalid("Too many alternate crosshair rules.");
+        var hide = (settings.HideKeys ?? []).Where(k => k is not null).Select(k => Binding(k)).Where(k => k.Key.Length > 0).ToList();
+        foreach (var key in hide) key.Mode = Contracts.BindingMode.Toggle;
+        if (keys.Count > MaxCrosshairKeys || hide.Count > MaxHideKeys) throw Invalid("Too many shortcuts.");
+        settings.CrosshairKeys = keys; settings.AlternateRules = rules; settings.HideKeys = hide;
     }
     internal static InputBinding HoldBinding(InputBinding? binding)
     {
@@ -122,6 +160,8 @@ internal static partial class Validation
         if (game.HoldVisibility is not null) game.HoldVisibility = HoldBinding(game.HoldVisibility);
         if (game.NvidiaFpsCap.HasValue) game.NvidiaFpsCap = Math.Clamp(game.NvidiaFpsCap.Value, 20, 1000);
         game.DisplayColors = Colors(game.DisplayColors);
+        if (game.OffsetX.HasValue) game.OffsetX = Math.Clamp(game.OffsetX.Value, -16384, 16384);
+        if (game.OffsetY.HasValue) game.OffsetY = Math.Clamp(game.OffsetY.Value, -16384, 16384);
         return game;
     }
     public static DisplayColorSettings? Colors(DisplayColorSettings? colors)
@@ -137,6 +177,7 @@ internal static partial class Validation
     {
         if (store?.Crosshairs is null || store.GameProfiles is null || store.SchemaVersion != ContractInfo.StoreSchemaVersion ||
             store.Crosshairs.Count is 0 or > 10000 || store.GameProfiles.Count > 10000) throw Invalid("Invalid store.");
+        store.ExclusiveFullscreenNotified ??= [];
         store.Crosshairs = store.Crosshairs.Select(d => Design(d, imagesDirectory)).ToList();
         if (store.Crosshairs.Select(d => d.Id).Distinct().Count() != store.Crosshairs.Count ||
             store.GameProfiles.Select(g => g.Id).Distinct().Count() != store.GameProfiles.Count) throw Invalid("Duplicate id.");

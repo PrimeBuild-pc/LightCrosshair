@@ -10,9 +10,9 @@
     <RootNamespace>LightCrosshair.UI</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>assets\icon.ico</ApplicationIcon>
-    <Version>2.1.0</Version>
-    <AssemblyVersion>2.1.0.0</AssemblyVersion>
-    <FileVersion>2.1.0.0</FileVersion>
+    <Version>2.2.0</Version>
+    <AssemblyVersion>2.2.0.0</AssemblyVersion>
+    <FileVersion>2.2.0.0</FileVersion>
     <Product>LightCrosshair</Product>
     <Company>LightCrosshair</Company>
     <Description>LightCrosshair settings</Description>
@@ -38,12 +38,24 @@
 
   <ItemGroup>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="SharpVectors.Wpf" Version="1.8.6" />
   </ItemGroup>
 
   <ItemGroup>
     <Using Include="LightCrosshair.Contracts" />
     <Using Include="System.IO" />
     <Using Include="System.IO.Compression" />
+  </ItemGroup>
+
+  <!-- SVG import is rare: leave SharpVectors as IL, which keeps the download about 1 MB smaller than precompiling it. -->
+  <ItemGroup>
+    <PublishReadyToRunExclude Include="SharpVectors.Converters.Wpf.dll" />
+    <PublishReadyToRunExclude Include="SharpVectors.Core.dll" />
+    <PublishReadyToRunExclude Include="SharpVectors.Css.dll" />
+    <PublishReadyToRunExclude Include="SharpVectors.Dom.dll" />
+    <PublishReadyToRunExclude Include="SharpVectors.Model.dll" />
+    <PublishReadyToRunExclude Include="SharpVectors.Rendering.Wpf.dll" />
+    <PublishReadyToRunExclude Include="SharpVectors.Runtime.Wpf.dll" />
   </ItemGroup>
 
 </Project>

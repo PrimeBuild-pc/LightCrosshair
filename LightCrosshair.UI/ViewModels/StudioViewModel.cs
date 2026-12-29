@@ -96,6 +96,9 @@ public sealed partial class StudioViewModel : ObservableObject
     public bool ShowImage => Selected?.Layer.Kind == LayerKind.Image;
     public bool ShowShape => Selected != null && Selected.Layer.Kind != LayerKind.Image;
     public bool ShowFill => Selected?.Layer.Kind is LayerKind.Ring or LayerKind.Box;
+    // An odd diameter, side or stroke cannot sit exactly on the center of an even-sized screen.
+    public bool ShowLengthHint => Selected?.Layer is { Kind: LayerKind.Dot or LayerKind.Ring or LayerKind.Box } layer && layer.Length % 2 != 0;
+    public bool ShowThicknessHint => Selected?.Layer is { Kind: LayerKind.Arms or LayerKind.Chevron } layer && layer.Thickness % 2 != 0;
     public string LengthLabelKey => Selected?.Layer.Kind switch
     {
         LayerKind.Dot or LayerKind.Ring => "Studio_Diameter",
@@ -203,6 +206,25 @@ public sealed partial class StudioViewModel : ObservableObject
         set => EditColor(value, color => { if (Selected != null) Selected.Layer.OutlineColor = color; });
     }
 
+    public int Glow
+    {
+        get => Selected?.Layer.Glow ?? 0;
+        set
+        {
+            Edit(() => { if (Selected != null) Selected.Layer.Glow = Math.Clamp(value, 0, 16); });
+            OnPropertyChanged(nameof(ShowGlowColor));
+        }
+    }
+
+    public bool ShowGlowColor => Glow > 0;
+
+    // Follows the layer color until one is picked.
+    public string GlowColor
+    {
+        get => Selected?.Layer.GlowColor ?? Color;
+        set => EditColor(value, color => { if (Selected != null) Selected.Layer.GlowColor = color; });
+    }
+
     public double ImageScale
     {
         get => Selected?.Layer.ImageScale ?? 1;
@@ -267,9 +289,11 @@ public sealed partial class StudioViewModel : ObservableObject
     public void OnSnapshot(Snapshot snapshot)
     {
         if (string.IsNullOrEmpty(_design.Id)) return;
-        if (IsDirty) return;
         var stored = snapshot.Store.Crosshairs.FirstOrDefault(item => item.Id == _design.Id);
-        if (stored != null && JsonClone.Text(stored) != _baseline)
+        if (stored == null) return;
+        // Size and opacity belong to the in-game adjust mode: saving unsaved edits must not undo it.
+        if (IsDirty) { _design.Scale = stored.Scale; _design.Opacity = stored.Opacity; return; }
+        if (JsonClone.Text(stored) != _baseline)
             Load(stored);
     }
 
@@ -432,12 +456,25 @@ public sealed partial class StudioViewModel : ObservableObject
         }
         try
         {
+            if (GameCodes.TryConvert(code, GameCodes.ScreenHeight(_core.Snapshot), out var game))
+            {
+                await LoadGameCodeAsync(game!).ConfigureAwait(true);
+                return;
+            }
             var design = await _core.DecodeShareCodeAsync(code).ConfigureAwait(true);
             if (string.IsNullOrWhiteSpace(design.Name)) design.Name = Loc.Instance["Name_NewCrosshair"];
             Load(design, saved: false);
         }
+        catch (FormatException) { Error = Loc.Instance["GameCode_Error"]; }
         catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
         catch (Exception) { Error = ErrorText.For(null); }
+    }
+
+    /// <summary>Opens a converted game crosshair as an unsaved draft and lists what differs from the game.</summary>
+    public Task LoadGameCodeAsync(GameCode code)
+    {
+        Load(code.Design, saved: false);
+        return _ui.NotifyAsync(Loc.Instance.Format("GameCode_Title", code.Game), GameCodes.Describe(code));
     }
 
     [RelayCommand]
@@ -448,15 +485,41 @@ public sealed partial class StudioViewModel : ObservableObject
             await ImportImageAsLayerAsync().ConfigureAwait(true);
             return;
         }
-        var path = _ui.PickOpenFile(Loc.Instance["File_Png"]);
+        var path = _ui.PickOpenFile(Loc.Instance["File_Image"]);
         if (path == null) return;
+        var layer = Selected.Layer;
+        if (await StoreImageAsync(path).ConfigureAwait(true) is { } file) Edit(() => layer.ImageFile = file);
+    }
+
+    /// <summary>Files dropped on the Studio: each image becomes a new layer, until the layers are full.</summary>
+    public async Task ImportFilesAsync(IEnumerable<string> paths)
+    {
+        Error = "";
+        var failure = "";
+        foreach (var path in paths)
+        {
+            await AddImageLayerAsync(path).ConfigureAwait(true);
+            if (failure.Length == 0) failure = Error;
+            if (_design.Layers.Count >= ContractInfo.MaxLayers) break;
+        }
+        if (failure.Length > 0) Error = failure;
+    }
+
+    /// <summary>Hands the file to the Core, converted to PNG when needed. Null after showing why it failed.</summary>
+    private async Task<string?> StoreImageAsync(string path)
+    {
         try
         {
-            var file = await _core.ImportImageAsync(path).ConfigureAwait(true);
-            Edit(() => Selected.Layer.ImageFile = file);
+            // Large photos take seconds to decode, so off the UI thread; SVG is rendered by WPF and stays on it.
+            using var png = path.EndsWith(".svg", StringComparison.OrdinalIgnoreCase)
+                ? ImageToPng.Convert(path)
+                : await Task.Run(() => ImageToPng.Convert(path)).ConfigureAwait(true);
+            return await _core.ImportImageAsync(png.Path).ConfigureAwait(true);
         }
+        catch (ImageImportException ex) { Error = Loc.Instance[ex.MessageKey]; }
         catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
         catch (Exception) { Error = ErrorText.For(null); }
+        return null;
     }
 
     public void SetPreviewSize(double width, double height)
@@ -573,21 +636,25 @@ public sealed partial class StudioViewModel : ObservableObject
             Error = Loc.Instance["Studio_MaxLayers"];
             return;
         }
-        var path = _ui.PickOpenFile(Loc.Instance["File_Png"]);
-        if (path == null) return;
-        try
+        var path = _ui.PickOpenFile(Loc.Instance["File_Image"]);
+        if (path != null) await AddImageLayerAsync(path).ConfigureAwait(true);
+    }
+
+    private async Task AddImageLayerAsync(string path)
+    {
+        if (_design.Layers.Count >= ContractInfo.MaxLayers)
         {
-            var file = await _core.ImportImageAsync(path).ConfigureAwait(true);
-            Edit(() =>
-            {
-                var layer = NewLayer(LayerKind.Image);
-                layer.ImageFile = file;
-                _design.Layers.Add(layer);
-            });
-            RebuildRows(_design.Layers.Count - 1);
+            Error = Loc.Instance["Studio_MaxLayers"];
+            return;
         }
-        catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
-        catch (Exception) { Error = ErrorText.For(null); }
+        if (await StoreImageAsync(path).ConfigureAwait(true) is not { } file) return;
+        Edit(() =>
+        {
+            var layer = NewLayer(LayerKind.Image);
+            layer.ImageFile = file;
+            _design.Layers.Add(layer);
+        });
+        RebuildRows(_design.Layers.Count - 1);
     }
 
     private void Edit(Action change)
@@ -749,6 +816,9 @@ public sealed partial class StudioViewModel : ObservableObject
         OnPropertyChanged(nameof(OutlineThickness));
         OnPropertyChanged(nameof(OutlineColor));
         OnPropertyChanged(nameof(ImageScale));
+        OnPropertyChanged(nameof(Glow));
+        OnPropertyChanged(nameof(GlowColor));
+        OnPropertyChanged(nameof(ShowGlowColor));
         OnPropertyChanged(nameof(ArmTop));
         OnPropertyChanged(nameof(ArmRight));
         OnPropertyChanged(nameof(ArmBottom));
@@ -762,6 +832,8 @@ public sealed partial class StudioViewModel : ObservableObject
         OnPropertyChanged(nameof(ShowShape));
         OnPropertyChanged(nameof(ShowFill));
         OnPropertyChanged(nameof(LengthLabelKey));
+        OnPropertyChanged(nameof(ShowLengthHint));
+        OnPropertyChanged(nameof(ShowThicknessHint));
         OnPropertyChanged(nameof(CanAddLayer));
         OnPropertyChanged(nameof(AllLayersHidden));
         OnPropertyChanged(nameof(CenterDot));

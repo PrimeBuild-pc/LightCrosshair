@@ -129,6 +129,12 @@ public sealed class PipeCoreClient : ICoreClient, IAsyncDisposable
     public Task QuitAsync(CancellationToken cancellationToken = default)
         => InvokeAsync(IpcMethods.Quit, null, _options.RequestTimeout, cancellationToken);
 
+    public Task CheckForUpdatesAsync(CancellationToken cancellationToken = default)
+        => InvokeAsync(IpcMethods.CheckForUpdates, null, _options.RequestTimeout, cancellationToken);
+
+    public Task InstallUpdateAsync(CancellationToken cancellationToken = default)
+        => InvokeAsync(IpcMethods.InstallUpdate, null, _options.RequestTimeout, cancellationToken);
+
     public async ValueTask DisposeAsync()
     {
         _run?.Cancel();

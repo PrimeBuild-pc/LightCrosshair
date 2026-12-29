@@ -61,7 +61,7 @@ public sealed partial class LibraryViewModel : ObservableObject
     public ObservableCollection<LibraryCard> Mine { get; } = new();
     public ObservableCollection<LibraryCard> Presets { get; } = new();
     public IReadOnlyList<string> TagKeys { get; } =
-        ["Library_TagAll", "Tag_dot", "Tag_cross", "Tag_t", "Tag_x", "Tag_circle", "Tag_box", "Tag_chevron", "Tag_unusual", "Tag_minimal", "Tag_outlined", "Tag_highvisibility"];
+        ["Library_TagAll", "Tag_dot", "Tag_cross", "Tag_t", "Tag_x", "Tag_circle", "Tag_box", "Tag_chevron", "Tag_image", "Tag_unusual", "Tag_minimal", "Tag_outlined", "Tag_highvisibility"];
 
     [ObservableProperty] private string _search = "";
     [ObservableProperty] private string _tagKey = "Library_TagAll";
@@ -133,6 +133,8 @@ public sealed partial class LibraryViewModel : ObservableObject
             var labels = new List<string>();
             if (game is not null && game.CrosshairId == card.Design.Id) labels.Add(Loc.Instance.Format("Library_InUseGame", game.Name));
             if (_store.Settings.DefaultCrosshairId == card.Design.Id) labels.Add(Loc.Instance["Library_Default"]);
+            if (_store.Settings.CrosshairKeys.FirstOrDefault(key => key.CrosshairId == card.Design.Id) is { } shortcut)
+                labels.Add(Loc.Instance.Format("Library_Shortcut", HotkeyRules.Format(shortcut.Binding)));
             card.UsageText = string.Join(" · ", labels);
         }
     }
@@ -259,6 +261,14 @@ public sealed partial class LibraryViewModel : ObservableObject
     /// <summary>Set by the shell: resolve unsaved Studio edits (false = cancel), then show Studio.</summary>
     public Func<Task<bool>>? BeforeEdit { get; set; }
     public Func<Task>? EditOpened { get; set; }
+    /// <summary>Opens the shortcuts page on this crosshair's row.</summary>
+    public Func<string, Task>? ShortcutRequested { get; set; }
+
+    [RelayCommand]
+    private async Task AssignShortcutAsync(LibraryCard? card)
+    {
+        if (card is { IsPreset: false } && ShortcutRequested != null) await ShortcutRequested(card.Design.Id).ConfigureAwait(true);
+    }
 
     [RelayCommand]
     private async Task EditAsync(LibraryCard? card)
@@ -331,6 +341,11 @@ public sealed partial class LibraryViewModel : ObservableObject
         catch (Exception) { Error = ErrorText.For(null); }
     }
 
+    public const string GalleryUrl = "https://primebuild-pc.github.io/LightCrosshair/gallery/";
+
+    [RelayCommand]
+    private void OpenGallery() => _ui.OpenUrl(GalleryUrl);
+
     [RelayCommand]
     private async Task PasteCodeAsync()
     {
@@ -342,11 +357,21 @@ public sealed partial class LibraryViewModel : ObservableObject
         }
         try
         {
+            // Game codes are only approximations: show them on the Studio canvas instead of saving them.
+            if (GameCodes.TryConvert(code, GameCodes.ScreenHeight(_core.Snapshot), out var game))
+            {
+                if (BeforeEdit is not null && !await BeforeEdit().ConfigureAwait(true)) return;
+                var notice = _studio.LoadGameCodeAsync(game!);
+                if (EditOpened is not null) await EditOpened().ConfigureAwait(true);
+                await notice.ConfigureAwait(true);
+                return;
+            }
             var design = await _core.DecodeShareCodeAsync(code).ConfigureAwait(true);
             if (string.IsNullOrWhiteSpace(design.Name)) design.Name = Loc.Instance["Name_NewCrosshair"];
             await _core.SaveCrosshairAsync(design).ConfigureAwait(true);
             _ui.Toast(Loc.Instance["Toast_Saved"]);
         }
+        catch (FormatException) { Error = Loc.Instance["GameCode_Error"]; }
         catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
         catch (Exception) { Error = ErrorText.For(null); }
     }
@@ -423,14 +448,16 @@ public sealed partial class LibraryViewModel : ObservableObject
         if (design.Layers.Exists(layer => layer.Kind == LayerKind.Chevron)) tags.Add("chevron");
         if (design.Layers.Exists(layer => layer.Kind == LayerKind.Arms && System.Numerics.BitOperations.PopCount((uint)layer.Arms) < 3)) tags.Add("unusual");
         if (design.Layers.Exists(layer => layer.Outline)) tags.Add("outlined");
-        if (design.Layers.Count <= 2) tags.Add("minimal");
+        bool image = design.Layers.Exists(layer => layer.Kind == LayerKind.Image);
+        if (image) tags.Add("image");
+        if (!image && design.Layers.Count <= 2) tags.Add("minimal");
         return tags;
     }
 }
 
 public sealed class ThumbnailCache
 {
-    private const int MaxEntries = 48;
+    private const int MaxEntries = 128;
     private readonly Dictionary<string, string> _png = new();
     private readonly List<string> _order = new();
 

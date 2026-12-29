@@ -16,7 +16,7 @@
   ./scripts/build-msix.ps1 -Version 2.0.0 -Sign    # sideload test bundle + LightCrosshair-test.cer
 #>
 param(
-    [string]$Version = '2.1.0',
+    [string]$Version = '2.2.0',
     [ValidateSet('win-x64', 'win-arm64')][string[]]$Runtimes = @('win-x64', 'win-arm64'),
     [switch]$Sign
 )
@@ -72,6 +72,7 @@ foreach ($runtime in $Runtimes) {
     $identity.ProcessorArchitecture = $arch
     $manifest.Save((Join-Path $layout 'AppxManifest.xml'))
     # Copy the contents: publish already created Assets (icon.ico), and copying the folder itself would nest it as Assets\Assets.
+    foreach ($notice in 'LICENSE.md', 'docs/THIRD_PARTY_NOTICES.md') { Copy-Item -LiteralPath (Join-Path $repo $notice) -Destination $layout }
     New-Item -ItemType Directory -Path (Join-Path $layout 'Assets') -Force | Out-Null
     Copy-Item -Path (Join-Path $source 'Assets\*') -Destination (Join-Path $layout 'Assets') -Recurse -Force
     # Index only the logos: indexing the whole layout would treat the satellite-assembly folders (it, ja, ...) as languages.

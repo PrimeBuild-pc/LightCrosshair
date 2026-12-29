@@ -25,7 +25,7 @@
       </DrawingBrush.Drawing>
     </DrawingBrush>
   </UserControl.Resources>
-  <Grid>
+  <Grid Background="Transparent" AllowDrop="True" PreviewDragEnter="OnFileDragOver" PreviewDragOver="OnFileDragOver" PreviewDrop="OnFileDrop">
     <Grid.ColumnDefinitions>
       <ColumnDefinition Width="*"/>
       <ColumnDefinition Width="320"/>
@@ -211,7 +211,9 @@
               <TextBox Text="{Binding LayerName, UpdateSourceTrigger=LostFocus}" AutomationProperties.Name="{loc:Tr Studio_Name}" Margin="0,4,0,8"/>
               <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Studio_Shape}" Visibility="{Binding ShowShape, Converter={StaticResource Vis}}"/>
               <controls:NumberSlider Caption="{loc:Tr Studio_Length}" Value="{Binding Length}" Minimum="1" Maximum="256" Unit="{loc:Tr Unit_Px}" Visibility="{Binding ShowShape, Converter={StaticResource Vis}}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
+              <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Studio_EvenHint}" TextWrapping="Wrap" Margin="0,0,0,8" Visibility="{Binding ShowLengthHint, Converter={StaticResource Vis}}"/>
               <controls:NumberSlider Caption="{loc:Tr Studio_Thickness}" Value="{Binding Thickness}" Minimum="1" Maximum="64" Unit="{loc:Tr Unit_Px}" Visibility="{Binding ShowThickness, Converter={StaticResource Vis}}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
+              <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Studio_EvenHint}" TextWrapping="Wrap" Margin="0,0,0,8" Visibility="{Binding ShowThicknessHint, Converter={StaticResource Vis}}"/>
               <controls:NumberSlider Caption="{loc:Tr Studio_Gap}" Value="{Binding Gap}" Minimum="0" Maximum="128" Unit="{loc:Tr Unit_Px}" Visibility="{Binding ShowGap, Converter={StaticResource Vis}}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
               <UniformGrid Columns="2" Visibility="{Binding ShowArms, Converter={StaticResource Vis}}" Margin="0,4,0,8">
                 <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Studio_ArmTop}" IsChecked="{Binding ArmTop}" Margin="0,4,8,4" AutomationProperties.Name="{loc:Tr Studio_ArmTop}"/>
@@ -240,6 +242,9 @@
                 <controls:NumberSlider Caption="{loc:Tr Studio_ImageScale}" Value="{Binding ImageScale}" Minimum="0.1" Maximum="4" Integer="False" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
                 <Button Content="{loc:Tr Studio_ImportImage}" Command="{Binding ImportImageCommand}" HorizontalAlignment="Left" AutomationProperties.Name="{loc:Tr Studio_ImportImage}"/>
               </StackPanel>
+              <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Studio_Glow}"/>
+              <controls:NumberSlider Caption="{loc:Tr Studio_GlowSize}" Value="{Binding Glow}" Minimum="0" Maximum="16" Unit="{loc:Tr Unit_Px}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}"/>
+              <controls:ColorField Caption="{loc:Tr Studio_GlowColor}" Value="{Binding GlowColor}" DragStartedCommand="{Binding BeginEditCommand}" DragCompletedCommand="{Binding EndEditCommand}" Visibility="{Binding ShowGlowColor, Converter={StaticResource Vis}}"/>
               <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Studio_AntiAlias}" IsChecked="{Binding AntiAlias}" Margin="0,12,0,0" AutomationProperties.Name="{loc:Tr Studio_AntiAlias}"/>
             </StackPanel>
           </StackPanel>

@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>直径</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>辺</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>太さ</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>画面の中央にぴったり合わせるには偶数の値を使ってください。</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>間隔</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>アーム</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>上</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>アウトラインの太さ</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>アウトラインの色</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>画像の倍率</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>PNG を読み込む</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>画像をインポート</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>グロー</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>半径</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>グローの色</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>エッジを滑らかに</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>クロスヘアは最大 8 レイヤーです。</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>編集するにはレイヤーを追加してください。</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>円</value></data>
   <data name="Tag_box" xml:space="preserve"><value>ボックス</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>山形</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>画像</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>個性的</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>ミニマル</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>アウトライン</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>新しいバージョンがあります: {0}。</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>このビルド（{0}）は最新リリース（{1}）より新しいです。</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>更新を確認できませんでした。後でもう一度試してください。</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>最新リリース（{0}）とこのビルド（{1}）を比較できませんでした。</value></data>
   <data name="Settings_About" xml:space="preserve"><value>情報</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>バージョン {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Web サイト</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>ソースコード</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>ゲームの互換性</value></data>
   <data name="Settings_License" xml:space="preserve"><value>ライセンス</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0。Copyright 2024 LightCrosshair。</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>LightCrosshair を終了</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>リリースを開く</value></data>
-  <data name="File_Png" xml:space="preserve"><value>PNG 画像|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>画像|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>このファイル形式には対応していません。PNG、JPG、BMP、WEBP、SVG を使用してください。</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>画像を読み込めませんでした。</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>この WEBP 画像を読み込めませんでした。Microsoft Store から「WebP 画像拡張機能」をインストールしてください。</value></data>
   <data name="File_Exe" xml:space="preserve"><value>プログラム|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>LightCrosshair クロスヘア|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>LightCrosshair クロスヘアを読み込む|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>ダイアログを閉じる</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>押して隠す / 表示</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>ボタンを割り当てるまでオフです（通常はマウスの右ボタン）。ゲームのエイムが切り替え式なら「押して隠す / 表示」を使います。</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>今すぐ更新</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>ダウンロードページを開く</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>次のコマンドで更新してください: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>更新をダウンロードしています</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>インストーラーを起動しました。LightCrosshair は再起動します。</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>更新のダウンロード、検証、またはインストールができませんでした。</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>クロスヘアを調整</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>調整中: 矢印キーで移動（Shift: 10 px）、PgUp/PgDn でサイズ、Ins/Del で不透明度、Home で中央に戻します。同じキーか Esc で終了します。30 秒操作がないと自動的に終了します。</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>クロスヘアの位置</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>全体の位置を使う</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>ゲームウィンドウの中央に表示</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>ウィンドウ表示のゲーム向け: クロスヘアはモニターではなくゲームウィンドウに追従します。</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>クロスヘアのショートカット</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>クロスヘアごとに1つのショートカットで直接切り替えます。「次へ」「前へ」と同じく、ゲームにはキーが届きません。</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>代替クロスヘア</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>照準中やリーン中、武器の切り替え時に別のクロスヘアを表示します。ゲームには引き続きキーが届きます。独自のルールを持つゲームでは、全アプリ向けのルールは無視されます。</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>照準するまで非表示</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>これらのキーはクロスヘアを隠します(インベントリ、マップ)。照準キーか表示/非表示のショートカットを押すと戻ります。ゲームには引き続きキーが届きます。</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>追加</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>削除</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>押している間</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>押すたびにオン/オフ</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>これに切り替え</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>すべてのアプリ</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>適用先</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>このクロスヘアにはすでにショートカットがあります。</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>ここでは最大{0}件です。</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>ショートカットを割り当て</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>ショートカット: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>{0} から読み込みました。保存前に確認してください</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>このゲームコードは読み取れませんでした。</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>ゲーム画面と比べてください。変換は近似です。</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>高さ {0} ピクセルの画面からお使いの画面に合わせてサイズを調整しました。</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>旧 CS:GO 形式のため、サイズと間隔は推定値です。</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>移動中や射撃中の広がりは再現されません。</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>反動への追従は再現されません。</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>負の間隔は 0 として描画されます。</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>一部のサイズはスタジオの上限・下限に合わせました。</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>部分的な縁取りはすべての辺に描画されます。</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>縁取りの透明度は引き継がれません。</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>このクロスヘアのスタイルは近似です。</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>ADS 時のクロスヘアは変換されません。</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>スナイパースコープのクロスヘアは変換されません。</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>変換されなかった設定: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>コードギャラリー</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>画面酔い対策の点</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>画面の端の近くに固定点を表示</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>ゲーム中の画面酔いを和らげる可能性がある、動かない目印です。クリックは透過し、プレイ中に再描画されません。</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>左右の端</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>四隅</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>点の大きさ</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>点の不透明度</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>マウスカーソルに追従</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>照準がカーソルと一緒に動きます。カーソルを中央に固定するシューティングゲームでは不要です。</value></data>
 </root>

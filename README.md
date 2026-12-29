@@ -75,9 +75,10 @@ The overlay runs in a tiny resident process that is separate from the settings w
 
 ### Library and sharing
 
-- 44 original presets to start from. Pick one, name your copy and use it right away.
+- 84 presets to start from: 44 drawn shapes and 40 CC0 images by Kenney. Pick one, name your copy and use it right away.
 - Favorites, search and tag filters. Next/previous hotkeys cycle through your favorites, or through all saved crosshairs when you have fewer than two favorites.
 - `LC2:` share codes for vector designs and `.lcx.json` import/export with embedded images.
+- Import [CS2 and Valorant crosshair codes](docs/GAME_CODES.md), and browse the [code gallery](docs/gallery/README.md).
 
 ### Game profiles
 
@@ -103,6 +104,7 @@ The overlay runs in a tiny resident process that is separate from the settings w
 ### And also
 
 - Monitor selection by model name, position offsets, startup with Windows and automatic backups.
+- [Command line](docs/SETTINGS.md#command-line) for Stream Deck and AutoHotkey.
 - English, Tiếng Việt, 繁體中文, 简体中文, Русский, Français, Deutsch, עברית, 한국어, Español, 日本語, Polski, Português (Brasil), Türkçe, العربية, Bahasa Indonesia, Italiano, فارسی, Magyar and Українська (right-to-left layout for Arabic, Hebrew and Persian).
 
 ## Installation
@@ -166,7 +168,7 @@ Charts and the table use decimal MB and CPU as a percentage of one logical core;
 
 ## Limitations and safety
 
-- Use windowed or borderless mode. Exclusive fullscreen can hide desktop overlays.
+- Use windowed or borderless mode. Exclusive fullscreen can hide desktop overlays. See [Game compatibility](docs/COMPATIBILITY.md).
 - LightCrosshair does not inject into games, read game memory, capture the screen or install a kernel driver. Still, check the rules of each game and anti-cheat system: this does not guarantee that overlays are allowed. [How it works](docs/HOW-IT-WORKS.md) lists what the app changes, reads and connects to.
 - NVIDIA Digital Vibrance and per-app FPS caps are **not yet verified on NVIDIA hardware**.
 - Display-color support depends on the driver and display mode, and colors apply to the whole display. Failures are reported in the app and logged.
@@ -175,7 +177,7 @@ Charts and the table use decimal MB and CPU as a percentage of one logical core;
 
 ## Documentation
 
-[Settings guide](docs/SETTINGS.md) · [How it works](docs/HOW-IT-WORKS.md) · [Changelog](CHANGELOG.md) · [Performance data](docs/perf/README.md) · [Third-party notices](docs/THIRD_PARTY_NOTICES.md)
+[Settings guide](docs/SETTINGS.md) · [How it works](docs/HOW-IT-WORKS.md) · [Game codes](docs/GAME_CODES.md) · [Changelog](CHANGELOG.md) · [Performance data](docs/perf/README.md) · [Third-party notices](docs/THIRD_PARTY_NOTICES.md)
 
 To build from source, install the .NET 10 SDK and run `dotnet build -c Release` and `dotnet test -c Release`; `pwsh scripts/build-release.ps1` produces the x64 and ARM64 packages.
 

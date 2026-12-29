@@ -32,6 +32,20 @@ internal static class TrayMenu
     internal static ToolStripMenuItem Item(string text, EventHandler onClick) =>
         new(text, null, onClick) { Padding = new Padding(8, 7, 12, 7), ForeColor = TextPrimary };
 
+    /// <summary>A submenu in the same look, with room for a check mark.</summary>
+    internal static ToolStripMenuItem Submenu(ContextMenuStrip menu, string text)
+    {
+        var item = new ToolStripMenuItem(text) { Padding = new Padding(8, 7, 12, 7), ForeColor = TextPrimary };
+        var dropDown = new ToolStripDropDownMenu
+        {
+            Renderer = menu.Renderer, ShowImageMargin = false, ShowCheckMargin = true, BackColor = Surface, ForeColor = TextPrimary,
+            Padding = menu.Padding, Font = menu.Font, OwnerItem = item,
+        };
+        dropDown.HandleCreated += (_, _) => RoundCorners(dropDown.Handle);
+        item.DropDown = dropDown;
+        return item;
+    }
+
     private static void RoundCorners(IntPtr hwnd)
     {
         // Windows 11 only; older builds ignore unknown attributes.
@@ -72,10 +86,28 @@ internal static class TrayMenu
             e.Graphics.FillRectangle(accent, x, bounds.Y + bounds.Height / 2 - 6, 2, 12);
         }
 
+        // The system check box is light; a plain accent tick matches the menu.
+        protected override void OnRenderItemCheck(ToolStripItemImageRenderEventArgs e)
+        {
+            var box = e.ImageRectangle;
+            using var pen = new Pen(Accent, Math.Max(2, box.Width / 8f));
+            e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
+            e.Graphics.DrawLines(pen, [
+                new PointF(box.X + box.Width * .15f, box.Y + box.Height * .52f),
+                new PointF(box.X + box.Width * .4f, box.Y + box.Height * .76f),
+                new PointF(box.X + box.Width * .85f, box.Y + box.Height * .26f)]);
+        }
+
         protected override void OnRenderItemText(ToolStripItemTextRenderEventArgs e)
         {
             e.TextColor = e.Item.Enabled ? TextPrimary : TextDisabled;
             base.OnRenderItemText(e);
+        }
+
+        protected override void OnRenderArrow(ToolStripArrowRenderEventArgs e)
+        {
+            e.ArrowColor = TextPrimary;
+            base.OnRenderArrow(e);
         }
 
         protected override void OnRenderSeparator(ToolStripSeparatorRenderEventArgs e)

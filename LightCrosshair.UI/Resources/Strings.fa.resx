@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>قطر</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>ضلع</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>ضخامت</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>برای قرارگیری دقیق در مرکز صفحه، از مقدار زوج استفاده کنید.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>فاصلهٔ مرکزی</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>بازوها</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>بالا</value></data>
@@ -114,7 +115,10 @@
   <data name="Studio_OutlineThickness" xml:space="preserve"><value>ضخامت خط دور</value></data>
   <data name="Studio_OutlineColor" xml:space="preserve"><value>رنگ خط دور</value></data>
   <data name="Studio_ImageScale" xml:space="preserve"><value>مقیاس تصویر</value></data>
-  <data name="Studio_ImportImage" xml:space="preserve"><value>درون‌ریزی PNG</value></data>
+  <data name="Studio_ImportImage" xml:space="preserve"><value>وارد کردن تصویر</value></data>
+  <data name="Studio_Glow" xml:space="preserve"><value>درخشش</value></data>
+  <data name="Studio_GlowSize" xml:space="preserve"><value>شعاع</value></data>
+  <data name="Studio_GlowColor" xml:space="preserve"><value>رنگ درخشش</value></data>
   <data name="Studio_AntiAlias" xml:space="preserve"><value>نرم کردن لبه‌ها</value></data>
   <data name="Studio_MaxLayers" xml:space="preserve"><value>هر نشانگر هدف حداکثر 8 لایه دارد.</value></data>
   <data name="Studio_NoLayer" xml:space="preserve"><value>برای ویرایش، یک لایه اضافه کنید.</value></data>
@@ -150,6 +154,7 @@
   <data name="Tag_circle" xml:space="preserve"><value>دایره</value></data>
   <data name="Tag_box" xml:space="preserve"><value>کادر</value></data>
   <data name="Tag_chevron" xml:space="preserve"><value>پیکان</value></data>
+  <data name="Tag_image" xml:space="preserve"><value>تصاویر</value></data>
   <data name="Tag_unusual" xml:space="preserve"><value>نامتعارف</value></data>
   <data name="Tag_minimal" xml:space="preserve"><value>ساده</value></data>
   <data name="Tag_outlined" xml:space="preserve"><value>با خط دور</value></data>
@@ -273,16 +278,19 @@
   <data name="Settings_UpdateAvailable" xml:space="preserve"><value>نسخهٔ جدیدتری موجود است: {0}.</value></data>
   <data name="Settings_LocalNewer" xml:space="preserve"><value>این ساخت ({0}) از آخرین انتشار ({1}) جدیدتر است.</value></data>
   <data name="Settings_CheckFailed" xml:space="preserve"><value>بررسی به‌روزرسانی ممکن نشد. بعداً دوباره تلاش کنید.</value></data>
-  <data name="Settings_CompareFailed" xml:space="preserve"><value>مقایسهٔ آخرین انتشار ({0}) با این ساخت ({1}) ممکن نشد.</value></data>
   <data name="Settings_About" xml:space="preserve"><value>درباره</value></data>
   <data name="Settings_Version" xml:space="preserve"><value>نسخهٔ {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>وب‌سایت</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>کد منبع</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>سازگاری با بازی‌ها</value></data>
   <data name="Settings_License" xml:space="preserve"><value>پروانه</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. حق نشر 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>خروج از LightCrosshair</value></data>
   <data name="Settings_OpenReleases" xml:space="preserve"><value>باز کردن صفحهٔ انتشارها</value></data>
-  <data name="File_Png" xml:space="preserve"><value>تصویر PNG|*.png</value></data>
+  <data name="File_Image" xml:space="preserve"><value>تصویر|*.png;*.jpg;*.jpeg;*.bmp;*.webp;*.svg</value></data>
+  <data name="Error_ImageFormat" xml:space="preserve"><value>این نوع فایل پشتیبانی نمی‌شود. از PNG، JPG، BMP، WEBP یا SVG استفاده کنید.</value></data>
+  <data name="Error_ImageRead" xml:space="preserve"><value>تصویر خوانده نشد.</value></data>
+  <data name="Error_ImageWebp" xml:space="preserve"><value>این تصویر WEBP خوانده نشد. «WebP Image Extensions» را از Microsoft Store نصب کنید.</value></data>
   <data name="File_Exe" xml:space="preserve"><value>برنامه|*.exe</value></data>
   <data name="File_Export" xml:space="preserve"><value>نشانگرهای LightCrosshair|*.lcx.json</value></data>
   <data name="File_Import" xml:space="preserve"><value>درون‌ریزی نشانگرهای LightCrosshair|*.lcx.json</value></data>
@@ -333,4 +341,70 @@
   <data name="Dialog_Close" xml:space="preserve"><value>بستن کادر گفتگو</value></data>
   <data name="Hotkeys_PressHide" xml:space="preserve"><value>فشردن برای پنهان / نمایش</value></data>
   <data name="Hotkeys_AimHint" xml:space="preserve"><value>تا وقتی دکمه‌ای (معمولاً دکمهٔ راست ماوس) اختصاص ندهید خاموش است. اگر بازی شما نشانه‌گیری تغییر وضعیتی دارد، از «فشردن برای پنهان / نمایش» استفاده کنید.</value></data>
+  <data name="Settings_UpdateNow" xml:space="preserve"><value>اکنون به‌روزرسانی شود</value></data>
+  <data name="Settings_OpenDownload" xml:space="preserve"><value>باز کردن صفحهٔ دانلود</value></data>
+  <data name="Settings_UpdateCommand" xml:space="preserve"><value>با این فرمان به‌روزرسانی کنید: {0}</value></data>
+  <data name="Settings_Downloading" xml:space="preserve"><value>در حال دانلود به‌روزرسانی</value></data>
+  <data name="Settings_Installing" xml:space="preserve"><value>نصب‌کننده اجرا شد. LightCrosshair دوباره راه‌اندازی می‌شود.</value></data>
+  <data name="Settings_InstallFailed" xml:space="preserve"><value>دانلود، تأیید یا نصب به‌روزرسانی ممکن نشد.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>تنظیم نشانه‌گیر</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>هنگام فعال بودن: کلیدهای جهت جابه‌جا می‌کنند (Shift: ‏۱۰ پیکسل)، PgUp/PgDn اندازه، Ins/Del شفافیت و Home مرکز کردن است. برای پایان دوباره همان کلید یا Esc را بزنید؛ پس از ۳۰ ثانیه خودکار پایان می‌یابد.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>موقعیت نشانه‌گیر</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>استفاده از موقعیت سراسری</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>مرکز کردن روی پنجره بازی</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>برای بازی‌های پنجره‌ای: نشانه‌گیر به‌جای نمایشگر، پنجره بازی را دنبال می‌کند.</value>
+  </data>
+  <data name="Hotkeys_CrosshairKeys" xml:space="preserve"><value>میان‌برهای نشانه</value></data>
+  <data name="Hotkeys_CrosshairKeysHelp" xml:space="preserve"><value>برای هر نشانه یک میان‌بر تا مستقیم به آن بروید. مانند بعدی و قبلی، بازی کلید را دریافت نمی‌کند.</value></data>
+  <data name="Hotkeys_Alternate" xml:space="preserve"><value>نشانهٔ جایگزین</value></data>
+  <data name="Hotkeys_AlternateHelp" xml:space="preserve"><value>نشانه‌ای دیگر هنگام نشانه‌گیری یا خم شدن، یا هنگام تعویض سلاح. بازی همچنان کلید را دریافت می‌کند. بازی‌ای که قواعد خودش را دارد قواعد همهٔ برنامه‌ها را نادیده می‌گیرد.</value></data>
+  <data name="Hotkeys_Hide" xml:space="preserve"><value>پنهان تا زمان نشانه‌گیری</value></data>
+  <data name="Hotkeys_HideHelp" xml:space="preserve"><value>این کلیدها نشانه را پنهان می‌کنند (کوله‌پشتی، نقشه) تا وقتی کلید نشانه‌گیری یا میان‌بر نمایش/پنهان کردن را بزنید. بازی همچنان آن‌ها را دریافت می‌کند.</value></data>
+  <data name="Hotkeys_Add" xml:space="preserve"><value>افزودن</value></data>
+  <data name="Hotkeys_Remove" xml:space="preserve"><value>حذف</value></data>
+  <data name="Hotkeys_RuleHold" xml:space="preserve"><value>تا وقتی نگه داشته شود</value></data>
+  <data name="Hotkeys_RuleToggle" xml:space="preserve"><value>فشار برای روشن/خاموش</value></data>
+  <data name="Hotkeys_RuleSet" xml:space="preserve"><value>رفتن به این</value></data>
+  <data name="Hotkeys_AllApps" xml:space="preserve"><value>همهٔ برنامه‌ها</value></data>
+  <data name="Hotkeys_Scope" xml:space="preserve"><value>اعمال برای</value></data>
+  <data name="Hotkeys_OneKey" xml:space="preserve"><value>این نشانه از قبل میان‌بر دارد.</value></data>
+  <data name="Hotkeys_Limit" xml:space="preserve"><value>اینجا حداکثر {0}.</value></data>
+  <data name="Library_AssignShortcut" xml:space="preserve"><value>تعیین میان‌بر</value></data>
+  <data name="Library_Shortcut" xml:space="preserve"><value>میان‌بر: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>از {0} وارد شد: پیش از ذخیره بررسی کنید</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>خواندن این کد بازی ممکن نشد.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>آن را با بازی مقایسه کنید: تبدیل تقریبی است.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>اندازه‌ها از صفحه‌ای به ارتفاع {0} پیکسل با صفحهٔ شما تنظیم شدند.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>قالب قدیمی CS:GO: اندازه‌ها و فاصله تخمینی هستند.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>پراکندگی هنگام حرکت یا شلیک بازسازی نمی‌شود.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>دنبال کردن لگد سلاح بازسازی نمی‌شود.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>فاصلهٔ منفی صفر رسم می‌شود.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>برخی اندازه‌ها به محدودهٔ مجاز استودیو محدود شدند.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>حاشیهٔ جزئی در همهٔ سمت‌ها رسم می‌شود.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>شفافیت حاشیه حفظ نمی‌شود.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>این سبک نشانه‌گیر تقریبی است.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>نشانه‌گیر هنگام هدف‌گیری (ADS) تبدیل نمی‌شود.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>نشانه‌گیر دوربین تک‌تیرانداز تبدیل نمی‌شود.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>تنظیمات تبدیل‌نشده: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>گالری کدها</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>نقطه‌های ضد حالت تهوع</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>نمایش نقطه‌های ثابت نزدیک لبه‌های صفحه</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>نقطه‌های مرجع ثابتی که می‌توانند حالت تهوع هنگام بازی را کم کنند. کلیک نمی‌گیرند و هنگام بازی دوباره رسم نمی‌شوند.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>سمت چپ و راست</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>گوشه‌ها</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>اندازه نقطه</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>شفافیت نقطه</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>دنبال کردن نشانگر ماوس</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>نشانه‌گیر همراه نشانگر حرکت می‌کند. در بازی‌های تیراندازی که نشانگر را در مرکز قفل می‌کنند لازم نیست.</value></data>
 </root>

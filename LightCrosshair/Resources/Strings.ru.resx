@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Создать профиль для {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>Похоже, {0} работает в эксклюзивном полноэкранном режиме. Если прицела не видно, переключите игру в оконный режим без рамки.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Не удалось восстановить исходные цвета. Перезапустите LightCrosshair для повторной попытки.</value>
   </data>
@@ -81,4 +82,14 @@
   <data name="CleanupProtect" xml:space="preserve"><value>Не удалось защитить {0} при доступе к {1}.</value></data>
   <data name="CleanupReparse" xml:space="preserve"><value>Отклонён обход или удаление точки повторной обработки: {0}.</value></data>
   <data name="CleanupUnexpected" xml:space="preserve"><value>Неожиданный объект файловой системы: {0}.</value></data>
+  <data name="UpdateAvailable" xml:space="preserve"><value>Доступна версия LightCrosshair {0}.</value></data>
+  <data name="TrayUpdate" xml:space="preserve"><value>Обновить до {0}</value></data>
+  <data name="UpdateFailed" xml:space="preserve"><value>Не удалось установить обновление.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Размер {2}%  ·  Непрозрачность {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Стрелки: сдвиг (Shift: 10 пкс)  ·  PgUp/PgDn: размер  ·  Ins/Del: непрозрачность  ·  Home: по центру  ·  Esc: готово</value>
+  </data>
+  <data name="TrayCrosshairs" xml:space="preserve"><value>Прицелы</value></data>
 </root>
