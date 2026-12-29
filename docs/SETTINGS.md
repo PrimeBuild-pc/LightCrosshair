@@ -233,8 +233,8 @@ With LightCrosshair running, a second call of `LightCrosshair.exe` sends it one 
 
 The exit code is 0 when done, 1 when the command was refused (unknown crosshair name, incomplete command) and 2 when LightCrosshair is not running. A command never starts the app, and only your own Windows user can send one. Nothing is printed.
 
-- **Stream Deck:** add a **System → Open** action with `"C:\Program Files\LightCrosshair\LightCrosshair.exe" --toggle` (use your folder for a portable copy).
-- **AutoHotkey v2:** `F8::RunWait '"C:\Program Files\LightCrosshair\LightCrosshair.exe" --crosshair "Sniper"'`
+- **Stream Deck:** add a **System → Open** action with `"C:\Users\<you>\AppData\Local\Programs\LightCrosshair\LightCrosshair.exe" --toggle` (use your folder for a portable copy).
+- **AutoHotkey v2:** `F8::RunWait '"C:\Users\<you>\AppData\Local\Programs\LightCrosshair\LightCrosshair.exe" --crosshair "Sniper"'`
 
 The Microsoft Store version installs in a protected folder that these tools usually cannot call by path; use its hotkeys instead.
 

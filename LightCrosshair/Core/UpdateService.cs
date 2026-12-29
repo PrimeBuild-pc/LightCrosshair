@@ -166,12 +166,19 @@ internal sealed class UpdateService
 
     internal static UpdateAction DetectChannel()
     {
-        using var machine = RegistryKey.OpenBaseKey(RegistryHive.LocalMachine, RegistryView.Registry64);
-        using var key = machine.OpenSubKey(@"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\LightCrosshair_is1");
+        static string? Location(RegistryHive hive)
+        {
+            using var root = RegistryKey.OpenBaseKey(hive, RegistryView.Registry64);
+            using var key = root.OpenSubKey(@"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\LightCrosshair_is1");
+            return key?.GetValue("InstallLocation") as string;
+        }
         string chocolatey = Environment.GetEnvironmentVariable("ChocolateyInstall")
             ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "chocolatey");
-        return Channel(AppContext.BaseDirectory, key?.GetValue("InstallLocation") as string,
-            Directory.Exists(Path.Combine(chocolatey, "lib", "lightcrosshair")), RuntimeInformation.ProcessArchitecture);
+        bool managed = Directory.Exists(Path.Combine(chocolatey, "lib", "lightcrosshair"));
+        // Installed per user by default; machine-wide with /ALLUSERS and up to 2.1.0.
+        var user = Channel(AppContext.BaseDirectory, Location(RegistryHive.CurrentUser), managed, RuntimeInformation.ProcessArchitecture);
+        return user != UpdateAction.OpenPage ? user
+            : Channel(AppContext.BaseDirectory, Location(RegistryHive.LocalMachine), managed, RuntimeInformation.ProcessArchitecture);
     }
 
     private sealed class ReleaseDto

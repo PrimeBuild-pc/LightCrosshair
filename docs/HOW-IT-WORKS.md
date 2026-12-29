@@ -16,7 +16,7 @@ The crosshair is a separate, transparent, always-on-top window. Mouse clicks pas
 | Zoom and Dark Boost, for the whole desktop | Only while you turn them on with a key or mouse button. Both are off and have no key until you set one | See [Zoom and Dark Boost](#zoom-and-dark-boost) |
 | NVIDIA driver profile of a game (FPS cap) | Only if you save a game with a driver FPS cap | Stays after exit. See [NVIDIA FPS cap](#nvidia-fps-cap) |
 
-The app runs without administrator rights. The installer needs them because it installs for the whole PC. LightCrosshair does not install a driver or a Windows service.
+The app runs without administrator rights. Neither does the installer: it installs for your Windows account, in `%LOCALAPPDATA%\Programs\LightCrosshair` (installing for the whole PC with `/ALLUSERS` needs them). LightCrosshair does not install a driver or a Windows service.
 
 ### Display colors
 

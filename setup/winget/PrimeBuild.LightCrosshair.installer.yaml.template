@@ -2,7 +2,7 @@
 PackageIdentifier: PrimeBuild.LightCrosshair
 PackageVersion: 2.0.0
 InstallerType: inno
-Scope: machine
+Scope: user
 UpgradeBehavior: install
 Dependencies:
   PackageDependencies:

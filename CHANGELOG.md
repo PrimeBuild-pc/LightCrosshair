@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 2.2.0
+
+### Changed
+
+- **No more administrator prompt** to install or update: LightCrosshair now installs for your Windows account, in `%LOCALAPPDATA%\Programs\LightCrosshair`. Updating from 2.1.0 or older asks for it one last time, to remove the copy installed for the whole PC; settings are kept, and you are asked to exit the app first. `/ALLUSERS` still installs for the whole PC.
 
 ### Added
 
