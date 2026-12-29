@@ -26,6 +26,8 @@ internal static class Program
         }
     }
     internal static string PipeName => ContractInfo.PipeName(Process.GetCurrentProcess().SessionId) + TestSuffix;
+    internal static string CommandPipeName => PipeName + ".cmd";
+    private static string MutexName => @"Local\LightCrosshair.Core" + TestSuffix;
     internal static string QuitEventName => @"Local\LightCrosshair.Core.Quit" + TestSuffix;
     private static string TestInstanceSuffix()
     {
@@ -40,7 +42,15 @@ internal static class Program
     private static int Main(string[] args)
     {
         if (NvidiaHelperHost.IsHelperInvocation(args)) return NvidiaHelperHost.Run(args);
-        using var mutex = new Mutex(true, @"Local\LightCrosshair.Core" + TestSuffix, out bool created);
+        // A command goes to the running copy and never starts one.
+        if (CommandPipe.TryParse(args, out string? command))
+        {
+            if (command is null) return CommandPipe.ExitFailed;
+            if (!Mutex.TryOpenExisting(MutexName, out var running)) return CommandPipe.ExitNotRunning;
+            running.Dispose();
+            return CommandPipe.Send(CommandPipeName, command);
+        }
+        using var mutex = new Mutex(true, MutexName, out bool created);
         bool cleanup = args is ["--cleanup"];
         if (cleanup && !Environment.UserInteractive) return 1;
         if (cleanup) UserCleanup.Language = "auto";

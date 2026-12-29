@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>此处最多 {0} 个。</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>分配快捷键</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>快捷键：{0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>已从 {0} 导入：保存前请检查</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>无法读取此游戏代码。</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>请与游戏对比：转换结果只是近似值。</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>尺寸已从高 {0} 像素的屏幕缩放到你的屏幕。</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>旧版 CS:GO 格式：尺寸和间距为估算值。</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>无法还原移动或射击时的扩散。</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>无法还原跟随后坐力的效果。</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>负间距按零绘制。</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>部分尺寸已限制在工作室允许的范围内。</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>局部描边会绘制在所有边上。</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>不保留描边透明度。</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>此准星样式为近似效果。</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>不转换开镜（ADS）准星。</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>不转换狙击镜准星。</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>未转换的设置：{0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>代码库</value></data>
 </root>

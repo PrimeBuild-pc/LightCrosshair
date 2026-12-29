@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>Тут не більше {0}.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Призначити сполучення</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Сполучення: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Імпортовано з {0}: перевірте перед збереженням</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Не вдалося прочитати цей ігровий код.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Порівняйте з грою: перетворення наближене.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Розміри перераховано з екрана заввишки {0} пікселів на ваш.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Старий формат CS:GO: розміри та проміжок оціночні.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Розкид під час руху та стрільби не відтворюється.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Слідування за віддачею не відтворюється.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Від’ємний проміжок малюється як нульовий.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Деякі розміри обмежено тим, що дозволяє Студія.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Часткове обведення малюється з усіх боків.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Прозорість обведення не зберігається.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Цей стиль прицілу передано наближено.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Приціл під час прицілювання (ADS) не перетворюється.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Снайперський приціл не перетворюється.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Неперетворені налаштування: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Галерея кодів</value></data>
 </root>

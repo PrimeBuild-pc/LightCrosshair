@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>Al massimo {0} qui.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Assegna scorciatoia</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Scorciatoia: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Importato da {0}: controllalo prima di salvare</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Impossibile leggere questo codice di gioco.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Confrontalo con il gioco: la conversione è approssimativa.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Le misure sono state adattate da uno schermo alto {0} pixel al tuo.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Vecchio formato CS:GO: misure e distanza sono stimate.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>L'allargamento durante movimento o fuoco non è riprodotto.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Il mirino che segue il rinculo non è riprodotto.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Una distanza negativa viene disegnata come zero.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Alcune misure sono state limitate ai valori consentiti dallo Studio.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Il contorno parziale è disegnato su tutti i lati.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>La trasparenza del contorno non viene mantenuta.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Questo stile di mirino è approssimato.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Il mirino per la mira (ADS) non viene convertito.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Il mirino del cecchino non viene convertito.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Impostazioni non convertite: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Galleria di codici</value></data>
 </root>

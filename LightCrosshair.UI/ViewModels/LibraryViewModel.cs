@@ -341,6 +341,11 @@ public sealed partial class LibraryViewModel : ObservableObject
         catch (Exception) { Error = ErrorText.For(null); }
     }
 
+    public const string GalleryUrl = "https://primebuild-pc.github.io/LightCrosshair/gallery/";
+
+    [RelayCommand]
+    private void OpenGallery() => _ui.OpenUrl(GalleryUrl);
+
     [RelayCommand]
     private async Task PasteCodeAsync()
     {
@@ -352,11 +357,21 @@ public sealed partial class LibraryViewModel : ObservableObject
         }
         try
         {
+            // Game codes are only approximations: show them on the Studio canvas instead of saving them.
+            if (GameCodes.TryConvert(code, GameCodes.ScreenHeight(_core.Snapshot), out var game))
+            {
+                if (BeforeEdit is not null && !await BeforeEdit().ConfigureAwait(true)) return;
+                var notice = _studio.LoadGameCodeAsync(game!);
+                if (EditOpened is not null) await EditOpened().ConfigureAwait(true);
+                await notice.ConfigureAwait(true);
+                return;
+            }
             var design = await _core.DecodeShareCodeAsync(code).ConfigureAwait(true);
             if (string.IsNullOrWhiteSpace(design.Name)) design.Name = Loc.Instance["Name_NewCrosshair"];
             await _core.SaveCrosshairAsync(design).ConfigureAwait(true);
             _ui.Toast(Loc.Instance["Toast_Saved"]);
         }
+        catch (FormatException) { Error = Loc.Instance["GameCode_Error"]; }
         catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
         catch (Exception) { Error = ErrorText.For(null); }
     }

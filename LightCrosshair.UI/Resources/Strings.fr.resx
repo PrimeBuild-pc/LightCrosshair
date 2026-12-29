@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>{0} au maximum ici.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Attribuer un raccourci</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Raccourci : {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Importé depuis {0} : vérifiez avant d'enregistrer</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Impossible de lire ce code de jeu.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Comparez avec le jeu : la conversion est approximative.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Les tailles ont été adaptées d'un écran de {0} pixels de haut au vôtre.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Ancien format CS:GO : les tailles et l'écart sont estimés.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>La dispersion en mouvement ou au tir n'est pas reproduite.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Le suivi du recul n'est pas reproduit.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Un écart négatif est dessiné comme nul.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Certaines tailles ont été limitées à ce que permet le Studio.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Le contour partiel est dessiné sur tous les côtés.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>La transparence du contour n'est pas conservée.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Ce style de réticule est approximé.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Le réticule de visée (ADS) n'est pas converti.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Le réticule de sniper n'est pas converti.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Réglages non convertis : {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Galerie de codes</value></data>
 </root>

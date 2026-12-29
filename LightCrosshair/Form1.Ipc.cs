@@ -9,6 +9,7 @@ namespace LightCrosshair;
 internal sealed partial class Form1
 {
     private PipeServer? _pipe;
+    private CommandPipe? _commands;
     private readonly RenderWorker _renders = new();
     private readonly SemaphoreSlim _mutations = new(1, 1);
     private CancellationTokenSource? _previewTimeout;
@@ -19,6 +20,8 @@ internal sealed partial class Form1
         _pipe = new(Program.PipeName,
             request => OnUiAsync(() => HandleRequestAsync(request)),
             () => OnUiAsync(() => { _renders.DropPending(); _colorPreview = null; _compareOriginal = false; RefreshContext(); EndPreview(); SetInputCapture(false); return Task.FromResult<object?>(null); }));
+        _commands = new(Program.CommandPipeName,
+            async (verb, name) => await OnUiAsync(async () => await RunCommandAsync(verb, name)) as string ?? CommandPipe.Failed);
         RuntimeUpdated += QueueRuntimeEvent;
     }
     private Task<object?> OnUiAsync(Func<Task<object?>> action)
@@ -80,9 +83,13 @@ internal sealed partial class Form1
     internal async Task<object?> ToggleVisibilityAsync()
     {
         // After a hide key, "show" only has to bring the crosshair back.
-        if (_switching.Restore() && (_manualVisibility ?? Document.Settings.CrosshairVisible))
+        if (_switching.Restore() && RequestedVisibility)
         { RefreshOverlay(); QueueRuntimeEvent(); return null; }
-        bool desired = !(_manualVisibility ?? Document.Settings.CrosshairVisible);
+        return await SetVisibilityAsync(!RequestedVisibility);
+    }
+    private bool RequestedVisibility => _manualVisibility ?? Document.Settings.CrosshairVisible;
+    private async Task<object?> SetVisibilityAsync(bool desired)
+    {
         _manualVisibility = desired; RefreshOverlay(); QueueRuntimeEvent();
         try
         {
@@ -93,6 +100,28 @@ internal sealed partial class Form1
             if (_manualVisibility == desired) _manualVisibility = null;
             RefreshOverlay(); QueueRuntimeEvent();
         }
+    }
+    /// <summary>One command from the command line; the answer is a <see cref="CommandPipe"/> reply word.</summary>
+    internal async Task<string> RunCommandAsync(string verb, string? name)
+    {
+        if (_closing || !_ready) return CommandPipe.Failed;
+        switch (verb)
+        {
+            case "toggle": await ToggleVisibilityAsync(); break;
+            case "show": case "hide":
+                bool show = verb == "show", restored = show && _switching.Restore();
+                if (RequestedVisibility != show) await SetVisibilityAsync(show);
+                else if (restored) { RefreshOverlay(); QueueRuntimeEvent(); }
+                break;
+            case "next": case "previous": await CycleCrosshairAsync(verb == "next"); break;
+            case "crosshair":
+                var design = Document.Crosshairs.FirstOrDefault(d => string.Equals(d.Name, name, StringComparison.OrdinalIgnoreCase));
+                if (design is null) return CommandPipe.NotFound;
+                await SelectCrosshairAsync(design.Id);
+                break;
+            default: return CommandPipe.Failed;
+        }
+        return CommandPipe.Ok;
     }
     private async Task<object?> HandleRequestAsync(IpcEnvelope request)
     {

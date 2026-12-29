@@ -16,12 +16,16 @@
 - **Hide until you aim**: up to four keys (inventory, map) hide the crosshair until the aim key or the show/hide shortcut.
 - Import JPG, BMP, WEBP and SVG images as well as PNG, or drop one or more files onto Studio. Larger raster images are reduced to 512 px.
 - **Glow** for each Studio layer, with its own color and a radius up to 16 px. It is drawn once, not animated, and travels in share codes.
+- Command line for Stream Deck and AutoHotkey: `--toggle`, `--show`, `--hide`, `--next`, `--previous`, `--crosshair "Name"`.
+- **Paste share code** imports [CS2 and Valorant crosshair codes](docs/GAME_CODES.md) as a draft and lists what differs from the game.
+- A [code gallery](docs/gallery/README.md) with the 44 presets, linked from the Library.
 
 ### Fixed
 
 - The crosshair is put back on top again shortly after a window switch, for games that raise themselves late.
 - Exact centering: even strokes, diameters and sides were one pixel off the middle of screens with an even width and height. **Existing crosshairs can move by one pixel**; if you had compensated with an offset, set it back.
 - The version the app reports to its settings window now comes from the program itself.
+- The downloads and installer now include the license and third-party notices.
 
 ## v2.1.0 — 2026-12-28
 

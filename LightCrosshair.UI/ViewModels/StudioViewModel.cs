@@ -458,12 +458,25 @@ public sealed partial class StudioViewModel : ObservableObject
         }
         try
         {
+            if (GameCodes.TryConvert(code, GameCodes.ScreenHeight(_core.Snapshot), out var game))
+            {
+                await LoadGameCodeAsync(game!).ConfigureAwait(true);
+                return;
+            }
             var design = await _core.DecodeShareCodeAsync(code).ConfigureAwait(true);
             if (string.IsNullOrWhiteSpace(design.Name)) design.Name = Loc.Instance["Name_NewCrosshair"];
             Load(design, saved: false);
         }
+        catch (FormatException) { Error = Loc.Instance["GameCode_Error"]; }
         catch (CoreException ex) { Error = ErrorText.For(ex.Code); }
         catch (Exception) { Error = ErrorText.For(null); }
+    }
+
+    /// <summary>Opens a converted game crosshair as an unsaved draft and lists what differs from the game.</summary>
+    public Task LoadGameCodeAsync(GameCode code)
+    {
+        Load(code.Design, saved: false);
+        return _ui.NotifyAsync(Loc.Instance.Format("GameCode_Title", code.Game), GameCodes.Describe(code));
     }
 
     [RelayCommand]

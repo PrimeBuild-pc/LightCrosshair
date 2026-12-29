@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>Itt legfeljebb {0}.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Gyorsbillentyű hozzárendelése</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Gyorsbillentyű: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Importálva innen: {0}. Mentés előtt ellenőrizd</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Ez a játékkód nem olvasható.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Vesd össze a játékkal: az átalakítás csak közelítő.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>A méretek egy {0} képpont magas képernyőről a tiédre lettek átszámítva.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Régi CS:GO formátum: a méretek és a rés becsült értékek.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>A mozgás vagy lövés közbeni szórás nem jelenik meg.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>A visszarúgás követése nem jelenik meg.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>A negatív rés nullaként rajzolódik ki.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Néhány méret a Stúdióban megengedett határra lett korlátozva.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>A részleges körvonal minden oldalon megjelenik.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>A körvonal átlátszósága nem marad meg.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Ez a célkeresztstílus csak közelítő.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>A célzás közbeni (ADS) célkereszt nincs átalakítva.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>A mesterlövész-célkereszt nincs átalakítva.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Át nem alakított beállítások: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Kódgaléria</value></data>
 </root>

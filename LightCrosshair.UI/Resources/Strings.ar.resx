@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>بحد أقصى {0} هنا.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>تعيين اختصار</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>الاختصار: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>تم الاستيراد من {0}: تحقق قبل الحفظ</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>تعذرت قراءة رمز اللعبة هذا.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>قارنه باللعبة: التحويل تقريبي.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>تم تعديل المقاسات من شاشة ارتفاعها {0} بكسل إلى شاشتك.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>تنسيق CS:GO القديم: المقاسات والفجوة تقديرية.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>لا تتم محاكاة الانتشار أثناء الحركة أو إطلاق النار.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>لا تتم محاكاة تتبع الارتداد.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>تُرسم الفجوة السالبة على أنها صفر.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>حُصرت بعض المقاسات ضمن ما يسمح به الاستوديو.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>يُرسم الإطار الجزئي على جميع الجوانب.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>لا يتم الاحتفاظ بشفافية الإطار.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>نمط مؤشر التصويب هذا تقريبي.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>لا يتم تحويل مؤشر التصويب عند التسديد (ADS).</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>لا يتم تحويل مؤشر منظار القنص.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>إعدادات لم يتم تحويلها: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>معرض الرموز</value></data>
 </root>

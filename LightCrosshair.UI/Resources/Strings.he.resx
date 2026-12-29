@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>לכל היותר {0} כאן.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>הקצאת קיצור דרך</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>קיצור דרך: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>יובא מ-{0}: כדאי לבדוק לפני השמירה</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>לא ניתן לקרוא את קוד המשחק הזה.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>השוו למשחק: ההמרה מקורבת.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>הגדלים הותאמו ממסך בגובה {0} פיקסלים למסך שלכם.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>פורמט CS:GO ישן: הגדלים והרווח הם הערכה.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>הפיזור בזמן תנועה או ירי אינו משוחזר.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>מעקב אחר הרתע אינו משוחזר.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>רווח שלילי מצויר כאפס.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>חלק מהגדלים הוגבלו למה שהסטודיו מאפשר.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>קו המתאר החלקי מצויר מכל הצדדים.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>שקיפות קו המתאר אינה נשמרת.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>סגנון הכוונת הזה מקורב.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>כוונת הכיוון (ADS) אינה מומרת.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>כוונת הצלפים אינה מומרת.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>הגדרות שלא הומרו: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>גלריית קודים</value></data>
 </root>

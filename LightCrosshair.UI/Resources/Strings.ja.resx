@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>ここでは最大{0}件です。</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>ショートカットを割り当て</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>ショートカット: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>{0} から読み込みました。保存前に確認してください</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>このゲームコードは読み取れませんでした。</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>ゲーム画面と比べてください。変換は近似です。</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>高さ {0} ピクセルの画面からお使いの画面に合わせてサイズを調整しました。</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>旧 CS:GO 形式のため、サイズと間隔は推定値です。</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>移動中や射撃中の広がりは再現されません。</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>反動への追従は再現されません。</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>負の間隔は 0 として描画されます。</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>一部のサイズはスタジオの上限・下限に合わせました。</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>部分的な縁取りはすべての辺に描画されます。</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>縁取りの透明度は引き継がれません。</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>このクロスヘアのスタイルは近似です。</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>ADS 時のクロスヘアは変換されません。</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>スナイパースコープのクロスヘアは変換されません。</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>変換されなかった設定: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>コードギャラリー</value></data>
 </root>

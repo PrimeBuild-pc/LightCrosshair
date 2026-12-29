@@ -1,0 +1,395 @@
+[
+  {
+    "id": "classic-cross",
+    "name": "Classic Cross",
+    "tags": [
+      "cross",
+      "minimal"
+    ],
+    "code": "LC2:VZDBasMwDIZfZWjHOeCMHYZvIbAXaA8bYwfNcVJRxw62Uiil7z7FaRsmhPklWdKHLkAdGAAFAUcnqvWYM9mnNsWcJd3jKSZiKfXos1OAganxhPmRyRa91GsFcUJLfC56njpk1zUsQ7XWdVV8r7Up_lJeWeDx7JIM-76sKFNy2XFlV47KLhyV3gCbNC5cRwrLb1yjE2X6XSA4zUJko49Jqs8fxeA_Wex72fAJRt_1V9EpMjLFUALvwsAHMO8K-ED2GJycw7wqGHAC86bWzQLg_TJ-Zk9hO9It3m-d9SPZ3uF0MemmEQe3u13x-nP9Aw"
+  },
+  {
+    "id": "micro-dot",
+    "name": "Micro Dot",
+    "tags": [
+      "dot",
+      "minimal"
+    ],
+    "code": "LC2:VVDBTsMwDP0VZI60Usaxtwm0Gyd2ACEOJkk7a2lSJe6kadq_43iFQmRFz8_285MvQA46gAYijl7QC9mc7p4TC9XjKWVioXsMxTeAkWkbCMsvUywGqW8aSBNa4rPieXLI3m1ZBI0xm1Zjb0yn8aC_LAh49lnEPi43G1P2xXM7Vg-tS9ya1djN0pFibXSanKjQV13PeRYvNoWUpXhvzG6n-n89pb4X7TfozA9-V5wTI1OKmgQfBz5A99gAH8geoy9FpwectAHzKARgCFV-5kBxPc-S7_9NLuTTaq4-maYRB_-63O_6ef0G"
+  },
+  {
+    "id": "fine-cross",
+    "name": "Fine Cross",
+    "tags": [
+      "cross",
+      "minimal"
+    ],
+    "code": "LC2:VZDBasMwDIZfZWjHOeAy2MG3UOgLrIeOsYPmOKmoYwdbKZTSd5_spN0mhPklWdKHrkAdGAAFAUcnakfBPW1TzFlyPZ5jIpZ8jz47BRiYWk-YH5ls0Ut9oyBOaIkvVc9Th-y6lmWi1nrTVN9rbaq_1FcWeLy4JMM-rwvHlFx23PQC0dgC0ehftDaNBepEoXzFJTpTpu9CwGkWHBt9TFJ93onVFX-xYt_L-AMYfdcfVafIyBRDDbwLAx_BvCngI9lTcHKL0j3gBOZVLZsFwPsyfmYvtI97rPH-X-ea3N7hdDXpphEH976e8PZ1-wE"
+  },
+  {
+    "id": "compact-cross",
+    "name": "Compact Cross",
+    "tags": [
+      "cross",
+      "minimal"
+    ],
+    "code": "LC2:VZDBasMwDIZfZWjHJuCUnXwLgb3AeugYO2iOk4o6drCVQil998lO1zAj7F-SJX3oBtSDBqjA42RFdWGa0fBLF0NKEh7wEiKxpAZ0yVaAnql1hOkZSQad5JsKgpQSX4te5h7Z9i1LU6VUUxc7KKWL7cotAxxebZRmX7cVZY42Wa7NylGbzFGrDbCNU-Y6k8-_cfUulOgnQ3BchMgEF6JkX5V6lwP_ycIwyIQjaPWnP4uOgZEp-OI460c-gX6rgE9kzt7KOvS-ghHn8pbJAuBcbr-wI78t6eEftsrmGew2uHykmiYc7cdji_fv-y8"
+  },
+  {
+    "id": "long-cross",
+    "name": "Long Cross",
+    "tags": [
+      "cross",
+      "minimal"
+    ],
+    "code": "LC2:VZBNa8MwDIb_ytCOc8A9dIfcQiGn3dbDythBc5xU1LGDrRRK6X-f7KQrNcK8-n7QFaiDGkCBx9GK-gh-eNnFkJLEejyHSCzxHl2yCtAzNY4w_UeSQSf5jYIwoSG-FD1PHbLtGpaJWutNVWyvdV3srfyywOHFRhn2fV04pmiT5coJRGUyRKUfaE0cM9SJfC7FxTtTot9MwHEWHBNciJJ9bVut2xaesULfy_gvqPVdH4qOgZEp-OI46wc-Sv27Aj6SOXkrx8jtA05Qb9WyWgicy_NnduQfJ1r9_VPnGtzd6XR50k0jDvZzveHt5_YH"
+  },
+  {
+    "id": "bold-cross",
+    "name": "Bold Cross",
+    "tags": [
+      "cross",
+      "outlined",
+      "high-visibility"
+    ],
+    "code": "LC2:TZDNisIwEMdfReJxW0jBU29dwRfQwy6yhzFN6-A0KclUEPHddxJrFYbkP98_5q6wVbVShXIwWFHfntrVNvgYJdbB1QdkiXdA0RYKHGNDCHGJRAMk-apQfgSDfMt6Gltg2zYsE7XWVZntoHWd7Su_soDgZoMMO96fHGOw0XJ5EojSJIhSv9GaMCSoC7pUCk_vihFPiYDDJDjGkw-SXe92sjc1f2L5rpPxP6rWL_2bdfAMjN5lh6zr-Sz1ovmM5uKsHKPeFKqHMf95tRAQpfkTE7oFYHYP78ZqCW5fcFrPcDhAb_fzCR9_j38"
+  },
+  {
+    "id": "open-cross",
+    "name": "Open Cross",
+    "tags": [
+      "cross",
+      "minimal"
+    ],
+    "code": "LC2:VZBNa8MwDIb_ytCOc8DZYQffQmHXHdrDxthBc5xU1LGNrRRK6X-f4n6EGWH0-epBZ6AeDICCgJMT7yO58LTJsRTJDXiMmVjyA_riFGBg6jxheWSKRS_1VkFMaIlP1Z9Tj-z6jkVRa9021XZam2ov9ZcFHk8ui9j3-cqRsiuOmygQjV0gGr2idXlaoA4Ulla8Rkcq9LsQcJ4Fx0Yfs1Sf3-uD_1hxGET-E4y--1_Vz5GRKYYaeBdG3oN5U8B7sofg5BbmVcGISVSko64WAu8X_Zk9hfVEt3i3jraP5OZOp-uTaZpwdNvbDS8_lz8"
+  },
+  {
+    "id": "center-cross",
+    "name": "Center Cross",
+    "tags": [
+      "cross",
+      "minimal"
+    ],
+    "code": "LC2:VZDNasMwDMdfZXjHJeAedsktBPoC66Fj7KA5Sirq2MFWCqX03Ser2bIZYf76_qGbod40xlQmwISiOgyM6alLMWeJDnCJiVgyA_iMlYHA1HqC_BvJDrzkd5WJMzjiq-pl7oGxb1lmWmt3tdrB2kbtRX9Z4OGKSYZ93B4kc8KMXDvFqF3BqO2G16apYJ0plGJ4eBfK9FUYOC0C5KKPSbLP1u73uuQvWBwGWXA0jf3R76pTZGCKQR2PYeSTaV4rwydy54ByjdI9wqwFulkAvC_jF_YUthut_uFf5xrsNrjypJsmGPFtPeL98_4N"
+  },
+  {
+    "id": "cross-and-dot",
+    "name": "Cross and Dot",
+    "tags": [
+      "cross",
+      "dot"
+    ],
+    "code": "LC2:tZHBasMwDIZfpWjHOeAwBiO30NEXWA8bYwctdlpRxw62Uiil7z7FSZcNxm41JuiXLOnjzxnIQAWgwGNnJVrHkNIKvVk9B5Z0i8cQiaXUoktWAXqm2hGm70xq0Em9VBB6bIhPOR56g2xNzTJUa10W-W61rvK9z19Z4PBkowx7P08ofbTJctGMHIVwFCZwoRfAOnZJ1IH8-BondaREnyMEx0GImuBClOrdRk7e8pMstK1seIVKX-O3HMfAyBR8Fs76He-helLAe2oO3qaUu3fYQ_Wops0C4Nw4fmBHfjFp1ttfnXNyfYXT-Ug3dbizL7OLF_WfEeVixPR_Zh9MFrez4eFPG_QNbfi4fAE"
+  },
+  {
+    "id": "outlined-cross",
+    "name": "Outlined Cross",
+    "tags": [
+      "cross",
+      "outlined"
+    ],
+    "code": "LC2:VZDBasMwDIZfZWjHOeCMHYZvobDrDuthY-ygJU4q6tjBVgql9N0nO2nDhDC_JEv60AWoAwOgwONoRb3P7Mjb7mEXQ0qS7_EUIrHUenTJKkDP1DjCdM-kFp3UawVhwpb4XPQ8dci2a1imaq3rqvhea1P8qbyywOHZRhn2fVlYpmiT5SqsIFWbQSq9ITZxzGBH8vk7LtGJEv1mCo6zILXBhSjVR63fxOA_Wuh7WfEJRt_0V9ExMDIFXwJn_cAHMK8K-EDt0Vu5h3lWMOAE5kUtmwXAuTx-wb3tX8P91ljfk7uNLZs004iD_ViveP25_gE"
+  },
+  {
+    "id": "small-t",
+    "name": "Small T",
+    "tags": [
+      "t",
+      "minimal"
+    ],
+    "code": "LC2:VVDBasMwDP2VoB3ngMtgB9_CID_QHDrGDmriJKKOHWylUEr_fYqbrtQI855svffQFagDA6DA42QF7Sd0rmik0eM5RGJp9uiSVYCeqXKE6b-TWnTyvlMQZmyJLxkvc4dsu4pFTmu9K3M1Wptc7_kWA4cXG0Xs53oPMUebLJdpTVByqZ-hqjglYSfy6z-8szMlOq72HBfJ0gYXory-1bXWdQ2vmULfi_YBjH7g74xjYGQKPhNn_cAjmE8FPFJ78jalPD3gDOZD3Z0NRBpGVsUxMIdJFc72vNot7Mg_17Xx5kVpa349wup8ZJomHOx-2-ft9_YH"
+  },
+  {
+    "id": "wide-t",
+    "name": "Wide T",
+    "tags": [
+      "t"
+    ],
+    "code": "LC2:TVDRasMwDPyV4D3OAWfsKW9h0B9YYBtjD2qiJKKOHWylo5T--xQnbQbC3Eny3aGrolaVSmnlYERBH9RiVgvv4OwDsfQ6sBG1AsdUWYL46MQGrMwLrfwEDfEl4XlqgbGtWNSMMUWeqjamTPWcXjGwcMEgYt_XNcMUMCLnvxIg59zskaowRmEncssarOxMkY6LO4dZojTe-iDTp8NBPJfP_yP5rhPpT1WaO_5KOHgGJu8Sseh6HmT_RSseqDk5jBJPWA-TKl_1al2qQP3AOjt6Zj_qzGLHi9_Mltx-ro3Xu1LxaL7d0xqzpaURenzf7nn7uf0B"
+  },
+  {
+    "id": "t-and-dot",
+    "name": "T and Dot",
+    "tags": [
+      "t",
+      "dot"
+    ],
+    "code": "LC2:tZHBasMwDIZfJWjHOeAUBiO3srEXWA4bYwc1cVJRxw62Uiil7z7FSRt62G0TxuiXbPnn8xmogRJAgcPeSFZl6Jrs1bOUWjz6QCzlFm00CtAxbS1hvFVijVb6hQI_YE18Svk4NMim2bIM1FoXeVqV1mVaj2mXByyeTJBhX-fZxhBMNJxzLh7yxnOuV2Pb0EdRB3LTSZzVkSLtJgMcRnFTe-uDdB_eUsC9K9-2Mv0DSn3NP1MePCOTd0lY4zreQ_msgPdUH5yJYnCjoMMByic1v1xCoG7PKtt5Zt-rzJp2IuZHtuRWYIuu1knFrfhyNatTyG3qsTPvC9GL-g1KsUKZ_2lh0iTxf0g2d0iKBYm-IUFr_xjB9-UH"
+  },
+  {
+    "id": "fine-x",
+    "name": "Fine X",
+    "tags": [
+      "x",
+      "minimal"
+    ],
+    "code": "LC2:VZDBasMwDIZfZWjHOeCyjYFvYZAXWA8dYwctsVNRxw62UlZK332Kk7WbEeaXbP360BmoAwOgIOBgRTUU7N1OcofHmIil5tBnqwADU-0J87WSW_TyvlEQR2yJT0VPY4dsu5rFTWu9qUpstTYlHsotAzyebBKzj_PCMCabLVdOAKrvSt-Q6jRkyQ4U5m-4ZEfK9DVP5zQJSht9TPJ6r3XTFPu_SNE5sd6B0b_6vegUGZliAPP0LEA29LwH86KA99Qegs25tPc4gnlUy2gh8H72n9gL6nUZa77917kWX29085FuGrC3b-v-Lp-XHw"
+  },
+  {
+    "id": "open-x",
+    "name": "Open X",
+    "tags": [
+      "x"
+    ],
+    "code": "LC2:TZDBasMwDIZfZWjHOeCMjYFvYbDrDuuhY-ygJU4q6tjGVspK6btPcdpmQphfkiV96ATUgQFQ4HG0ot6j9XdbiXs8hEQsuR5dtgrQMzWOMN8yuUUn9VpBiNgSH4ueYodsu4Zlmta6ropvtDbFH8orCxwebZJhX6eFISabLVdBAKrfSq9ITRqzRHvy8zdcogNl-pm3c5oEpQ0uJKnev4mV8f-RQt_L6C0YfdWfRafAyBQ8mKdnAbJ-4J00SIV31O69zcL3qGDACOZFLbsFwbl5wcSO_HqfS7xZO-tb8vWKp4tJN4042I_LAc_f5z8"
+  },
+  {
+    "id": "outlined-x",
+    "name": "Outlined X",
+    "tags": [
+      "x",
+      "outlined"
+    ],
+    "code": "LC2:VZBNa8MwDIb_ytCOdcAZ22G-hcGuO6yHlrGDljipqGMHWykrpf99ipM2TAjz6vvBF6AGDIACj70V9TGyI2-bh53kWjyFSCz5Fl2yCtAzVY4w3TOpRif1UkEYsCY-Zz0ODbJtKpaNWuuyyL7V2mTf5FcOODzbKMu-LjPHEG2yXIQFovgt9IpWxT5JdCQ_teIcnSjRz0TAcRScOrgQpfqo9bsY_McKbSvrd2D0Te-zjoGRKXgwzy8CZX3HBzCvCvhA9dHbJIhPCjocpEPNp4XAuWn_zHoDWMLtOljek28r3GQyTD129nP5wuv39Q8"
+  },
+  {
+    "id": "x-and-dot",
+    "name": "X and Dot",
+    "tags": [
+      "x",
+      "dot"
+    ],
+    "code": "LC2:tZHBasMwDEB_pWjHJaCwDUZuYSM_sB46xg5a7LSmjh1spayU_vsUJ10obLctmCDJlvx4PoFRUAJk4KjTEm1W5NTq2bOUWjr4YFjKLdmoMyDHprKG4nclNmRlv8jA99QYPqZ46BWxVhXLQEQs8rTWiGVat-kvF1g66iDD3k4TRh901Jx_5sKQK885LmBV6KJke-PGkzRlBxPNxwjAYRCaxlsfZPemrhHrGq6pfNvK9A2UeIlfUxw8ExvvoLx_ECbttryD8jED3plm73SMqX1LPZRyIF0tBNaO8we2xi2G5nx91TkXny50mD7pNh1t9cus8Jz9ZqFYLEwPM0tQKfljB7gouPtRAf6jgvfzFw"
+  },
+  {
+    "id": "small-ring",
+    "name": "Small Ring",
+    "tags": [
+      "circle",
+      "minimal"
+    ],
+    "code": "LC2:VZDBbsIwDIZfZfKOa6WwY29oEg8wOIDQDqZ1i0WaVImLhBDvPicE2CQrsv_Yvz_5CtxBA1CBw5E0W49o7ds3u0G1Hs8-sKjeo41UATrhpWWMTyW2aPV_UYGfsGW55HyeOhTqlqKOxphFnWNjTJPjI7-6wOKFgprtr3eOKVAkqWOCqINC1OaFVqBO7FJruFdnjnxIBBJmxWm99UF_31cr3ZuG_2L5vlf7LTTmke9yHrygsHe5sOQGOWr_ZwVy5PbkKMY8PuCUOzCMKoAyJv9ZLLvXiUq9-TdZxK8HnTGFjkccaF1uePu5_QI"
+  },
+  {
+    "id": "fine-ring",
+    "name": "Fine Ring",
+    "tags": [
+      "circle",
+      "minimal"
+    ],
+    "code": "LC2:VZDNasMwDMdfZWjHJeCOnXIrgz7A2sPG2EFL5FTUsYOtFErpu09R044KYaS_PvxDZ-AOGoAKIg6k0YYjPX1w7FXyeEyZRWWPoVAFGIXXgbHcldJi0PqqgjRiy3KyeBo7FOrWogudc6vafOdcY_5ir34Q8ERZl32frxhjpkJSe2WoszLU7h9sYTpwnDvzNTty4d8ZQPKkNG0KKWv1eWMGj1TJe93-CY27xV8W5yQonKIlgWIve2he3yqQPbeHSKXYeI-jdWAeVAAMYd4_SVDa-z2WfPcwuYjvNzpnptM8YE_b5YSXn8sf"
+  },
+  {
+    "id": "ring-and-dot",
+    "name": "Ring and Dot",
+    "tags": [
+      "circle",
+      "dot"
+    ],
+    "code": "LC2:vVHLTsMwEPyVajk2lhy45VaB-gHQAxXisMROuqpjR_amUlX139k4gdALN7Asa2afo_EFyEAFUIDHzgp6Jt-u0JvVU2CJNngKkVgyDbpkC0DPtHGE6TuSanSSLwsIPdbE54yH3iBbs2GZqbUuVb47rat81_mVBQ7PNsqwt8ukpI82WVZRZCiRoUxgpW_lCTuSH4vjxE6U6GPUwHEQQXVwIUr2TuvtNi_5KSw0jSx4hUp_4X3GMTAyBZ-Js77lA1T3gvlA9dHblHJ7i32uwNhJANC5cf7Ajvxi0sx3N51z8HFRNx7ppg5b-zK7eC1-MaJcjJi-Z_bBZPJ3Njz8uwvv108"
+  },
+  {
+    "id": "double-ring",
+    "name": "Double Ring",
+    "tags": [
+      "circle"
+    ],
+    "code": "LC2:xZDNTsMwDMdfBZnjUilFiENvE4gHgB2GEAevTTtraVIl7qRp2rvjeh2DA1eIrMjf_ul_BGqgAjAQsHfiPcVx493NC4VOki3uYyKWQos-OwMYmJaeMH9lco1e6qWBOGBNfFB_HBpk1yxZVlpry0JtZW2lttBfDng8uCTL3o9nkCG57LholKJIQlHYK9xMtaMw9aZztKdMmwmB0yg8dfQxSfX2WZ7e-M4V21b2r6GyF_9N_RQZmWLQwLvQ8RaquwcDvKV6F1zOOt7hoB2YekkAej_tH9lTuGo0x6sfk3Py8UJn9ck09di511nEk_ldh_LfdCjv_1yHj9Mn"
+  },
+  {
+    "id": "ring-and-cross",
+    "name": "Ring and Cross",
+    "tags": [
+      "circle",
+      "cross"
+    ],
+    "code": "LC2:tZBNasMwEIWvEqbL2iAT6MI7E-gBmixaShdTW3aGyJKRxoEQcveOZDfGULqLEOLNrz7eFaiBEiADi70W9Ua226BtNjvvQpB8i2fniaXWogk6A7RMlSEM90yo0Ui9yMANWBNfkh6HBlk3FctWpVSRp3tQqkz3Ob3ygcGL9rLs8zqxDF4HzbkXkFxA8jqC5GqNKNGJbGz3U3SmQN-Rgv0oSLUzzkv1SalXObBGc20rX7xDqX71R9LeMTI5mwKjbcdHKLei-Uj1yWoxJI53OKQO9L0kAI2J-0c2ZBeb5viwmpyTu4UuHpmmHju9n328Zf9aUSxWVJHgbgVO0eOsePnTie0Dnfi6_QA"
+  },
+  {
+    "id": "outlined-ring",
+    "name": "Outlined Ring",
+    "tags": [
+      "circle",
+      "outlined"
+    ],
+    "code": "LC2:VZBNa8MwDIb_ytCOS8DpMbdSyHWw9bAxdlATJRV17GArhVL636s4SUuNMe-rzwdfgRsoATJw2JOqz1EsO2revth1Gm7x7AOLplq0kTJAJ7y1jPERiTVazRcZ-AFrlkvS49CgULMVHWqMKfJ098aU6X6kVxdYvFDQYX_XGWUIFElyv3DkQTly8wRcuE7spuowuzNHPkwQEkYlqr31QbPvVWVMVcErmW9b3fADpVn1b9LBCwp7l4wl18kRys0mAzlyfXIUlVJdh0OqwNBrANDaaf6MuwIsdv9sLB7B3Qpn0tFm7rGj7-UXb_-3Ow"
+  },
+  {
+    "id": "small-box",
+    "name": "Small Box",
+    "tags": [
+      "box",
+      "minimal"
+    ],
+    "code": "LC2:VZDBbsIwDIZfZfKOtFLYsTeGxAvAYdPEwW3dYpEmVeIiEOLd54QyhmRF9h_79ydfgVuoAApwOJBm2wGtffv0Z5U6PPnAonKHNlIB6IRXljH-KbFBq__LAvyIDcsl59PYolC7EjU0xizLHDtjqhyL_OoCixcKavZzvWOMgSJJGRNDWftzaZ5gd6Qju9RY5-LEkeu0XsKkLI23Pujn-2ajS9Pofybfder9BZV55N85D15Q2LtcWHK9HLT_owA5cHN0FGMe73HMHRgGFUABk_8klt3zPnO9e5mcxfWDzpiZjgfsaTsf8La__QI"
+  },
+  {
+    "id": "bracket-box",
+    "name": "Bracket Box",
+    "tags": [
+      "box",
+      "minimal"
+    ],
+    "code": "LC2:VZDBbsIwDIZfZfKOa6XAYYfeYNJeAA6bph3cNC1W06RKXARCvPtcU7YRWYn9O7Y_-QLUQAVQQMDBibdNaHvHT9t4ErHFY0zEkmjRZ1cABqaNJ8y_SrboJb8qII5oic_qT2OD7JoNS0tjzKpU2xtTqb3oLQM8nl2SZl-XG8iYXHZc1jeKso6n0vyDU6iewvy11uBImeoZgNMkNDb6mCT5_K4HHqli20r3D6jM3f9UP0VGphg08C50fIBq_VoAH8j2weWs5R2O8q5lC2kQBdD7ecDEnsLfipZ4_1C6iG93PKNHqmnAzu2WHV6_rz8"
+  },
+  {
+    "id": "bold-brackets",
+    "name": "Bold Brackets",
+    "tags": [
+      "box",
+      "high-visibility"
+    ],
+    "code": "LC2:TZDBasMwDIZfZWjHJeDQnXJrB32B9bBRdlASJRVx7GArpaX03ad4WVNjzP9LlvShG3ADJUAGDgdStfO2edkFrHuSqOEWzz6waKpFGykDdMJbyxgfkVij1XyRgR-xZrkmPY0NCjVb0abGmCJP92BMme5benWAxSsFbXa8_aGMgSJJXilHXi0cuXkGvKjp2c2fq2TOHLmaESRMylN764MmX43Z79OMZy7fttr_C0rzr7-TDl5Q2LtkLLlOTlBuVMuJ695RVMZNBh2O2uZd9xAGjQBaOw-YxLJbl7T4w1paPIIfK958tJoH7Ohz2eL95_4L"
+  },
+  {
+    "id": "box-and-dot",
+    "name": "Box and Dot",
+    "tags": [
+      "box",
+      "dot"
+    ],
+    "code": "LC2:vVHBTsMwDP2VKRxppBRuvQ3QfoAdQIiD26SdtTSpEnfaNO3fcb2OsQNHsKzoPTt2nl6OCq2qlCpUgN4xeor7BQS7eInExRZ2MSFxowWfXaEgEC49Qv6u5AY898tCxQEapIPgcbBAzi6JVxpjSi25NqaSvJeTH_BwcImXfRzPQobksiNdx71mFdpG0uZGHJMthulqLWSHGetJAKWR1TTRx8TNuxWHvPBTVWxb3v6mKnPB74JTJCCMQYh3oaONqh4Y0wabbXA5y3gHg9yA1HNBgffT_pE8hqtDM1_fTM7F54s6I8HT2EPnXmcLT8XvLpRXF85fM7tghfydC4__bsLn6Qs"
+  },
+  {
+    "id": "outlined-dot",
+    "name": "Outlined Dot",
+    "tags": [
+      "dot",
+      "outlined"
+    ],
+    "code": "LC2:VZBNa8MwDIb_ytCOS8A97JJb2dh1h_WwMXbQYiUVdaxgK4VS-t-nOOlKhTCvvh98BvbQAFQQcSBT75MGjuQfXkUt2-FREqtVOgyZKsCovA2M-T-TWwxW31QgI7asp6Kn0aOS36rtdM5t6uI755riT-W1AwFPlGzZ93khGRNl0lpWjNqL1u6Gt1AdOM69vgRHzvw7E2iaDKeVIMmKj869mcE9lnSdrf-Exl31V9FJFJUlliBQ7HUPzXMFuuf2ECnnMt3jWBowDZYADGFev6Be76_h7m5wTb7c2GazYR6wp4_1By8_lz8"
+  },
+  {
+    "id": "large-dot",
+    "name": "Large Dot",
+    "tags": [
+      "dot",
+      "high-visibility"
+    ],
+    "code": "LC2:VVDBasMwDP2VoR2bgHoruZWNnHZrDxtjBy1xUlHHDrZSKKX_PkVNV2qEeXqSnh66ALdQARQQaHCKPij17uU9ilIdnWJiUbojn10BFIS3nin_M7khr_V1AXGkhuVseBpbEtduRQURcV1a7BEri5X9usDT2SUV-77cbIzJZSelnz2UbZQSH8Zulo4c5sbWkhNn_p3XS5rUSxN9TFp8rWvEuoZnT7HrVPsTKrzjL8MpCgnHYIl3oZcDVJsC5MDNMbicbbqn0RooDUoAeT_LT-I5PM6z5PunyYV8u5tDezrNA_Vut9zv-nP9Aw"
+  },
+  {
+    "id": "vertical-guide",
+    "name": "Vertical Guide",
+    "tags": [
+      "cross",
+      "minimal"
+    ],
+    "code": "LC2:VZBNasMwEIWvEtRlZVAW3WhnCukBGkJL6WJij50hsmSksSGE3L1jWWlaGMSb3_ehq6JWWaW08jCgqANGpgbc5m2iFqXewRwisfQ6cAm1As9UO4L0W0kyL_2tVmGEhviS9TS2wNjWLFeNMdsqx94Ym-M5v2Lg4IJRjn1dV5YxYkKu5gJS9QtIZR6IdRySZGfyyzis2UyJjgsFx0mQmuBClO7Tbifey_JftNB1YvGhrLnrz6xjYGAKPicOfc8nmRfNJ2rOHlPK6z2Myr7o1doqDqPeHANzGBafiR35x3eVfP_vQim-3imNKZQ0QI_v5T9v37cf"
+  },
+  {
+    "id": "chevron",
+    "name": "Chevron",
+    "tags": [
+      "chevron",
+      "minimal"
+    ],
+    "code": "LC2:bVDBasMwDP0X7TgHnJ1GbqWwH1gPG2MHzVESUccOthIopf8-xW1TBhPCPD1LTw-dgVtoAAwEHEnRfqAlxaBEh0tMLEp26DMZwCC884x5Y7JDr_-1gTihYzkVPE8tCrU7UTlrbV2VPFjblHwury7weKKkYl_nq4kpUSap3NVBZf8zdeSwtrqNWDjzz2pC0qyOXPQxacPTWwn46yx2nW74gMbe8WfBKQoKq95aeAq9DNC8GpCB3TFQVpMvBnqcSgOmUQlA71f5WTyHx5Fu9eExWW_k_m7OltBpHrGn99sVL9-XXw"
+  },
+  {
+    "id": "chevron-and-dot",
+    "name": "Chevron and Dot",
+    "tags": [
+      "chevron",
+      "dot"
+    ],
+    "code": "LC2:tZHBasMwDIZfpWjHOeAUdlhupaMv0B42xg6a4ySmjh1sJVBK332KkyUbg90aTJB-WdLP5yuYEgoAAQ5bzdG-0UPwboOu3Lx44kKFgw-GuFihjVoAOjI7azAuSlRouZ4L8B0qQ5cU912JpMsd8VgpZZ6lc5KySOcx_XmBxYsOPOz9Opnpgo6aMjU5ydhJVnrK5B-TLJyNG1vUIgwmms_RDIWenSlvfeALD1IeDmnbT4e-qnjTKxTyO35LcfCEZHjemFjtamqgeBZAjVFnpyOb3QqosYPiiXmElgVAa8fxPVnjVlhzflo780Xcr-bGj7tNi7U-zjRv4n8g-QpkeqkZRpmS-4HY_gKRzyDkHUF83L4A"
+  },
+  {
+    "id": "inverted-chevron",
+    "name": "Inverted Chevron",
+    "tags": [
+      "chevron",
+      "unusual"
+    ],
+    "code": "LC2:TZDBasMwDIZfZWjHJeBshw3fSqGw83rYGDtojpOIOnawlUApffcpbppMCPNLsqQPXYBq0AAFeOytqHc_2ci2fth3dorBS6XBKURiqTboki0APdPOEaY1kww6qVcFhAEN8TnrcahRRu1Y5iqlqjL7USmd_Sm_ssDh2UYZ9n250QzRJsslLSiluaGUasPc6E7k5x6zJiZK9DvTcBwFzQQXonx4PIjldf8RQ9PIqk_Q6q6_so6BkUnm6epNQmd9yx3o1wK4I3PyNgnvSwEtDqCf5SSxlwSgc_OCkR357V5LfNw6qzW5v-OpbNJNPbb2Yzno9ef6Bw"
+  },
+  {
+    "id": "diamond-dot",
+    "name": "Diamond Dot",
+    "tags": [
+      "dot",
+      "unusual"
+    ],
+    "code": "LC2:VVDBasMwDP2VoR2XgAMbA9-6lf3AetgYO6ixk4o6VrCVslL671PcrmFCGL0n6fmhE5ADC1BBxMFrtSYcOLq7NYuSHR44kWijw5B9BRiFVoEw35jcYtB-UwGP2JIcSz2NDsW7laikMaapS26MsSUfyqsfBDz6pGJfp4uRMfnspXYXF7Vjqc1i7oV_FOwpzqPbAg6UaTsbkDSpm5YDJ23eG_OmAf9dcdep-gdY81d_ljqxoBBHsI9P6snHXnZgnyuQHbX76HMuqMexjGMalAAMYdafJFBcLnTFm2WzuZGvi7s5dJsG7P379YTn7_Mv"
+  },
+  {
+    "id": "halo-dot",
+    "name": "Halo Dot",
+    "tags": [
+      "dot",
+      "circle"
+    ],
+    "code": "LC2:vVHBTsMwDP0VFI60KBXaZbcJVO0MO4AQB9OkrTU3qRJ30jTt33HTjsIBCS5EVuT3ktjPLyeFRq2VypSDzkq2BfJXD56FqeHgA7KwNVC0mQLHuCGE-MnECkjOi0z5HirkY8qH3gBbs2Gpp7Uu8hQ7rdcpbtIuDQiONkix19Okog82Ws5bkZAbz7leZD2iawTt0Y0Xw4QOGPF97M9hEDGVJx_k9LostS5L9UWUvl0Jqmsp_yzokr-kPHgGRu8SIOsabmWMu0xxi9Xe2RjTVA306QaETggFRGOHgQndYtGMd99ezuT9RZ9OS15jB419mj08Zz_YUCw2TB8zu2AS-L0JxR8tWP27A2_nDw"
+  },
+  {
+    "id": "stub-cross",
+    "name": "Stub Cross",
+    "tags": [
+      "cross",
+      "minimal"
+    ],
+    "code": "LC2:TZDBasMwDIZfZWjHJuBQdvEtFPoC7aFj7KAmTirq2MFWCqX03Sc7aTMQ5v8lS_rQA6gFDVCAw8GIOvB0_tgFH6PkOrz5QCz5Dm00BaBjqi1hfGdig1bqVQF-xIb4nvU0tsimrVkmKqWqMsdRKZ1jk19ZYPFuggz7ecwcYzDRcBkFomwSRKlWtDoMCepKLn3F2d0o0jkRcJgEp_HWB6l-7veyNzX_x_JdJ-NPoNVLf2cdPCOTd9lY43q-gN4WwBdqrs7ILZLrcQT9VcybBcDaNH5iS2690OKPa2f1Tu5ecEotcDRgbw7LCZ-_zz8"
+  },
+  {
+    "id": "single-arm",
+    "name": "Single Arm",
+    "tags": [
+      "minimal",
+      "unusual"
+    ],
+    "code": "LC2:VZDNasMwDMdfZWjHOuB0t9zCYC_QHjrGDmripKKOFWylUErffYrTNswI89f3D92AWqgADAQcnKodhd67tzoOGuvwwpFE4x365AxgEKo9YXpFUoNe86UBHrEhuWY9jS2Ka2vRidbassi2t7bKtsm_LvB4dVGH_dwWjjG65KRIGaLAOBR2RVOmpN6ZwlyKi3ehRMeZQOKkOA17jpp9_8oP_mNx1-n4A1T2qb-zjiwoxCE73oVeTlqvDXKi5hxcUsStgR5HqD7MsrqCI4vwfCaexFNYr_Tw92tz-Qp-PgFtftpNA_Zu9zjj_ff-Bw"
+  },
+  {
+    "id": "corner",
+    "name": "Corner",
+    "tags": [
+      "minimal",
+      "unusual"
+    ],
+    "code": "LC2:TVBBbsMgEPxKtT0GSzi3crMi5QPNIVXVwwZjexUMFqwjRVH-3jVJ46IVzOzCzIgbUAsGQEHA0QnaxRRcEt7hJSZi6XXos1OAganxhPnVyRa9zGsFcUJLfC14nlpk1zYsalrruip10NqU2pRdDDxeXRKx79sjw5RcdlzZEqDSa6QmjVnYmcJyDR_sQplOizunWaLY6GOS6bvW-32R_x8pdp1IH8HoP_xVcIqMTDEU4l3oeQDzoYAHsufgsqTbKuhxKmdxNpCoH1i9nSJzHBejmT2F9Z-e_LBq1K_mbo25LHlNI_bu8_mR95_7Lw"
+  },
+  {
+    "id": "side-bars",
+    "name": "Side Bars",
+    "tags": [
+      "minimal",
+      "unusual"
+    ],
+    "code": "LC2:TZDBasMwDIZfpWjHOeDsMJhv2WAv0B5Wyg5q4iSijh1spVBK332K0zYzwki_bP0fugI1YAAUeBysZFtq7OYTYxKpxXOIxCK36JJVgJ6pcoTpqaQanfRLBWHEmviS82lskG1TsQzUWpdFjp3WJsdrvsXA4cWKkzlcF4wx2mS5SMJQHIWh0CtYFYeZ6UR-folLdaZExxmA4yQ0dXAhSvflW052-E8V2lam_4DRj3yf8xgYmYLPhbO-4x7MhwLuqT55mwTwTUGHI5h3tTgbiNT1rDbOtjzbTOzIr4u617t1QvkUvx6QOh_5TQN2dnvf5O339gc"
+  },
+  {
+    "id": "inverted-t",
+    "name": "Inverted T",
+    "tags": [
+      "t"
+    ],
+    "code": "LC2:VVDLasQwDPyVoB7rgFN6qW-hUNhzc2gpPaiJk4h17GArgWXZf6_y6IYaYWZG9mjQFagBA6DA42AFnfxsI9smq0RrcQ6RWPQWXbIK0DOVjjDdlVSjk36hIIxYE19WPI0NiknJ4qi1LvK1Kq3NWo_rLQMcXmwUs6_rlmOMNlnOaQ-Rc66PaGUckrAz-eUpbmymRD9LAo6TxKmDC1G6D1q_yYH_sULbiv0HGP2HP1ccAyNT8Ctx1nfcg3lRwD3VZ2-TJHxS0OEI5lltkw1wGFUWqetZZc62vMya2JE_1rXz6rAp7uLrkXQ58psG7Oz7vs_b9-0X"
+  },
+  {
+    "id": "half-x",
+    "name": "Half X",
+    "tags": [
+      "x",
+      "unusual"
+    ],
+    "code": "LC2:VVBNa8MwDP0rRTvOAWcfh_kWBmH39dAxdlATJxF17GArZaX0v09J2oYZYd6T7PceOgPVYAAUeOytoA90zWYnvMFjiMTSa9AlqwA9U-EI072TKnQyzxWEASvi04zHoUa2dcGiprXOs7m2Wpu5HudbDByebBSx7_OSYYg2Wc46CZD9ZnqNVMQ-CTuQn57hwo6UaD-5cxwlShVciDJ9KEutyxL-RwpNI9I7MPqGv2YcAyNT8GBeXiWQ9S13YN4UcEfVwdsk8Z4UtDiAeVaLtQEOg9rsA3PoJ5-RHfl1TVe-XRXye_P9llLPR35Tj639vO7x8nP5Aw"
+  },
+  {
+    "id": "x-in-ring",
+    "name": "X in Ring",
+    "tags": [
+      "x",
+      "circle"
+    ],
+    "code": "LC2:tZDBasMwDIZfpWjHJeBsK4PcQqEPsPXQMXbQEicVdexgK2Wl9N2nOGmzwXbbQBjplyV9_CegCnKABCy2WrLtguziiWwjUo0H54lFrtEEnQBapsIQhqsSSjTSzxJwHZbEx5j3XYWsq4JloVIqS2NslMpj3MZXDhg8ai_LXk8jRud10Jx-pGRTLwypmsEmpj3Z4acfqwMFeh8A2PdCUzrjvHRv1ms5Owx_pXJ1Ldu3kKtL_hJz7xiZnI2F0bbhHeR3jwnwjsq91SHE8Qa7-AN9KwKgMcP-ng3Z2aGp3nybnMTVhU6piY5abPTzZOE5-c2FbHahGI5fXcCx-mMXHpazDcsfXbj_Rxfezp8"
+  },
+  {
+    "id": "ring-and-t",
+    "name": "Ring and T",
+    "tags": [
+      "circle",
+      "t"
+    ],
+    "code": "LC2:tZDBasMwDIZfJWjHOeBsg0FuYdAH2HLYGDuoiZOKOnZwlEIpffcpTptQ2G6bMUb_b1n--E9ANeQAChx2RqpXcm2Crk5K8Ro8-EAsfoN2MArQMRWWcFicoUIr95kC32NFfIz12NfIpi5YJmqtszTuUus87vt4ygcWjybIsM_TzNEHMxhOg0CkApFyqm_RRO3JTa1hVgcaaDsRcBgFp_LWB7m928QFt1i-aWT8O-T6Wn_EOnhGJu-isMa1vIP88UEB76jaOzMIoqgW-9iBoRMD0Npp_siW3BrRRZfry2wxX650Oi55TR225u2S4Vn9GkO2xlBMvy8x4Kz-L4bnH1N4WlII1O5YJVvP7DuVWNPwH6fydf4G"
+  },
+  {
+    "id": "target",
+    "name": "Target",
+    "tags": [
+      "circle",
+      "dot"
+    ],
+    "code": "LC2:zVBNa8MwDP0v3nEJOBtjkFvZ6A_octgYO2iJ44o6drCVQin971PUbN5g130YYfRk6en5HRV2qlaqUB4Gw1kD0Rpi3MM-RCSu9eCSKRR4wpVDSB-V1ILj96pQYYQW6SD5NHZAplsRs2mtq1Ki0bqWuJSbFzg4mMhkz8ezhjGaZKgkEVDqLGmD3jLaoZ_b4hntMeHrvJ3ixFLa4ELk1wut12uh_ywp9D1TP6pav-dPksdAQBi8AGe8pa2qr3mAttjuvElJxi2M0gFx4IIC52b-iRz6bM-Cmy-TS_Euq5sPT-MA1jws_p2Kby2o_syC6vafWHCVLbgPlB3oBPycATe__v-X0xs"
+  }
+]

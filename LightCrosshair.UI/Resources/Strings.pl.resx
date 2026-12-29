@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>Tutaj najwyżej {0}.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Przypisz skrót</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Skrót: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Zaimportowano z {0}: sprawdź przed zapisaniem</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Nie udało się odczytać tego kodu z gry.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Porównaj z grą: konwersja jest przybliżona.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Rozmiary przeskalowano z ekranu o wysokości {0} pikseli do Twojego.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Stary format CS:GO: rozmiary i odstęp są szacowane.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Rozrzut podczas ruchu lub strzelania nie jest odwzorowany.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Podążanie za odrzutem nie jest odwzorowane.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Ujemny odstęp jest rysowany jako zero.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Niektóre rozmiary ograniczono do zakresu dozwolonego w Studiu.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Częściowy obrys jest rysowany ze wszystkich stron.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Przezroczystość obrysu nie jest zachowana.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Ten styl celownika jest przybliżony.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Celownik przy celowaniu (ADS) nie jest konwertowany.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Celownik snajperski nie jest konwertowany.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Nieskonwertowane ustawienia: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Galeria kodów</value></data>
 </root>

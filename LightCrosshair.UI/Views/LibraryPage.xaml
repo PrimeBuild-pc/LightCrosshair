@@ -51,6 +51,7 @@
     <StackPanel DockPanel.Dock="Top">
       <DockPanel Margin="0,0,0,12">
         <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+          <Button Content="{loc:Tr Library_Gallery}" Command="{Binding OpenGalleryCommand}" Margin="0,0,8,0" AutomationProperties.Name="{loc:Tr Library_Gallery}"/>
           <Button Content="{loc:Tr Library_ImportFile}" Command="{Binding ImportFileCommand}" Margin="0,0,8,0" AutomationProperties.Name="{loc:Tr Library_ImportFile}"/>
           <Button Content="{loc:Tr Library_PasteCode}" Command="{Binding PasteCodeCommand}" AutomationProperties.Name="{loc:Tr Library_PasteCode}"/>
         </StackPanel>

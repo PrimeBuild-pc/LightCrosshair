@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>Como máximo {0} aquí.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Asignar atajo</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Atajo: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Importado de {0}: revísalo antes de guardar</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>No se pudo leer este código del juego.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Compáralo con el juego: la conversión es aproximada.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Los tamaños se han ajustado de una pantalla de {0} píxeles de alto a la tuya.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Formato antiguo de CS:GO: los tamaños y la separación son estimados.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>La dispersión al moverse o disparar no se reproduce.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>El seguimiento del retroceso no se reproduce.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Una separación negativa se dibuja como cero.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Algunos tamaños se han limitado a lo que permite el Studio.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>El contorno parcial se dibuja en todos los lados.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>La transparencia del contorno no se conserva.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Este estilo de mira es aproximado.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>La mira al apuntar (ADS) no se convierte.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>La mira de francotirador no se convierte.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Ajustes no convertidos: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Galería de códigos</value></data>
 </root>

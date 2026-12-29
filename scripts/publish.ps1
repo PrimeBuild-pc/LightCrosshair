@@ -36,6 +36,8 @@ if (!$DryRun) {
     }
     if ($CoreOnly) { Set-Content -LiteralPath (Join-Path $output 'CORE-ONLY.txt') -Value 'Development Core build. Not a complete distributable package.' }
     Set-Content -LiteralPath (Join-Path $output 'RUNTIME.txt') -Value '.NET Desktop Runtime 10 is required. Keep both executables together.'
+    # The GPL and the third-party notices travel with the binaries (the installer packs this folder too).
+    foreach ($notice in 'LICENSE.md', 'docs/THIRD_PARTY_NOTICES.md') { Copy-Item -LiteralPath (Join-Path $repo $notice) -Destination $output }
     $zip = "$output.zip"
     Compress-Archive -Path (Join-Path $output '*') -DestinationPath $zip -Force
     $hash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash

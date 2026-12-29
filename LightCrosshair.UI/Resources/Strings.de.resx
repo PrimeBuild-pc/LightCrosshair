@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>Hier höchstens {0}.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Kurzbefehl zuweisen</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Kurzbefehl: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Aus {0} importiert: vor dem Speichern prüfen</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Dieser Spielcode konnte nicht gelesen werden.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Vergleiche es mit dem Spiel: Die Umwandlung ist nur eine Annäherung.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Die Größen wurden von einem {0} Pixel hohen Bildschirm auf deinen umgerechnet.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Altes CS:GO-Format: Größen und Abstand sind geschätzt.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Die Streuung beim Bewegen oder Schießen wird nicht nachgebildet.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Das Folgen des Rückstoßes wird nicht nachgebildet.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Ein negativer Abstand wird als null gezeichnet.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Einige Größen wurden auf die im Studio erlaubten Werte begrenzt.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Die teilweise Kontur wird an allen Seiten gezeichnet.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Die Transparenz der Kontur wird nicht übernommen.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Dieser Fadenkreuzstil ist nur angenähert.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Das Fadenkreuz beim Zielen (ADS) wird nicht umgewandelt.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Das Scharfschützen-Fadenkreuz wird nicht umgewandelt.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Nicht umgewandelte Einstellungen: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Code-Galerie</value></data>
 </root>

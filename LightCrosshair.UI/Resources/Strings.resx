@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>At most {0} here.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Assign shortcut</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Shortcut: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Imported from {0}: check it before saving</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>This game code could not be read.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Compare it with the game: the conversion is approximate.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Sizes were scaled from a screen {0} pixels high to yours.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Old CS:GO format: sizes and gap are estimates.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Spread while moving or firing is not reproduced.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Recoil following is not reproduced.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>A negative gap is drawn as zero.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Some sizes were limited to what the Studio allows.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>The partial outline is drawn on all sides.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Outline transparency is not kept.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>This crosshair style is approximated.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>The aim-down-sights crosshair is not converted.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>The sniper scope crosshair is not converted.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Settings not converted: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Code gallery</value></data>
 </root>

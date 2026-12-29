@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>Burada en fazla {0}.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Kısayol ata</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Kısayol: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>{0} oyunundan içe aktarıldı: kaydetmeden önce kontrol edin</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Bu oyun kodu okunamadı.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Oyunla karşılaştırın: dönüştürme yaklaşıktır.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Boyutlar {0} piksel yüksekliğindeki bir ekrandan sizinkine ölçeklendi.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Eski CS:GO biçimi: boyutlar ve boşluk tahminidir.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Hareket veya ateş sırasındaki yayılma yansıtılmaz.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Geri tepmeyi takip etme yansıtılmaz.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Negatif boşluk sıfır olarak çizilir.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Bazı boyutlar Stüdyo'nun izin verdiği sınırlara çekildi.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Kısmi dış çizgi tüm kenarlara çizilir.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Dış çizgi saydamlığı korunmaz.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Bu nişangâh stili yaklaşık olarak gösterilir.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Nişan alma (ADS) nişangâhı dönüştürülmez.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Keskin nişancı nişangâhı dönüştürülmez.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Dönüştürülmeyen ayarlar: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Kod galerisi</value></data>
 </root>

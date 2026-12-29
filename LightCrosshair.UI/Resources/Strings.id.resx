@@ -381,4 +381,20 @@
   <data name="Hotkeys_Limit" xml:space="preserve"><value>Paling banyak {0} di sini.</value></data>
   <data name="Library_AssignShortcut" xml:space="preserve"><value>Tetapkan pintasan</value></data>
   <data name="Library_Shortcut" xml:space="preserve"><value>Pintasan: {0}</value></data>
+  <data name="GameCode_Title" xml:space="preserve"><value>Diimpor dari {0}: periksa sebelum menyimpan</value></data>
+  <data name="GameCode_Error" xml:space="preserve"><value>Kode game ini tidak dapat dibaca.</value></data>
+  <data name="GameCode_Note_Verify" xml:space="preserve"><value>Bandingkan dengan game: konversinya hanya perkiraan.</value></data>
+  <data name="GameCode_Note_Scaled" xml:space="preserve"><value>Ukuran diskalakan dari layar setinggi {0} piksel ke layar Anda.</value></data>
+  <data name="GameCode_Note_Units" xml:space="preserve"><value>Format CS:GO lama: ukuran dan jarak merupakan perkiraan.</value></data>
+  <data name="GameCode_Note_Movement" xml:space="preserve"><value>Penyebaran saat bergerak atau menembak tidak ditiru.</value></data>
+  <data name="GameCode_Note_Recoil" xml:space="preserve"><value>Mengikuti recoil tidak ditiru.</value></data>
+  <data name="GameCode_Note_NegativeGap" xml:space="preserve"><value>Jarak negatif digambar sebagai nol.</value></data>
+  <data name="GameCode_Note_Clamped" xml:space="preserve"><value>Beberapa ukuran dibatasi sesuai yang diizinkan Studio.</value></data>
+  <data name="GameCode_Note_HalfOutline" xml:space="preserve"><value>Garis tepi sebagian digambar di semua sisi.</value></data>
+  <data name="GameCode_Note_OutlineOpacity" xml:space="preserve"><value>Transparansi garis tepi tidak dipertahankan.</value></data>
+  <data name="GameCode_Note_Shape" xml:space="preserve"><value>Gaya crosshair ini hanya didekati.</value></data>
+  <data name="GameCode_Note_Ads" xml:space="preserve"><value>Crosshair saat membidik (ADS) tidak dikonversi.</value></data>
+  <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Crosshair sniper tidak dikonversi.</value></data>
+  <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Pengaturan yang tidak dikonversi: {0}</value></data>
+  <data name="Library_Gallery" xml:space="preserve"><value>Galeri kode</value></data>
 </root>

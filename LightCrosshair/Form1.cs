@@ -180,7 +180,7 @@ internal sealed partial class Form1 : LayeredWindow
         if (disposing)
         {
             Microsoft.Win32.SystemEvents.DisplaySettingsChanged -= SystemDisplayChanged;
-            _previewTimeout?.Cancel(); _previewTimeout?.Dispose(); _pipe?.Dispose();
+            _previewTimeout?.Cancel(); _previewTimeout?.Dispose(); _pipe?.Dispose(); _commands?.Dispose();
             _renders.Dispose();
             DisposeUpdates();
             _captureTimer?.Dispose();

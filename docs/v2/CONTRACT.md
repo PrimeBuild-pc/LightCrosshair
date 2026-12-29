@@ -18,6 +18,8 @@ The C# types in [`LightCrosshair.Contracts/`](../../LightCrosshair.Contracts) ar
 - Core must never block its UI/overlay thread on the pipe. The UI must never block its dispatcher on the pipe.
 - On disconnect Core ends any active preview. The UI reconnects automatically (backoff 0.25 → 2 s) and refreshes with `getSnapshot`.
 
+**Command pipe.** The command line has its own pipe, the Core pipe name plus `.cmd`, so it works while the UI is connected. Server `CurrentUserOnly`, one client at a time: one UTF-8 line in (`toggle`, `show`, `hide`, `next`, `previous` or `crosshair <name>`, at most 1024 bytes, 2 s to send it), one line back (`ok`, `not_found` or `error`).
+
 ## 3. Methods
 Request → response payloads are documented on each constant in `IpcMethods` (Ipc.cs). Additional rules:
 - **Validation is Core's job.** Save methods clamp numeric ranges documented in Model.cs, trim names (max 48 chars, empty → localized default chosen by the UI before sending), enforce `MaxLayers`, unique lower-case `ProcessName`, existing `CrosshairId`, existing `ImageFile`, valid `#RRGGBB` colors. Unfixable input → `validation` error.

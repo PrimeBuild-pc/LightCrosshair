@@ -148,8 +148,7 @@ internal sealed partial class Form1
             {
                 case 9000: await ToggleVisibilityAsync(); break;
                 case 9001: case 9002:
-                    _switching.Clear();
-                    await MutateAsync(next => Task.FromResult<object?>(CrosshairCycling.Apply(next, Runtime.ActiveCrosshairId, Runtime.ActiveGameProfileId, id == 9001)));
+                    await CycleCrosshairAsync(id == 9001);
                     break;
                 case 9004: // aim binding in toggle mode
                     // Aiming again after a hide key only brings the crosshair back.
@@ -175,6 +174,11 @@ internal sealed partial class Form1
             }
         }
         catch (Exception ex) { Program.LogError(ex, "Input action"); }
+    }
+    private async Task CycleCrosshairAsync(bool forward)
+    {
+        _switching.Clear();
+        await MutateAsync(next => Task.FromResult<object?>(CrosshairCycling.Apply(next, Runtime.ActiveCrosshairId, Runtime.ActiveGameProfileId, forward)));
     }
     private async Task RunListActionAsync(int id)
     {

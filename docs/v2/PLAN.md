@@ -29,7 +29,7 @@ Related: [TODO.md](TODO.md) (checklist), [CONTRACT.md](CONTRACT.md) (Core ⇄ UI
 | Kept, frozen | Display colors (gamma/contrast/brightness/vibrance, NVIDIA Digital Vibrance, AMD color) — now per game profile. NVIDIA per-app FPS cap — now per game profile. FPS overlay reduced to FPS + frametime + 1% low. |
 
 ### Out (do not build)
-Dynamic "smart" contrast / screen analysis · cloud sync, community library, rankings · Performance Monitor 2.0, temperatures, CPU/GPU/RAM/VRAM, graphs, session recording · RGB / pulse / animations / transitions · different crosshairs per monitor · a "Gaming mode" toggle (minimal footprint is the default) · light theme.
+Dynamic "smart" contrast / screen analysis · cloud sync, in-app community library (2.2 adds only a static code gallery in the repository), rankings · Performance Monitor 2.0, temperatures, CPU/GPU/RAM/VRAM, graphs, session recording · RGB / pulse / animations / transitions · different crosshairs per monitor · a "Gaming mode" toggle (minimal footprint is the default) · light theme.
 
 ### Removed from v1.9
 Frame Cap Assistant · FPS overlay "Detailed" mode, frametime graphs, frame-pacing diagnostics, frame-generation heuristics, RTSS fallback · G-Sync / FreeSync and GPU color-management read-only status labels · (the per-profile direct-select hotkey returned in 2.2 as one shortcut per crosshair) · in-process WPF settings window.

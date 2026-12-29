@@ -64,6 +64,8 @@ Click a saved crosshair to use it in the current context; cards show **In use ·
 Next/previous hotkeys cycle favorites only when at least two exist. With zero or one favorite, they cycle all saved crosshairs. The order matches Library (most recently updated first); gallery presets are included only after a copy is saved. Cycling persists into the active enabled game profile or, outside a configured game, the default. Leaving a game restores the default selection without losing that game's saved choice.
 
 - Copy/paste an `LC2:` share code for a vector design. Image layers cannot be included in share codes.
+- **Paste share code** also imports [CS2 and Valorant crosshair codes](GAME_CODES.md) as an unsaved draft.
+- **Code gallery** opens the [gallery of share codes](gallery/README.md) in your browser.
 - Export `.lcx.json` files to include PNG images with the selected designs; import them from Library.
 - Imported or duplicated designs get new identifiers. Import does not replace the original designs.
 
@@ -213,6 +215,23 @@ Choose Automatic or one of 20 languages: English, Vietnamese, Traditional Chines
 With **Check for updates** on (the default), Core asks GitHub for the latest release 60 seconds after it starts and then every 24 hours; failures are silent. A newer version raises one notification, adds **Update to X.Y.Z** to the tray menu and shows a notice at the top of Settings. **Check now** runs the same check immediately. **Update now** downloads the installer, verifies its SHA-256 and runs it; portable and ARM64 copies get **Open download page**, and Chocolatey installations the upgrade command. The Store version has none of this. See [Network connections](HOW-IT-WORKS.md#network-connections).
 
 About shows the version, website/source links and license information. **Exit LightCrosshair** asks for confirmation, closes settings and stops Core, restoring display colors.
+
+## Command line
+
+With LightCrosshair running, a second call of `LightCrosshair.exe` sends it one command and exits:
+
+| Argument | Effect |
+|---|---|
+| `--toggle`, `--show`, `--hide` | Show or hide the crosshair |
+| `--next`, `--previous` | Cycle crosshairs, like the hotkeys |
+| `--crosshair "Name"` | Use the saved crosshair with that name (letter case is ignored) |
+
+The exit code is 0 when done, 1 when the command was refused (unknown crosshair name, incomplete command) and 2 when LightCrosshair is not running. A command never starts the app, and only your own Windows user can send one. Nothing is printed.
+
+- **Stream Deck:** add a **System → Open** action with `"C:\Program Files\LightCrosshair\LightCrosshair.exe" --toggle` (use your folder for a portable copy).
+- **AutoHotkey v2:** `F8::RunWait '"C:\Program Files\LightCrosshair\LightCrosshair.exe" --crosshair "Sniper"'`
+
+The Microsoft Store version installs in a protected folder that these tools usually cannot call by path; use its hotkeys instead.
 
 ## FPS overlay
 
