@@ -15,6 +15,9 @@ internal sealed partial class Form1 : LayeredWindow
     internal readonly LayerRenderer Renderer;
     internal CrosshairDesign? PreviewDesign;
     private string? _renderKey;
+    private readonly MotionDots _motionDots = new();
+    private CursorFollower? _follower;
+    private int? _refreshRate;
     private bool _ready;
     internal bool CleanupRequested { get; private set; }
     internal Form1()
@@ -86,7 +89,7 @@ internal sealed partial class Form1 : LayeredWindow
     }
     private void SystemDisplayChanged(object? sender, EventArgs e)
     { if (!IsDisposed && IsHandleCreated) BeginInvoke(OnDisplayChanged); }
-    private void OnDisplayChanged() { _renderKey = null; Runtime.Monitors.Clear(); RefreshContext(); CheckExclusiveFullscreen(); }
+    private void OnDisplayChanged() { _renderKey = null; _refreshRate = null; _motionDots.Invalidate(); Runtime.Monitors.Clear(); RefreshContext(); CheckExclusiveFullscreen(); }
     internal void RefreshOverlay()
     {
         if (!_ready || IsDisposed) return;
@@ -105,16 +108,19 @@ internal sealed partial class Form1 : LayeredWindow
         bool visible = PreviewDesign is not null || _adjusting || ((_holdOverride ?? _manualVisibility ?? settings.CrosshairVisible) &&
             (_context?.Game is not null || !settings.ShowOnlyInConfiguredGames) && !_recording && !_switching.Hidden);
         Runtime.CrosshairShown = visible; Runtime.PreviewActive = PreviewDesign is not null;
-        if (!visible) { Hide(); return; }
+        RefreshMotionDots();
+        if (!visible) { _follower?.Stop(); Hide(); return; }
         // Centered on the game's window when its profile asks for it, on the chosen monitor otherwise.
         Rectangle? window = _gameWindow?.ClientArea;
         Rectangle area = window ?? OverlayMonitorSelector.ResolveBounds(settings.MonitorDeviceName);
         Rectangle screen = window is null ? area : Screen.FromRectangle(area).Bounds;
         Rectangle geometry = Renderer.Bounds(design);
-        Point origin = new(area.Left + area.Width / 2 + (adjust?.OffsetX ?? game?.OffsetX ?? settings.OffsetX),
-            area.Top + area.Height / 2 + (adjust?.OffsetY ?? game?.OffsetY ?? settings.OffsetY));
+        Size offset = new(adjust?.OffsetX ?? game?.OffsetX ?? settings.OffsetX, adjust?.OffsetY ?? game?.OffsetY ?? settings.OffsetY);
+        // Adjust mode nudges around the center, so following pauses there.
+        bool follow = game?.FollowCursor == true && !_adjusting;
+        Point origin = follow ? Cursor.Position + offset : new Point(area.Left + area.Width / 2, area.Top + area.Height / 2) + offset;
         Rectangle bounds = new(origin.X + geometry.X, origin.Y + geometry.Y, geometry.Width, geometry.Height);
-        string key = JsonSerializer.Serialize(design, ContractJson.Options) + bounds.ToString();
+        string key = JsonSerializer.Serialize(design, ContractJson.Options) + (follow ? bounds.Size.ToString() : bounds.ToString());
         if (key != _renderKey)
         {
             Present(bounds, g => Renderer.Draw(g, design, geometry.Size, new(-geometry.X, -geometry.Y)));
@@ -122,7 +128,21 @@ internal sealed partial class Form1 : LayeredWindow
         }
         if (!Visible) Show();
         ReinforceTopmost();
+        if (follow)
+        {
+            _refreshRate ??= CursorFollower.RefreshRate((window is null ? Screen.FromRectangle(area) : Screen.FromPoint(Cursor.Position)).DeviceName);
+            (_follower ??= new(Handle)).Start(new(offset.Width + geometry.X, offset.Height + geometry.Y), _refreshRate.Value);
+        }
+        else _follower?.Stop();
         ShowAdjustLabel(bounds, screen);
+    }
+    // Independent of the show/hide shortcut: the dots are not the crosshair. Games-only and recording rules apply.
+    private void RefreshMotionDots()
+    {
+        var settings = Document.Settings;
+        if (settings.MotionDots.Enabled && (_context?.Game is not null || !settings.ShowOnlyInConfiguredGames) && !_recording)
+            _motionDots.Show(_gameWindow?.ClientArea ?? OverlayMonitorSelector.ResolveBounds(settings.MonitorDeviceName), settings.MotionDots);
+        else _motionDots.Hide();
     }
     private void OpenSettings(NavigateRequest? navigate = null)
     {
@@ -186,6 +206,7 @@ internal sealed partial class Form1 : LayeredWindow
             _captureTimer?.Dispose();
             _recordingTimer?.Dispose(); _input?.Dispose(); HotkeyManager.Instance.UnregisterAll();
             _foreground?.Dispose(); _fps.Dispose();
+            _follower?.Dispose(); _motionDots.Dispose();
             _gameWindow?.Dispose(); _adjustTimer?.Dispose(); _adjustLabel?.Dispose();
             _tray.Visible = false; _tray.ContextMenuStrip?.Dispose(); _tray.Icon?.Dispose(); _tray.Dispose();
         }

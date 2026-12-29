@@ -122,6 +122,8 @@
           </StackPanel>
           <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Games_CenterOnWindow}" IsChecked="{Binding CenterOnWindow}" AutomationProperties.Name="{loc:Tr Games_CenterOnWindow}" Margin="0,8,0,0"/>
           <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Games_CenterOnWindowHint}" TextWrapping="Wrap" Margin="0,4,0,12"/>
+          <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Games_FollowCursor}" IsChecked="{Binding FollowCursor}" AutomationProperties.Name="{loc:Tr Games_FollowCursor}" Margin="0,8,0,0"/>
+          <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Games_FollowCursorHint}" TextWrapping="Wrap" Margin="0,4,0,12"/>
           <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Games_FpsOverlay}"/>
           <ComboBox SelectedValue="{Binding FpsMode}" SelectedValuePath="Tag" Margin="0,0,0,12" AutomationProperties.Name="{loc:Tr Games_FpsOverlay}">
             <ComboBoxItem Tag="follow" Content="{loc:Tr Games_FollowGlobal}"/>

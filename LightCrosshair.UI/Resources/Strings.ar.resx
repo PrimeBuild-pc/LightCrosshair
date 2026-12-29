@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>لا يتم تحويل مؤشر منظار القنص.</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>إعدادات لم يتم تحويلها: {0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>معرض الرموز</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>نقاط دوار الحركة</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>إظهار نقاط ثابتة قرب حواف الشاشة</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>نقاط مرجعية ثابتة قد تخفف دوار الحركة في الألعاب. لا تلتقط النقرات ولا يُعاد رسمها أثناء اللعب.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>الجانبان الأيسر والأيمن</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>الزوايا</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>حجم النقطة</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>عتامة النقطة</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>تتبع مؤشر الفأرة</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>تتحرك علامة التصويب مع المؤشر. لا حاجة إليها في ألعاب التصويب التي تثبّت المؤشر في المنتصف.</value></data>
 </root>

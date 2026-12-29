@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>A mira de sniper não é convertida.</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Configurações não convertidas: {0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>Galeria de códigos</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Pontos contra enjoo de movimento</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Mostrar pontos fixos perto das bordas da tela</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Pontos de referência parados que podem aliviar o enjoo em jogos. Eles não capturam cliques e não são redesenhados enquanto você joga.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Lados esquerdo e direito</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Cantos</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Tamanho do ponto</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Opacidade do ponto</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Seguir o cursor do mouse</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>A mira se move com o cursor. Não é necessário em jogos de tiro que travam o cursor no centro.</value></data>
 </root>

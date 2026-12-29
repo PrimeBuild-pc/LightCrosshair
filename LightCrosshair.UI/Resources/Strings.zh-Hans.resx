@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>不转换狙击镜准星。</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>未转换的设置：{0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>代码库</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>防眩晕圆点</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>在屏幕边缘附近显示固定圆点</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>静止的参照点，可缓解游戏时的眩晕感。它们不会拦截点击，游戏过程中也不会重绘。</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>左右两侧</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>四角</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>圆点大小</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>圆点不透明度</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>跟随鼠标光标</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>准星随光标移动。在将光标锁定于中央的射击游戏中无需开启。</value></data>
 </root>

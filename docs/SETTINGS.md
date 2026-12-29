@@ -88,6 +88,7 @@ Select a profile to edit its name, colors and other options, then **Save profile
 | NVIDIA FPS cap | Optional per-app driver cap; slider range 30–480 FPS |
 | Use the global position | On by default. Off: this game gets its own Offset X / Y |
 | Center on the game window | For windowed and borderless games: the offset is measured from the center of the game window's client area, not from the monitor, and the crosshair follows the window when it moves or is resized, also onto another monitor. Hidden or minimized windows fall back to the monitor |
+| Follow the mouse cursor | The crosshair moves with the cursor while this game is in front; the offset is measured from the cursor, and Center on the game window does not move it. It moves at most once per monitor refresh. Shooters lock the cursor to the center, so they don't need it. Adjust mode works around the screen center |
 
 Display colors affect the display, not just the crosshair. Leaving a game restores default crosshair rules and global display colors when enabled, otherwise the original display colors; working in LightCrosshair settings preserves the current game context. Driver-specific controls depend on the available hardware and display mode. NVIDIA features are **not yet verified on NVIDIA hardware**.
 
@@ -207,6 +208,10 @@ Some games' rules forbid zoom or brightening dark scenes. Check your game's rule
 | When I close the window | **Keep running in the tray** (default: the window hides, crosshair and FPS overlay stay) or **Exit LightCrosshair** (× quits settings and Core, restoring display colors). Tray → Exit always quits both |
 
 The crosshair window is put back on top whenever another window comes to the foreground, and again 250 ms and 1 s later. **Game compatibility** under About opens the [compatibility page](COMPATIBILITY.md).
+
+### Motion sickness dots
+
+Off by default. Still reference points near the edges of the crosshair's monitor (or of the game window, when that game centers on it) can ease motion sickness. Choose three dots on each side or one in each corner, their size (4–32 px) and opacity (10–100%). Each dot is its own click-through window, drawn once. The show/hide shortcut does not affect them; **Show only in configured games** and **Hide during screen recording** do. Like the crosshair, they cannot appear over exclusive fullscreen.
 
 ### Language, updates and exit
 

@@ -150,6 +150,20 @@ public sealed class ZoomSettings
     public bool Smooth { get; set; }
 }
 
+/// <summary>Sides = three dots on the left and right edges; Corners = one dot in each corner.</summary>
+public enum MotionDotsLayout { Sides, Corners }
+
+/// <summary>Fixed points near the screen edges against motion sickness. Off by default.</summary>
+public sealed class MotionDotsSettings
+{
+    public bool Enabled { get; set; }
+    public MotionDotsLayout Layout { get; set; }
+    /// <summary>Diameter in physical pixels, 4..32.</summary>
+    public int Size { get; set; } = 12;
+    /// <summary>Percent, 10..100.</summary>
+    public int Opacity { get; set; } = 60;
+}
+
 public enum DarkBoostTint
 {
     /// <summary>Keep the colors on screen.</summary>
@@ -226,6 +240,8 @@ public sealed class GameProfile
     public int? OffsetY { get; set; }
     /// <summary>Center on the client area of the game's window instead of the monitor (offsets still apply).</summary>
     public bool CenterOnWindow { get; set; }
+    /// <summary>The crosshair follows the mouse cursor instead of staying centered (offsets still apply).</summary>
+    public bool FollowCursor { get; set; }
 }
 
 /// <summary>A shortcut that selects one crosshair, like the next/previous ones (the game does not receive it).</summary>
@@ -285,6 +301,7 @@ public sealed class AppSettings
     public List<AlternateRule> AlternateRules { get; set; } = [];
     /// <summary>At most 4 watched keys that hide the crosshair until the aim key or the show/hide shortcut.</summary>
     public List<InputBinding> HideKeys { get; set; } = [];
+    public MotionDotsSettings MotionDots { get; set; } = new();
 }
 
 /// <summary>Root of %AppData%\LightCrosshair\v2\store.json. Core is the only writer.</summary>

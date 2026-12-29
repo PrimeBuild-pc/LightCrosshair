@@ -21,6 +21,7 @@ internal sealed partial class Form1
             await Task.Delay(wait);
             if (generation != _focusGeneration || IsDisposed || _closing) return;
             if (raise && Visible) ReinforceTopmost();
+            if (raise) _motionDots.Reinforce();
             if (wait > 250) CheckExclusiveFullscreen();
         }
     }

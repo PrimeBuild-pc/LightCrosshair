@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Keskin nişancı nişangâhı dönüştürülmez.</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Dönüştürülmeyen ayarlar: {0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>Kod galerisi</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Hareket tutmasına karşı noktalar</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Ekran kenarlarının yakınında sabit noktalar göster</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Oyunlarda hareket tutmasını azaltabilen sabit referans noktaları. Tıklamaları yakalamaz ve oyun sırasında yeniden çizilmez.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Sol ve sağ kenarlar</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Köşeler</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Nokta boyutu</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Nokta opaklığı</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Fare imlecini takip et</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>Nişangâh imleçle birlikte hareket eder. İmleci ortada kilitleyen nişancı oyunlarında gerekmez.</value></data>
 </root>

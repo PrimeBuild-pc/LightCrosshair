@@ -163,9 +163,14 @@ public sealed partial class GamesViewModel : ObservableObject
         get => _working.CenterOnWindow;
         set { if (_suspend || Selected is null || value == _working.CenterOnWindow) return; _working.CenterOnWindow = value; OnPropertyChanged(); Touch(); }
     }
+    public bool FollowCursor
+    {
+        get => _working.FollowCursor;
+        set { if (_suspend || Selected is null || value == _working.FollowCursor) return; _working.FollowCursor = value; OnPropertyChanged(); Touch(); }
+    }
     private void NotifyPosition()
     {
-        foreach (var name in new[] { nameof(UseGlobalPosition), nameof(HasOwnPosition), nameof(PositionX), nameof(PositionY), nameof(CenterOnWindow) })
+        foreach (var name in new[] { nameof(UseGlobalPosition), nameof(HasOwnPosition), nameof(PositionX), nameof(PositionY), nameof(CenterOnWindow), nameof(FollowCursor) })
             OnPropertyChanged(name);
     }
     // The adjust mode writes positions while this page may hold other unsaved edits.

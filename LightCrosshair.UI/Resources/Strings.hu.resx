@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>A mesterlövész-célkereszt nincs átalakítva.</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Át nem alakított beállítások: {0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>Kódgaléria</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Mozgásbetegség elleni pontok</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Rögzített pontok megjelenítése a képernyő szélei mellett</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Mozdulatlan viszonyítási pontok, amelyek enyhíthetik a játék közbeni rosszullétet. Nem fogják el a kattintásokat, és játék közben nem rajzolódnak újra.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Bal és jobb oldal</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Sarkok</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Pont mérete</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Pont átlátszatlansága</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Az egérmutató követése</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>A célkereszt az egérmutatóval együtt mozog. Nincs rá szükség azokban a lövöldözős játékokban, amelyek középre zárják a mutatót.</value></data>
 </root>

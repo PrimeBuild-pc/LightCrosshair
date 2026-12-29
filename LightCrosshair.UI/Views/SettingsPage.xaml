@@ -59,6 +59,18 @@
       <controls:NumberSlider Caption="{loc:Tr Settings_OffsetX}" Value="{Binding OffsetX}" Minimum="-200" Maximum="200" Unit="{loc:Tr Unit_Px}"/>
       <controls:NumberSlider Caption="{loc:Tr Settings_OffsetY}" Value="{Binding OffsetY}" Minimum="-200" Maximum="200" Unit="{loc:Tr Unit_Px}"/>
 
+      <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_MotionDots}"/>
+      <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Settings_MotionDotsShow}" IsChecked="{Binding MotionDotsEnabled}" Margin="0,4" AutomationProperties.Name="{loc:Tr Settings_MotionDotsShow}"/>
+      <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_MotionDotsHelp}" TextWrapping="Wrap" Margin="0,0,0,8"/>
+      <StackPanel Visibility="{Binding MotionDotsEnabled, Converter={StaticResource Vis}}">
+        <ComboBox SelectedValuePath="Tag" SelectedValue="{Binding MotionDotsLayout}" Margin="0,4,0,8" AutomationProperties.Name="{loc:Tr Settings_MotionDots}">
+          <ComboBoxItem Tag="{x:Static contracts:MotionDotsLayout.Sides}" Content="{loc:Tr Settings_MotionDotsSides}"/>
+          <ComboBoxItem Tag="{x:Static contracts:MotionDotsLayout.Corners}" Content="{loc:Tr Settings_MotionDotsCorners}"/>
+        </ComboBox>
+        <controls:NumberSlider Caption="{loc:Tr Settings_MotionDotsSize}" Value="{Binding MotionDotsSize}" Minimum="4" Maximum="32" Unit="{loc:Tr Unit_Px}"/>
+        <controls:NumberSlider Caption="{loc:Tr Settings_MotionDotsOpacity}" Value="{Binding MotionDotsOpacity}" Minimum="10" Maximum="100" Unit="%"/>
+      </StackPanel>
+
       <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Settings_Behavior}"/>
       <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Settings_OnlyGames}" IsChecked="{Binding ShowOnlyInConfiguredGames}" Margin="0,4" AutomationProperties.Name="{loc:Tr Settings_OnlyGames}"/>
       <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Settings_HideRecording}" IsChecked="{Binding HideDuringScreenRecording}" Margin="0,4" AutomationProperties.Name="{loc:Tr Settings_HideRecording}"/>

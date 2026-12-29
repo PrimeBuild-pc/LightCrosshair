@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Снайперський приціл не перетворюється.</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Неперетворені налаштування: {0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>Галерея кодів</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Точки проти заколисування</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Показувати нерухомі точки біля країв екрана</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Нерухомі орієнтири, які можуть зменшити заколисування в іграх. Вони не перехоплюють клацання й не перемальовуються під час гри.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Лівий і правий краї</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Кути</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Розмір точки</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Непрозорість точки</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Слідувати за курсором миші</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>Приціл рухається разом із курсором. Не потрібно в шутерах, які утримують курсор у центрі.</value></data>
 </root>

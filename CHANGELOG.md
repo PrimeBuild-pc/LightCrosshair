@@ -19,6 +19,8 @@
 - Command line for Stream Deck and AutoHotkey: `--toggle`, `--show`, `--hide`, `--next`, `--previous`, `--crosshair "Name"`.
 - **Paste share code** imports [CS2 and Valorant crosshair codes](docs/GAME_CODES.md) as a draft and lists what differs from the game.
 - A [code gallery](docs/gallery/README.md) with the 44 presets, linked from the Library.
+- **Motion sickness dots** (Settings, off by default): still points near the screen edges, three per side or one per corner.
+- **Follow the mouse cursor** per game (off by default), for games with a free cursor.
 
 ### Fixed
 

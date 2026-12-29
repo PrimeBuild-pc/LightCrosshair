@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>نشانه‌گیر دوربین تک‌تیرانداز تبدیل نمی‌شود.</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>تنظیمات تبدیل‌نشده: {0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>گالری کدها</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>نقطه‌های ضد حالت تهوع</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>نمایش نقطه‌های ثابت نزدیک لبه‌های صفحه</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>نقطه‌های مرجع ثابتی که می‌توانند حالت تهوع هنگام بازی را کم کنند. کلیک نمی‌گیرند و هنگام بازی دوباره رسم نمی‌شوند.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>سمت چپ و راست</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>گوشه‌ها</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>اندازه نقطه</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>شفافیت نقطه</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>دنبال کردن نشانگر ماوس</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>نشانه‌گیر همراه نشانگر حرکت می‌کند. در بازی‌های تیراندازی که نشانگر را در مرکز قفل می‌کنند لازم نیست.</value></data>
 </root>

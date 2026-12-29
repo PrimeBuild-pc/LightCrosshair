@@ -400,8 +400,10 @@ public class ViewModelTests
         games.UseGlobalPosition = false;
         games.PositionX = 12;
         games.CenterOnWindow = true;
+        games.FollowCursor = true;
         await games.SaveCommand.ExecuteAsync(null);
         Assert.Equal((12, core.Snapshot!.Store.Settings.OffsetY, true), (Stored().OffsetX, Stored().OffsetY, Stored().CenterOnWindow));
+        Assert.True(Stored().FollowCursor);
 
         games.Name = "Unsaved edit";
         var adjusted = Stored();

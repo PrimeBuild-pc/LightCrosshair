@@ -171,6 +171,10 @@ public sealed partial class SettingsViewModel : ObservableObject
     public bool SuggestKnownGames { get => _settings.SuggestKnownGames; set { if (_settings.SuggestKnownGames == value) return; _settings.SuggestKnownGames = value; OnPropertyChanged(); Touch(); } }
     public bool FpsEnabled { get => _settings.FpsOverlay.Enabled; set { if (_settings.FpsOverlay.Enabled == value) return; _settings.FpsOverlay.Enabled = value; OnPropertyChanged(); Touch(); } }
     public string FpsMonitor { get => _settings.FpsOverlay.MonitorDeviceName ?? ""; set { var next = string.IsNullOrEmpty(value) ? null : value; if (_settings.FpsOverlay.MonitorDeviceName == next) return; _settings.FpsOverlay.MonitorDeviceName = next; OnPropertyChanged(); Touch(); } }
+    public bool MotionDotsEnabled { get => _settings.MotionDots.Enabled; set { if (_settings.MotionDots.Enabled == value) return; _settings.MotionDots.Enabled = value; OnPropertyChanged(); Touch(); } }
+    public MotionDotsLayout MotionDotsLayout { get => _settings.MotionDots.Layout; set { if (_settings.MotionDots.Layout == value) return; _settings.MotionDots.Layout = value; OnPropertyChanged(); Touch(); } }
+    public int MotionDotsSize { get => _settings.MotionDots.Size; set { if (_settings.MotionDots.Size == value) return; _settings.MotionDots.Size = value; OnPropertyChanged(); Touch(); } }
+    public int MotionDotsOpacity { get => _settings.MotionDots.Opacity; set { if (_settings.MotionDots.Opacity == value) return; _settings.MotionDots.Opacity = value; OnPropertyChanged(); Touch(); } }
     public int FpsOffsetX { get => _settings.FpsOverlay.OffsetX; set { if (_settings.FpsOverlay.OffsetX == value) return; _settings.FpsOverlay.OffsetX = value; OnPropertyChanged(); Touch(); } }
     public int FpsOffsetY { get => _settings.FpsOverlay.OffsetY; set { if (_settings.FpsOverlay.OffsetY == value) return; _settings.FpsOverlay.OffsetY = value; OnPropertyChanged(); Touch(); } }
     public double FpsScale { get => _settings.FpsOverlay.Scale; set { if (_settings.FpsOverlay.Scale == value) return; _settings.FpsOverlay.Scale = value; OnPropertyChanged(); Touch(); } }
@@ -340,6 +344,7 @@ public sealed partial class SettingsViewModel : ObservableObject
             nameof(Show1PercentLow), nameof(ShowFrametimeGraph), nameof(TextColor), nameof(BackgroundColor), nameof(BackgroundOpacityPercent),
             nameof(CheckForUpdates), nameof(MonitorWidth), nameof(MonitorHeight), nameof(UseGraphColor), nameof(GraphColor),
             nameof(CloseButtonExits), nameof(CloseKeepsRunning), nameof(ZoomLevel), nameof(ZoomSmooth), nameof(BoostStrength), nameof(BoostTint),
+            nameof(MotionDotsEnabled), nameof(MotionDotsLayout), nameof(MotionDotsSize), nameof(MotionDotsOpacity),
         })
             OnPropertyChanged(name);
     }

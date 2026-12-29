@@ -25,6 +25,7 @@ Related: [TODO.md](TODO.md) (checklist), [CONTRACT.md](CONTRACT.md) (Core ⇄ UI
 | Game suggestions | Built-in local list of ~50 known game executables; discreet tray notification "Create a profile for X?". |
 | Multi-monitor | Monitor choice, robust to hot-plug, DPI changes and resolution changes; fallback to primary. |
 | Hotkeys | Keep all v1.9 behavior (keyboard + mouse bindings, modifiers, Toggle / Hold to hide / Hold to show). Registration errors are shown, never silent. Since 2.2: a shortcut per crosshair, a "Crosshairs" tray submenu, up to 4 alternate-crosshair rules (global or per game) and up to 4 "hide until you aim" keys. Watched keys (rules, hide) are never taken from the game. |
+| Comfort | Since 2.2, both off by default: fixed motion sickness dots near the screen edges; per game, a crosshair that follows the mouse cursor. |
 | Languages | English, Italian, Spanish, Simplified Chinese, Russian, Japanese. |
 | Kept, frozen | Display colors (gamma/contrast/brightness/vibrance, NVIDIA Digital Vibrance, AMD color) — now per game profile. NVIDIA per-app FPS cap — now per game profile. FPS overlay reduced to FPS + frametime + 1% low. |
 

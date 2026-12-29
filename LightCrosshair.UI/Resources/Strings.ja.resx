@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>スナイパースコープのクロスヘアは変換されません。</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>変換されなかった設定: {0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>コードギャラリー</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>画面酔い対策の点</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>画面の端の近くに固定点を表示</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>ゲーム中の画面酔いを和らげる可能性がある、動かない目印です。クリックは透過し、プレイ中に再描画されません。</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>左右の端</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>四隅</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>点の大きさ</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>点の不透明度</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>マウスカーソルに追従</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>照準がカーソルと一緒に動きます。カーソルを中央に固定するシューティングゲームでは不要です。</value></data>
 </root>

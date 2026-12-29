@@ -93,6 +93,9 @@ internal static partial class Validation
         settings.Zoom.Level = Range(settings.Zoom.Level, 1.5, 4);
         settings.DarkBoost.Strength = Math.Clamp(settings.DarkBoost.Strength, 10, 100);
         if (!Enum.IsDefined(settings.DarkBoost.Tint)) throw Invalid("Invalid tint.");
+        var dots = settings.MotionDots ??= new();
+        if (!Enum.IsDefined(dots.Layout)) throw Invalid("Invalid layout.");
+        dots.Size = Math.Clamp(dots.Size, 4, 32); dots.Opacity = Math.Clamp(dots.Opacity, 10, 100);
         var fps = settings.FpsOverlay;
         fps.Scale = Range(fps.Scale, .5, 3); fps.BackgroundOpacity = Range(fps.BackgroundOpacity, 0, 1);
         fps.TextColor = Color(fps.TextColor); fps.BackgroundColor = Color(fps.BackgroundColor);

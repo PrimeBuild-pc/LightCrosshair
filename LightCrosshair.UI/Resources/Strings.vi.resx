@@ -397,4 +397,13 @@
   <data name="GameCode_Note_Sniper" xml:space="preserve"><value>Tâm ngắm súng bắn tỉa không được chuyển đổi.</value></data>
   <data name="GameCode_Note_Unknown" xml:space="preserve"><value>Thiết lập không được chuyển đổi: {0}</value></data>
   <data name="Library_Gallery" xml:space="preserve"><value>Thư viện mã</value></data>
+  <data name="Settings_MotionDots" xml:space="preserve"><value>Chấm chống say chuyển động</value></data>
+  <data name="Settings_MotionDotsShow" xml:space="preserve"><value>Hiện các chấm cố định gần mép màn hình</value></data>
+  <data name="Settings_MotionDotsHelp" xml:space="preserve"><value>Các điểm tham chiếu đứng yên có thể làm dịu cảm giác say khi chơi game. Chúng không nhận cú nhấp chuột và không được vẽ lại khi bạn đang chơi.</value></data>
+  <data name="Settings_MotionDotsSides" xml:space="preserve"><value>Cạnh trái và phải</value></data>
+  <data name="Settings_MotionDotsCorners" xml:space="preserve"><value>Bốn góc</value></data>
+  <data name="Settings_MotionDotsSize" xml:space="preserve"><value>Kích thước chấm</value></data>
+  <data name="Settings_MotionDotsOpacity" xml:space="preserve"><value>Độ mờ của chấm</value></data>
+  <data name="Games_FollowCursor" xml:space="preserve"><value>Đi theo con trỏ chuột</value></data>
+  <data name="Games_FollowCursorHint" xml:space="preserve"><value>Tâm ngắm di chuyển cùng con trỏ. Không cần thiết trong game bắn súng khóa con trỏ ở giữa.</value></data>
 </root>
