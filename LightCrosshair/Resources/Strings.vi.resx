@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Tạo hồ sơ cho {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} có vẻ đang chạy toàn màn hình độc quyền. Nếu không thấy tâm ngắm, hãy chuyển trò chơi sang cửa sổ không viền.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Không khôi phục được màu gốc của màn hình. Khởi động lại LightCrosshair để thử lại.</value>
   </data>

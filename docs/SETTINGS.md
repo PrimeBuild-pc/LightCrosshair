@@ -36,6 +36,8 @@ The layer list supports adding, selecting, hiding, duplicating, deleting and reo
 
 The controls shown depend on the selected kind. Every shape is drawn symmetric around its center: an odd width or size centers on the center pixel, an even one on the corner between the four center pixels, and arms keep the same gap on every side. Imported designs are validated by Core; the table describes the editor's controls.
 
+On a screen with an even width and height, "center" is the middle of the screen itself, so an odd stroke, diameter or side ends up half a pixel to the right and down. Studio shows **Use an even value to center exactly on screen** under the value concerned.
+
 ### Preview
 
 Zoom at Fit, 1×, 2× or 4× (one crosshair pixel is exactly 1, 2 or 4 screen pixels at any window size and screen scale; a zoom larger than the preview opens centered on the crosshair) and choose dark, mid, light, checkerboard or a custom background. Background and zoom are preview aids; they do not change the in-game background or crosshair size. Preview uses the same renderer as the overlay.
@@ -81,6 +83,8 @@ AMD uses driver brightness and contrast, driver saturation when every display su
 Moving a color slider previews the value live, without flashing the old colors in between. Preview requests are limited to 20 per second and always send the final value. In Games the released value stays on screen until you **Save profile**, pick another profile, leave the page, close the window or disconnect; Save then applies the saved colors at once in the current context (the game, if it is the last foreground app), no game restart needed. Settings saves automatically on release. Colors are re-applied whenever the foreground app changes, so a game that resets the display on focus gets them back.
 
 A driver cap is written when the profile is saved and persists in the driver's application profile. Turning off the profile's foreground enable switch does not clear that cap: switch off the cap and Save, or delete the managed profile, to remove it. Old driver caps that were never managed by 2.0 are left untouched.
+
+If Windows reports that a known or configured game runs in Direct3D exclusive fullscreen, a notification suggests a borderless window. It appears once per game, after you leave it. See [Game compatibility](COMPATIBILITY.md).
 
 Known-game suggestions offer **Create**, **Not now** and **Never for this game**. Not now suppresses the current suggestion; Never persists the dismissal. No game list or process information is uploaded.
 
@@ -151,6 +155,8 @@ Some games' rules forbid zoom or brightening dark scenes. Check your game's rule
 | Start with Windows | Start the Core for the current user at sign-in |
 | Suggest known games | Offer local profile suggestions for recognized foreground executables |
 | When I close the window | **Keep running in the tray** (default: the window hides, crosshair and FPS overlay stay) or **Exit LightCrosshair** (× quits settings and Core, restoring display colors). Tray → Exit always quits both |
+
+The crosshair window is put back on top whenever another window comes to the foreground, and again 250 ms and 1 s later. **Game compatibility** under About opens the [compatibility page](COMPATIBILITY.md).
 
 ### Language, updates and exit
 

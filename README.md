@@ -166,7 +166,7 @@ Charts and the table use decimal MB and CPU as a percentage of one logical core;
 
 ## Limitations and safety
 
-- Use windowed or borderless mode. Exclusive fullscreen can hide desktop overlays.
+- Use windowed or borderless mode. Exclusive fullscreen can hide desktop overlays. See [Game compatibility](docs/COMPATIBILITY.md).
 - LightCrosshair does not inject into games, read game memory, capture the screen or install a kernel driver. Still, check the rules of each game and anti-cheat system: this does not guarantee that overlays are allowed. [How it works](docs/HOW-IT-WORKS.md) lists what the app changes, reads and connects to.
 - NVIDIA Digital Vibrance and per-app FPS caps are **not yet verified on NVIDIA hardware**.
 - Display-color support depends on the driver and display mode, and colors apply to the whole display. Failures are reported in the app and logged.

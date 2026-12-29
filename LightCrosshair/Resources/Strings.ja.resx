@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>{0} のプロファイルを作成しますか？</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} は排他的フルスクリーンで実行されているようです。照準が表示されない場合は、ゲームをボーダーレスウィンドウに切り替えてください。</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>元の表示色を復元できませんでした。LightCrosshair を再起動して再試行してください。</value>
   </data>

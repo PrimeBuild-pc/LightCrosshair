@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>{0} için profil oluşturulsun mu?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} özel tam ekranda çalışıyor gibi görünüyor. Nişangah görünmüyorsa oyunu çerçevesiz pencereye alın.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Özgün ekran renkleri geri yüklenemedi. Yeniden denemek için LightCrosshair'i yeniden başlatın.</value>
   </data>

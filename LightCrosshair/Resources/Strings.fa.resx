@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>برای {0} نمایه ساخته شود؟</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>به نظر می‌رسد {0} در حالت تمام‌صفحهٔ انحصاری اجرا می‌شود. اگر نشانه دیده نمی‌شود، بازی را روی پنجرهٔ بدون حاشیه بگذارید.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>بازیابی رنگ‌های اصلی نمایشگر ممکن نشد. برای تلاش دوباره LightCrosshair را از نو اجرا کنید.</value>
   </data>

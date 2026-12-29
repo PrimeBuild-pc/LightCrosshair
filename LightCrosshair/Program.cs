@@ -9,6 +9,7 @@ namespace LightCrosshair;
 internal static class Program
 {
     private static readonly object LogGate = new();
+    internal static readonly string Version = typeof(Program).Assembly.GetName().Version!.ToString(3);
     internal static readonly AsyncLocal<string?> ScopedDataRoot = new();
     internal static string DataRoot => ScopedDataRoot.Value ?? Environment.GetEnvironmentVariable("LIGHTCROSSHAIR_DATA_ROOT") ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "LightCrosshair", "v2");
     // Opt-in test isolation for concurrent worktrees. Normal launches keep the exact contract names.

@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Utworzyć profil dla {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} prawdopodobnie działa w trybie wyłącznego pełnego ekranu. Jeśli celownika nie widać, przełącz grę na okno bez ramek.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Nie udało się przywrócić oryginalnych kolorów ekranu. Uruchom ponownie LightCrosshair, aby spróbować jeszcze raz.</value>
   </data>

@@ -10,7 +10,7 @@ internal sealed partial class Form1 : LayeredWindow
     private readonly NotifyIcon _tray;
     internal readonly CoreStore Store = new(Program.DataRoot);
     internal StoreDocument Document = LegacyMigration.Defaults();
-    internal RuntimeState Runtime = new() { CoreVersion = "2.0.1" };
+    internal RuntimeState Runtime = new() { CoreVersion = Program.Version };
     internal readonly LayerRenderer Renderer;
     internal CrosshairDesign? PreviewDesign;
     private string? _renderKey;
@@ -82,7 +82,7 @@ internal sealed partial class Form1 : LayeredWindow
     }
     private void SystemDisplayChanged(object? sender, EventArgs e)
     { if (!IsDisposed && IsHandleCreated) BeginInvoke(OnDisplayChanged); }
-    private void OnDisplayChanged() { _renderKey = null; Runtime.Monitors.Clear(); RefreshContext(); }
+    private void OnDisplayChanged() { _renderKey = null; Runtime.Monitors.Clear(); RefreshContext(); CheckExclusiveFullscreen(); }
     internal void RefreshOverlay()
     {
         if (!_ready || IsDisposed) return;

@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Creare un profilo per {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} sembra in schermo intero esclusivo. Se il mirino non si vede, imposta il gioco in finestra senza bordi.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Impossibile ripristinare i colori originali. Riavvia LightCrosshair per riprovare.</value>
   </data>

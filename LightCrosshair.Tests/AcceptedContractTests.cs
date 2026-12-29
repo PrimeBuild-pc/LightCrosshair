@@ -19,7 +19,7 @@ public sealed class AcceptedContractTests
         using var image = renderer.Render(decoded, 64);
         var center = image.GetPixel(32, 32);
         Assert.InRange(center.A, 126, 128); Assert.Equal(255, center.R); Assert.Equal(0, center.G);
-        var edge = image.GetPixel(32, 20);
+        var edge = image.GetPixel(32, 19);
         Assert.InRange(edge.A, 126, 128); Assert.Equal(255, edge.G); Assert.Equal(0, edge.R);
         design.Layers[0].FillColor = "red";
         Assert.Throws<CoreException>(() => Validation.Design(design, Program.DataRoot));

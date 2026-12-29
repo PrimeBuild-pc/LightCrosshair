@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- [Game compatibility](docs/COMPATIBILITY.md) page, linked from Settings → About.
+- A one-time notification per game when Windows reports exclusive fullscreen, suggesting a borderless window.
+- Studio hint when an odd diameter, side or stroke cannot sit exactly on the screen center.
+
+### Fixed
+
+- The crosshair is put back on top again shortly after a window switch, for games that raise themselves late.
+- Exact centering: even strokes, diameters and sides were one pixel off the middle of screens with an even width and height. **Existing crosshairs can move by one pixel**; if you had compensated with an offset, set it back.
+- The version the app reports to its settings window now comes from the program itself.
+
 ## v2.1.0 — 2026-12-28
 
 ### Added

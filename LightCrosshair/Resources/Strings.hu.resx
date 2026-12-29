@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Létrehoz profilt ehhez: {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>A(z) {0} valószínűleg kizárólagos teljes képernyőn fut. Ha a célkereszt nem látszik, válts keret nélküli ablakra a játékban.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Az eredeti kijelzőszínek nem állíthatók vissza. Indítsa újra a LightCrosshairt az újrapróbáláshoz.</value>
   </data>

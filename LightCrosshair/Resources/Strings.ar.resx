@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>إنشاء ملف تعريف لـ {0}؟</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>يبدو أن {0} تعمل بملء الشاشة الحصري. إذا لم يظهر مؤشر التصويب، فبدّل اللعبة إلى نافذة بلا حدود.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>تعذّرت استعادة ألوان الشاشة الأصلية. أعد تشغيل LightCrosshair للمحاولة مرة أخرى.</value>
   </data>

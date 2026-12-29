@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Create a profile for {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} seems to run in exclusive fullscreen. If the crosshair does not show, switch the game to borderless window.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Original display colors could not be restored. Restart LightCrosshair to try again.</value>
   </data>

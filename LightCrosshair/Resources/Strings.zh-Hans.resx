@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>为 {0} 创建配置？</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} 似乎正在以独占全屏模式运行。如果看不到准星，请将游戏改为无边框窗口。</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>无法恢复原始显示颜色。请重启 LightCrosshair 重试。</value>
   </data>

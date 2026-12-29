@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Buat profil untuk {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} tampaknya berjalan dalam layar penuh eksklusif. Jika crosshair tidak muncul, ubah game ke jendela tanpa bingkai.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Warna layar asli tidak dapat dipulihkan. Mulai ulang LightCrosshair untuk mencoba lagi.</value>
   </data>

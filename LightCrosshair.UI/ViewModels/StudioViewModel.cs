@@ -57,6 +57,8 @@ public sealed partial class StudioViewModel : ObservableObject
         _previews = new PreviewScheduler<CrosshairDesign?>(gap);
         _renders = new PreviewScheduler<CrosshairDesign>(gap);
         Loc.Instance.Changed += (_, _) => OnPropertyChanged(nameof(LengthLabelKey));
+        OnPropertyChanged(nameof(ShowLengthHint));
+        OnPropertyChanged(nameof(ShowThicknessHint));
     }
 
     public ObservableCollection<LayerRow> Rows { get; } = new();
@@ -96,6 +98,9 @@ public sealed partial class StudioViewModel : ObservableObject
     public bool ShowImage => Selected?.Layer.Kind == LayerKind.Image;
     public bool ShowShape => Selected != null && Selected.Layer.Kind != LayerKind.Image;
     public bool ShowFill => Selected?.Layer.Kind is LayerKind.Ring or LayerKind.Box;
+    // An odd diameter, side or stroke cannot sit exactly on the center of an even-sized screen.
+    public bool ShowLengthHint => Selected?.Layer is { Kind: LayerKind.Dot or LayerKind.Ring or LayerKind.Box } layer && layer.Length % 2 != 0;
+    public bool ShowThicknessHint => Selected?.Layer is { Kind: LayerKind.Arms or LayerKind.Chevron } layer && layer.Thickness % 2 != 0;
     public string LengthLabelKey => Selected?.Layer.Kind switch
     {
         LayerKind.Dot or LayerKind.Ring => "Studio_Diameter",

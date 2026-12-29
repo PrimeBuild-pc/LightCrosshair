@@ -16,6 +16,7 @@ public static class ContractInfo
     public const string CoreExeName = "LightCrosshair.exe";
     public const string UiExeName = "LightCrosshair.UI.exe";
     public const string ReleasesUrl = "https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest";
+    public const string CompatibilityUrl = "https://github.com/PrimeBuild-pc/LightCrosshair/blob/main/docs/COMPATIBILITY.md";
 
     /// <summary>Share code prefix: "LC2:" + base64url(deflate(utf8 json of CrosshairDesign)).</summary>
     public const string ShareCodePrefix = "LC2:";

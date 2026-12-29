@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>要為 {0} 建立設定檔嗎？</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} 似乎正在以獨佔全螢幕模式執行。如果看不到準心，請將遊戲改為無框視窗。</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>無法還原原本的顯示器色彩。請重新啟動 LightCrosshair 以再試一次。</value>
   </data>

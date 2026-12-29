@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Diameter</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Sisi</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Ketebalan</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Gunakan nilai genap agar tepat di tengah layar.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Celah</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Lengan</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Atas</value></data>
@@ -277,6 +278,7 @@
   <data name="Settings_Version" xml:space="preserve"><value>Versi {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Situs web</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Kode sumber</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Kompatibilitas game</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Lisensi</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Hak cipta 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Keluar dari LightCrosshair</value></data>

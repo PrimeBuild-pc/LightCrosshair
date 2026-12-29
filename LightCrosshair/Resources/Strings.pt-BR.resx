@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Criar um perfil para {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} parece estar em tela cheia exclusiva. Se a mira não aparecer, mude o jogo para janela sem bordas.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Não foi possível restaurar as cores originais da tela. Reinicie o LightCrosshair para tentar novamente.</value>
   </data>

@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Créer un profil pour {0} ?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} semble en plein écran exclusif. Si le viseur ne s’affiche pas, passez le jeu en fenêtré sans bordure.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Impossible de restaurer les couleurs d'origine de l'écran. Redémarrez LightCrosshair pour réessayer.</value>
   </data>

@@ -248,6 +248,8 @@ public sealed class StoreDocument
     public List<GameProfile> GameProfiles { get; set; } = [];
     /// <summary>Newest release already announced by a notification. Written by Core only.</summary>
     public string? LastNotifiedVersion { get; set; }
+    /// <summary>Games already warned about exclusive fullscreen. Written by Core only.</summary>
+    public List<string> ExclusiveFullscreenNotified { get; set; } = [];
 }
 
 public sealed class HotkeyError

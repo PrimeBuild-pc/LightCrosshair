@@ -43,6 +43,8 @@ internal sealed partial class Form1
     {
         if (IsDisposed || _closing) return;
         ReleaseHolds();
+        _ = FollowUpFocusAsync();
+        _ = ShowExclusiveNoticeAsync(process ?? "");
         Runtime.ForegroundProcess = process;
         if (process == "lightcrosshair.ui.exe") { RefreshOverlay(); RuntimeUpdated?.Invoke(); return; }
         if (process != _contextProcess) _holdOverride = null;

@@ -101,7 +101,8 @@
       <TextBlock Style="{StaticResource BodyText}" Text="{Binding VersionText}" Margin="0,0,0,8"/>
       <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
         <Button Content="{loc:Tr Settings_Website}" Command="{Binding OpenWebsiteCommand}" Margin="0,0,8,0" AutomationProperties.Name="{loc:Tr Settings_Website}"/>
-        <Button Content="{loc:Tr Settings_Source}" Command="{Binding OpenSourceCommand}" AutomationProperties.Name="{loc:Tr Settings_Source}"/>
+        <Button Content="{loc:Tr Settings_Source}" Command="{Binding OpenSourceCommand}" Margin="0,0,8,0" AutomationProperties.Name="{loc:Tr Settings_Source}"/>
+        <Button Content="{loc:Tr Settings_Compatibility}" Command="{Binding OpenCompatibilityCommand}" AutomationProperties.Name="{loc:Tr Settings_Compatibility}"/>
       </StackPanel>
       <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Settings_License}"/>
       <TextBlock Style="{StaticResource BodyText}" Text="{loc:Tr Settings_LicenseText}" Margin="0,4,0,16"/>

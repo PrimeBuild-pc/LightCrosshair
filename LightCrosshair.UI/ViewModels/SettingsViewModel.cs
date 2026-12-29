@@ -264,6 +264,9 @@ public sealed partial class SettingsViewModel : ObservableObject
     [RelayCommand]
     private void OpenSource() => _ui.OpenUrl("https://github.com/PrimeBuild-pc/LightCrosshair");
 
+    [RelayCommand]
+    private void OpenCompatibility() => _ui.OpenUrl(ContractInfo.CompatibilityUrl);
+
     private void SetColor(string value, Action<string> apply, string propertyName, Func<string> current)
     {
         var hex = StudioViewModel.NormalizeHex(value);

@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Створити профіль для {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>Схоже, {0} працює в ексклюзивному повноекранному режимі. Якщо прицілу не видно, перемкніть гру у вікно без рамки.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Не вдалося відновити початкові кольори екрана. Перезапустіть LightCrosshair, щоб спробувати ще раз.</value>
   </data>

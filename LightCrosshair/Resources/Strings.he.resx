@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>ליצור פרופיל עבור {0}?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>נראה ש-{0} פועל במסך מלא בלעדי. אם הכוונת לא מוצגת, העבירו את המשחק לחלון ללא מסגרת.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>לא ניתן היה לשחזר את צבעי התצוגה המקוריים. הפעילו מחדש את LightCrosshair כדי לנסות שוב.</value>
   </data>

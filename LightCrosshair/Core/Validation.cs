@@ -137,6 +137,7 @@ internal static partial class Validation
     {
         if (store?.Crosshairs is null || store.GameProfiles is null || store.SchemaVersion != ContractInfo.StoreSchemaVersion ||
             store.Crosshairs.Count is 0 or > 10000 || store.GameProfiles.Count > 10000) throw Invalid("Invalid store.");
+        store.ExclusiveFullscreenNotified ??= [];
         store.Crosshairs = store.Crosshairs.Select(d => Design(d, imagesDirectory)).ToList();
         if (store.Crosshairs.Select(d => d.Id).Distinct().Count() != store.Crosshairs.Count ||
             store.GameProfiles.Select(g => g.Id).Distinct().Count() != store.GameProfiles.Count) throw Invalid("Duplicate id.");

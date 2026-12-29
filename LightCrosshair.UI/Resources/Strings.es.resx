@@ -94,6 +94,7 @@
   <data name="Studio_Diameter" xml:space="preserve"><value>Diámetro</value></data>
   <data name="Studio_Side" xml:space="preserve"><value>Lado</value></data>
   <data name="Studio_Thickness" xml:space="preserve"><value>Grosor</value></data>
+  <data name="Studio_EvenHint" xml:space="preserve"><value>Usa un valor par para centrar exactamente en pantalla.</value></data>
   <data name="Studio_Gap" xml:space="preserve"><value>Separación</value></data>
   <data name="Studio_Arms" xml:space="preserve"><value>Brazos</value></data>
   <data name="Studio_ArmTop" xml:space="preserve"><value>Arriba</value></data>
@@ -277,6 +278,7 @@
   <data name="Settings_Version" xml:space="preserve"><value>Versión {0}</value></data>
   <data name="Settings_Website" xml:space="preserve"><value>Sitio web</value></data>
   <data name="Settings_Source" xml:space="preserve"><value>Código fuente</value></data>
+  <data name="Settings_Compatibility" xml:space="preserve"><value>Compatibilidad con juegos</value></data>
   <data name="Settings_License" xml:space="preserve"><value>Licencia</value></data>
   <data name="Settings_LicenseText" xml:space="preserve"><value>GNU GPL v3.0. Copyright 2024 LightCrosshair.</value></data>
   <data name="Settings_Exit" xml:space="preserve"><value>Salir de LightCrosshair</value></data>

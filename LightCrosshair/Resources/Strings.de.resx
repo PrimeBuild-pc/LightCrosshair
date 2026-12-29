@@ -33,6 +33,7 @@
   <data name="SuggestGame" xml:space="preserve">
     <value>Ein Profil für {0} erstellen?</value>
   </data>
+  <data name="ExclusiveFullscreen" xml:space="preserve"><value>{0} läuft offenbar im exklusiven Vollbild. Falls das Fadenkreuz fehlt, stelle das Spiel auf randloses Fenster um.</value></data>
   <data name="ColorsRestoreFailed" xml:space="preserve">
     <value>Die ursprünglichen Bildschirmfarben konnten nicht wiederhergestellt werden. Starten Sie LightCrosshair neu, um es erneut zu versuchen.</value>
   </data>
