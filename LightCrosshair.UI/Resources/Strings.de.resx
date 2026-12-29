@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Update wird heruntergeladen</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Installationsprogramm gestartet. LightCrosshair wird neu gestartet.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>Das Update konnte nicht heruntergeladen, geprüft oder installiert werden.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Fadenkreuz anpassen</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Solange aktiv: Pfeile verschieben (Umschalt: 10 px), Bild↑/↓ ändert die Größe, Einfg/Entf die Deckkraft, Pos1 zentriert. Zum Beenden die Taste erneut oder Esc drücken; nach 30 Sekunden endet der Modus selbst.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Fadenkreuzposition</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Globale Position verwenden</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Im Spielfenster zentrieren</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Für Spiele im Fenstermodus: Das Fadenkreuz folgt dem Spielfenster statt dem Monitor.</value>
+  </data>
 </root>

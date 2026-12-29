@@ -85,4 +85,10 @@
   <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} está disponible.</value></data>
   <data name="TrayUpdate" xml:space="preserve"><value>Actualizar a {0}</value></data>
   <data name="UpdateFailed" xml:space="preserve"><value>No se pudo instalar la actualización.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Tamaño {2}%  ·  Opacidad {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Flechas: mover (Mayús: 10 px)  ·  Re/Av Pág: tamaño  ·  Insert/Supr: opacidad  ·  Inicio: centrar  ·  Esc: terminar</value>
+  </data>
 </root>

@@ -66,6 +66,7 @@ public static class HotkeyRules
         yield return ("ToggleFpsOverlay", hotkeys.ToggleFpsOverlay);
         yield return ("Zoom", hotkeys.Zoom);
         yield return ("DarkBoost", hotkeys.DarkBoost);
+        yield return ("AdjustCrosshair", hotkeys.AdjustCrosshair);
         foreach (var item in gameOverrides)
             yield return item;
     }

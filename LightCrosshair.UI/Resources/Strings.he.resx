@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>מוריד את העדכון</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>תוכנית ההתקנה הופעלה. LightCrosshair יופעל מחדש.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>לא ניתן היה להוריד, לאמת או להתקין את העדכון.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>כוונון הכוונת</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>כשהמצב פעיל: החצים מזיזים (Shift: ‏10 פיקסלים), PgUp/PgDn משנים גודל, Ins/Del אטימות ו-Home ממרכז. לסיום לחצו שוב על המקש או על Esc; המצב נסגר לבד אחרי 30 שניות.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>מיקום הכוונת</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>שימוש במיקום הגלובלי</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>מרכוז על חלון המשחק</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>למשחקים בחלון: הכוונת עוקבת אחר חלון המשחק במקום אחר המסך.</value>
+  </data>
 </root>

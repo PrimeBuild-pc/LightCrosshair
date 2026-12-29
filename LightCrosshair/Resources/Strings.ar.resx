@@ -85,4 +85,10 @@
   <data name="UpdateAvailable" xml:space="preserve"><value>يتوفر LightCrosshair {0}.</value></data>
   <data name="TrayUpdate" xml:space="preserve"><value>التحديث إلى {0}</value></data>
   <data name="UpdateFailed" xml:space="preserve"><value>تعذر تثبيت التحديث.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  الحجم {2}%  ·  العتامة {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>الأسهم للتحريك (Shift: ‏10 بكسل)  ·  PgUp/PgDn للحجم  ·  Ins/Del للعتامة  ·  Home للتوسيط  ·  Esc للإنهاء</value>
+  </data>
 </root>

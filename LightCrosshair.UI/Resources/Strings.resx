@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Downloading the update</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Installer started. LightCrosshair will restart.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>The update could not be downloaded, verified or installed.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Adjust crosshair</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>While on: arrows move (Shift: 10 px), PgUp/PgDn size, Ins/Del opacity, Home centers. Press the key again or Esc to finish; it ends by itself after 30 seconds.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Crosshair position</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Use the global position</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Center on the game window</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>For windowed games: the crosshair follows the game window instead of the monitor.</value>
+  </data>
 </root>

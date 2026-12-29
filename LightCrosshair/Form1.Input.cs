@@ -14,6 +14,7 @@ internal sealed partial class Form1
         _captureTimer?.Stop();
         if (active)
         {
+            _ = FinishAdjustAsync(); // the recorder needs every key
             if (_captureTimer is null)
             {
                 _captureTimer = new() { Interval = InputCapture.TimeoutMilliseconds };
@@ -63,6 +64,7 @@ internal sealed partial class Form1
             if (action.Binding.Mode != BindingMode.Toggle) state.CancelUntilRelease(VisibilityInputHook.IsTriggerHeld(action.Binding));
             _bindingStates[action.HotkeyId] = state;
         }
+        if (_adjusting) RegisterAdjustKeys(); // after the user's bindings, which win any clash
         _input.Configure(_bindings.Where(a => a.Binding.Input != BindingInput.Keyboard || a.Binding.Mode != BindingMode.Toggle).Select(a => a.Binding).ToArray(), false);
     }
     private void ConfigureRecording()
@@ -96,7 +98,7 @@ internal sealed partial class Form1
         if (m.Msg == 0x312)
         {
             int id = (int)m.WParam;
-            if (_bindings.Any(a => a.HotkeyId == id)) _ = RunInputActionAsync(id);
+            if (!HandleAdjustKey(id) && _bindings.Any(a => a.HotkeyId == id)) _ = RunInputActionAsync(id);
             return;
         }
         if (m.Msg == VisibilityInputHook.InputMessage && _input is not null && (int)m.LParam == _input.Generation)
@@ -152,6 +154,9 @@ internal sealed partial class Form1
                     break;
                 case 9005:
                     await MutateAsync(next => { next.Settings.FpsOverlay.Enabled = !next.Settings.FpsOverlay.Enabled; return Task.FromResult<object?>(null); });
+                    break;
+                case AdjustHotkeyId:
+                    ToggleAdjust();
                     break;
                 case 9003:
                     if (_pipe?.IsConnected == true && !UiLaunch.IsParked(_pipe.ClientProcessId)) _pipe.Publish(IpcEvents.CloseRequested, null); else OpenSettings();

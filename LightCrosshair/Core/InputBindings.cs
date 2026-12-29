@@ -23,6 +23,7 @@ internal static class InputBindings
         Add("ToggleFpsOverlay", settings.Hotkeys.ToggleFpsOverlay, 9005);
         Add("Zoom", settings.Hotkeys.Zoom, 9006);
         Add("DarkBoost", settings.Hotkeys.DarkBoost, 9007);
+        Add("AdjustCrosshair", settings.Hotkeys.AdjustCrosshair, 9008);
         return actions;
         void Add(string action, InputBinding input, int id)
         { if (!string.IsNullOrEmpty(input.Key)) actions.Add(new(action, input, Convert(input), id)); }

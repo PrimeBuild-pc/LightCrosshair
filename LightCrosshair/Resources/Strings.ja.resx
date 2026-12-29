@@ -85,4 +85,10 @@
   <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} が利用可能です。</value></data>
   <data name="TrayUpdate" xml:space="preserve"><value>{0} に更新</value></data>
   <data name="UpdateFailed" xml:space="preserve"><value>更新をインストールできませんでした。</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  サイズ {2}%  ·  不透明度 {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>矢印キー: 移動（Shift: 10 px）  ·  PgUp/PgDn: サイズ  ·  Ins/Del: 不透明度  ·  Home: 中央  ·  Esc: 終了</value>
+  </data>
 </root>

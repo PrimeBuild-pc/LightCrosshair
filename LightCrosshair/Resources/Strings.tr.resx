@@ -85,4 +85,10 @@
   <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} kullanılabilir.</value></data>
   <data name="TrayUpdate" xml:space="preserve"><value>{0} sürümüne güncelle</value></data>
   <data name="UpdateFailed" xml:space="preserve"><value>Güncelleştirme yüklenemedi.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Boyut %{2}  ·  Opaklık %{3}</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Oklar: taşı (Shift: 10 px)  ·  PgUp/PgDn: boyut  ·  Ins/Del: opaklık  ·  Home: ortala  ·  Esc: bitti</value>
+  </data>
 </root>

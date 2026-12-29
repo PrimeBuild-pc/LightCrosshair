@@ -66,6 +66,10 @@ internal sealed partial class Form1
         _context = GameRules.Evaluate(Document, _contextProcess);
         Runtime.ActiveGameProfileId = _context.Game?.Id;
         Runtime.ActiveCrosshairId = _context.CrosshairId;
+        // Another game or crosshair took over: keep what was adjusted and leave the mode.
+        if (_adjusting && (_adjust!.GameId != _context.Game?.Id || _adjust.CrosshairId != _context.CrosshairId)) _ = FinishAdjustAsync();
+        if (_context.Game?.CenterOnWindow == true) (_gameWindow ??= new(RefreshOverlay)).Watch(_foregroundPid);
+        else _gameWindow?.Watch(0);
         if (Runtime.Monitors.Count == 0)
             Runtime.Monitors = MonitorNames.Populate(Screen.AllScreens.Select(s => new MonitorInfo { DeviceName = s.DeviceName, IsPrimary = s.Primary, Width = s.Bounds.Width, Height = s.Bounds.Height }));
         _fps.Configure(_context.FpsEnabled, _foregroundPid, Document.Settings.FpsOverlay, Document.Settings.MonitorDeviceName, Document.Settings.Language);
@@ -127,12 +131,17 @@ internal sealed partial class Form1
         e.Cancel = true; base.OnFormClosing(e);
         if (_closing) return;
         _closing = true; _foreground?.Dispose(); _foreground = null;
+        _gameWindow?.Dispose(); _gameWindow = null;
         _pipe?.Publish(IpcEvents.CloseRequested, null);
         Task restoreColors = Task.WhenAll(_colors.ZoomAsync(null), _colors.SetAsync(null));
         await _fps.StopAsync();
         // Never turn a failed migration/load into a successful default-store marker.
         await _mutations.WaitAsync();
-        try { if (_ready) await Store.SaveAsync(Document); }
+        try
+        {
+            if (_adjusting && _adjust!.Changed) _adjust.Commit(Document);
+            if (_ready) await Store.SaveAsync(Document);
+        }
         catch (Exception ex) { Program.LogError(ex, "Shutdown store"); }
         finally { _mutations.Release(); }
         await restoreColors;

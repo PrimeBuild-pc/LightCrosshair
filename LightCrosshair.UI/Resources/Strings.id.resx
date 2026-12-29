@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Mengunduh pembaruan</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Pemasang dijalankan. LightCrosshair akan dimulai ulang.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>Pembaruan tidak dapat diunduh, diverifikasi, atau dipasang.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Sesuaikan crosshair</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Saat aktif: panah menggeser (Shift: 10 px), PgUp/PgDn mengubah ukuran, Ins/Del opasitas, Home ke tengah. Tekan tombol lagi atau Esc untuk selesai; berakhir sendiri setelah 30 detik.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Posisi crosshair</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Gunakan posisi global</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Pusatkan pada jendela game</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Untuk game berjendela: crosshair mengikuti jendela game, bukan monitor.</value>
+  </data>
 </root>

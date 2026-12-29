@@ -12,10 +12,25 @@ internal sealed class LayerRenderer(string imagesDirectory)
     // Paths use integer pixel boundaries; quarter-turn arms are permuted before rasterization
     // so rotating an odd width never reverses its down/right bias.
     internal static int StrokeStart(int thickness) => -(thickness / 2);
+    // The design's size multiplier is applied to copies, so repeated adjusting never rounds the stored layers away.
+    private static List<CrosshairLayer> Scaled(CrosshairDesign design)
+    {
+        double k = design.Scale;
+        if (k == 1) return design.Layers;
+        int Px(int value, int min) => Math.Max(min, (int)Math.Round(value * k, MidpointRounding.AwayFromZero));
+        int Signed(int value) => (int)Math.Round(value * k, MidpointRounding.AwayFromZero);
+        return design.Layers.Select(l => new CrosshairLayer
+        {
+            Id = l.Id, Name = l.Name, Kind = l.Kind, Visible = l.Visible, Opacity = l.Opacity, Rotation = l.Rotation,
+            Arms = l.Arms, Color = l.Color, FillColor = l.FillColor, Outline = l.Outline, OutlineColor = l.OutlineColor, ImageFile = l.ImageFile,
+            Length = Px(l.Length, 1), Thickness = Px(l.Thickness, 1), Gap = Px(l.Gap, 0), OutlineThickness = Px(l.OutlineThickness, 1),
+            OffsetX = Signed(l.OffsetX), OffsetY = Signed(l.OffsetY), ImageScale = l.ImageScale * k,
+        }).ToList();
+    }
     public Rectangle Bounds(CrosshairDesign design)
     {
         RectangleF total = RectangleF.Empty;
-        foreach (var layer in design.Layers.Where(l => l.Visible && l.Opacity > 0))
+        foreach (var layer in Scaled(design).Where(l => l.Visible && l.Opacity > 0))
         {
             using var path = Geometry(layer, layer.FillColor is not null);
             if (path.PointCount == 0) continue;
@@ -38,7 +53,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
     }
     public void Draw(Graphics target, CrosshairDesign design, Size canvas, Point origin)
     {
-        foreach (var layer in design.Layers.Where(l => l.Visible && l.Opacity > 0))
+        foreach (var layer in Scaled(design).Where(l => l.Visible && l.Opacity > 0))
         {
             // Draw a layer fully opaque before compositing once: translucent outlines cannot
             // darken the fill or double the alpha at the overlap between arms.
@@ -75,7 +90,7 @@ internal sealed class LayerRenderer(string imagesDirectory)
                 }
             }
             using var attributes = new ImageAttributes();
-            attributes.SetColorMatrix(new ColorMatrix { Matrix33 = (float)layer.Opacity });
+            attributes.SetColorMatrix(new ColorMatrix { Matrix33 = (float)(layer.Opacity * design.Opacity) });
             target.DrawImage(raster, new Rectangle(Point.Empty, canvas), 0, 0, canvas.Width, canvas.Height, GraphicsUnit.Pixel, attributes);
         }
     }

@@ -114,6 +114,14 @@
               <ComboBoxItem Tag="{x:Static contracts:BindingMode.HoldToShow}" Content="{loc:Tr Hotkeys_HoldShow}"/>
             </ComboBox>
           </Grid>
+          <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Games_Position}"/>
+          <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Games_GlobalPosition}" IsChecked="{Binding UseGlobalPosition}" AutomationProperties.Name="{loc:Tr Games_GlobalPosition}"/>
+          <StackPanel Visibility="{Binding HasOwnPosition, Converter={StaticResource Vis}}">
+            <controls:NumberSlider Caption="{loc:Tr Settings_OffsetX}" Value="{Binding PositionX}" Minimum="-500" Maximum="500" Unit="{loc:Tr Unit_Px}"/>
+            <controls:NumberSlider Caption="{loc:Tr Settings_OffsetY}" Value="{Binding PositionY}" Minimum="-500" Maximum="500" Unit="{loc:Tr Unit_Px}"/>
+          </StackPanel>
+          <CheckBox Style="{StaticResource Switch}" Content="{loc:Tr Games_CenterOnWindow}" IsChecked="{Binding CenterOnWindow}" AutomationProperties.Name="{loc:Tr Games_CenterOnWindow}" Margin="0,8,0,0"/>
+          <TextBlock Style="{StaticResource LabelText}" Text="{loc:Tr Games_CenterOnWindowHint}" TextWrapping="Wrap" Margin="0,4,0,12"/>
           <TextBlock Style="{StaticResource SectionTitle}" Text="{loc:Tr Games_FpsOverlay}"/>
           <ComboBox SelectedValue="{Binding FpsMode}" SelectedValuePath="Tag" Margin="0,0,0,12" AutomationProperties.Name="{loc:Tr Games_FpsOverlay}">
             <ComboBoxItem Tag="follow" Content="{loc:Tr Games_FollowGlobal}"/>

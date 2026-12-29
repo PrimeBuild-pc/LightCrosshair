@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>업데이트 다운로드 중</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>설치 프로그램이 시작되었습니다. LightCrosshair가 다시 시작됩니다.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>업데이트를 다운로드, 확인 또는 설치할 수 없습니다.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>조준선 조정</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>켜져 있는 동안: 화살표로 이동(Shift: 10px), PgUp/PgDn으로 크기, Ins/Del로 불투명도, Home으로 가운데 정렬. 키를 다시 누르거나 Esc로 끝내며, 30초 후 자동으로 종료됩니다.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>조준선 위치</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>전역 위치 사용</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>게임 창 가운데에 맞춤</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>창 모드 게임용: 조준선이 모니터 대신 게임 창을 따라갑니다.</value>
+  </data>
 </root>

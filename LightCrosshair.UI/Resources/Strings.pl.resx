@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Pobieranie aktualizacji</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Uruchomiono instalator. LightCrosshair uruchomi się ponownie.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>Nie można pobrać, zweryfikować lub zainstalować aktualizacji.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Dostosuj celownik</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Gdy włączone: strzałki przesuwają (Shift: 10 px), PgUp/PgDn zmienia rozmiar, Ins/Del krycie, Home wyśrodkowuje. Aby zakończyć, naciśnij klawisz ponownie lub Esc; po 30 sekundach tryb kończy się sam.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Położenie celownika</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Użyj położenia globalnego</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Wyśrodkuj w oknie gry</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Dla gier w oknie: celownik podąża za oknem gry zamiast za monitorem.</value>
+  </data>
 </root>

@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>正在下载更新</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>安装程序已启动。LightCrosshair 将重新启动。</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>无法下载、验证或安装更新。</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>调整准星</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>开启时：方向键移动（Shift：10 像素），PgUp/PgDn 调整大小，Ins/Del 调整不透明度，Home 居中。再次按该键或 Esc 结束；30 秒无操作后自动结束。</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>准星位置</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>使用全局位置</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>以游戏窗口为中心</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>适用于窗口化游戏：准星跟随游戏窗口而不是显示器。</value>
+  </data>
 </root>

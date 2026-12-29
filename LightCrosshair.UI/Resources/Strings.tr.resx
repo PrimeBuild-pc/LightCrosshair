@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Güncelleştirme indiriliyor</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Yükleyici başlatıldı. LightCrosshair yeniden başlayacak.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>Güncelleştirme indirilemedi, doğrulanamadı veya yüklenemedi.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Nişangahı ayarla</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Açıkken: oklar taşır (Shift: 10 px), PgUp/PgDn boyutu, Ins/Del opaklığı değiştirir, Home ortalar. Bitirmek için tuşa yeniden veya Esc’ye basın; 30 saniye sonra kendiliğinden kapanır.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Nişangah konumu</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Genel konumu kullan</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Oyun penceresine ortala</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Pencereli oyunlar için: nişangah monitör yerine oyun penceresini izler.</value>
+  </data>
 </root>

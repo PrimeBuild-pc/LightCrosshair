@@ -386,6 +386,36 @@ public class ViewModelTests
         Assert.Equal("samplegame.exe", core.Snapshot.Store.GameProfiles[0].ProcessName);
     }
 
+    [Fact]
+    public async Task GamesPositionSavesPerGameAndKeepsValuesAdjustedInGame()
+    {
+        var core = await ConnectedAsync();
+        var games = new GamesViewModel(core, new FakeUi());
+        games.Apply(core.Snapshot!);
+        var id = games.Profiles[0].Id;
+        GameProfile Stored() => core.Snapshot!.Store.GameProfiles.Single(item => item.Id == id);
+        games.SelectCommand.Execute(games.Profiles[0]);
+        Assert.True(games.UseGlobalPosition);
+
+        games.UseGlobalPosition = false;
+        games.PositionX = 12;
+        games.CenterOnWindow = true;
+        await games.SaveCommand.ExecuteAsync(null);
+        Assert.Equal((12, core.Snapshot!.Store.Settings.OffsetY, true), (Stored().OffsetX, Stored().OffsetY, Stored().CenterOnWindow));
+
+        games.Name = "Unsaved edit";
+        var adjusted = Stored();
+        adjusted.OffsetX = 40; adjusted.OffsetY = -3;
+        await core.SaveGameProfileAsync(adjusted);
+        games.Apply(core.Snapshot);
+        Assert.Equal((40, -3, "Unsaved edit"), (games.PositionX, games.PositionY, games.Name));
+
+        games.UseGlobalPosition = true;
+        await games.SaveCommand.ExecuteAsync(null);
+        Assert.Null(Stored().OffsetX);
+        Assert.Null(Stored().OffsetY);
+    }
+
     private static async Task<FakeCoreClient> ConnectedAsync()
     {
         var core = new FakeCoreClient(new InlineMarshaler());

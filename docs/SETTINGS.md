@@ -75,6 +75,8 @@ Select a profile to edit its name, colors and other options, then **Save profile
 | Vibrance | Color saturation, 0–100; 0 is grayscale on the Windows path, 50 is neutral. See [Display colors](#display-colors) |
 | NVIDIA Digital Vibrance | Optional driver adjustment, 0–100, when supported |
 | NVIDIA FPS cap | Optional per-app driver cap; slider range 30–480 FPS |
+| Use the global position | On by default. Off: this game gets its own Offset X / Y |
+| Center on the game window | For windowed and borderless games: the offset is measured from the center of the game window's client area, not from the monitor, and the crosshair follows the window when it moves or is resized, also onto another monitor. Hidden or minimized windows fall back to the monitor |
 
 Display colors affect the display, not just the crosshair. Leaving a game restores default crosshair rules and global display colors when enabled, otherwise the original display colors; working in LightCrosshair settings preserves the current game context. Driver-specific controls depend on the available hardware and display mode. NVIDIA features are **not yet verified on NVIDIA hardware**.
 
@@ -99,12 +101,27 @@ Known-game suggestions offer **Create**, **Not now** and **Never for this game**
 | Alt+F | Show or hide the FPS overlay (same setting as the sidebar switch; a game's FPS override still wins) |
 | Not set | [Zoom](#zoom) |
 | Not set | [Dark Boost](#dark-boost) |
+| Not set | [Adjust crosshair](#adjust-crosshair) |
 
 Every binding is one field. Click it and press a key, a key with Alt/Ctrl/Shift/Win, or a mouse button (Middle, Right, Mouse4, Mouse5, wheel); Esc cancels. Or open the field's ▾ menu (Alt+Down) and pick a mouse button; the current modifiers stay. **Clear** removes a binding.
 
 **Hide while aiming** is a separate action, off (unbound) initially, with Hold to hide / Press to hide / show / Hold to show modes. For example, select Right click and Hold to hide to hide while aiming; if your game uses toggle aim, choose Press to hide / show: one press hides the crosshair, the next brings it back. Aiming also works while other modifiers are held (sprinting with Shift, crouching with Ctrl); other toggles need their exact chord. **Show or hide crosshair** is always a toggle. Mouse buttons are read from raw input, the same stream games read, so a game's own raw-input mode does not hide them. The visibility toggle keeps Alt+X. A game can inherit, disable or replace the global hold binding. **Zoom** and **Dark Boost** can be on while held (default) or switched on and off with a press; they accept the same keys and mouse buttons, not the wheel, and also work while other modifiers are held. Losing focus or switching windows turns both off. Other actions and all wheel bindings use Toggle. Releasing a hold, losing focus, switching windows or starting binding capture restores the underlying visibility state; the temporary hold is never saved. Core actions are paused during binding capture and resume when it ends. Input still reaches other applications; a bound mouse button keeps its normal game behavior.
 
 Conflicts and Core registration failures appear under the affected action. Choose another binding if Windows or another application already owns it.
+
+### Adjust crosshair
+
+Bind **Adjust crosshair** to place the crosshair without leaving the game. While it is on, a small label under the crosshair shows the values, and these keys belong to LightCrosshair:
+
+| Key | Effect |
+|---|---|
+| Arrows | Move 1 px (Shift: 10 px) |
+| Home | Back to the center |
+| Page Up / Page Down | Size, 25–400% |
+| Insert / Delete | Opacity, 10–100% |
+| Esc, or the Adjust hotkey again | Finish |
+
+It also finishes after 30 seconds without a key, and when you switch game. Values are saved when it finishes: the position in the active game profile, or globally when no configured game is active; size and opacity in the design itself. A key already used by another binding or application is not taken over.
 
 ## Settings
 

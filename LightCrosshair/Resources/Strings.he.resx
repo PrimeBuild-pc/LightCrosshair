@@ -85,4 +85,10 @@
   <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} זמין.</value></data>
   <data name="TrayUpdate" xml:space="preserve"><value>עדכון ל-{0}</value></data>
   <data name="UpdateFailed" xml:space="preserve"><value>לא ניתן היה להתקין את העדכון.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  גודל {2}%  ·  אטימות {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>חצים להזזה (Shift: ‏10 פיקסלים)  ·  PgUp/PgDn גודל  ·  Ins/Del אטימות  ·  Home מרכוז  ·  Esc סיום</value>
+  </data>
 </root>

@@ -73,6 +73,10 @@ public sealed class CrosshairDesign
     public string Name { get; set; } = "";
     public bool Favorite { get; set; }
     public bool AntiAlias { get; set; } = true;
+    /// <summary>Size multiplier (0.25..4) applied to every layer when drawn; the layers themselves stay as designed.</summary>
+    public double Scale { get; set; } = 1.0;
+    /// <summary>Opacity multiplier (0.1..1) applied on top of each layer's Opacity when drawn.</summary>
+    public double Opacity { get; set; } = 1.0;
     /// <summary>Set when the design was created from a built-in preset.</summary>
     public string? SourcePresetId { get; set; }
     public DateTimeOffset UpdatedAt { get; set; } = DateTimeOffset.UtcNow;
@@ -125,6 +129,9 @@ public sealed class HotkeySettings
     public InputBinding Zoom { get; set; } = new() { Key = "", Mode = BindingMode.HoldToHide };
     /// <summary>AppSettings.DarkBoost, same modes and rules as Zoom. Empty Key = off (default).</summary>
     public InputBinding DarkBoost { get; set; } = new() { Key = "", Mode = BindingMode.HoldToHide };
+    /// <summary>Starts and ends the on-screen adjust mode (arrows move, PageUp/PageDown size, Insert/Delete opacity,
+    /// Home re-centers; Escape or 30 s without a key ends it). Toggle only. Empty Key = off (default).</summary>
+    public InputBinding AdjustCrosshair { get; set; } = new() { Key = "" };
 }
 
 public sealed class ZoomSettings
@@ -205,6 +212,12 @@ public sealed class GameProfile
     public InputBinding? VisibilityBinding { get; set; }
     /// <summary>Null = use the global HoldVisibility binding; a binding with empty Key = no hold binding in this game.</summary>
     public InputBinding? HoldVisibility { get; set; }
+    /// <summary>Crosshair offset in this game, physical pixels. Null = use AppSettings.OffsetX.</summary>
+    public int? OffsetX { get; set; }
+    /// <summary>Null = use AppSettings.OffsetY.</summary>
+    public int? OffsetY { get; set; }
+    /// <summary>Center on the client area of the game's window instead of the monitor (offsets still apply).</summary>
+    public bool CenterOnWindow { get; set; }
 }
 
 public sealed class AppSettings
@@ -254,7 +267,7 @@ public sealed class StoreDocument
 
 public sealed class HotkeyError
 {
-    /// <summary>"ToggleVisibility", "NextCrosshair", "PreviousCrosshair", "OpenSettings", "HoldVisibility", "ToggleFpsOverlay", "Zoom", "DarkBoost", "GameProfile:{id}" or "GameHold:{id}".</summary>
+    /// <summary>"ToggleVisibility", "NextCrosshair", "PreviousCrosshair", "OpenSettings", "HoldVisibility", "ToggleFpsOverlay", "Zoom", "DarkBoost", "AdjustCrosshair", "GameProfile:{id}" or "GameHold:{id}".</summary>
     public string Action { get; set; } = "";
     public InputBinding Binding { get; set; } = new();
     public string Message { get; set; } = "";

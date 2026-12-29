@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Download dell'aggiornamento</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Programma di installazione avviato. LightCrosshair si riavvierà.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>Impossibile scaricare, verificare o installare l'aggiornamento.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Regola mirino</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Mentre è attiva: le frecce spostano (Maiusc: 10 px), Pag↑/↓ cambia la dimensione, Ins/Canc l’opacità, Home ricentra. Premi di nuovo il tasto o Esc per finire; si chiude da sola dopo 30 secondi.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Posizione del mirino</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Usa la posizione globale</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Centra sulla finestra del gioco</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Per i giochi in finestra: il mirino segue la finestra del gioco invece del monitor.</value>
+  </data>
 </root>

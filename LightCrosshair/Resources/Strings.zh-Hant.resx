@@ -85,4 +85,10 @@
   <data name="UpdateAvailable" xml:space="preserve"><value>LightCrosshair {0} 已推出。</value></data>
   <data name="TrayUpdate" xml:space="preserve"><value>更新至 {0}</value></data>
   <data name="UpdateFailed" xml:space="preserve"><value>無法安裝更新。</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  大小 {2}%  ·  不透明度 {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>方向鍵移動（Shift：10 像素）  ·  PgUp/PgDn 大小  ·  Ins/Del 不透明度  ·  Home 置中  ·  Esc 完成</value>
+  </data>
 </root>

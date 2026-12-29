@@ -85,4 +85,10 @@
   <data name="UpdateAvailable" xml:space="preserve"><value>Доступна версия LightCrosshair {0}.</value></data>
   <data name="TrayUpdate" xml:space="preserve"><value>Обновить до {0}</value></data>
   <data name="UpdateFailed" xml:space="preserve"><value>Не удалось установить обновление.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Размер {2}%  ·  Непрозрачность {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Стрелки: сдвиг (Shift: 10 пкс)  ·  PgUp/PgDn: размер  ·  Ins/Del: непрозрачность  ·  Home: по центру  ·  Esc: готово</value>
+  </data>
 </root>

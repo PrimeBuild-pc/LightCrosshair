@@ -272,9 +272,11 @@ public sealed partial class StudioViewModel : ObservableObject
     public void OnSnapshot(Snapshot snapshot)
     {
         if (string.IsNullOrEmpty(_design.Id)) return;
-        if (IsDirty) return;
         var stored = snapshot.Store.Crosshairs.FirstOrDefault(item => item.Id == _design.Id);
-        if (stored != null && JsonClone.Text(stored) != _baseline)
+        if (stored == null) return;
+        // Size and opacity belong to the in-game adjust mode: saving unsaved edits must not undo it.
+        if (IsDirty) { _design.Scale = stored.Scale; _design.Opacity = stored.Opacity; return; }
+        if (JsonClone.Text(stored) != _baseline)
             Load(stored);
     }
 

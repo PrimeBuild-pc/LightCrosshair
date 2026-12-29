@@ -16,6 +16,7 @@ public sealed partial class HotkeyRow : ObservableObject
     /// <summary>Zoom and Dark Boost: held or pressed on/off, instead of hiding the crosshair.</summary>
     public bool IsEffect { get; init; }
     public bool IsAim => HoldOnly && !IsEffect;
+    public bool IsAdjust => Action == "AdjustCrosshair";
     public bool AllowWheel => !HoldOnly;
     [ObservableProperty] private InputBinding _binding = new();
     [ObservableProperty] private string _display = "";
@@ -56,6 +57,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
             new HotkeyRow { Action = "ToggleFpsOverlay", LabelKey = "Hotkeys_ToggleFps" },
             new HotkeyRow { Action = "Zoom", LabelKey = "Hotkeys_Zoom", AllowsHold = true, HoldOnly = true, IsEffect = true },
             new HotkeyRow { Action = "DarkBoost", LabelKey = "Hotkeys_DarkBoost", AllowsHold = true, HoldOnly = true, IsEffect = true },
+            new HotkeyRow { Action = "AdjustCrosshair", LabelKey = "Hotkeys_Adjust" },
         ];
         Loc.Instance.Changed += (_, _) =>
         {
@@ -78,6 +80,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
         Set("ToggleFpsOverlay", _hotkeys.ToggleFpsOverlay);
         Set("Zoom", _hotkeys.Zoom);
         Set("DarkBoost", _hotkeys.DarkBoost);
+        Set("AdjustCrosshair", _hotkeys.AdjustCrosshair);
         ApplyErrors(snapshot);
     }
 
@@ -193,6 +196,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
             case "ToggleFpsOverlay": _hotkeys.ToggleFpsOverlay = copy; break;
             case "Zoom": _hotkeys.Zoom = copy; break;
             case "DarkBoost": _hotkeys.DarkBoost = copy; break;
+            case "AdjustCrosshair": _hotkeys.AdjustCrosshair = copy; break;
             default: _hotkeys.ToggleVisibility = copy; break;
         }
     }
@@ -209,6 +213,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
             case "ToggleFpsOverlay": copy.ToggleFpsOverlay = candidate; break;
             case "Zoom": copy.Zoom = candidate; break;
             case "DarkBoost": copy.DarkBoost = candidate; break;
+            case "AdjustCrosshair": copy.AdjustCrosshair = candidate; break;
             default: copy.ToggleVisibility = candidate; break;
         }
         return copy;
@@ -234,6 +239,7 @@ public sealed partial class HotkeysViewModel : ObservableObject
         "ToggleFpsOverlay" => Loc.Instance["Hotkeys_ToggleFps"],
         "Zoom" => Loc.Instance["Hotkeys_Zoom"],
         "DarkBoost" => Loc.Instance["Hotkeys_DarkBoost"],
+        "AdjustCrosshair" => Loc.Instance["Hotkeys_Adjust"],
         _ when action.StartsWith("GameProfile:", StringComparison.Ordinal) => Loc.Instance["Games_VisibilityOverride"],
         _ => action,
     };

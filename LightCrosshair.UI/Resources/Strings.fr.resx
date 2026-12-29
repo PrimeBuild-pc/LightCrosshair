@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Téléchargement de la mise à jour</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Programme d'installation lancé. LightCrosshair va redémarrer.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>Impossible de télécharger, vérifier ou installer la mise à jour.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Ajuster le réticule</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Tant qu’il est actif : les flèches déplacent (Maj : 10 px), Pg préc/suiv change la taille, Inser/Suppr l’opacité, Origine recentre. Appuyez de nouveau sur la touche ou sur Échap pour terminer ; il s’arrête seul après 30 secondes.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Position du réticule</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Utiliser la position globale</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Centrer sur la fenêtre du jeu</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Pour les jeux en fenêtre : le réticule suit la fenêtre du jeu plutôt que l’écran.</value>
+  </data>
 </root>

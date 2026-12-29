@@ -51,6 +51,7 @@
                         CommandParameter="{Binding Action}" AutomationProperties.Name="{loc:Tr Hotkeys_Clear}"/>
                 <StackPanel Grid.Row="1" Grid.ColumnSpan="4">
                   <TextBlock Style="{StaticResource LabelText}" TextWrapping="Wrap" Margin="0,8,0,0" Text="{loc:Tr Hotkeys_AimHint}" Visibility="{Binding IsAim, Converter={StaticResource Vis}}"/>
+                  <TextBlock Style="{StaticResource LabelText}" TextWrapping="Wrap" Margin="0,8,0,0" Text="{loc:Tr Hotkeys_AdjustHint}" Visibility="{Binding IsAdjust, Converter={StaticResource Vis}}"/>
                   <TextBlock Style="{StaticResource WarningText}" Margin="0,8,0,0" Text="{Binding Warning}" Visibility="{Binding Warning, Converter={StaticResource NullVis}}"/>
                   <TextBlock Style="{StaticResource DangerText}" Margin="0,8,0,0" Text="{Binding Failure}" Visibility="{Binding Failure, Converter={StaticResource NullVis}}"/>
                 </StackPanel>

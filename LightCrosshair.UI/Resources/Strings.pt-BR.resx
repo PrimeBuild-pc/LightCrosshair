@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Baixando a atualização</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Instalador iniciado. O LightCrosshair será reiniciado.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>Não foi possível baixar, verificar ou instalar a atualização.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Ajustar mira</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Enquanto ativo: as setas movem (Shift: 10 px), PgUp/PgDn muda o tamanho, Ins/Del a opacidade, Home centraliza. Pressione a tecla de novo ou Esc para terminar; encerra sozinho após 30 segundos.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Posição da mira</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Usar a posição global</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Centralizar na janela do jogo</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Para jogos em janela: a mira acompanha a janela do jogo em vez do monitor.</value>
+  </data>
 </root>

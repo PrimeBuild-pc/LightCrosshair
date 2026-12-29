@@ -37,6 +37,7 @@ internal static partial class Validation
         design = Copy(design);
         design.Id = Id(design.Id); design.Name = Name(design.Name);
         if (design.SourcePresetId is not null) design.SourcePresetId = Id(design.SourcePresetId);
+        design.Scale = Range(design.Scale, .25, 4); design.Opacity = Range(design.Opacity, .1, 1);
         var ids = new HashSet<string>();
         foreach (var layer in design.Layers)
         {
@@ -85,6 +86,7 @@ internal static partial class Validation
         settings.Hotkeys.ToggleFpsOverlay = Binding(settings.Hotkeys.ToggleFpsOverlay ?? new(), false);
         settings.Hotkeys.Zoom = EffectBinding(settings.Hotkeys.Zoom);
         settings.Hotkeys.DarkBoost = EffectBinding(settings.Hotkeys.DarkBoost);
+        settings.Hotkeys.AdjustCrosshair = Binding(settings.Hotkeys.AdjustCrosshair ?? new() { Key = "" }, false);
         settings.Zoom ??= new(); settings.DarkBoost ??= new();
         settings.Zoom.Level = Range(settings.Zoom.Level, 1.5, 4);
         settings.DarkBoost.Strength = Math.Clamp(settings.DarkBoost.Strength, 10, 100);
@@ -122,6 +124,8 @@ internal static partial class Validation
         if (game.HoldVisibility is not null) game.HoldVisibility = HoldBinding(game.HoldVisibility);
         if (game.NvidiaFpsCap.HasValue) game.NvidiaFpsCap = Math.Clamp(game.NvidiaFpsCap.Value, 20, 1000);
         game.DisplayColors = Colors(game.DisplayColors);
+        if (game.OffsetX.HasValue) game.OffsetX = Math.Clamp(game.OffsetX.Value, -16384, 16384);
+        if (game.OffsetY.HasValue) game.OffsetY = Math.Clamp(game.OffsetY.Value, -16384, 16384);
         return game;
     }
     public static DisplayColorSettings? Colors(DisplayColorSettings? colors)

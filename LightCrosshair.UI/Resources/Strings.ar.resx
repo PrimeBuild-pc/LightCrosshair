@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>جارٍ تنزيل التحديث</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>بدأ برنامج التثبيت. ستتم إعادة تشغيل LightCrosshair.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>تعذر تنزيل التحديث أو التحقق منه أو تثبيته.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>ضبط مؤشر التصويب</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>أثناء التشغيل: الأسهم للتحريك (Shift: ‏10 بكسل)، وPgUp/PgDn للحجم، وIns/Del للعتامة، وHome للتوسيط. اضغط المفتاح مرة أخرى أو Esc للإنهاء، وينتهي تلقائيًا بعد 30 ثانية.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>موضع مؤشر التصويب</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>استخدام الموضع العام</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>التوسيط على نافذة اللعبة</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>للألعاب ذات النوافذ: يتبع مؤشر التصويب نافذة اللعبة بدلًا من الشاشة.</value>
+  </data>
 </root>

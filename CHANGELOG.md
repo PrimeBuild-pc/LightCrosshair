@@ -7,6 +7,9 @@
 - [Game compatibility](docs/COMPATIBILITY.md) page, linked from Settings → About.
 - A one-time notification per game when Windows reports exclusive fullscreen, suggesting a borderless window.
 - Studio hint when an odd diameter, side or stroke cannot sit exactly on the screen center.
+- **Adjust crosshair** hotkey (unbound by default): move the crosshair with the arrows, resize it with PgUp/PgDn and change its opacity with Ins/Del while you are in the game. Size and opacity are saved with the design and travel in share codes.
+- Per-game crosshair position, set on the Games page or with the Adjust crosshair hotkey.
+- **Center on the game window** for windowed games: the crosshair follows the game window.
 
 ### Fixed
 

@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>Завантаження оновлення</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>Інсталятор запущено. LightCrosshair перезапуститься.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>Не вдалося завантажити, перевірити або встановити оновлення.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Налаштувати приціл</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Поки режим увімкнено: стрілки рухають (Shift: 10 пкс), PgUp/PgDn змінюють розмір, Ins/Del — непрозорість, Home центрує. Щоб завершити, натисніть клавішу ще раз або Esc; за 30 секунд режим вимкнеться сам.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Положення прицілу</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>Використовувати загальне положення</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>По центру вікна гри</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Для ігор у вікні: приціл слідує за вікном гри, а не за монітором.</value>
+  </data>
 </root>

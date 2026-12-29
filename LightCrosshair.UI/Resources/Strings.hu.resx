@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>A frissítés letöltése</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>A telepítő elindult. A LightCrosshair újraindul.</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>A frissítést nem sikerült letölteni, ellenőrizni vagy telepíteni.</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>Célkereszt igazítása</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>Bekapcsolva: a nyilak mozgatnak (Shift: 10 px), a PgUp/PgDn a méretet, az Ins/Del az átlátszatlanságot állítja, a Home középre tesz. A befejezéshez nyomd meg újra a billentyűt vagy az Esc-et; 30 másodperc után magától kilép.</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>Célkereszt helye</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>A globális hely használata</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>Középre a játékablakban</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>Ablakos játékokhoz: a célkereszt a monitor helyett a játék ablakát követi.</value>
+  </data>
 </root>

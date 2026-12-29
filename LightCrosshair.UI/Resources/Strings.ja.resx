@@ -340,4 +340,22 @@
   <data name="Settings_Downloading" xml:space="preserve"><value>更新をダウンロードしています</value></data>
   <data name="Settings_Installing" xml:space="preserve"><value>インストーラーを起動しました。LightCrosshair は再起動します。</value></data>
   <data name="Settings_InstallFailed" xml:space="preserve"><value>更新のダウンロード、検証、またはインストールができませんでした。</value></data>
+  <data name="Hotkeys_Adjust" xml:space="preserve">
+    <value>クロスヘアを調整</value>
+  </data>
+  <data name="Hotkeys_AdjustHint" xml:space="preserve">
+    <value>調整中: 矢印キーで移動（Shift: 10 px）、PgUp/PgDn でサイズ、Ins/Del で不透明度、Home で中央に戻します。同じキーか Esc で終了します。30 秒操作がないと自動的に終了します。</value>
+  </data>
+  <data name="Games_Position" xml:space="preserve">
+    <value>クロスヘアの位置</value>
+  </data>
+  <data name="Games_GlobalPosition" xml:space="preserve">
+    <value>全体の位置を使う</value>
+  </data>
+  <data name="Games_CenterOnWindow" xml:space="preserve">
+    <value>ゲームウィンドウの中央に表示</value>
+  </data>
+  <data name="Games_CenterOnWindowHint" xml:space="preserve">
+    <value>ウィンドウ表示のゲーム向け: クロスヘアはモニターではなくゲームウィンドウに追従します。</value>
+  </data>
 </root>

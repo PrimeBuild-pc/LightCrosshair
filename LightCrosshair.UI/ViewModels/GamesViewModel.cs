@@ -133,6 +133,53 @@ public sealed partial class GamesViewModel : ObservableObject
     public int Cap { get => _working.NvidiaFpsCap ?? 144; set { _working.NvidiaFpsCap = value; Touch(); } }
     public InputBinding Visibility => _working.VisibilityBinding ?? new InputBinding();
 
+    private int GlobalOffsetX => _core.Snapshot?.Store.Settings.OffsetX ?? 0;
+    private int GlobalOffsetY => _core.Snapshot?.Store.Settings.OffsetY ?? 0;
+    public bool UseGlobalPosition
+    {
+        get => _working.OffsetX is null && _working.OffsetY is null;
+        set
+        {
+            if (_suspend || Selected is null || value == UseGlobalPosition) return;
+            _working.OffsetX = value ? null : GlobalOffsetX;
+            _working.OffsetY = value ? null : GlobalOffsetY;
+            NotifyPosition();
+            Touch();
+        }
+    }
+    public bool HasOwnPosition => !UseGlobalPosition;
+    public int PositionX
+    {
+        get => _working.OffsetX ?? GlobalOffsetX;
+        set { if (_suspend || !HasOwnPosition || value == PositionX) return; _working.OffsetX = value; OnPropertyChanged(); Touch(); }
+    }
+    public int PositionY
+    {
+        get => _working.OffsetY ?? GlobalOffsetY;
+        set { if (_suspend || !HasOwnPosition || value == PositionY) return; _working.OffsetY = value; OnPropertyChanged(); Touch(); }
+    }
+    public bool CenterOnWindow
+    {
+        get => _working.CenterOnWindow;
+        set { if (_suspend || Selected is null || value == _working.CenterOnWindow) return; _working.CenterOnWindow = value; OnPropertyChanged(); Touch(); }
+    }
+    private void NotifyPosition()
+    {
+        foreach (var name in new[] { nameof(UseGlobalPosition), nameof(HasOwnPosition), nameof(PositionX), nameof(PositionY), nameof(CenterOnWindow) })
+            OnPropertyChanged(name);
+    }
+    // The adjust mode writes positions while this page may hold other unsaved edits.
+    private void KeepAdjustedPosition(GameProfile stored)
+    {
+        var saved = SavedProfile();
+        if (saved is null || (saved.OffsetX == stored.OffsetX && saved.OffsetY == stored.OffsetY)) return;
+        saved.OffsetX = _working.OffsetX = stored.OffsetX;
+        saved.OffsetY = _working.OffsetY = stored.OffsetY;
+        _savedJson = JsonClone.Text(saved);
+        NotifyPosition();
+        Touch();
+    }
+
     public string SuggestionText => Suggestion == null ? "" : Loc.Instance.Format("Games_Suggest", Suggestion.DisplayName);
 
     public GamesViewModel(ICoreClient core, IUiServices ui)
@@ -202,7 +249,7 @@ public sealed partial class GamesViewModel : ObservableObject
             var updated = Profiles.FirstOrDefault(item => item.Id == Selected.Id);
             if (updated == null) Select(Profiles.FirstOrDefault());
             else if (!IsDirty) Select(updated);
-            else Selected = updated;
+            else { Selected = updated; KeepAdjustedPosition(updated); }
         }
         else Select(Profiles.FirstOrDefault());
     }
@@ -462,6 +509,7 @@ public sealed partial class GamesViewModel : ObservableObject
 
     private void NotifyWorking()
     {
+        NotifyPosition();
         OnPropertyChanged(nameof(Name));
         OnPropertyChanged(nameof(ProcessName));
         OnPropertyChanged(nameof(Enabled));

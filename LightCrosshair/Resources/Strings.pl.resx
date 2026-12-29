@@ -85,4 +85,10 @@
   <data name="UpdateAvailable" xml:space="preserve"><value>Dostępny jest LightCrosshair {0}.</value></data>
   <data name="TrayUpdate" xml:space="preserve"><value>Zaktualizuj do {0}</value></data>
   <data name="UpdateFailed" xml:space="preserve"><value>Nie można zainstalować aktualizacji.</value></data>
+  <data name="AdjustValues" xml:space="preserve">
+    <value>X {0}  Y {1}  ·  Rozmiar {2}%  ·  Krycie {3}%</value>
+  </data>
+  <data name="AdjustHelp" xml:space="preserve">
+    <value>Strzałki: przesuwanie (Shift: 10 px)  ·  PgUp/PgDn: rozmiar  ·  Ins/Del: krycie  ·  Home: środek  ·  Esc: koniec</value>
+  </data>
 </root>

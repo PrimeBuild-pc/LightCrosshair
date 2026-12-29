@@ -88,14 +88,25 @@ internal sealed partial class Form1 : LayeredWindow
         if (!_ready || IsDisposed) return;
         ApplyDisplayEffects();
         var settings = Document.Settings;
-        var design = PreviewDesign ?? Document.Crosshairs.FirstOrDefault(d => d.Id == Runtime.ActiveCrosshairId) ?? Document.Crosshairs.First(d => d.Id == settings.DefaultCrosshairId);
-        bool visible = PreviewDesign is not null || ((_holdOverride ?? _manualVisibility ?? settings.CrosshairVisible) &&
+        var design = PreviewDesign ?? ActiveDesign();
+        var game = _context?.Game;
+        var adjust = _adjust is not null && _adjust.GameId == game?.Id ? _adjust : null;
+        if (adjust is not null && PreviewDesign is null && adjust.CrosshairId == design.Id)
+        {
+            design = Validation.Copy(design);
+            design.Scale = adjust.Scale; design.Opacity = adjust.Opacity;
+        }
+        bool visible = PreviewDesign is not null || _adjusting || ((_holdOverride ?? _manualVisibility ?? settings.CrosshairVisible) &&
             (_context?.Game is not null || !settings.ShowOnlyInConfiguredGames) && !_recording);
         Runtime.CrosshairShown = visible; Runtime.PreviewActive = PreviewDesign is not null;
         if (!visible) { Hide(); return; }
-        Rectangle screen = OverlayMonitorSelector.ResolveBounds(settings.MonitorDeviceName);
+        // Centered on the game's window when its profile asks for it, on the chosen monitor otherwise.
+        Rectangle? window = _gameWindow?.ClientArea;
+        Rectangle area = window ?? OverlayMonitorSelector.ResolveBounds(settings.MonitorDeviceName);
+        Rectangle screen = window is null ? area : Screen.FromRectangle(area).Bounds;
         Rectangle geometry = Renderer.Bounds(design);
-        Point origin = new(screen.Left + screen.Width / 2 + settings.OffsetX, screen.Top + screen.Height / 2 + settings.OffsetY);
+        Point origin = new(area.Left + area.Width / 2 + (adjust?.OffsetX ?? game?.OffsetX ?? settings.OffsetX),
+            area.Top + area.Height / 2 + (adjust?.OffsetY ?? game?.OffsetY ?? settings.OffsetY));
         Rectangle bounds = new(origin.X + geometry.X, origin.Y + geometry.Y, geometry.Width, geometry.Height);
         string key = JsonSerializer.Serialize(design, ContractJson.Options) + bounds.ToString();
         if (key != _renderKey)
@@ -105,6 +116,7 @@ internal sealed partial class Form1 : LayeredWindow
         }
         if (!Visible) Show();
         ReinforceTopmost();
+        ShowAdjustLabel(bounds, screen);
     }
     private void OpenSettings(NavigateRequest? navigate = null)
     {
@@ -148,6 +160,7 @@ internal sealed partial class Form1 : LayeredWindow
             _captureTimer?.Dispose();
             _recordingTimer?.Dispose(); _input?.Dispose(); HotkeyManager.Instance.UnregisterAll();
             _foreground?.Dispose(); _fps.Dispose();
+            _gameWindow?.Dispose(); _adjustTimer?.Dispose(); _adjustLabel?.Dispose();
             _tray.Visible = false; _tray.ContextMenuStrip?.Dispose(); _tray.Icon?.Dispose(); _tray.Dispose();
         }
         base.Dispose(disposing);
