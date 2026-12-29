@@ -8,6 +8,7 @@
 
 ### Added
 
+- Update notifications for the GitHub downloads: a newer version is announced once and can be installed from the tray menu or Settings (x64 installer). Turn off **Check for updates** to stop the check. The Store version is updated by Microsoft Store.
 - [Game compatibility](docs/COMPATIBILITY.md) page, linked from Settings → About.
 - A one-time notification per game when Windows reports exclusive fullscreen, suggesting a borderless window.
 - Studio hint when an odd diameter, side or stroke cannot sit exactly on the screen center.
