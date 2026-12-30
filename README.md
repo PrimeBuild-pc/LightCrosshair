@@ -8,7 +8,7 @@
 Layered crosshair editor · per-game profiles · about 15 MB of memory and no measurable CPU while you play</p>
 
   <p>
-    <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest/download/LightCrosshair-Installer.exe"><img src="docs/images/download.svg" alt="Download LightCrosshair for Windows (latest installer)" width="300" height="60"></a><br>
+    <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest"><img src="docs/images/download.svg" alt="Download LightCrosshair for Windows (latest release)" width="300" height="60"></a><br>
     <sub><a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest">Portable builds (x64, ARM64), release notes and SHA-256 checksums</a></sub>
   </p>
 <p>
