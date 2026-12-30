@@ -7,23 +7,27 @@
 <p><strong>A lightweight crosshair overlay for Windows</strong><br>
 Layered crosshair editor · per-game profiles · about 15 MB of memory and no measurable CPU while you play</p>
 
+  <p>
+    <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest"><img src="docs/images/download.svg" alt="Download LightCrosshair for Windows (latest release)" width="300" height="60"></a><br>
+    <sub><a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest">Portable builds (x64, ARM64), release notes and SHA-256 checksums</a></sub>
+  </p>
 <p>
-  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/PrimeBuild-pc/LightCrosshair?style=plastic&label=release&color=3DDC97"></a>
-  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases"><img alt="Total downloads" src="https://img.shields.io/github/downloads/PrimeBuild-pc/LightCrosshair/total?style=plastic&label=downloads&color=3DDC97"></a>
-  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/actions/workflows/build-and-test.yml"><img alt="Build status" src="https://img.shields.io/github/actions/workflow/status/PrimeBuild-pc/LightCrosshair/build-and-test.yml?branch=main&style=plastic&label=build&logo=githubactions&logoColor=white"></a>
-  <a href="LICENSE.md"><img alt="License" src="https://img.shields.io/github/license/PrimeBuild-pc/LightCrosshair?style=plastic"></a>
-  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PrimeBuild-pc/LightCrosshair?style=plastic&logo=github"></a>
-  <a href="https://discord.gg/FCKQz3yXA4"><img alt="Join the Prime Build Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FFCKQz3yXA4%3Fwith_counts%3Dtrue&amp;query=%24.approximate_presence_count&amp;suffix=%20online&amp;label=Discord&amp;style=plastic&amp;logo=discord&amp;logoColor=white&amp;color=5865F2"></a>
+  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/PrimeBuild-pc/LightCrosshair?label=release&style=flat-square&labelColor=0e0f11&color=1d2024"></a>
+  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases"><img alt="Total downloads" src="https://img.shields.io/github/downloads/PrimeBuild-pc/LightCrosshair/total?label=downloads&style=flat-square&labelColor=0e0f11&color=1d2024"></a>
+  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/actions/workflows/build-and-test.yml"><img alt="Build status" src="https://img.shields.io/github/actions/workflow/status/PrimeBuild-pc/LightCrosshair/build-and-test.yml?branch=main&label=build&logo=githubactions&style=flat-square&labelColor=0e0f11&logoColor=3ddc97"></a>
+  <a href="LICENSE.md"><img alt="License" src="https://img.shields.io/github/license/PrimeBuild-pc/LightCrosshair?style=flat-square&labelColor=0e0f11&color=1d2024"></a>
+  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PrimeBuild-pc/LightCrosshair?logo=github&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97"></a>
+  <a href="https://discord.gg/FCKQz3yXA4"><img alt="Join the Prime Build Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FFCKQz3yXA4%3Fwith_counts%3Dtrue&amp;query=%24.approximate_presence_count&amp;suffix=%20online&amp;label=Discord&amp;logo=discord&amp;style=flat-square&amp;labelColor=0e0f11&amp;color=1d2024&amp;logoColor=3ddc97"></a>
 </p>
 
 <p>
-  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4?style=plastic&logo=dotnet&logoColor=white">
-  <img alt="C# 14" src="https://img.shields.io/badge/C%23-14-239120?style=plastic">
-  <img alt="WPF settings app" src="https://img.shields.io/badge/UI-WPF%20%C2%B7%20MVVM-5C2D91?style=plastic">
-  <img alt="WinForms overlay" src="https://img.shields.io/badge/overlay-WinForms%20%C2%B7%20GDI%2B-0078D4?style=plastic">
-  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=plastic">
-  <img alt="x64 and ARM64" src="https://img.shields.io/badge/arch-x64%20%7C%20ARM64-555?style=plastic">
-  <img alt="20 languages" src="https://img.shields.io/badge/languages-20-555?style=plastic">
+  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97">
+  <img alt="C# 14" src="https://img.shields.io/badge/C%23-14-239120?style=flat-square&labelColor=0e0f11&color=1d2024">
+  <img alt="WPF settings app" src="https://img.shields.io/badge/UI-WPF%20%C2%B7%20MVVM-5C2D91?style=flat-square&labelColor=0e0f11&color=1d2024">
+  <img alt="WinForms overlay" src="https://img.shields.io/badge/overlay-WinForms%20%C2%B7%20GDI%2B-0078D4?style=flat-square&labelColor=0e0f11&color=1d2024">
+  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&labelColor=0e0f11&color=1d2024">
+  <img alt="x64 and ARM64" src="https://img.shields.io/badge/arch-x64%20%7C%20ARM64-555?style=flat-square&labelColor=0e0f11&color=1d2024">
+  <img alt="20 languages" src="https://img.shields.io/badge/languages-20-555?style=flat-square&labelColor=0e0f11&color=1d2024">
 </p>
 
 <p>
@@ -31,10 +35,10 @@ Layered crosshair editor · per-game profiles · about 15 MB of memory and no me
 </p>
 
 <p>
-  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest"><img alt="Download on GitHub Releases" src="https://img.shields.io/badge/GitHub-Releases-181717?style=plastic&logo=github"></a>
-  <a href="https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PrimeBuild/LightCrosshair"><img alt="WinGet" src="https://img.shields.io/winget/v/PrimeBuild.LightCrosshair?style=plastic&label=winget&color=0078D4"></a>
-  <a href="https://community.chocolatey.org/packages/lightcrosshair"><img alt="Chocolatey version" src="https://img.shields.io/chocolatey/v/lightcrosshair?style=plastic&logo=chocolatey&logoColor=white&label=chocolatey&color=80B5E3"></a>
-  <a href="https://community.chocolatey.org/packages/lightcrosshair"><img alt="Chocolatey downloads" src="https://img.shields.io/chocolatey/dt/lightcrosshair?style=plastic&logo=chocolatey&logoColor=white&label=choco%20downloads&color=80B5E3"></a>
+  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/releases/latest"><img alt="Download on GitHub Releases" src="https://img.shields.io/badge/GitHub-Releases-181717?logo=github&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97"></a>
+  <a href="https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PrimeBuild/LightCrosshair"><img alt="WinGet" src="https://img.shields.io/winget/v/PrimeBuild.LightCrosshair?label=winget&style=flat-square&labelColor=0e0f11&color=1d2024"></a>
+  <a href="https://community.chocolatey.org/packages/lightcrosshair"><img alt="Chocolatey version" src="https://img.shields.io/chocolatey/v/lightcrosshair?logo=chocolatey&label=chocolatey&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97"></a>
+  <a href="https://community.chocolatey.org/packages/lightcrosshair"><img alt="Chocolatey downloads" src="https://img.shields.io/chocolatey/dt/lightcrosshair?logo=chocolatey&label=choco%20downloads&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97"></a>
 </p>
 
 <p>
@@ -197,10 +201,10 @@ To build from source, install the .NET 10 SDK and run `dotnet build -c Release` 
 If LightCrosshair is useful to you, consider supporting the project.
 
 <p>
-  <a href="https://ko-fi.com/primebuild"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Support-Ko--fi-FF5E5B?style=plastic&logo=ko-fi&logoColor=white"></a>
-  <a href="https://paypal.me/PrimeBuildOfficial?country.x=IT&locale.x=it_IT"><img alt="Support with PayPal" src="https://img.shields.io/badge/Support-PayPal-0070BA?style=plastic&logo=paypal&logoColor=white"></a>
-  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/issues/new"><img alt="Report a bug" src="https://img.shields.io/badge/Report-Bug-D73A4A?style=plastic&logo=github"></a>
-  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/issues/new"><img alt="Request a feature" src="https://img.shields.io/badge/Request-Feature-0075CA?style=plastic&logo=github"></a>
+  <a href="https://ko-fi.com/primebuild"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Support-Ko--fi-FF5E5B?logo=ko-fi&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97"></a>
+  <a href="https://paypal.me/PrimeBuildOfficial?country.x=IT&locale.x=it_IT"><img alt="Support with PayPal" src="https://img.shields.io/badge/Support-PayPal-0070BA?logo=paypal&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97"></a>
+  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/issues/new"><img alt="Report a bug" src="https://img.shields.io/badge/Report-Bug-D73A4A?logo=github&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97"></a>
+  <a href="https://github.com/PrimeBuild-pc/LightCrosshair/issues/new"><img alt="Request a feature" src="https://img.shields.io/badge/Request-Feature-0075CA?logo=github&style=flat-square&labelColor=0e0f11&color=1d2024&logoColor=3ddc97"></a>
 </p>
 
 ## License
